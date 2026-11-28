@@ -33,7 +33,7 @@ const formacao = [
   },
   {
     icon: FileCheck,
-    titulo: 'Especialista em Direito da Nacionalidade',
+    titulo: 'Atuação em Direito da Nacionalidade',
     desc: 'Foco exclusivo em processos de cidadania portuguesa: filiação, descendência, casamento, naturalização. Actualizada com a Lei Orgânica 1/2026.',
   },
 ];
@@ -43,10 +43,10 @@ export default function QuemSomos() {
     <>
       <Helmet>
         <title>Quem Somos — Kathia Vianna | ViannaLegal</title>
-        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, especialista em cidadania portuguesa. 10 anos de actuação presencial em Portugal, 1.200+ casos acompanhados." />
+        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. 10 anos de actuação presencial em Portugal, 1.200+ casos acompanhados." />
         <link rel="canonical" href="https://viannalegal.com.br/quem-somos" />
         <meta property="og:title" content="Quem Somos — Kathia Vianna | ViannaLegal" />
-        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, especialista em cidadania portuguesa. 10 anos de actuação presencial em Portugal." />
+        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. 10 anos de actuação presencial em Portugal." />
         <meta property="og:url" content="https://viannalegal.com.br/quem-somos" />
         <meta property="og:type" content="profile" />
         <meta property="og:image" content="https://viannalegal.com.br/og-image.jpg" />
@@ -68,7 +68,7 @@ export default function QuemSomos() {
               </h1>
               <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-8">
                 Advogada inscrita na Ordem dos Advogados de Portugal (OA n.º 56666p), 
-                com actuação presencial em Portugal desde 2016. Especialista em 
+                com actuação presencial em Portugal desde 2016. Atua em 
                 cidadania portuguesa, registos civis e processos de nacionalidade 
                 perante o IRN e Conservatórias portuguesas.
               </p>

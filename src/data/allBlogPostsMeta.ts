@@ -353,7 +353,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
   {
     id: 22,
     slug: 'como-escolher-um-advogado-especialista-em-cidadania-portuguesa',
-    title: 'Como Escolher um Advogado Especialista em Cidadania Portu…',
+    title: 'Como Escolher um Advogado de Cidadania Portu…',
     excerpt: 'Recomendamos análise personalizada do seu caso por advogado inscrito na Ordem dos Advogados. Com o crescimento do interesse pela cidadania portuguesa, cresceu também o número de escritórios e assessor...',
     date: '8 Jun 2026',
     readTime: '5 min',
@@ -362,7 +362,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Escolher um Advogado Especialista em Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Escolher um Advogado de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {

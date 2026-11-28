@@ -185,7 +185,7 @@ export function FAQ() {
             <div className="p-6 bg-card rounded-2xl border border-border shadow-subtle">
               <h3 className="font-semibold text-foreground mb-2">Sua dúvida não está aqui?</h3>
               <p className="text-muted-foreground text-sm mb-4">
-                Cada caso tem particularidades. Fale com um especialista e receba uma resposta
+                Cada caso tem particularidades. Fale com a nossa equipa e receba uma resposta
                 sobre o seu, não uma resposta genérica.
               </p>
               <Button
@@ -199,7 +199,7 @@ export function FAQ() {
                 }
               >
                 <MessageCircle className="w-4 h-4" />
-                Falar com especialista
+                Falar com a equipa
               </Button>
             </div>
           </div>

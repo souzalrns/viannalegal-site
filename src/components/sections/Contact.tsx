@@ -134,7 +134,7 @@ export function Contact() {
               <span className="text-primary">conversa de 15 minutos</span>
             </h2>
             <p className="text-muted-foreground text-lg mb-8">
-              Preencha o formulário ou fale direto no WhatsApp. Um especialista analisa seu
+              Preencha o formulário ou fale direto no WhatsApp. Nossa equipa analisa seu
               caso e te diz exatamente qual é o caminho mais rápido — sem custo nessa etapa.
             </p>
 
@@ -147,7 +147,7 @@ export function Contact() {
                   Mensagem enviada!
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Recebemos o seu contacto e um especialista responderá em breve.<br />
+                  Recebemos o seu contacto e nossa equipa responderá em breve.<br />
                   Você também pode entrar em contacto pelo WhatsApp para um atendimento mais rápido e dinâmico.
                 </p>
               </div>

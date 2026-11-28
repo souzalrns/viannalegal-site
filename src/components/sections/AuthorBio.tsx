@@ -30,7 +30,7 @@ export function AuthorBio({ authorName }: AuthorBioProps) {
           </span>
         </div>
         <p className="text-sm text-muted-foreground mb-3">
-          Advogada inscrita na Ordem dos Advogados de Portugal, especialista em
+          Advogada inscrita na Ordem dos Advogados de Portugal, dedicada à
           cidadania portuguesa. Mais de 10 anos de actuação presencial em
           Portugal e 1.200+ casos acompanhados.
         </p>

@@ -27,7 +27,7 @@ export const SITE_CONFIG = {
   // Advogada
   lawyer: {
     name:    'Kathia Vianna',
-    title:   'Advogada especialista em cidadania portuguesa',
+    title:   'Advogada dedicada à cidadania portuguesa',
     email:   'contato@viannalegal.com.br',
   },
 

@@ -451,7 +451,7 @@ export default function BlogPost() {
                   Precisa de ajuda com seu processo?
                 </h3>
                 <p className="text-muted-foreground mb-6">
-                  A ViannaLegal avalia o seu caso com um especialista dedicado. 
+                  A ViannaLegal avalia o seu caso com uma equipa dedicada. 
                   pode orientar você em cada etapa do processo de cidadania portuguesa.
                 </p>
                 <div className="flex flex-wrap gap-4">

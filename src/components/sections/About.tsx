@@ -43,7 +43,7 @@ export function About() {
                 <source srcSet={consultantImageWebp} type="image/webp" />
                 <img
                   src={consultantImage}
-                  alt="Kathia Vianna, advogada especialista em cidadania portuguesa, inscrita na Ordem dos Advogados de Portugal"
+                  alt="Kathia Vianna, advogada dedicada à cidadania portuguesa, inscrita na Ordem dos Advogados de Portugal"
                   className="w-full h-[580px] object-cover"
                   loading="lazy"
                   width={800}
@@ -67,7 +67,7 @@ export function About() {
 
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">
               Kathia Vianna —{' '}
-              <span className="text-primary">advogada especialista em cidadania portuguesa</span>
+              <span className="text-primary">advogada dedicada à cidadania portuguesa</span>
             </h2>
 
             <p className="text-muted-foreground mb-8 leading-relaxed">

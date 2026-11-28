@@ -53,7 +53,7 @@ const stepsPartTwo = [
     number: 6,
     icon: Handshake,
     title: 'Começa o trabalho de verdade',
-    description: 'Procuração assinada, especialista dedicado ao seu caso. Do protocolo até à certidão de nascimento portuguesa — sem você precisar correr atrás.',
+    description: 'Procuração assinada, acompanhamento dedicado ao seu caso. Do protocolo até à certidão de nascimento portuguesa — sem você precisar correr atrás.',
   },
   {
     number: 7,
@@ -132,7 +132,7 @@ export function Process() {
             Como Funciona
           </span>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Fale com um <span className="text-primary">Especialista</span>
+            Fale com a <span className="text-primary">Equipa</span>
           </h2>
           <p className="text-muted-foreground text-lg">
             Ao entrar em contato conosco, seguimos uma série de passos para garantir
@@ -158,7 +158,7 @@ export function Process() {
             Sem compromisso. A fila do IRN começa quando você protocola.
           </h3>
           <p className="text-muted-foreground text-sm mb-5">
-            Fale agora com um especialista e descubra se o seu caso está pronto para avançar.
+            Fale agora com a nossa equipa e descubra se o seu caso está pronto para avançar.
           </p>
           <Button
             variant="gold"
@@ -170,7 +170,7 @@ export function Process() {
 )
             }
           >
-            Falar com especialista
+            Falar com a equipa
             <ArrowRight className="w-5 h-5" />
           </Button>
         </div>
