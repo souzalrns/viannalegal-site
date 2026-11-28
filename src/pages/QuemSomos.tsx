@@ -43,10 +43,10 @@ export default function QuemSomos() {
     <>
       <Helmet>
         <title>Quem Somos — Kathia Vianna | ViannaLegal</title>
-        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. 10 anos de actuação presencial em Portugal, mais de 800 casos acompanhados." />
+        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, 10 deles em actuação presencial em Portugal, mais de 800 casos acompanhados." />
         <link rel="canonical" href="https://viannalegal.com.br/quem-somos" />
         <meta property="og:title" content="Quem Somos — Kathia Vianna | ViannaLegal" />
-        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. 10 anos de actuação presencial em Portugal." />
+        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, 10 deles em actuação presencial em Portugal." />
         <meta property="og:url" content="https://viannalegal.com.br/quem-somos" />
         <meta property="og:type" content="profile" />
         <meta property="og:image" content="https://viannalegal.com.br/og-image.jpg" />
