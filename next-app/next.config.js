@@ -81,7 +81,6 @@ const nextConfig = {
       // { source: "/blog/bisnetos-via1-vs-via2-cidadania-portuguesa", destination: "/cidadania-portuguesa/bisnetos", permanent: true },
       // URLs antigas sem página equivalente -> destino mais próximo (301). Revisar com a Kathia.
       { source: "/quiz", destination: "/quiz-elegibilidade", permanent: true },
-      { source: "/blog", destination: "/cidadania-portuguesa", permanent: true },
       { source: "/busca-documentos", destination: "/documentos", permanent: true },
       { source: "/termos-uso", destination: "/politica-privacidade", permanent: true },
       { source: "/blog/veto-tribunal-constitucional-dezembro-2025", destination: "/cidadania-portuguesa", permanent: true },
