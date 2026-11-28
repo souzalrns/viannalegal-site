@@ -347,7 +347,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🛡️', tag: 'Estratégia recomendada',
     title: 'Via ascendente — dois processos de filho, sem vínculo',
-    desc: 'Quando o pai/mãe está vivo, há duas vias. Em vez de você pedir como neto (36 a 56 meses + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português — 7 a 34 meses. Depois você pede como filho(a) — mais 7 a 34 meses. Total: 14 a 68 meses, sem comprovar vínculo com Portugal. O tempo de cada pedido depende do serviço do IRN que o analisa; a assessoria compara as duas opções no seu caso.',
+    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto (36 a 56 meses + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português — 7 meses no Porto — e depois você pede como filho(a), mais 7 meses: cerca de 14 meses no total, sem comprovar vínculo com Portugal. Se os pedidos forem analisados em Lisboa, cada pedido de filho maior pode levar até 34 meses (total de até 68 meses), e a comparação com a via de neto muda. Os prazos baseiam-se em informação do IRN (quadros de outubro de 2026); a assessoria compara as duas opções no seu caso.',
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
       'Certidão de nascimento do pai/mãe (apostilada)',

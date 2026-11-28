@@ -48,7 +48,7 @@ export const servicesContent: Record<string, ServiceContent> = {
     heroSubtitle:
       'Você é neto de um português ou portuguesa e quer entender se tem direito à cidadania europeia? Veja os requisitos reais, o que muda com a Lei Orgânica 1/2026 e quanto tempo leva.',
     heroDuration: '36 a 56 meses*',
-    heroDurationNote: '* Tempo de espera segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais). Varia conforme o serviço que analisa o pedido.',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
       'Ter um avô ou avó nascido em Portugal é, hoje, um dos caminhos mais buscados por brasileiros para conquistar a cidadania europeia. A boa notícia é que esse direito existe e é amplamente reconhecido pela lei portuguesa. A má notícia é que, diferente do processo para filhos, o caminho dos netos não é automático: a lei exige a comprovação de um "vínculo efetivo com a comunidade nacional portuguesa" — um critério que gera dúvida em quase todo processo que chega até nós.',
       'Esse requisito existe desde a reforma da Lei da Nacionalidade de 2020 e continua valendo com a Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026), que reforçou o rigor na análise documental sem eliminar a via de netos. Na prática, isso significa que ser neto de português, por si só, não basta: é preciso reunir provas concretas de que você mantém uma ligação real com Portugal e a cultura portuguesa.',
@@ -113,7 +113,7 @@ export const servicesContent: Record<string, ServiceContent> = {
     heroSubtitle:
       'Se um dos pais é cidadão português, o filho menor de idade tem direito automático à nacionalidade — sem exigência de vínculo efetivo. É o processo mais rápido entre todos os caminhos de descendência.',
     heroDuration: '3 a 12 meses',
-    heroDurationNote: '* Tempo de espera segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais). Varia conforme o serviço que analisa o pedido. Inscrição: 3 a 4 meses; transcrição: 11 a 12 meses.',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: 3 a 4 meses; transcrição: 11 a 12 meses.',
     intro: [
       'Entre todos os processos de cidadania por descendência, o de filhos menores é o mais célere. A lei portuguesa reconhece que quem nasce filho de português é português desde o nascimento — não é necessário provar vínculo cultural ou afetivo com Portugal, como ocorre no caso dos netos.',
       'Isso significa que, sendo confirmada a filiação com as certidões corretas, o processo costuma seguir um trâmite relativamente previsível, com foco em garantir que toda a documentação esteja completa e correta desde a primeira submissão.',
@@ -173,7 +173,7 @@ export const servicesContent: Record<string, ServiceContent> = {
     heroSubtitle:
       'Já é adulto e um dos seus pais é português? O direito à cidadania continua válido — o processo apenas segue um trâmite próprio, um pouco mais longo que o de menores de idade.',
     heroDuration: '7 a 34 meses*',
-    heroDurationNote: '* Tempo de espera segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais). Varia conforme o serviço que analisa o pedido. Inscrição: 7 a 34 meses; transcrição: 15 a 53 meses.',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: 7 a 34 meses; transcrição: 15 a 53 meses.',
     intro: [
       'Muita gente acredita, erroneamente, que o direito à cidadania portuguesa por filiação só vale enquanto o filho é menor de idade. Não é verdade: filhos maiores de cidadãos portugueses mantêm o mesmo direito à nacionalidade, sem exigência de vínculo efetivo (esse critério é exclusivo para netos).',
       'A diferença prática está no trâmite: o processo de filhos maiores corre fora do regime simplificado de menores e, por isso, tende a levar um pouco mais de tempo na fila de análise da conservatória ou consulado.',
@@ -233,7 +233,7 @@ export const servicesContent: Record<string, ServiceContent> = {
     heroSubtitle:
       'Estar casado(a) com um cidadão português ou portuguesa há mais de 3 anos abre caminho para a nacionalidade. Entenda os requisitos e os documentos que realmente fazem diferença na análise.',
     heroDuration: '5 a 59 meses*',
-    heroDurationNote: '* Tempo de espera segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais). Varia conforme o serviço que analisa o pedido. Casamento: 59 meses; união de facto: 5 meses.',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Casamento: 59 meses; união de facto: 5 meses.',
     intro: [
       'A cidadania por casamento ou união estável é um dos caminhos previstos na Lei da Nacionalidade para quem construiu vida conjugal com um cidadão português. Diferente do processo por descendência, aqui o vínculo que precisa ser comprovado é a relação em si — sua duração, estabilidade e o fato de o casamento ser civilmente reconhecido tanto no Brasil quanto, depois da transcrição, em Portugal.',
       'É comum que esse processo seja confundido com a transcrição de casamento, mas são etapas diferentes: a transcrição registra o casamento brasileiro nos livros civis portugueses e costuma ser pré-requisito; a cidadania por casamento, em si, é o pedido de nacionalidade baseado nesse vínculo já formalizado.',
@@ -294,7 +294,7 @@ export const servicesContent: Record<string, ServiceContent> = {
     heroSubtitle:
       'Reside legalmente em Portugal e quer formalizar a nacionalidade portuguesa? Entenda o caminho da naturalização, que segue regras diferentes dos processos por descendência.',
     heroDuration: '27 a 33 meses*',
-    heroDurationNote: '* Tempo de espera segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais). Varia conforme o serviço que analisa o pedido.',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
       'A naturalização é o caminho para quem construiu vida em Portugal através de residência legal, sem vínculo de descendência ou casamento com cidadão português. É um dos pontos que mais mudou com a Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026): o prazo mínimo de residência legal exigido para brasileiros e demais cidadãos da CPLP subiu de 5 para 7 anos. Para nacionais de outros países, o prazo exigido é ainda maior.',
       'Antes da aprovação final, uma versão anterior do projeto havia sido parcialmente invalidada pelo Tribunal Constitucional (Acórdão n.º 1133/2025, dez/2025) — mas a decisão atingiu principalmente uma norma específica de proteção contra demora da administração pública, não o aumento do prazo de residência em si. O texto final, já em vigor, manteve o aumento para 7 anos.',
@@ -349,20 +349,22 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'bisnetos',
     metaTitle: 'Cidadania Portuguesa para Bisnetos | Nova Via Direta 2026 | ViannaLegal',
     metaDescription:
-      'Desde a Lei Orgânica 1/2026, bisnetos de portugueses têm via direta de atribuição da nacionalidade, sem depender de o neto naturalizar primeiro. Veja como funciona.',
+      'Desde a Lei Orgânica 1/2026, bisnetos de portugueses residentes legais em Portugal há 5 anos podem pedir a naturalização directamente, sem depender de o neto naturalizar primeiro. Veja como funciona.',
     breadcrumbLabel: 'Cidadania para Bisnetos',
     heroTitle: 'Cidadania Portuguesa para Bisnetos',
     heroSubtitle:
-      'Até maio de 2026, bisnetos de portugueses só conseguiam a cidadania de forma sequencial. A Lei Orgânica 1/2026 abriu uma via direta de atribuição — veja o que isso muda na prática.',
-    heroDuration: 'A confirmar conforme regulamentação',
+      'Até maio de 2026, bisnetos de portugueses só conseguiam a cidadania de forma sequencial. A Lei Orgânica 1/2026 (Art. 6.º n.º 8) abriu uma via directa de naturalização para quem reside legalmente em Portugal há 5 anos — veja o que isso muda na prática.',
+    heroDuration: 'A confirmar',
+    heroDurationNote: '* O IRN não divulga tempo de espera para esta via; a regulamentação detalhada não foi encontrada publicada à data de 28/11/2026. Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
-      'Esta é uma das mudanças mais relevantes — e menos divulgadas — da <a href="https://dre.pt" target="_blank" rel="noopener noreferrer">Lei Orgânica n.º 1/2026</a>, em vigor desde 19 de maio de 2026: bisnetos de portugueses passaram a ter via própria de atribuição da nacionalidade, mediante prova de vínculo efetivo com a comunidade portuguesa. Antes dessa lei, o caminho era sequencial — o bisneto só conseguia a cidadania depois que o próprio neto (pai ou mãe do bisneto) já tivesse formalizado a nacionalidade portuguesa.',
+      'Esta é uma das mudanças mais relevantes — e menos divulgadas — da <a href="https://dre.pt" target="_blank" rel="noopener noreferrer">Lei Orgânica n.º 1/2026</a>, em vigor desde 19 de maio de 2026: bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos passaram a poder pedir a naturalização directamente (Art. 6.º n.º 8). A decisão é discricionária (o Governo "pode conceder") e exige prova de ligação efectiva à comunidade portuguesa. Antes dessa lei, o caminho era sequencial — o bisneto só conseguia a cidadania depois que o próprio neto (pai ou mãe do bisneto) já tivesse formalizado a nacionalidade portuguesa.',
       'Como a regulamentação prática dessa via ainda está em fase inicial de aplicação pelas conservatórias, os prazos e o nível exato de exigência documental para bisnetos podem ser ajustados nos próximos meses. Recomendamos uma análise atualizada do seu caso específico antes de presumir qualquer prazo.',
       'Na prática, isso abre uma porta para milhares de famílias brasileiras que, até então, ficavam de fora por não terem um neto com processo já concluído.',
     ],
     whoQualifiesIntro: 'Você pode ter direito à via direta de bisneto se:',
     whoQualifies: [
       'É descendente em linha reta de um bisavô ou bisavó nascido em Portugal (ou que tenha sido cidadão português originário).',
+      'Reside legalmente em Portugal há, no mínimo, 5 anos.',
       'Consegue comprovar a cadeia completa de filiação: bisavô → avô/avó → pai/mãe → você, com certidões correspondentes.',
       'Demonstra vínculo efetivo com a comunidade portuguesa (critério equivalente ao exigido para netos, com prova de ligação genuína).',
       'Não possui impedimento por condenação penal grave conforme a legislação portuguesa.',
