@@ -7,12 +7,15 @@ export function organizationSchema() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": ["Organization", "LegalService"],
         "@id": `${SITE_URL}/#organization`,
         name: "ViannaLegal",
         url: SITE_URL,
+        logo: `${SITE_URL}/og-image.jpg`,
+        areaServed: ["BR", "PT"],
+        knowsLanguage: "pt-BR",
         description:
-          "Assessoria jurídica especializada em cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com actuação presencial em Portugal.",
+          "Assessoria jurídica dedicada à cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com actuação presencial em Portugal.",
       },
       {
         "@type": "WebSite",
