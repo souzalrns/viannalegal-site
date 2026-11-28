@@ -73,7 +73,7 @@ export function Hero() {
                 className="shadow-gold text-base font-bold"
                 onClick={() => window.open(waUrl(SITE_CONFIG.whatsappMessages.default), '_blank', 'noopener,noreferrer')}
               >
-                Falar com especialista
+                Falar com a equipa
                 <ArrowRight className="w-5 h-5" />
               </Button>
               <Button variant="outline" size="xl" asChild className="border-white/25 text-white hover:bg-white/10">
@@ -88,7 +88,7 @@ export function Hero() {
               <source srcSet={kvLogoWebp} type="image/webp" />
               <img
                 src={kvLogo}
-                alt="Kathia Vianna — Advogada Especialista em Nacionalidade Portuguesa"
+                alt="Kathia Vianna — Advogada de Nacionalidade Portuguesa"
                 className="w-full opacity-90"
                 loading="eager"
                 fetchPriority="high"

@@ -1856,7 +1856,7 @@ A história recente mostra que a Lei da Nacionalidade portuguesa tem sido altera
 
 Se tem elegibilidade para submeter agora, a data de submissão funciona como uma âncora jurídica que protege o seu processo de futuras alterações legislativas. Quanto mais cedo submeter um pedido válido e bem instruído, mais protegido fica.
 
-**Tem dúvidas sobre a sua elegibilidade ou sobre como o regime anterior se aplica ao seu caso?** Fale com um especialista — a análise inicial é gratuita.
+**Tem dúvidas sobre a sua elegibilidade ou sobre como o regime anterior se aplica ao seu caso?** Fale com a nossa equipa — a análise inicial é gratuita.
 
 ## Fontes e Referências Oficiais
 

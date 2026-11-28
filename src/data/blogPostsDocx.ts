@@ -143,7 +143,7 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
   {
     id: 22,
     slug: 'como-escolher-um-advogado-especialista-em-cidadania-portuguesa',
-    title: 'Como Escolher um Advogado Especialista em Cidadania Portuguesa',
+    title: 'Como Escolher um Advogado de Cidadania Portuguesa',
     excerpt: 'Recomendamos análise personalizada do seu caso por advogado inscrito na Ordem dos Advogados. Com o crescimento do interesse pela cidadania portuguesa, cresceu também o número de escritórios e assessor...',
     date: '23 Jun 2026',
     readTime: '5 min',
@@ -152,7 +152,7 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Escolher um Advogado Especialista em Cidadania Portuguesa',
+    metaDescription: 'Como Escolher um Advogado de Cidadania Portuguesa',
     content: `
 Com o crescimento do interesse pela cidadania portuguesa, cresceu também o número de escritórios e assessorias oferecendo esse serviço. A diferença de qualidade entre eles é enorme — e escolher errado pode custar meses de atraso e dinheiro desperdiçado.
 

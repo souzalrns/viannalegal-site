@@ -28,7 +28,7 @@ export default function BuscaDocumentos() {
         <link rel="canonical" href="https://viannalegal.com.br/busca-documentos" />
         
         <meta property="og:title" content="Busca de Documentos Portugueses e Pesquisa Genealógica | ViannaLegal" />
-        <meta property="og:description" content="Localizamos documentos portugueses para seu processo de cidadania. Especialistas em paleografia." />
+        <meta property="og:description" content="Localizamos documentos portugueses para seu processo de cidadania. Leitura paleográfica de registros históricos." />
         <meta property="og:url" content="https://viannalegal.com.br/busca-documentos" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify({
@@ -64,7 +64,7 @@ export default function BuscaDocumentos() {
             </h1>
             <p className="text-lg text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
               Localizamos documentos essenciais para seu processo de cidadania. 
-              Especialistas em paleografia para leitura de registros históricos portugueses.
+              Leitura paleográfica de registros históricos portugueses.
             </p>
             <Button 
               variant="gold" 
@@ -72,7 +72,7 @@ export default function BuscaDocumentos() {
               onClick={() => window.open('${SITE_CONFIG.whatsapp.url}?text=${encodeURIComponent("Olá! Preciso de ajuda com busca de documentos.")}', '_blank', 'noopener,noreferrer')}
             >
               <MessageCircle className="w-5 h-5" />
-              Consultar Especialista
+              Consultar a Equipa
             </Button>
           </div>
         </div>
@@ -337,7 +337,7 @@ export default function BuscaDocumentos() {
               onClick={() => window.open('${SITE_CONFIG.whatsapp.url}?text=${encodeURIComponent("Olá! Preciso de ajuda com busca de documentos para cidadania portuguesa.")}', '_blank', 'noopener,noreferrer')}
             >
               <MessageCircle className="w-5 h-5" />
-              Falar com Especialista em Paleografia
+              Falar sobre Busca de Documentos
             </Button>
           </div>
         </div>

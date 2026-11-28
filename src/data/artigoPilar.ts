@@ -536,7 +536,7 @@ A Kathia Vianna actua presencialmente em Portugal, nas Conservatórias onde os p
 
 ---
 
-*Kathia Vianna — Advogada inscrita na Ordem dos Advogados de Portugal (OA n.º 56666p). Especialista em cidadania portuguesa. Actualizado em junho de 2026.*
+*Kathia Vianna — Advogada inscrita na Ordem dos Advogados de Portugal (OA n.º 56666p). Atua em cidadania portuguesa. Actualizado em junho de 2026.*
 \`
 },
 {
@@ -2603,7 +2603,7 @@ A história recente mostra que a Lei da Nacionalidade portuguesa tem sido altera
 
 Se tem elegibilidade para submeter agora, a data de submissão funciona como uma âncora jurídica que protege o seu processo de futuras alterações legislativas. Quanto mais cedo submeter um pedido válido e bem instruído, mais protegido fica.
 
-**Tem dúvidas sobre a sua elegibilidade ou sobre como o regime anterior se aplica ao seu caso?** Fale com um especialista — a análise inicial é gratuita.
+**Tem dúvidas sobre a sua elegibilidade ou sobre como o regime anterior se aplica ao seu caso?** Fale com a nossa equipa — a análise inicial é gratuita.
 
 ## Fontes e Referências Oficiais
 
@@ -3329,7 +3329,7 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
   {
     id: 22,
     slug: 'como-escolher-um-advogado-especialista-em-cidadania-portuguesa',
-    title: 'Como Escolher um Advogado Especialista em Cidadania Portuguesa',
+    title: 'Como Escolher um Advogado de Cidadania Portuguesa',
     excerpt: 'Recomendamos análise personalizada do seu caso por advogado inscrito na Ordem dos Advogados. Com o crescimento do interesse pela cidadania portuguesa, cresceu também o número de escritórios e assessor...',
     date: '8 Jun 2026',
     readTime: '5 min',
@@ -3338,7 +3338,7 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Escolher um Advogado Especialista em Cidadania Portuguesa',
+    metaDescription: 'Como Escolher um Advogado de Cidadania Portuguesa',
     content: \`
 > **Actualizado em junho de 2026** com a Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026.
 

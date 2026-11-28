@@ -120,7 +120,7 @@ export default function CidadaniaPortuguesa() {
             </p>
             <Button variant="gold" size="xl" onClick={() => window.open('${SITE_CONFIG.whatsapp.url}?text=${encodeURIComponent("Olá! Gostaria de informações sobre cidadania portuguesa.")}', '_blank', 'noopener,noreferrer')}>
               <MessageCircle className="w-5 h-5" />
-              Falar com Especialista
+              Falar com a Equipa
             </Button>
           </div>
         </div>
