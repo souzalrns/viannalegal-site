@@ -23,7 +23,7 @@ const credentials = [
   },
   {
     icon: FileCheck,
-    title: '10 anos · 1.200+ casos',
+    title: '10 anos · mais de 800 casos',
     description: 'Foco exclusivo em cidadania portuguesa e direito da nacionalidade. Actualizada com a Lei Orgânica 1/2026 em vigor desde Maio de 2026.',
   },
 ];
