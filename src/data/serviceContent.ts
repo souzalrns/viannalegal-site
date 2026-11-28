@@ -220,7 +220,7 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   conjuges: {
     slug: 'conjuges',
-    metaTitle: 'Cidadania Portuguesa por Casamento | Requisitos e Prazos 2026 | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa por Casamento ou União de Facto | Prazos 2026 | ViannaLegal',
     metaDescription:
       'Casado ou em união estável com um(a) português(a)? Veja os requisitos para cidadania portuguesa por casamento, prazos (50 a 54 meses) e o papel da transcrição de casamento.',
     breadcrumbLabel: 'Cidadania por Casamento',
