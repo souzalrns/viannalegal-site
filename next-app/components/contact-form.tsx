@@ -22,7 +22,7 @@ export function ContactForm() {
     e.preventDefault();
     if (!validate()) return;
 
-    // Honeypot anti-spam — mesmo mecanismo do site actual.
+    // Honeypot anti-spam — mesmo mecanismo do site atual.
     const honeypot = (e.currentTarget.elements.namedItem("botcheck") as HTMLInputElement)?.value;
     if (honeypot) {
       setFormState("success");
@@ -38,8 +38,8 @@ export function ContactForm() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: "c310b18f-8bc6-4b53-a42b-73e2b4ae2b60",
-          subject: "Novo contacto — Site ViannaLegal",
-          from_name: "ViannaLegal — Formulário de Contacto",
+          subject: "Novo contato — Site ViannaLegal",
+          from_name: "ViannaLegal — Formulário de Contato",
           name: formData.name,
           email: formData.email,
           phone: formData.phone,

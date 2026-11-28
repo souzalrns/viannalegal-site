@@ -93,7 +93,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'question',
     category: 'Descendência — Neto(a)',
     text: 'O seu pai ou mãe — filho(a) direto(a) do avô/avó português(a) — ainda está vivo(a)?',
-    hint: 'Se o pai/mãe estiver vivo, existe uma estratégia muito mais vantajosa do que ir directamente como neto.',
+    hint: 'Se o pai/mãe estiver vivo, existe uma estratégia muito mais vantajosa do que ir diretamente como neto.',
     options: [
       { icon: '😊', label: 'Sim, está vivo(a)',    next: 'q_neto_opcoes' },
       { icon: '🕊️', label: 'Não, já faleceu',     next: 'q_neto_avo_vivo' },
@@ -106,15 +106,15 @@ const NODES: Record<string, QuizNode> = {
     kind: 'comparison',
     category: 'Descendência — Neto(a)',
     text: 'Boas notícias — você tem duas opções. Qual prefere?',
-    subtitle: 'Como o seu pai ou mãe está vivo(a), existe uma estratégia muito mais vantajosa do que ir directamente como neto(a).',
+    subtitle: 'Como o seu pai ou mãe está vivo(a), existe uma estratégia muito mais vantajosa do que ir diretamente como neto(a).',
     options: [
       {
         icon: '⚡',
-        label: 'Opção 1 — Directa',
+        label: 'Opção 1 — Direta',
         tag: 'Um processo só',
         pros: [
           '⏱️ Prazo: 36 a 56 meses',
-          'Um único processo — você pede directamente como neto(a)',
+          'Um único processo — você pede diretamente como neto(a)',
           'Investimento menor',
         ],
         cons: [
@@ -327,8 +327,8 @@ const NODES: Record<string, QuizNode> = {
   result_filho_maior: {
     kind: 'result',
     type: 'green', icon: '✅', tag: 'Alta probabilidade',
-    title: 'Filho(a) maior de português(a) — direito directo',
-    desc: 'Como filho(a) maior de cidadão(ã) português(a), você tem direito directo à nationalidade. Prazo estimado: 7 a 34 meses por inscrição, conforme o serviço do IRN que analisa o pedido. Pode ser feito 100% do Brasil, sem viagem a Portugal e sem comprovar vínculo.',
+    title: 'Filho(a) maior de português(a) — direito direto',
+    desc: 'Como filho(a) maior de cidadão(ã) português(a), você tem direito direto à nationalidade. Prazo estimado: 7 a 34 meses por inscrição, conforme o serviço do IRN que analisa o pedido. Pode ser feito 100% do Brasil, sem viagem a Portugal e sem comprovar vínculo.',
     docs: [
       'Certidão de nascimento do requerente (apostilada)',
       'Certidão de nascimento do pai/mãe português(a)',
@@ -363,7 +363,7 @@ const NODES: Record<string, QuizNode> = {
   result_neto_forte: {
     kind: 'result',
     type: 'green', icon: '🇵🇹', tag: 'Boa probabilidade',
-    title: 'Neto(a) directo — processo viável',
+    title: 'Neto(a) direto — processo viável',
     desc: 'Com a certidão de nascimento do avô ou avó em mãos, o processo tem base documental sólida. O IRN vai avaliar o vínculo com Portugal (viagens, conhecimento da língua, ligações à comunidade portuguesa). Prazo estimado: 36 a 56 meses.',
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
@@ -474,7 +474,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🆕', tag: 'Via disponível — Lei 1/2026',
     title: 'Bisneto com 5 a 6 anos em Portugal — Art. 6.º n.º 8',
-    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo a confirmar após a regulamentação. Nota: a regulamentação detalhada desta via tem prazo até agosto de 2026 — a assessoria acompanha as actualizações.',
+    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo a confirmar após a regulamentação. Nota: a regulamentação detalhada desta via tem prazo até agosto de 2026 — a assessoria acompanha as atualizações.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento do avô/avó e do pai/mãe',
@@ -507,7 +507,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'orange', icon: '⚠️', tag: 'Situação a analisar',
     title: 'Bisavô português, avô e pai falecidos, sem residência em Portugal',
-    desc: 'Com os dois ascendentes intermédios já falecidos e sem residência em Portugal, as vias directas de descendência não estão disponíveis. A regulamentação do Art. 6.º n.º 8 da Lei 1/2026 ainda está em definição (prazo agosto 2026) e pode trazer novas possibilidades. Por agora, a via disponível seria a naturalização por residência após mudar para Portugal (7 anos para brasileiros). Recomendamos análise jurídica individualizada para explorar todas as opções.',
+    desc: 'Com os dois ascendentes intermédios já falecidos e sem residência em Portugal, as vias diretas de descendência não estão disponíveis. A regulamentação do Art. 6.º n.º 8 da Lei 1/2026 ainda está em definição (prazo agosto 2026) e pode trazer novas possibilidades. Por agora, a via disponível seria a naturalização por residência após mudar para Portugal (7 anos para brasileiros). Recomendamos análise jurídica individualizada para explorar todas as opções.',
     docs: [],
     relatedArticles: [
       { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que a Lei 1/2026 prevê para bisnetos' },
@@ -564,7 +564,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'red', icon: '❌', tag: 'Via não disponível pela descendência',
     title: 'Trisavô português, bisavô e avô falecidos — sem via por descendência',
-    desc: 'Com bisavô e avô já falecidos, não há ascendente vivo que possa iniciar a cadeia de processos pela via de descendência. A única via disponível actualmente é a naturalização por residência legal em Portugal (7 anos para brasileiros). Recomendamos análise jurídica para confirmar se existe alguma outra possibilidade específica do seu caso.',
+    desc: 'Com bisavô e avô já falecidos, não há ascendente vivo que possa iniciar a cadeia de processos pela via de descendência. A única via disponível atualmente é a naturalização por residência legal em Portugal (7 anos para brasileiros). Recomendamos análise jurídica para confirmar se existe alguma outra possibilidade específica do seu caso.',
     docs: [],
     relatedArticles: [
       { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'Naturalização por residência em Portugal' },

@@ -10,9 +10,10 @@ export function SiteHeader() {
           <a href="/cidadania-portuguesa">Cidadania Portuguesa</a>
           <a href="/quanto-custa">Quanto Custa</a>
           <a href="/quem-somos">Quem Somos</a>
+          <a href="/blog">Artigos</a>
           <a href="/documentos">Documentos</a>
           <a href="/quiz-elegibilidade">Quiz</a>
-          <a href="/contato">Contacto</a>
+          <a href="/contato">Contato</a>
         </div>
       </nav>
     </header>

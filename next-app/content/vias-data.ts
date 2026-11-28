@@ -40,9 +40,9 @@ export interface ServiceContent {
 export const servicesContent: Record<string, ServiceContent> = {
   netos: {
     slug: 'netos',
-    metaTitle: 'Cidadania Portuguesa para Netos | Requisitos e Prazos 2026 | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa para Netos: Requisitos e Prazos',
     metaDescription:
-      'Guia completo sobre cidadania portuguesa para netos de português: requisitos de vínculo efetivo, documentos, prazos actualizados (36 a 56 meses para maiores) e como evitar os erros mais comuns.',
+      'Cidadania portuguesa para netos: vínculo efetivo, documentos e prazos do IRN (36 a 56 meses para maiores, quadros de out/2026).',
     breadcrumbLabel: 'Cidadania para Netos',
     heroTitle: 'Cidadania Portuguesa para Netos',
     heroSubtitle:
@@ -105,9 +105,9 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   'filhos-menores': {
     slug: 'filhos-menores',
-    metaTitle: 'Cidadania Portuguesa para Filhos Menores | Processo Simplificado | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa para Filhos Menores',
     metaDescription:
-      'Filhos menores de cidadãos portugueses têm direito automático à cidadania. Veja documentos, prazos (3 a 12 meses, conforme inscrição ou transcrição) e como dar entrada no processo simplificado.',
+      'Filhos menores de portugueses: documentos, prazos do IRN (3 a 12 meses, conforme inscrição ou transcrição) e como dar entrada no pedido.',
     breadcrumbLabel: 'Cidadania para Filhos Menores',
     heroTitle: 'Cidadania Portuguesa para Filhos Menores',
     heroSubtitle:
@@ -165,9 +165,9 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   'filhos-maiores': {
     slug: 'filhos-maiores',
-    metaTitle: 'Cidadania Portuguesa para Filhos Maiores de Idade | Prazos e Requisitos | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa para Filhos Maiores de Idade',
     metaDescription:
-      'Filhos maiores de cidadãos portugueses também têm direito à cidadania, com processo próprio. Veja prazos (7 a 34 meses por inscrição / 15 a 53 meses por transcrição, conforme o serviço do IRN), documentos e diferenças em relação ao processo de menores.',
+      'Filhos maiores de portugueses: processo próprio, documentos e prazos do IRN (7 a 34 meses por inscrição, conforme o serviço).',
     breadcrumbLabel: 'Cidadania para Filhos Maiores',
     heroTitle: 'Cidadania Portuguesa para Filhos Maiores de Idade',
     heroSubtitle:
@@ -225,9 +225,9 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   conjuges: {
     slug: 'conjuges',
-    metaTitle: 'Cidadania Portuguesa por Casamento ou União de Facto | Prazos 2026 | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa por Casamento ou União de Facto',
     metaDescription:
-      'Casado ou em união estável com um(a) português(a)? Veja os requisitos para cidadania portuguesa por casamento, prazos (casamento: 59 meses; união de facto: 5 meses) e o papel da transcrição de casamento.',
+      'Casado ou em união de facto com português(a): requisitos, prazos do IRN (casamento 59 meses; união de facto 5) e transcrição.',
     breadcrumbLabel: 'Cidadania por Casamento',
     heroTitle: 'Cidadania Portuguesa por Casamento ou União Estável',
     heroSubtitle:
@@ -286,9 +286,9 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   residencia: {
     slug: 'residencia',
-    metaTitle: 'Nacionalidade Portuguesa por Residência | Naturalização 2026 | ViannaLegal',
+    metaTitle: 'Nacionalidade Portuguesa por Residência',
     metaDescription:
-      'Quem reside legalmente em Portugal há 7 anos (CPLP) ou 10 anos pode solicitar a naturalização. Veja documentos, prazos de análise (27 a 33 meses) e como funciona o processo.',
+      'Naturalização por residência legal em Portugal: 7 anos para CPLP, documentos e prazos de análise do IRN (27 a 33 meses).',
     breadcrumbLabel: 'Nacionalidade por Residência',
     heroTitle: 'Nacionalidade Portuguesa por Residência (Naturalização)',
     heroSubtitle:
@@ -347,17 +347,17 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   bisnetos: {
     slug: 'bisnetos',
-    metaTitle: 'Cidadania Portuguesa para Bisnetos | Nova Via Direta 2026 | ViannaLegal',
+    metaTitle: 'Cidadania Portuguesa para Bisnetos: Naturalização',
     metaDescription:
-      'Desde a Lei Orgânica 1/2026, bisnetos de portugueses residentes legais em Portugal há 5 anos podem pedir a naturalização directamente, sem depender de o neto naturalizar primeiro. Veja como funciona.',
+      'Bisnetos de portugueses com 5 anos de residência legal em Portugal podem pedir a naturalização (Art. 6.º n.º 8). O IRN não divulga prazo.',
     breadcrumbLabel: 'Cidadania para Bisnetos',
     heroTitle: 'Cidadania Portuguesa para Bisnetos',
     heroSubtitle:
-      'Até maio de 2026, bisnetos de portugueses só conseguiam a cidadania de forma sequencial. A Lei Orgânica 1/2026 (Art. 6.º n.º 8) abriu uma via directa de naturalização para quem reside legalmente em Portugal há 5 anos — veja o que isso muda na prática.',
+      'Até maio de 2026, bisnetos de portugueses só conseguiam a cidadania de forma sequencial. A Lei Orgânica 1/2026 (Art. 6.º n.º 8) abriu uma via direta de naturalização para quem reside legalmente em Portugal há 5 anos — veja o que isso muda na prática.',
     heroDuration: 'A confirmar',
     heroDurationNote: '* O IRN não divulga tempo de espera para esta via; a regulamentação detalhada não foi encontrada publicada à data de 28/11/2026. Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
-      'Esta é uma das mudanças mais relevantes — e menos divulgadas — da <a href="https://dre.pt" target="_blank" rel="noopener noreferrer">Lei Orgânica n.º 1/2026</a>, em vigor desde 19 de maio de 2026: bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos passaram a poder pedir a naturalização directamente (Art. 6.º n.º 8). A decisão é discricionária (o Governo "pode conceder") e exige prova de ligação efectiva à comunidade portuguesa. Antes dessa lei, o caminho era sequencial — o bisneto só conseguia a cidadania depois que o próprio neto (pai ou mãe do bisneto) já tivesse formalizado a nacionalidade portuguesa.',
+      'Esta é uma das mudanças mais relevantes — e menos divulgadas — da <a href="https://dre.pt" target="_blank" rel="noopener noreferrer">Lei Orgânica n.º 1/2026</a>, em vigor desde 19 de maio de 2026: bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos passaram a poder pedir a naturalização diretamente (Art. 6.º n.º 8). A decisão é discricionária (o Governo "pode conceder") e exige prova de ligação efetiva à comunidade portuguesa. Antes dessa lei, o caminho era sequencial — o bisneto só conseguia a cidadania depois que o próprio neto (pai ou mãe do bisneto) já tivesse formalizado a nacionalidade portuguesa.',
       'Como a regulamentação prática dessa via ainda está em fase inicial de aplicação pelas conservatórias, os prazos e o nível exato de exigência documental para bisnetos podem ser ajustados nos próximos meses. Recomendamos uma análise atualizada do seu caso específico antes de presumir qualquer prazo.',
       'Na prática, isso abre uma porta para milhares de famílias brasileiras que, até então, ficavam de fora por não terem um neto com processo já concluído.',
     ],
@@ -409,9 +409,9 @@ export const servicesContent: Record<string, ServiceContent> = {
 
   'transcricao-casamento': {
     slug: 'transcricao-casamento',
-    metaTitle: 'Transcrição de Casamento em Portugal | Prazos e Documentos | ViannaLegal',
+    metaTitle: 'Transcrição de Casamento em Portugal',
     metaDescription:
-      'Entenda quando a transcrição de casamento brasileiro é necessária em Portugal, os documentos exigidos e o prazo médio (1-4 meses) para conclusão.',
+      'Quando é necessária a transcrição de casamento brasileiro em Portugal, documentos exigidos e prazo indicado pela assessoria (1 a 4 meses).',
     breadcrumbLabel: 'Transcrição de Casamento',
     heroTitle: 'Transcrição de Casamento em Portugal',
     heroSubtitle:
