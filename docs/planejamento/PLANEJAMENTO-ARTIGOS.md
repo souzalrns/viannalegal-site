@@ -52,7 +52,7 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 15 | Acompanhar processo | como-acompanhar-processo; como-acompanhar-o-andamento e atualizacao-de-dados (fundidos) | ALTERAR | só depois de confirmar o portal real |
 | 16 | Certidões em Portugal | como-buscar-certidoes-portuguesas; eportugal, descendentes-de-emigrantes, emigrantes-que-voltaram (fundidos) | ALTERAR | tirar menção ao escritório |
 | 17 | Certidão criminal | como-obter-a-certidao-de-antecedentes-criminais | FEITO | PR lote 1 (29/11/2026); só art. 6.º n.os 11, 14, 15; emissor no Brasil: dúvida 28 |
-| 18 | Passaporte | passaporte-portugues-como-solicitar | ALTERAR | fontes e datas de taxas (dúvida 16) |
+| 18 | Passaporte | passaporte-portugues-como-solicitar | FEITO | PR lote 2 (29/11/2026); taxas dos consulados e gov.pt; dúvida 58 |
 | 19 | Corrigir erros em certidões | como-corrigir-erros-em-certidoes | FEITO | PR lote 1 (29/11/2026); só RERN arts. 10.º e 18.º; dúvidas 53 e 54 |
 | 20 | Documentos perdidos | cidadania-portuguesa-para-quem-tem-documentos-perdidos | FEITO | PR lote 1 (29/11/2026); dispensa de certidão pelo Portal da Justiça; dúvida 55 |
 | 21 | Filhos de pais separados | filhos-de-pais-separados | FEITO | citar base legal |
@@ -74,7 +74,7 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 37 | Filhos nascidos em Portugal (5 anos) | filhos-nascidos-em-portugal-nova-lei-2026 | ALTERAR | resolver contradição de data; tirar CTA e '400%' |
 | 38 | Consulados | consulado-de-portugal-no-brasil | ALTERAR | verificar tabela no Portal Consular (dúvida 15) |
 | 39 | Escolher advogado (o que verificar) | como-escolher-um-advogado-especialista | ALTERAR | reescrever como 'o que verificar'; sem 'especialista' |
-| 40 | Entrevista no IRN | como-preparar-a-entrevista-no-irn | ALTERAR | retitular 'Existe entrevista?' |
+| 40 | Entrevista no IRN | como-preparar-a-entrevista-no-irn | FEITO | PR lote 2; retitulada «Existe entrevista?»; dúvida 59 |
 
 ## C. Definições curtas
 
@@ -83,8 +83,8 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 41 | Atribuição e aquisição | diferenca-entre-atribuicao-e-aquisicao | ALTERAR | definição de 2 linhas no topo |
 | 42 | Filho e neto | filho-vs-neto-diferencas | ALTERAR | resposta direta; ligar ao vínculo efetivo |
 | 43 | Mitos e verdades | cidadania-portuguesa-mitos-e-verdades | ALTERAR | rever mitos 3 e 8 |
-| 44 | Digital ou físico (e-Apostila) | documentos-digitais-vs-fisicos | ALTERAR | fonte da e-Apostila |
-| 45 | Erros na árvore genealógica | erros-comuns-na-arvore-genealogica | ALTERAR | qualificar Erro 3 e conferir Erro 8 |
+| 44 | Digital ou físico (e-Apostila) | documentos-digitais-vs-fisicos | FEITO | PR lote 2; fonte CNJ; dúvida 60 |
+| 45 | Erros na árvore genealógica | erros-comuns-na-arvore-genealogica | FEITO | PR lote 2; erro 3 pelo art. 30.º, erro 8 pelo art. 6.º n.º 8; dúvida 61 |
 
 ## D. Páginas novas e taxas
 
