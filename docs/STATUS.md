@@ -50,6 +50,8 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 - Texto de lei só copiado dos PDFs oficiais (LO 1/2026 com Retificação 17/2026/1); nunca de memória.
 - Prazos só pela tabela única (`prazos-data.ts`); nunca escrever o número à mão.
 
+**ORDEM DECIDIDA PELO LUIZ (29/11/2026):** a prioridade agora é **escrever páginas novas**, uma de cada vez, a começar pelo passo 3. Não gastar a sessão a auditar páginas existentes; só corrigir um erro óbvio quando aparecer. O que não tiver fonte oficial verificada vai para `docs/DUVIDAS.md` e não para o texto. Parar no limite de qualidade e deixar a retoma escrita aqui.
+
 **Próximos passos (um de cada vez):**
 1. Prazos e fila: FEITO (PR de 29/11/2026, números sem fonte retirados; dúvida 21).
 2. Documentos: FEITO (29/11/2026). Fonte oficial não dá validades; só lista de documentos (dúvida 14).
