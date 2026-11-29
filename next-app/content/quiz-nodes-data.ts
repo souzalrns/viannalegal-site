@@ -115,7 +115,7 @@ const NODES: Record<string, QuizNode> = {
         label: 'Opção 1 — Direta',
         tag: 'Um processo só',
         pros: [
-          '⏱️ Prazo: {{prazo:netos-maiores}}',
+          '⏱️ Prazo: {{prazo:netos}}',
           'Um único processo — você pede diretamente como neto(a)',
           'Investimento menor',
         ],
@@ -349,7 +349,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🛡️', tag: 'Estratégia recomendada',
     title: 'Via ascendente — dois processos de filho, sem vínculo',
-    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto ({{prazo:netos-maiores}} + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português — 7 meses no Porto — e depois você pede como filho(a), mais 7 meses: cerca de 14 meses no total, sem comprovar vínculo com Portugal. Se os pedidos forem analisados em Lisboa, cada pedido de filho maior pode levar até 34 meses (total de até 68 meses), e a comparação com a via de neto muda. Os prazos baseiam-se em informação do IRN (quadros de outubro de 2026); a assessoria compara as duas opções no seu caso.',
+    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto ({{prazo:netos}} + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português — 7 meses no Porto — e depois você pede como filho(a), mais 7 meses: cerca de 14 meses no total, sem comprovar vínculo com Portugal. Se os pedidos forem analisados em Lisboa, cada pedido de filho maior pode levar até 34 meses (total de até 68 meses), e a comparação com a via de neto muda. Os prazos baseiam-se em informação do IRN (quadros de outubro de 2026); a assessoria compara as duas opções no seu caso.',
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
       'Certidão de nascimento do pai/mãe (apostilada)',
@@ -366,7 +366,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🇵🇹', tag: 'Boa probabilidade',
     title: 'Neto(a) direto — processo viável',
-    desc: 'Com a certidão de nascimento do avô ou avó em mãos, o processo tem base documental sólida. O IRN vai avaliar o vínculo com Portugal (viagens, conhecimento da língua, ligações à comunidade portuguesa). Prazo estimado: {{prazo:netos-maiores}}.',
+    desc: 'Com a certidão de nascimento do avô ou avó em mãos, o processo tem base documental sólida. O IRN vai avaliar o vínculo com Portugal (viagens, conhecimento da língua, ligações à comunidade portuguesa). Prazo estimado: {{prazo:netos}}.',
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
       'Certidão de casamento do avô/avó',
@@ -440,7 +440,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🇵🇹', tag: 'Caminho disponível',
     title: 'Bisavô português, avô falecido, pai/mãe vivo — via de neto',
-    desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos-maiores}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: 43 a 90 meses. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
+    desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: 43 a 90 meses. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento e óbito do avô/avó (apostiladas)',
@@ -551,7 +551,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'yellow', icon: '⚠️', tag: 'Possível — com vínculo',
     title: 'Trisavô português, bisavô falecido, avô vivo — via de neto',
-    desc: 'O bisavô já faleceu, mas o avô/avó pode pedir como neto(a) do trisavô português — prazo de {{prazo:netos-maiores}} com comprovação de vínculo. A partir daí a cadeia segue como filho(a): pai/mãe ({{prazo:filhos-maiores-inscricao}}), você ({{prazo:filhos-maiores-inscricao}}). O avô/avó é o ponto crítico — precisa comprovar o vínculo com Portugal.',
+    desc: 'O bisavô já faleceu, mas o avô/avó pode pedir como neto(a) do trisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. A partir daí a cadeia segue como filho(a): pai/mãe ({{prazo:filhos-maiores-inscricao}}), você ({{prazo:filhos-maiores-inscricao}}). O avô/avó é o ponto crítico — precisa comprovar o vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do trisavô/trisavó em Portugal',
       'Certidão de nascimento e óbito do bisavô/bisavó',
