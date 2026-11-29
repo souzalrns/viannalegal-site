@@ -51,7 +51,7 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 - Prazos só pela tabela única (`prazos-data.ts`); nunca escrever o número à mão.
 
 **Próximos passos (um de cada vez):**
-1. Prazos e fila: página alinhada à fonte única; fila 690.480 já atualizada.
+1. Prazos e fila: FEITO (PR de 29/11/2026, números sem fonte retirados; dúvida 21).
 2. Documentos (validades só com fonte oficial; hoje dúvida 14).
 3. Quem mora no Brasil (consulados e apostila; dúvida 15).
 4. Vantagens e Depois da aprovação (passaporte, CC, nome; dúvida 16).

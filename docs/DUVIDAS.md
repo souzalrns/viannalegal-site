@@ -26,3 +26,4 @@ Legenda de estado: ABERTA, RESOLVIDA.
 | 18 | CTAs e casos | Páginas antigas com CTAs, histórias de casos e promessas | por rever | Kathia | ABERTA |
 | 19 | Segurança | Teste de intrusão por empresa externa antes da produção | recomendado | Luiz | ABERTA |
 | 20 | Domínio e SEO | Troca do domínio, GA4, sitemap, robots e reindexação no Google após aprovação | por fazer | Luiz | ABERTA |
+| 21 | Efeito de diligências e de advogado | Retirados da página de prazos: "diligência atrasa 3 a 6 meses", "diligência com 30 a 60 dias" e "advogado reduz diligências" (sem fonte oficial). Só voltam com fonte | removido | Kathia | ABERTA |
