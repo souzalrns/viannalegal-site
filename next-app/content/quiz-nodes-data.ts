@@ -580,7 +580,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '💍', tag: 'Elegível',
     title: 'Casamento com português(a) — você tem direito',
-    desc: 'Com 3 ou mais anos de casamento ou união de facto com cidadão(ã) português(a), você tem direito à nationalidade portuguesa. Prazo estimado: 59 meses no casamento e na união de facto (mais 1 a 4 meses de transcrição prévia do casamento). Pode ser feito 100% do Brasil.',
+    desc: 'Com 3 ou mais anos de casamento ou união de facto com cidadão(ã) português(a), você tem direito à nationalidade portuguesa. Prazo estimado: 59 meses no casamento e 5 meses na união de facto (mais 1 a 4 meses de transcrição prévia do casamento). Pode ser feito 100% do Brasil.',
     docs: [
       'Certidão de casamento (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
