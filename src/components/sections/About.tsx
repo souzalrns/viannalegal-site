@@ -18,12 +18,12 @@ const credentials = [
   },
   {
     icon: MapPin,
-    title: 'Portugal — desde 2016',
+    title: 'Ordem dos Advogados — desde 2017',
     description: 'Actua presencialmente em Portugal, em Conservatórias e Tribunais. Conhece o IRN por dentro — não por descrição.',
   },
   {
     icon: FileCheck,
-    title: '10 anos · mais de 800 casos',
+    title: '20+ anos · mais de 800 casos',
     description: 'Foco exclusivo em cidadania portuguesa e direito da nacionalidade. Actualizada com a Lei Orgânica 1/2026 em vigor desde Maio de 2026.',
   },
 ];
@@ -54,7 +54,7 @@ export function About() {
               <div className="absolute bottom-6 left-6 text-white">
                 <p className="font-display text-2xl font-bold">Kathia Vianna</p>
                 <p className="text-sm text-white/80">Advogada · Ordem dos Advogados de Portugal</p>
-                <p className="text-xs text-white/60 mt-1">Portugal · 10 anos de actuação presencial</p>
+                <p className="text-xs text-white/60 mt-1">Portugal · inscrita na Ordem desde 2017</p>
               </div>
             </div>
           </div>
