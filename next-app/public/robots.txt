@@ -1,5 +1,4 @@
-# ViannaLegal — versão de PREVIEW (M3).
-# A produção continua a servir o robots.txt da raiz do repo (Vite) até ao cutover.
+# ViannaLegal
 
 User-agent: *
 Allow: /
@@ -28,7 +27,6 @@ Allow: /
 
 # Sem conteúdo útil para indexação
 Disallow: /api/
-Disallow: /_next/
 
 # Sitemap gerado dinamicamente por app/sitemap.ts a partir das rotas reais.
 Sitemap: https://viannalegal.com.br/sitemap.xml

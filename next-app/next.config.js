@@ -60,6 +60,9 @@ const nextConfig = {
       { source: "/blog/cidadania-portuguesa-por-residencia-passo-a-passo", destination: "/cidadania-portuguesa/residencia", permanent: true },
       { source: "/blog/naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026", destination: "/cidadania-portuguesa/residencia", permanent: true },
 
+      // Slug renomeado (removido "especialista" por regra da Ordem)
+      { source: "/blog/como-escolher-um-advogado-especialista-em-cidadania-portuguesa", destination: "/blog/como-escolher-um-advogado-de-cidadania-portuguesa", permanent: true },
+
       // Custos duplicado -> página de serviço
       { source: "/blog/quanto-custa-nacionalidade-portuguesa-2026", destination: "/quanto-custa", permanent: true },
 
