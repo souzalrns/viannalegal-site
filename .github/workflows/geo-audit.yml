@@ -1,0 +1,36 @@
+name: GEO audit (leitura)
+
+# Mede se o site é legível e citável por IAs (robots, llms.txt, schema, meta).
+# Só lê URLs públicas. Sem chaves de API, sem custo (repositório público).
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL a auditar"
+        default: "https://viannalegal.com.br"
+  schedule:
+    - cron: "17 6 * * 1"   # segundas, 06:17 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  geo-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar CLI (versão fixa)
+        run: pip install "geo-optimizer-skill==4.31.0"
+      - name: Auditar
+        env:
+          TARGET: ${{ github.event.inputs.url || 'https://viannalegal.com.br' }}
+        run: |
+          geo audit --url "$TARGET" --format text | tee geo-report.txt
+          geo audit --url "$TARGET" --format json > geo-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: geo-report
+          path: geo-report.*
