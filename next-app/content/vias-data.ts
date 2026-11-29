@@ -76,7 +76,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e montagem da estratégia de vínculo efetivo', duration: '15-30 dias' },
       { stage: 'Localização e regularização de certidões', duration: '1-4 meses (varia conforme arquivo)' },
       { stage: 'Montagem e distribuição do processo na conservatória', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos-maiores}} (maiores) / 6 meses (menores)' },
+      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos-maiores}} (maiores) / {{prazo:netos-menores}} (menores)' },
       { stage: 'Registro da nacionalidade e emissão do cartão de cidadão/passaporte', duration: '2-4 meses' },
     ],
     commonMistakes: [
