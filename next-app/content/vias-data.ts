@@ -37,6 +37,10 @@ export interface ServiceContent {
   commonMistakes: string[];
   faqs: ServiceFaq[];
   relatedServices: string[];
+  /** Opcionais (páginas reescritas pela lei): data, texto de lei copiado de docs/fontes e fontes com link. */
+  atualizadoEm?: string;
+  leiTexto?: { titulo: string; citacao: string }[];
+  fontes?: { label: string; url: string }[];
 }
 
 const servicesContentRaw: Record<string, ServiceContent> = {
@@ -351,62 +355,95 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     slug: 'bisnetos',
     metaTitle: 'Cidadania Portuguesa para Bisnetos: Naturalização',
     metaDescription:
-      'Bisnetos de portugueses com 5 anos de residência legal em Portugal podem pedir a naturalização (Art. 6.º n.º 8). O IRN não divulga prazo.',
+      'Bisnetos de portugueses originários com 5 anos de residência legal em Portugal: naturalização com dispensa do prazo geral (art. 6.º n.º 8), requisitos e taxa oficial.',
     breadcrumbLabel: 'Cidadania para Bisnetos',
     heroTitle: 'Cidadania Portuguesa para Bisnetos',
     heroSubtitle:
-      'Até maio de 2026, bisnetos de portugueses só conseguiam a cidadania de forma sequencial. A Lei Orgânica 1/2026 (Art. 6.º n.º 8) abriu uma via direta de naturalização para quem reside legalmente em Portugal há 5 anos — veja o que isso muda na prática.',
-    heroDuration: 'A confirmar',
-    heroDurationNote: '* O IRN não divulga tempo de espera para esta via; a regulamentação detalhada não foi encontrada publicada à data de 28/11/2026. Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
+      'A Lei da Nacionalidade prevê que o Governo pode conceder a nacionalidade a descendentes em 3.º grau na linha reta de portugueses originários que residam legalmente em Portugal há pelo menos cinco anos (art. 6.º n.º 8). É uma naturalização, e a residência em Portugal é requisito.',
+    heroDuration: 'Sem prazo divulgado pelo IRN',
+    heroDurationNote:
+      'Os quadros do IRN de outubro de 2026 não trazem prazo para esta via. Os prazos das outras vias estão em Prazos do IRN e como acompanhar seu processo.',
     intro: [
-      'Esta é uma das mudanças mais relevantes — e menos divulgadas — da <a href="https://dre.pt" target="_blank" rel="noopener noreferrer">Lei Orgânica n.º 1/2026</a>, em vigor desde 19 de maio de 2026: bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos passaram a poder pedir a naturalização diretamente (Art. 6.º n.º 8). A decisão é discricionária (o Governo "pode conceder") e exige prova de ligação efetiva à comunidade portuguesa. Antes dessa lei, o caminho era sequencial — o bisneto só conseguia a cidadania depois que o próprio neto (pai ou mãe do bisneto) já tivesse formalizado a nacionalidade portuguesa.',
-      'Como a regulamentação prática dessa via ainda está em fase inicial de aplicação pelas conservatórias, os prazos e o nível exato de exigência documental para bisnetos podem ser ajustados nos próximos meses. Recomendamos uma análise atualizada do seu caso específico antes de presumir qualquer prazo.',
-      'Na prática, isso abre uma porta para milhares de famílias brasileiras que, até então, ficavam de fora por não terem um neto com processo já concluído.',
+      'O artigo 6.º n.º 8 da Lei da Nacionalidade, na redação da Lei Orgânica n.º 1/2026, de 18 de maio, dispensa os bisnetos do requisito geral de residência da alínea b) do n.º 1 (sete anos para nacionais de países de língua oficial portuguesa, dez para os restantes) e exige, em vez disso, cinco anos de residência legal em território nacional.',
+      'A dispensa é só da alínea b). Os outros requisitos do n.º 1 do artigo 6.º, como a idade, o conhecimento da língua e da cultura, a declaração de adesão aos princípios do Estado de direito democrático, a ausência das condenações e ameaças previstas nas alíneas f) a h) e a capacidade para assegurar a subsistência, não são dispensados pelo texto do n.º 8.',
+      'Esta página reflete o texto da lei. Não encontrámos fonte oficial sobre prazos de análise, documentos específicos ou prática do IRN para esta via; esses pontos estão por esclarecer e não são tratados aqui.',
     ],
-    whoQualifiesIntro: 'Você pode ter direito à via direta de bisneto se:',
+    whoQualifiesIntro: 'Quem pode pedir a naturalização como bisneto, segundo o art. 6.º n.º 8:',
     whoQualifies: [
-      'É descendente em linha reta de um bisavô ou bisavó nascido em Portugal (ou que tenha sido cidadão português originário).',
-      'Reside legalmente em Portugal há, no mínimo, 5 anos.',
-      'Consegue comprovar a cadeia completa de filiação: bisavô → avô/avó → pai/mãe → você, com certidões correspondentes.',
-      'Demonstra vínculo efetivo com a comunidade portuguesa (critério equivalente ao exigido para netos, com prova de ligação genuína).',
-      'Não possui impedimento por condenação penal grave conforme a legislação portuguesa.',
+      'Descendente em 3.º grau na linha reta de português originário (bisneto).',
+      'Com residência legal em território português há pelo menos cinco anos.',
+      'Que cumpra os restantes requisitos do artigo 6.º n.º 1, com exceção da alínea b).',
     ],
     documentsNeeded: [
-      { item: 'Certidão de nascimento do bisavô/bisavó português(a)', note: 'Em inteiro teor, localizada na conservatória ou arquivo paroquial de origem.' },
-      { item: 'Certidões de toda a cadeia de filiação', note: 'Avô/avó, pai/mãe e a sua própria, todas em inteiro teor.' },
-      { item: 'Provas de vínculo efetivo', note: 'Mesmo padrão exigido para netos: idioma, visitas, laços culturais e familiares documentáveis.' },
-      { item: 'Documento de identificação válido', note: 'RG ou passaporte.' },
-      { item: 'Procuração para a advogada', note: 'Reconhecida em cartório.' },
+      { item: 'Prova da descendência em 3.º grau de português originário', note: 'O n.º 8 exige a qualidade de descendente de português originário. As certidões da cadeia de filiação são o meio natural de a provar; a lei não lista documentos.' },
+      { item: 'Prova de residência legal em Portugal há pelo menos cinco anos', note: 'Art. 6.º n.º 8. A lei não lista os documentos de prova.' },
+      { item: 'Prova de conhecimento da língua e da cultura portuguesas', note: 'Art. 6.º n.º 1 c): por teste ou certificado. O n.º 10 presume cumprida a primeira parte da alínea c) para nacionais de países de língua oficial portuguesa, salvo falta manifesta de domínio da língua.' },
+      { item: 'Certificados de registo criminal', note: 'Art. 6.º n.º 11: de Portugal e do país do nascimento, do país da nacionalidade e dos países de residência, quando neles tenha residido depois de completar a idade de imputabilidade penal.' },
+      { item: 'Prova de capacidade para assegurar a subsistência', note: 'Art. 6.º n.º 1 i). A lei não lista os documentos de prova.' },
+      { item: 'Documento de identificação válido' },
+      { item: 'Procuração, se houver procurador', note: 'Forma prevista nas minutas do IRN: ver Quem mora no Brasil.' },
     ],
     timeline: [
-      { stage: 'Análise inicial da cadeia de filiação e estratégia de vínculo efetivo', duration: '15-30 dias' },
-      { stage: 'Localização de certidões do bisavô/avó (frequentemente pré-1911)', duration: '2-6 meses' },
-      { stage: 'Montagem e distribuição do processo', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN', duration: 'Prazo ainda em consolidação pelas conservatórias' },
+      { stage: 'Residência legal em Portugal', duration: 'Pelo menos 5 anos (art. 6.º n.º 8)' },
+      { stage: 'Pedido de naturalização, a requerimento do interessado', duration: 'Art. 7.º n.º 1' },
+      { stage: 'Decisão do Ministro da Justiça', duration: 'Sem prazo divulgado pelo IRN' },
     ],
     commonMistakes: [
-      'Presumir que o prazo e a exigência documental serão idênticos ao processo de netos, sem confirmar a regulamentação mais recente.',
-      'Não localizar a certidão do bisavô antes de iniciar, subestimando o tempo de pesquisa em registros anteriores a 1911.',
-      'Deixar de reunir provas de vínculo efetivo robustas, já que o critério para bisnetos tende a ser avaliado com pelo menos o mesmo rigor que para netos.',
+      'Entender que a dispensa do n.º 8 abrange todos os requisitos do n.º 1: ela vale só para a alínea b), a do prazo de residência.',
+      'Presumir que quem vive no Brasil pode pedir esta via sem residir legalmente em Portugal: o n.º 8 exige cinco anos de residência legal em território nacional.',
+      'Presumir um prazo de análise: o IRN não divulga prazo para esta via.',
     ],
     faqs: [
       {
-        question: 'Meu neto (meu pai) nunca formalizou a cidadania. Eu ainda preciso esperar ele primeiro?',
+        question: 'Bisnetos precisam de morar em Portugal?',
         answer:
-          'Não necessariamente mais. Com a via direta criada pela Lei Orgânica 1/2026, é possível, em tese, requerer diretamente como bisneto, sem depender da naturalização prévia do seu pai ou mãe. Avaliamos com você qual caminho é mais seguro e rápido no seu caso.',
+          'Sim. O artigo 6.º n.º 8 exige residência legal em território nacional há pelo menos cinco anos.',
       },
       {
-        question: 'Essa via já está sendo aplicada na prática pelas conservatórias?',
+        question: 'A lei exige vínculo efetivo ou laços de ligação à comunidade nacional dos bisnetos?',
         answer:
-          'A lei está em vigor desde maio de 2026, mas a aplicação prática por parte das conservatórias ainda está em fase de consolidação. Fazemos o acompanhamento dessas atualizações e indicamos o momento e a forma mais segura de dar entrada no seu processo.',
+          'O texto do n.º 8 não menciona laços de ligação efetiva. Para quem pede atribuição como neto, a alínea d) do art. 1.º n.º 1 menciona-os expressamente. Como se aplica essa exigência aos bisnetos é ponto por esclarecer.',
       },
       {
-        question: 'Trinetos (4ª geração) também têm direito?',
+        question: 'Qual é a taxa oficial?',
         answer:
-          'Até o momento, a via direta criada pela nova lei é específica para bisnetos (3º grau na linha reta). Trinetos seguem dependendo da naturalização prévia de um ascendente mais próximo.',
+          'Taxa oficial: €250 para naturalização referente a maiores, segundo o anexo do RERN (art. 18.º, n.º 2.2.1). Em caso de indeferimento liminar, os emolumentos são devidos na totalidade (n.º 2.4).',
+      },
+      {
+        question: 'A decisão é automática se eu cumprir os requisitos?',
+        answer:
+          'O texto do n.º 8 diz que o Governo pode conceder a nacionalidade. A naturalização é concedida a requerimento do interessado, por decisão do Ministro da Justiça (art. 7.º n.º 1).',
+      },
+      {
+        question: 'Trinetos (4.º grau) têm essa via?',
+        answer:
+          'O n.º 8 refere descendentes em 3.º grau na linha reta. Esta página não trata de outros graus.',
       },
     ],
-    relatedServices: ['netos', 'transcricao-casamento'],
+    relatedServices: ['netos', 'residencia'],
+    atualizadoEm: '29/11/2026',
+    leiTexto: [
+      {
+        titulo: 'Artigo 6.º n.º 8',
+        citacao:
+          '«8 - O Governo pode conceder a nacionalidade, com dispensa do requisito previsto na alínea b) do n.º 1, aos indivíduos que sejam descendentes em 3.º grau na linha reta de portugueses originários e que tenham residência legal em território nacional há pelo menos cinco anos.»',
+      },
+      {
+        titulo: 'Artigo 6.º n.º 1, alínea b)',
+        citacao:
+          '«b) Residirem legalmente no território português há pelo menos sete anos, no caso de nacionais de países de língua oficial portuguesa e de cidadãos de Estados-Membros da União Europeia, ou 10 anos, no caso de nacionais de outros países;»',
+      },
+      {
+        titulo: 'Artigo 7.º n.º 1',
+        citacao:
+          '«1 - A naturalização é concedida, a requerimento do interessado, por decisão do Ministro da Justiça.»',
+      },
+    ],
+    fontes: [
+      { label: 'Lei Orgânica n.º 1/2026, de 18 de maio, anexo (republicação da Lei n.º 37/81), Diário da República, 1.ª série, n.º 95, de 18/05/2026', url: 'https://diariodarepublica.pt/dr/home' },
+      { label: 'Declaração de Retificação n.º 17/2026/1 (n.º 11 do art. 6.º)', url: 'https://diariodarepublica.pt/dr/home' },
+      { label: 'RERN, art. 18.º, anexo n.º 2.2.1 (IRN, Custos dos serviços)', url: 'https://irn.justica.gov.pt/Custos-dos-servicos' },
+    ],
   },
 
   'transcricao-casamento': {
