@@ -40,8 +40,8 @@ const nextConfig = {
   async redirects() {
     return [
       // Guias gerais duplicados -> hub
-      { source: "/blog/guia-completo-cidadania-portuguesa-2025", destination: "/cidadania-portuguesa", permanent: true },
-      { source: "/blog/guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026", destination: "/cidadania-portuguesa", permanent: true },
+      { source: "/blog/guia-completo-cidadania-portuguesa-2025", destination: "/blog/como-tirar-cidadania-portuguesa", permanent: true },
+      { source: "/blog/guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026", destination: "/blog/como-tirar-cidadania-portuguesa", permanent: true },
 
       // Netos duplicados -> hub de netos
       { source: "/blog/cidadania-portuguesa-netos-guia-definitivo-2025", destination: "/cidadania-portuguesa/netos", permanent: true },

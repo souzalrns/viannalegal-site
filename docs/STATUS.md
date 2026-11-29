@@ -35,7 +35,7 @@
 | Data | Nota |
 |------|------|
 | 19/08/2026 | STATUS inicial |
-| 29/11/2026 | Lote 1 de ALTERAR (19, 20, 17, 35) reescrito; lote 2 (18, 40, 44, 45) feito; lote 3 (14, 15, 16, 38, 32) feito, com redirects 301 corrigidos e pilar de prazos emendado (dúvidas 62 a 66); pilares Vantagens (9) e Depois da aprovação (10) feitos (dúvidas 67 e 68); retoma: só falta o guia-mestre (1), por último. Página "Quem mora no Brasil" reescrita (passo 3). Retoma: passo 4, Vantagens e Depois da aprovação (dúvida 16). Para fechar o passo 3: PDF oficial da LO 1/2026 (dúvida 22), taxas RERN/IRN (23), tabela de consulados e emolumentos de apostila (15) |
+| 29/11/2026 | Lote 1 de ALTERAR (19, 20, 17, 35) reescrito; lote 2 (18, 40, 44, 45) feito; lote 3 (14, 15, 16, 38, 32) feito, com redirects 301 corrigidos e pilar de prazos emendado (dúvidas 62 a 66); pilares Vantagens (9) e Depois da aprovação (10) feitos (dúvidas 67 e 68); guia-mestre (1) feito (dúvida 69): todas as 50 páginas do plano ALTERAR estão feitas; retoma: rever as dúvidas abertas com a Kathia e juntar os PDFs em docs/fontes. Página "Quem mora no Brasil" reescrita (passo 3). Retoma: passo 4, Vantagens e Depois da aprovação (dúvida 16). Para fechar o passo 3: PDF oficial da LO 1/2026 (dúvida 22), taxas RERN/IRN (23), tabela de consulados e emolumentos de apostila (15) |
 
 ## Novo site Next.js (retoma em 29/11/2026)
 
