@@ -3,6 +3,8 @@
 // heroDuration de 'netos' usava PRAZOS_IRN sem import (ReferenceError em runtime);
 // substituído pelo valor real confirmado em src/config/prazos.ts.
 
+import { resolverPrazosEm } from './prazos-data';
+
 export interface ServiceFaq {
   question: string;
   answer: string;
@@ -37,17 +39,17 @@ export interface ServiceContent {
   relatedServices: string[];
 }
 
-export const servicesContent: Record<string, ServiceContent> = {
+const servicesContentRaw: Record<string, ServiceContent> = {
   netos: {
     slug: 'netos',
     metaTitle: 'Cidadania Portuguesa para Netos: Requisitos e Prazos',
     metaDescription:
-      'Cidadania portuguesa para netos: vínculo efetivo, documentos e prazos do IRN (36 a 56 meses para maiores, quadros de out/2026).',
+      'Cidadania portuguesa para netos: vínculo efetivo, documentos e prazos do IRN ({{prazo:netos-maiores}} para maiores, quadros de out/2026).',
     breadcrumbLabel: 'Cidadania para Netos',
     heroTitle: 'Cidadania Portuguesa para Netos',
     heroSubtitle:
       'Você é neto de um português ou portuguesa e quer entender se tem direito à cidadania europeia? Veja os requisitos reais, o que muda com a Lei Orgânica 1/2026 e quanto tempo leva.',
-    heroDuration: '36 a 56 meses*',
+    heroDuration: '{{prazo:netos-maiores}}*',
     heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
       'Ter um avô ou avó nascido em Portugal é, hoje, um dos caminhos mais buscados por brasileiros para conquistar a cidadania europeia. A boa notícia é que esse direito existe e é amplamente reconhecido pela lei portuguesa. A má notícia é que, diferente do processo para filhos, o caminho dos netos não é automático: a lei exige a comprovação de um "vínculo efetivo com a comunidade nacional portuguesa" — um critério que gera dúvida em quase todo processo que chega até nós.',
@@ -74,7 +76,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e montagem da estratégia de vínculo efetivo', duration: '15-30 dias' },
       { stage: 'Localização e regularização de certidões', duration: '1-4 meses (varia conforme arquivo)' },
       { stage: 'Montagem e distribuição do processo na conservatória', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '36 a 56 meses (maiores) / 6 meses (menores)' },
+      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos-maiores}} (maiores) / 6 meses (menores)' },
       { stage: 'Registro da nacionalidade e emissão do cartão de cidadão/passaporte', duration: '2-4 meses' },
     ],
     commonMistakes: [
@@ -107,13 +109,13 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'filhos-menores',
     metaTitle: 'Cidadania Portuguesa para Filhos Menores',
     metaDescription:
-      'Filhos menores de portugueses: documentos, prazos do IRN (3 a 12 meses, conforme inscrição ou transcrição) e como dar entrada no pedido.',
+      'Filhos menores de portugueses: documentos, prazos do IRN ({{prazo:filhos-menores}}, conforme inscrição ou transcrição) e como dar entrada no pedido.',
     breadcrumbLabel: 'Cidadania para Filhos Menores',
     heroTitle: 'Cidadania Portuguesa para Filhos Menores',
     heroSubtitle:
       'Se um dos pais é cidadão português, o filho menor de idade tem direito automático à nacionalidade — sem exigência de vínculo efetivo. É o processo mais rápido entre todos os caminhos de descendência.',
-    heroDuration: '3 a 12 meses',
-    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: 3 a 4 meses; transcrição: 11 a 12 meses.',
+    heroDuration: '{{prazo:filhos-menores}}',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: {{prazo:filhos-menores-inscricao}}; transcrição: {{prazo:filhos-menores-transcricao}}.',
     intro: [
       'Entre todos os processos de cidadania por descendência, o de filhos menores é o mais célere. A lei portuguesa reconhece que quem nasce filho de português é português desde o nascimento — não é necessário provar vínculo cultural ou afetivo com Portugal, como ocorre no caso dos netos.',
       'Isso significa que, sendo confirmada a filiação com as certidões corretas, o processo costuma seguir um trâmite relativamente previsível, com foco em garantir que toda a documentação esteja completa e correta desde a primeira submissão.',
@@ -136,7 +138,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e checklist de documentos', duration: '7-15 dias' },
       { stage: 'Regularização e apostilamento de certidões', duration: '30-60 dias' },
       { stage: 'Distribuição do processo na conservatória competente', duration: '15-30 dias' },
-      { stage: 'Análise e registo pelo IRN', duration: '3 a 4 meses (inscrição) / 11 a 12 meses (transcrição)' },
+      { stage: 'Análise e registo pelo IRN', duration: '{{prazo:filhos-menores-inscricao}} (inscrição) / {{prazo:filhos-menores-transcricao}} (transcrição)' },
     ],
     commonMistakes: [
       'Submeter certidão de nascimento sem o nome do pai/mãe português atualizado corretamente (erros de grafia geram diligência).',
@@ -167,13 +169,13 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'filhos-maiores',
     metaTitle: 'Cidadania Portuguesa para Filhos Maiores de Idade',
     metaDescription:
-      'Filhos maiores de portugueses: processo próprio, documentos e prazos do IRN (7 a 34 meses por inscrição, conforme o serviço).',
+      'Filhos maiores de portugueses: processo próprio, documentos e prazos do IRN ({{prazo:filhos-maiores-inscricao}} por inscrição, conforme o serviço).',
     breadcrumbLabel: 'Cidadania para Filhos Maiores',
     heroTitle: 'Cidadania Portuguesa para Filhos Maiores de Idade',
     heroSubtitle:
       'Já é adulto e um dos seus pais é português? O direito à cidadania continua válido — o processo apenas segue um trâmite próprio, um pouco mais longo que o de menores de idade.',
-    heroDuration: '7 a 34 meses*',
-    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: 7 a 34 meses; transcrição: 15 a 53 meses.',
+    heroDuration: '{{prazo:filhos-maiores-inscricao}}*',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: {{prazo:filhos-maiores-inscricao}}; transcrição: {{prazo:filhos-maiores-transcricao}}.',
     intro: [
       'Muita gente acredita, erroneamente, que o direito à cidadania portuguesa por filiação só vale enquanto o filho é menor de idade. Não é verdade: filhos maiores de cidadãos portugueses mantêm o mesmo direito à nacionalidade, sem exigência de vínculo efetivo (esse critério é exclusivo para netos).',
       'A diferença prática está no trâmite: o processo de filhos maiores corre fora do regime simplificado de menores e, por isso, tende a levar um pouco mais de tempo na fila de análise da conservatória ou consulado.',
@@ -196,7 +198,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e checklist de documentos', duration: '7-15 dias' },
       { stage: 'Regularização e apostilamento de certidões', duration: '30-60 dias' },
       { stage: 'Distribuição do processo na conservatória ou consulado', duration: '15-30 dias' },
-      { stage: 'Análise e registo pelo IRN', duration: '7 a 34 meses (inscrição) / 15 a 53 meses (transcrição)' },
+      { stage: 'Análise e registo pelo IRN', duration: '{{prazo:filhos-maiores-inscricao}} (inscrição) / {{prazo:filhos-maiores-transcricao}} (transcrição)' },
     ],
     commonMistakes: [
       'Assumir que, por ser maior de idade, o filho perdeu o direito — gerando anos de atraso em iniciar um processo que já era válido.',
@@ -227,13 +229,13 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'conjuges',
     metaTitle: 'Cidadania Portuguesa por Casamento ou União de Facto',
     metaDescription:
-      'Casado ou em união de facto com português(a): requisitos, prazos do IRN (casamento 59 meses; união de facto 5) e transcrição.',
+      'Casado ou em união de facto com português(a): requisitos, prazos do IRN (casamento e união de facto {{prazo:casamento}}) e transcrição.',
     breadcrumbLabel: 'Cidadania por Casamento',
     heroTitle: 'Cidadania Portuguesa por Casamento ou União Estável',
     heroSubtitle:
       'Estar casado(a) com um cidadão português ou portuguesa há mais de 3 anos abre caminho para a nacionalidade. Entenda os requisitos e os documentos que realmente fazem diferença na análise.',
-    heroDuration: '5 a 59 meses*',
-    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Casamento: 59 meses; união de facto: 5 meses.',
+    heroDuration: '{{prazo:casamento}}*',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Casamento e união de facto: {{prazo:casamento}}.',
     intro: [
       'A cidadania por casamento ou união estável é um dos caminhos previstos na Lei da Nacionalidade para quem construiu vida conjugal com um cidadão português. Diferente do processo por descendência, aqui o vínculo que precisa ser comprovado é a relação em si — sua duração, estabilidade e o fato de o casamento ser civilmente reconhecido tanto no Brasil quanto, depois da transcrição, em Portugal.',
       'É comum que esse processo seja confundido com a transcrição de casamento, mas são etapas diferentes: a transcrição registra o casamento brasileiro nos livros civis portugueses e costuma ser pré-requisito; a cidadania por casamento, em si, é o pedido de nacionalidade baseado nesse vínculo já formalizado.',
@@ -255,9 +257,9 @@ export const servicesContent: Record<string, ServiceContent> = {
     ],
     timeline: [
       { stage: 'Análise inicial e verificação do tempo de casamento', duration: '15-30 dias' },
-      { stage: 'Transcrição do casamento (se ainda não feita)', duration: '1-4 meses' },
+      { stage: 'Transcrição do casamento (se ainda não feita)', duration: '{{prazo:transcricao-casamento}}' },
       { stage: 'Montagem e distribuição do processo de cidadania', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN', duration: '59 meses (casamento) / 5 meses (união de facto)' },
+      { stage: 'Análise pelo IRN', duration: '{{prazo:casamento}} (casamento e união de facto)' },
     ],
     commonMistakes: [
       'Dar entrada no pedido de cidadania antes de concluir a transcrição do casamento, gerando indeferimento ou suspensão.',
@@ -288,12 +290,12 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'residencia',
     metaTitle: 'Nacionalidade Portuguesa por Residência',
     metaDescription:
-      'Naturalização por residência legal em Portugal: 7 anos para CPLP, documentos e prazos de análise do IRN (27 a 33 meses).',
+      'Naturalização por residência legal em Portugal: 7 anos para CPLP, documentos e prazos de análise do IRN ({{prazo:naturalizacao}}).',
     breadcrumbLabel: 'Nacionalidade por Residência',
     heroTitle: 'Nacionalidade Portuguesa por Residência (Naturalização)',
     heroSubtitle:
       'Reside legalmente em Portugal e quer formalizar a nacionalidade portuguesa? Entenda o caminho da naturalização, que segue regras diferentes dos processos por descendência.',
-    heroDuration: '27 a 33 meses*',
+    heroDuration: '{{prazo:naturalizacao}}*',
     heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
       'A naturalização é o caminho para quem construiu vida em Portugal através de residência legal, sem vínculo de descendência ou casamento com cidadão português. É um dos pontos que mais mudou com a Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026): o prazo mínimo de residência legal exigido para brasileiros e demais cidadãos da CPLP subiu de 5 para 7 anos. Para nacionais de outros países, o prazo exigido é ainda maior.',
@@ -318,7 +320,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       { stage: 'Análise inicial do tempo de residência e elegibilidade', duration: '15-30 dias' },
       { stage: 'Reunião e regularização de documentos e certificados', duration: '1-3 meses' },
       { stage: 'Submissão do processo ao IRN', duration: '30 dias' },
-      { stage: 'Análise e decisão', duration: '27 a 33 meses' },
+      { stage: 'Análise e decisão', duration: '{{prazo:naturalizacao}}' },
     ],
     commonMistakes: [
       'Submeter o pedido antes de completar o prazo de residência legal contínua exigido por lei (7 anos para CPLP desde maio de 2026, antes 5 anos).',
@@ -411,12 +413,12 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'transcricao-casamento',
     metaTitle: 'Transcrição de Casamento em Portugal',
     metaDescription:
-      'Quando é necessária a transcrição de casamento brasileiro em Portugal, documentos exigidos e prazo indicado pela assessoria (1 a 4 meses).',
+      'Quando é necessária a transcrição de casamento brasileiro em Portugal, documentos exigidos e prazo indicado pela assessoria ({{prazo:transcricao-casamento}}).',
     breadcrumbLabel: 'Transcrição de Casamento',
     heroTitle: 'Transcrição de Casamento em Portugal',
     heroSubtitle:
       'Casou-se no Brasil e um dos cônjuges é (ou vai se tornar) português? A transcrição registra esse casamento nos livros civis portugueses — e costuma ser o passo mais rápido entre todos os nossos serviços.',
-    heroDuration: '1-4 meses',
+    heroDuration: '{{prazo:transcricao-casamento}}',
     intro: [
       'A transcrição de casamento é o procedimento que torna um casamento celebrado no Brasil "visível" para o sistema de registo civil português. Sem ela, o casamento existe legalmente no Brasil, mas não produz efeitos automáticos em Portugal — o que pode travar pedidos de cidadania por casamento, herança ou outros atos civis em território português.',
       'É, na prática, o processo mais objetivo entre os que conduzimos: depende quase exclusivamente da qualidade e atualidade das certidões apresentadas, sem os critérios subjetivos de vínculo efetivo que existem no processo de netos, por exemplo.',
@@ -455,7 +457,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       {
         question: 'Quanto tempo demora, na prática?',
         answer:
-          'Para casos com documentação completa e correta, costuma levar entre 1 e 4 meses. O maior fator de atraso é certidão desatualizada ou sem apostilamento.',
+          'Para casos com documentação completa e correta, costuma levar {{prazo:transcricao-casamento}}. O maior fator de atraso é certidão desatualizada ou sem apostilamento.',
       },
       {
         question: 'Preciso viajar a Portugal para fazer a transcrição?',
@@ -467,5 +469,6 @@ export const servicesContent: Record<string, ServiceContent> = {
   },
 };
 
+export const servicesContent: Record<string, ServiceContent> = resolverPrazosEm(servicesContentRaw);
 export const serviceSlugs = Object.keys(servicesContent);
 

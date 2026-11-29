@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
+import { resolverPrazos } from "../content/prazos-data";
 
 marked.setOptions({ gfm: true, breaks: false });
 
@@ -51,7 +52,7 @@ function extractFaqFromBody(body: string): FaqItem[] {
 }
 
 function parseFile(fullPath: string, slug: string): ContentPiece {
-  const raw = fs.readFileSync(fullPath, "utf-8");
+  const raw = resolverPrazos(fs.readFileSync(fullPath, "utf-8"));
   const { data, content } = matter(raw);
 
   const required = ["title", "description", "h1", "answer_block", "unique_promise", "route_path"];
