@@ -18,7 +18,7 @@ Legenda de estado: ABERTA, RESOLVIDA.
 | 10 | Netos, n.º 3 do art. 1.º | Frase sobre "lei anterior" retirada por falta de base; confirmar aplicação aos pendentes (art. 7.º n.º 2) | retirada | Kathia | RESOLVIDA |
 | 11 | Inscrição × transcrição | Qual forma do art. 1.º n.º 1 c) corresponde a cada quadro do IRN (inscrição, transcrição) | rótulos do quadro | Luiz | ABERTA |
 | 12 | Regulamentação | Decreto-lei aprovado em 29/10/2026 e ainda não publicado | "aguardando publicação" | Claude (verificar DR) | ABERTA |
-| 13 | Fila oficial do IRN | Fonte oficial de pedidos pendentes e do "700.000" | número em como-tirar a confirmar | Claude (verificar) | ABERTA |
+| 13 | Fila oficial do IRN | 690.480 pendentes a 30/06/2026 vêm de dados do Ministério da Justiça ao Público (21/10/2026), não de publicação do IRN. Não existe número oficial mais recente | 690.480 com fonte e data na página de prazos | Luiz | ABERTA |
 | 14 | Validades de documentos | Tabela única de validades (certidões, antecedentes, apostila) sem fonte oficial verificada | por escrever | Claude + Kathia | ABERTA |
 | 15 | Consulados e apostila | Lista UF → consulado competente, com fonte do MNE | por escrever | Claude (verificar) | ABERTA |
 | 16 | Passaporte, CC, nome | Valores e prazos oficiais (AIMA/IRN/Portal Consular) | por escrever | Claude (verificar) | ABERTA |

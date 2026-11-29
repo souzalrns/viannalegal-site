@@ -1,6 +1,6 @@
 # STATUS — viannalegal-site
 
-> Última atualização: 19/08/2026.
+> Última atualização: 29/11/2026.
 > Índice **deste repositório**. Ecossistema: `network-agents-setup/docs/STATUS-ECOSSISTEMA.md`.
 
 ## Identidade
@@ -35,3 +35,19 @@
 | Data | Nota |
 |------|------|
 | 19/08/2026 | STATUS inicial |
+
+## Novo site Next.js (retoma em 29/11/2026)
+
+Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazos-data.ts` (marcadores `{{prazo:chave}}`). Dúvidas pendentes: `docs/DUVIDAS.md`.
+
+**Feito e na main:** Lei Orgânica 1/2026, cônjuges e união de facto, netos, filhos, naturalização, Lei da Nacionalidade anotada (PR #39), tabela única de prazos, taxas do hub conforme RERN, prazo de netos único (PR #40).
+
+**Regras de trabalho com o Luiz:** PRs sempre prontos para revisão, nunca rascunho; o Luiz faz o merge; incluir o link do PR em toda mensagem; não escrever além do limite de qualidade, parar e deixar a retoma escrita; só texto com fonte oficial verificada, o resto vai para `docs/DUVIDAS.md`.
+
+**Próximos passos (um de cada vez):**
+1. Prazos e fila: página alinhada à fonte única; fila 690.480 já atualizada.
+2. Documentos (validades só com fonte oficial; hoje dúvida 14).
+3. Quem mora no Brasil (consulados e apostila; dúvida 15).
+4. Vantagens e Depois da aprovação (passaporte, CC, nome; dúvida 16).
+5. Páginas próprias, definições e novas, segundo `LISTA-FINAL-PAGINAS.md` (50 páginas no total).
+6. Antes da produção: rever CTAs e casos nas páginas antigas (dúvida 18), teste de intrusão por empresa externa (dúvida 19), domínio, GA4, sitemap e reindexação (dúvida 20).
