@@ -51,10 +51,10 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 14 | Processo parado | processo-parado-ha-anos; como-acelerar (fundido) | ALTERAR | sem '700 mil' |
 | 15 | Acompanhar processo | como-acompanhar-processo; como-acompanhar-o-andamento e atualizacao-de-dados (fundidos) | ALTERAR | só depois de confirmar o portal real |
 | 16 | Certidões em Portugal | como-buscar-certidoes-portuguesas; eportugal, descendentes-de-emigrantes, emigrantes-que-voltaram (fundidos) | ALTERAR | tirar menção ao escritório |
-| 17 | Certidão criminal | como-obter-a-certidao-de-antecedentes-criminais | ALTERAR | verificar emissor; alinhar com a Lei 1/2026 |
+| 17 | Certidão criminal | como-obter-a-certidao-de-antecedentes-criminais | FEITO | PR lote 1 (29/11/2026); só art. 6.º n.os 11, 14, 15; emissor no Brasil: dúvida 28 |
 | 18 | Passaporte | passaporte-portugues-como-solicitar | ALTERAR | fontes e datas de taxas (dúvida 16) |
-| 19 | Corrigir erros em certidões | como-corrigir-erros-em-certidoes | ALTERAR | citar base legal |
-| 20 | Documentos perdidos | cidadania-portuguesa-para-quem-tem-documentos-perdidos | ALTERAR | ligar a certidões |
+| 19 | Corrigir erros em certidões | como-corrigir-erros-em-certidoes | FEITO | PR lote 1 (29/11/2026); só RERN arts. 10.º e 18.º; dúvidas 53 e 54 |
+| 20 | Documentos perdidos | cidadania-portuguesa-para-quem-tem-documentos-perdidos | FEITO | PR lote 1 (29/11/2026); dispensa de certidão pelo Portal da Justiça; dúvida 55 |
 | 21 | Filhos de pais separados | filhos-de-pais-separados | FEITO | citar base legal |
 | 22 | Filhos fora do casamento | filhos-nascidos-fora-do-casamento | FEITO | resposta direta; base legal |
 | 23 | Pai falecido | para-quem-tem-pai-falecido | ALTERAR | manter canónico |
@@ -69,7 +69,7 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 32 | Benefícios fiscais (IRS e IFICI) | beneficios-fiscais-para-novos-cidadaos | ALTERAR | fonte da Autoridade Tributária |
 | 33 | Dupla nacionalidade não portuguesa | com-dupla-nacionalidade-nao-portuguesa | ALTERAR | retitular como pergunta; citar norma |
 | 34 | Indeferimentos e recurso | por-que-processos-sao-indeferidos-e-como-recorrer | ALTERAR | requisitos criminais; prazos de recurso (CPA/CPTA) |
-| 35 | Tradução juramentada | traducao-juramentada-de-documentos | ALTERAR | verificar quem pode certificar |
+| 35 | Tradução juramentada | traducao-juramentada-de-documentos | FEITO | PR lote 1 (29/11/2026); quem certifica: dúvida 56 |
 | 36 | Protocolo antes de 19/05 | protocolo-antes-lei-1-2026-o-que-muda | ALTERAR | sem 'urgência de submeter'; declaração do IRN só com link |
 | 37 | Filhos nascidos em Portugal (5 anos) | filhos-nascidos-em-portugal-nova-lei-2026 | ALTERAR | resolver contradição de data; tirar CTA e '400%' |
 | 38 | Consulados | consulado-de-portugal-no-brasil | ALTERAR | verificar tabela no Portal Consular (dúvida 15) |
