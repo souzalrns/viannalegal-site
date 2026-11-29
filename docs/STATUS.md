@@ -45,7 +45,7 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 **Regras de trabalho com o Luiz:** PRs sempre prontos para revisão, nunca rascunho; o Luiz faz o merge; incluir o link do PR em toda mensagem; não escrever além do limite de qualidade, parar e deixar a retoma escrita; só texto com fonte oficial verificada, o resto vai para `docs/DUVIDAS.md`.
 
 **Próximos passos (um de cada vez):**
-1. Prazos e fila: página alinhada à fonte única; fila 690.480 já atualizada.
+1. Prazos e fila: FEITO (PR de 29/11/2026, números sem fonte retirados; dúvida 21).
 2. Documentos (validades só com fonte oficial; hoje dúvida 14).
 3. Quem mora no Brasil (consulados e apostila; dúvida 15).
 4. Vantagens e Depois da aprovação (passaporte, CC, nome; dúvida 16).
