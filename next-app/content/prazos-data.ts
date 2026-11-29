@@ -3,7 +3,7 @@
 // compilados em cidadaniaevisto.com.br (atualizado em 19/11/2026).
 // Para mudar um prazo, altere SÓ aqui: a tabela, os textos (.mdx), as páginas das vias e o quiz leem daqui.
 //
-// Nos textos usa-se o marcador {{prazo:chave}}, ex.: {{prazo:netos-maiores}} -> "36 a 56 meses".
+// Nos textos usa-se o marcador {{prazo:chave}}, ex.: {{prazo:netos}} -> "36 a 56 meses".
 // {{prazo:chave x2}} soma duas vezes o mesmo prazo (cadeias de dois processos).
 // {{prazos:tabela}} gera a tabela completa.
 
@@ -22,8 +22,7 @@ export const PRAZOS: PrazoRow[] = [
   { key: "filhos-menores-transcricao", label: "Filhos menores — transcrição", acp: 11, crc: 12 },
   { key: "filhos-maiores-inscricao", label: "Filhos maiores — inscrição", acp: 7, crc: 34 },
   { key: "filhos-maiores-transcricao", label: "Filhos maiores — transcrição", acp: 15, crc: 53 },
-  { key: "netos-menores", label: "Netos menores", acp: 6, crc: 6 },
-  { key: "netos-maiores", label: "Netos maiores", acp: 36, crc: 56 },
+  { key: "netos", label: "Netos", acp: 36, crc: 56 },
   { key: "casamento", label: "Casamento", acp: null, crc: 59 },
   { key: "uniao-de-facto", label: "União de facto", acp: null, crc: 59 },
   {

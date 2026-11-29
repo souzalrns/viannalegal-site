@@ -44,12 +44,12 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     slug: 'netos',
     metaTitle: 'Cidadania Portuguesa para Netos: Requisitos e Prazos',
     metaDescription:
-      'Cidadania portuguesa para netos: vínculo efetivo, documentos e prazos do IRN ({{prazo:netos-maiores}} para maiores, quadros de out/2026).',
+      'Cidadania portuguesa para netos: vínculo efetivo, documentos e prazos do IRN ({{prazo:netos}}, quadros de out/2026).',
     breadcrumbLabel: 'Cidadania para Netos',
     heroTitle: 'Cidadania Portuguesa para Netos',
     heroSubtitle:
       'Você é neto de um português ou portuguesa e quer entender se tem direito à cidadania europeia? Veja os requisitos reais, o que muda com a Lei Orgânica 1/2026 e quanto tempo leva.',
-    heroDuration: '{{prazo:netos-maiores}}*',
+    heroDuration: '{{prazo:netos}}*',
     heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
       'Ter um avô ou avó nascido em Portugal é, hoje, um dos caminhos mais buscados por brasileiros para conquistar a cidadania europeia. A boa notícia é que esse direito existe e é amplamente reconhecido pela lei portuguesa. A má notícia é que, diferente do processo para filhos, o caminho dos netos não é automático: a lei exige a comprovação de um "vínculo efetivo com a comunidade nacional portuguesa" — um critério que gera dúvida em quase todo processo que chega até nós.',
@@ -76,7 +76,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e montagem da estratégia de vínculo efetivo', duration: '15-30 dias' },
       { stage: 'Localização e regularização de certidões', duration: '1-4 meses (varia conforme arquivo)' },
       { stage: 'Montagem e distribuição do processo na conservatória', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos-maiores}} (maiores) / {{prazo:netos-menores}} (menores)' },
+      { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos}}' },
       { stage: 'Registro da nacionalidade e emissão do cartão de cidadão/passaporte', duration: '2-4 meses' },
     ],
     commonMistakes: [
