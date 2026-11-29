@@ -27,10 +27,27 @@ export interface ContentPiece {
   uniquePromise: string;
   ogType: "website" | "article" | "profile";
   faq: FaqItem[];
+  /** Perguntas lidas da secção "## Perguntas frequentes" do corpo (só para o schema FAQPage). */
+  faqFromBody: FaqItem[];
   author?: string;
   datePublished?: string;
   dateModified?: string;
   bodyHtml: string;
+}
+
+function plain(md: string): string {
+  return md.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
+}
+
+function extractFaqFromBody(body: string): FaqItem[] {
+  const m = body.match(/^## Perguntas frequentes\s*\n([\s\S]*?)(?=\n> |\n## |(?![\s\S]))/m);
+  if (!m) return [];
+  const items: FaqItem[] = [];
+  for (const block of m[1].split(/\n\s*\n/)) {
+    const q = block.trim().match(/^\*\*(.+?\?)\*\*\s*([\s\S]+)$/);
+    if (q) items.push({ q: plain(q[1]), a: plain(q[2]) });
+  }
+  return items;
 }
 
 function parseFile(fullPath: string, slug: string): ContentPiece {
@@ -57,6 +74,7 @@ function parseFile(fullPath: string, slug: string): ContentPiece {
     uniquePromise: data.unique_promise,
     ogType: data.og_type ?? "website",
     faq: Array.isArray(data.faq) ? data.faq : [],
+    faqFromBody: extractFaqFromBody(content),
     author: data.author,
     datePublished: data.date_published,
     dateModified: data.date_modified,
