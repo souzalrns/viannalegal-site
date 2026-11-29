@@ -15,7 +15,7 @@ export function organizationSchema() {
         areaServed: ["BR", "PT"],
         knowsLanguage: "pt-BR",
         description:
-          "Assessoria jurídica dedicada à cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com actuação presencial em Portugal.",
+          "Assessoria jurídica dedicada à cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com atuação presencial em Portugal.",
       },
       {
         "@type": "WebSite",
@@ -29,7 +29,7 @@ export function organizationSchema() {
   };
 }
 
-/** Person — Kathia Vianna. Apenas dados públicos já presentes no site actual. */
+/** Person — Kathia Vianna. Apenas dados públicos já presentes no site atual. */
 export function personSchema() {
   return {
     "@context": "https://schema.org",
@@ -99,6 +99,29 @@ export function blogPostingSchema(opts: {
     datePublished: opts.datePublished,
     dateModified: opts.dateModified,
     inLanguage: "pt-BR",
+  };
+}
+
+/** WebPage / ContactPage — páginas informativas que não são artigos de blog. */
+export function webPageSchema(opts: {
+  headline: string;
+  description: string;
+  path: string;
+  datePublished?: string;
+  dateModified?: string;
+  type?: "WebPage" | "ContactPage";
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": opts.type ?? "WebPage",
+    name: opts.headline,
+    description: opts.description,
+    url: `${SITE_URL}${opts.path}`,
+    inLanguage: "pt-BR",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#organization` },
+    ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
+    ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
   };
 }
 

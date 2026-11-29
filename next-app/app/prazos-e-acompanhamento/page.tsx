@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { blogPostingSchema, faqSchema, jsonLd } from "@/lib/schema";
+import { webPageSchema, faqSchema, jsonLd } from "@/lib/schema";
 
 const content = getPage("prazos-e-acompanhamento");
 
@@ -13,11 +13,10 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function PrazosEAcompanhamentoPage() {
-  const postingSchema = blogPostingSchema({
+  const postingSchema = webPageSchema({
     headline: content.title,
     description: content.description,
     path: content.routePath,
-    author: content.author ?? "ViannaLegal",
     datePublished: content.datePublished ?? "",
     dateModified: content.dateModified ?? content.datePublished ?? "",
   });

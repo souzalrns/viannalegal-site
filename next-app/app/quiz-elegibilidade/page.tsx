@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/quiz-elegibilidade",
   title: "Quiz — Tenho Direito à Cidadania Portuguesa? | ViannaLegal",
   description:
-    "Responda 5 perguntas e saiba em 2 minutos se tem direito à cidadania portuguesa e qual é o caminho mais adequado para o seu perfil. Actualizado com a Lei Orgânica 1/2026.",
+    "Responda 5 perguntas e veja em 2 minutos qual via de cidadania portuguesa pode se aplicar ao seu caso. Atualizado com a Lei Orgânica 1/2026.",
   ogType: "website",
 });
 
@@ -17,7 +17,7 @@ export default function QuizPage() {
     "@type": "WebPage",
     name: "Quiz de Elegibilidade para Cidadania Portuguesa",
     description:
-      "Ferramenta interactiva que ajuda a identificar a via mais adequada de cidadania portuguesa conforme o perfil do utilizador.",
+      "Ferramenta interativa que ajuda a identificar a via mais adequada de cidadania portuguesa conforme o perfil do utilizador.",
     url: "https://viannalegal.com.br/quiz-elegibilidade",
   };
 

@@ -68,7 +68,7 @@ export function QuizApp() {
       if (!data.success) throw new Error(data.message || "Falha no envio");
       setSent(true);
     } catch {
-      // Nunca mostrar "recebemos" quando o envio falhou: o contacto perdia-se sem
+      // Nunca mostrar "recebemos" quando o envio falhou: o contato perdia-se sem
       // ninguém saber. O WhatsApp continua disponível como alternativa.
       setSendError(true);
     }
@@ -272,9 +272,9 @@ export function QuizApp() {
                   </>
                 ) : (
                   <div style={{ textAlign: "center" }}>
-                    <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Recebemos o seu contacto!</p>
+                    <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Recebemos o seu contato!</p>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
-                      A Kathia vai analisar o seu caso e entrar em contacto em até 24 horas.
+                      A Kathia vai analisar o seu caso e entrar em contato em até 24 horas.
                     </p>
                   </div>
                 )}

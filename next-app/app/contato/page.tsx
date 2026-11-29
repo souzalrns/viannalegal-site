@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
+import { webPageSchema, jsonLd } from "@/lib/schema";
 import { ContactForm } from "@/components/contact-form";
 
 export const metadata: Metadata = buildMetadata({
   path: "/contato",
-  title: "Contacto — ViannaLegal | Cidadania Portuguesa",
+  title: "Contato | Cidadania Portuguesa",
   description:
     "Fale com a ViannaLegal sobre o seu processo de cidadania portuguesa. Resposta em até 24 horas por e-mail ou WhatsApp.",
   ogType: "website",
@@ -13,7 +14,18 @@ export const metadata: Metadata = buildMetadata({
 export default function ContatoPage() {
   return (
     <main>
-      <h1>Entre em contacto</h1>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          webPageSchema({
+            headline: "Contato ViannaLegal",
+            description: "Fale com a ViannaLegal sobre o seu processo de cidadania portuguesa.",
+            path: "/contato",
+            type: "ContactPage",
+          })
+        )}
+      />
+      <h1>Entre em contato</h1>
       <div className="answer-block">
         Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia
         Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp directo.
