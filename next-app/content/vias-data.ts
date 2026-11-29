@@ -227,13 +227,13 @@ export const servicesContent: Record<string, ServiceContent> = {
     slug: 'conjuges',
     metaTitle: 'Cidadania Portuguesa por Casamento ou União de Facto',
     metaDescription:
-      'Casado ou em união de facto com português(a): requisitos, prazos do IRN (casamento 59 meses; união de facto 5) e transcrição.',
+      'Casado ou em união de facto com português(a): requisitos, prazos do IRN (casamento e união de facto 59 meses) e transcrição.',
     breadcrumbLabel: 'Cidadania por Casamento',
     heroTitle: 'Cidadania Portuguesa por Casamento ou União Estável',
     heroSubtitle:
       'Estar casado(a) com um cidadão português ou portuguesa há mais de 3 anos abre caminho para a nacionalidade. Entenda os requisitos e os documentos que realmente fazem diferença na análise.',
-    heroDuration: '5 a 59 meses*',
-    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Casamento: 59 meses; união de facto: 5 meses.',
+    heroDuration: '59 meses*',
+    heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Casamento e união de facto: 59 meses.',
     intro: [
       'A cidadania por casamento ou união estável é um dos caminhos previstos na Lei da Nacionalidade para quem construiu vida conjugal com um cidadão português. Diferente do processo por descendência, aqui o vínculo que precisa ser comprovado é a relação em si — sua duração, estabilidade e o fato de o casamento ser civilmente reconhecido tanto no Brasil quanto, depois da transcrição, em Portugal.',
       'É comum que esse processo seja confundido com a transcrição de casamento, mas são etapas diferentes: a transcrição registra o casamento brasileiro nos livros civis portugueses e costuma ser pré-requisito; a cidadania por casamento, em si, é o pedido de nacionalidade baseado nesse vínculo já formalizado.',
@@ -257,7 +257,7 @@ export const servicesContent: Record<string, ServiceContent> = {
       { stage: 'Análise inicial e verificação do tempo de casamento', duration: '15-30 dias' },
       { stage: 'Transcrição do casamento (se ainda não feita)', duration: '1-4 meses' },
       { stage: 'Montagem e distribuição do processo de cidadania', duration: '30-60 dias' },
-      { stage: 'Análise pelo IRN', duration: '59 meses (casamento) / 5 meses (união de facto)' },
+      { stage: 'Análise pelo IRN', duration: '59 meses (casamento e união de facto)' },
     ],
     commonMistakes: [
       'Dar entrada no pedido de cidadania antes de concluir a transcrição do casamento, gerando indeferimento ou suspensão.',
