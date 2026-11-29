@@ -440,8 +440,8 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       },
     ],
     fontes: [
-      { label: 'Lei Orgânica n.º 1/2026, de 18 de maio, anexo (republicação da Lei n.º 37/81), Diário da República, 1.ª série, n.º 95, de 18/05/2026', url: 'https://diariodarepublica.pt/dr/home' },
-      { label: 'Declaração de Retificação n.º 17/2026/1 (n.º 11 do art. 6.º)', url: 'https://diariodarepublica.pt/dr/home' },
+      { label: 'Lei Orgânica n.º 1/2026, de 18 de maio, anexo (republicação da Lei n.º 37/81), Diário da República, 1.ª série, n.º 95, de 18/05/2026', url: 'https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996' },
+      { label: 'Declaração de Retificação n.º 17/2026/1 (n.º 11 do art. 6.º)', url: 'https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996' },
       { label: 'RERN, art. 18.º, anexo n.º 2.2.1 (IRN, Custos dos serviços)', url: 'https://irn.justica.gov.pt/Custos-dos-servicos' },
     ],
   },
