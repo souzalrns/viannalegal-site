@@ -52,7 +52,7 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 
 **Próximos passos (um de cada vez):**
 1. Prazos e fila: FEITO (PR de 29/11/2026, números sem fonte retirados; dúvida 21).
-2. Documentos (validades só com fonte oficial; hoje dúvida 14).
+2. Documentos: FEITO (29/11/2026). Fonte oficial não dá validades; só lista de documentos (dúvida 14).
 3. Quem mora no Brasil (consulados e apostila; dúvida 15).
 4. Vantagens e Depois da aprovação (passaporte, CC, nome; dúvida 16).
 5. Páginas próprias, definições e novas, segundo `LISTA-FINAL-PAGINAS.md` (50 páginas no total).

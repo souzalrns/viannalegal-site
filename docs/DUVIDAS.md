@@ -19,7 +19,7 @@ Legenda de estado: ABERTA, RESOLVIDA.
 | 11 | Inscrição × transcrição | Qual forma do art. 1.º n.º 1 c) corresponde a cada quadro do IRN (inscrição, transcrição) | rótulos do quadro | Luiz | ABERTA |
 | 12 | Regulamentação | Decreto-lei aprovado em 29/10/2026 e ainda não publicado | "aguardando publicação" | Claude (verificar DR) | ABERTA |
 | 13 | Fila oficial do IRN | 690.480 pendentes a 30/06/2026 vêm de dados do Ministério da Justiça ao Público (21/10/2026), não de publicação do IRN. Não existe número oficial mais recente | 690.480 com fonte e data na página de prazos | Luiz | ABERTA |
-| 14 | Validades de documentos | Tabela única de validades (certidões, antecedentes, apostila) sem fonte oficial verificada | por escrever | Claude + Kathia | ABERTA |
+| 14 | Validades de documentos | Verificado em 29/11/2026: a página oficial justica.gov.pt (comunidade portuguesa no estrangeiro) lista os documentos (certidão legalizada com apostila, registo criminal dos países de naturalidade, nacionalidade e residência após os 16 anos, tradução certificada) mas NÃO indica prazo de validade de nenhum. Nenhum número de validade entra no site sem fonte oficial; decidir se a Kathia confirma pela prática | só a lista de documentos, sem validades | Kathia | ABERTA |
 | 15 | Consulados e apostila | Lista UF → consulado competente, com fonte do MNE | por escrever | Claude (verificar) | ABERTA |
 | 16 | Passaporte, CC, nome | Valores e prazos oficiais (AIMA/IRN/Portal Consular) | por escrever | Claude (verificar) | ABERTA |
 | 17 | Tabelas com preços | Colunas de preço em páginas antigas que sejam honorários | €120 do hub é taxa oficial (ok) | Kathia | ABERTA |
