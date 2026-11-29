@@ -8,7 +8,7 @@ import kvLogoWebp from '@/assets/kv-logo.webp';
 const trustMarkers = [
   '+800 casos acompanhados',
   'Processo com actuação presencial em Portugal',
-  '10 anos de experiência em Portugal',
+  '20+ anos de experiência jurídica',
 ];
 
 export function Hero() {

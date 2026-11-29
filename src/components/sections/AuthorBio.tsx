@@ -31,7 +31,7 @@ export function AuthorBio({ authorName }: AuthorBioProps) {
         </div>
         <p className="text-sm text-muted-foreground mb-3">
           Advogada inscrita na Ordem dos Advogados de Portugal, dedicada à
-          cidadania portuguesa. Mais de 10 anos de actuação presencial em
+          cidadania portuguesa. Inscrita na Ordem desde 2017, com actuação presencial em
           Portugal e mais de 800 casos acompanhados.
         </p>
         <Link

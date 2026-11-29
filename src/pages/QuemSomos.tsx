@@ -10,7 +10,7 @@ import { SITE_CONFIG, waUrl } from '@/config/site';
 
 const stats = [
   { value: '800+', label: 'processos acompanhados' },
-  { value: '10 anos', label: 'de actuação em Portugal' },
+  { value: '20+ anos', label: 'de experiência jurídica' },
   { value: 'OA n.º 56666p', label: 'Ordem dos Advogados de Portugal' },
   { value: '100%', label: 'foco em cidadania portuguesa' },
 ];
@@ -28,7 +28,7 @@ const formacao = [
   },
   {
     icon: MapPin,
-    titulo: 'Actuação presencial em Portugal desde 2016',
+    titulo: 'Inscrita na Ordem dos Advogados desde 2017',
     desc: 'Presente nas Conservatórias e Tribunais portugueses. Conhece o IRN por dentro — sabe como os processos se movem, onde travam e como desbloquear.',
   },
   {
@@ -43,10 +43,10 @@ export default function QuemSomos() {
     <>
       <Helmet>
         <title>Quem Somos — Kathia Vianna | ViannaLegal</title>
-        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, 10 deles em actuação presencial em Portugal, mais de 800 casos acompanhados." />
+        <meta name="description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, inscrita na Ordem dos Advogados desde 2017, mais de 800 casos acompanhados." />
         <link rel="canonical" href="https://viannalegal.com.br/quem-somos" />
         <meta property="og:title" content="Quem Somos — Kathia Vianna | ViannaLegal" />
-        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, 10 deles em actuação presencial em Portugal." />
+        <meta property="og:description" content="Kathia Vianna, advogada inscrita na OA n.º 56666p, dedicada à cidadania portuguesa. mais de 20 anos de experiência jurídica, inscrita na Ordem dos Advogados desde 2017." />
         <meta property="og:url" content="https://viannalegal.com.br/quem-somos" />
         <meta property="og:type" content="profile" />
         <meta property="og:image" content="https://viannalegal.com.br/og-image.jpg" />
@@ -67,8 +67,8 @@ export default function QuemSomos() {
                 Kathia Vianna
               </h1>
               <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-8">
-                Advogada inscrita na Ordem dos Advogados de Portugal (OA n.º 56666p), 
-                com actuação presencial em Portugal desde 2016. Atua em 
+                Advogada inscrita na Ordem dos Advogados de Portugal (OA n.º 56666p) desde 2017, 
+                com actuação presencial em Portugal. Atua em 
                 cidadania portuguesa, registos civis e processos de nacionalidade 
                 perante o IRN e Conservatórias portuguesas.
               </p>
