@@ -38,8 +38,8 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 6 | Prazos e fila | backlog-irn-prazos-reais; 700-mil e tempo-medio (fundidos) | PARCIAL | números sem fonte retirados; fila 690.480 atualizada |
 | 7 | Documentos | documentos-lista-completa; checklist-netos e checklist-final (fundidos) | PARCIAL | fonte oficial não dá validades |
 | 8 | Lei Orgânica 1/2026 | atualizacoes-da-lei; veto-tribunal-constitucional (fundido) | FEITO | na main |
-| 9 | Vantagens da cidadania (hub) | dupla-cidadania-vantagens; passaporte-beneficios, universidade, beneficios-sociais, direito-de-votar (fundidos) | ALTERAR | corrigir Suíça/EEE, RNH, propinas; sem casos |
-| 10 | Depois da aprovação (hub) | o-que-fazer-apos-a-aprovacao; nome-portugues e manter-ativa (fundidos) | ALTERAR | dúvida 16 |
+| 9 | Vantagens da cidadania (hub) | dupla-cidadania-vantagens; passaporte-beneficios, universidade, beneficios-sociais, direito-de-votar (fundidos) | FEITO | corrigir Suíça/EEE, RNH, propinas; sem casos |
+| 10 | Depois da aprovação (hub) | o-que-fazer-apos-a-aprovacao; nome-portugues e manter-ativa (fundidos) | FEITO | dúvida 16 |
 | 11 | Quem mora no Brasil (UF, consulado, apostila, criminal) | que-moram-no-brasil-em-2026; 7 regionais (fundidas) | ALTERAR | dúvida 15; guardar dado dos arquivos dos Açores |
 
 ## B. Páginas próprias
