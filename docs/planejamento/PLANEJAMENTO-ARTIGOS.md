@@ -55,8 +55,8 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 18 | Passaporte | passaporte-portugues-como-solicitar | ALTERAR | fontes e datas de taxas (dúvida 16) |
 | 19 | Corrigir erros em certidões | como-corrigir-erros-em-certidoes | ALTERAR | citar base legal |
 | 20 | Documentos perdidos | cidadania-portuguesa-para-quem-tem-documentos-perdidos | ALTERAR | ligar a certidões |
-| 21 | Filhos de pais separados | filhos-de-pais-separados | ALTERAR | citar base legal |
-| 22 | Filhos fora do casamento | filhos-nascidos-fora-do-casamento | ALTERAR | resposta direta; base legal |
+| 21 | Filhos de pais separados | filhos-de-pais-separados | FEITO | citar base legal |
+| 22 | Filhos fora do casamento | filhos-nascidos-fora-do-casamento | FEITO | resposta direta; base legal |
 | 23 | Pai falecido | para-quem-tem-pai-falecido | ALTERAR | manter canónico |
 | 24 | Avó que perdeu a nacionalidade | avo-que-perdeu-a-nacionalidade | ALTERAR | validar premissa e citar Lei 2098/1959 (Kathia) |
 | 25 | Adotados | para-adotados-por-portugueses | ALTERAR | validar: aquisição por declaração (art. 5.º) |
