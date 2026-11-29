@@ -9,6 +9,12 @@
 
 Não esperar o utilizador dizer “lê o STATUS”.
 
+## Fontes e plano (já no repositório)
+
+- Textos oficiais da lei e do RERN: `docs/fontes/` (ler o `LEIA-ME.md`). Não pedir o PDF ao Luiz: já está lá.
+- Plano das 50 páginas e auditoria dos 83 artigos antigos: `docs/planejamento/` (`PLANEJAMENTO-ARTIGOS.md`, `LISTA-FINAL-PAGINAS.md`). Das 50, só 4 são escrita nova; as outras são revisão de artigos já no site.
+- Dúvidas pendentes: `docs/DUVIDAS.md`.
+
 ## Identidade
 
 - Site cidadania portuguesa (Kathia Vianna) — Vite + React + TS.
