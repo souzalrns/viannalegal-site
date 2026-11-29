@@ -413,7 +413,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     slug: 'transcricao-casamento',
     metaTitle: 'Transcrição de Casamento em Portugal',
     metaDescription:
-      'Quando é necessária a transcrição de casamento brasileiro em Portugal, documentos exigidos e prazo indicado pela assessoria ({{prazo:transcricao-casamento}}).',
+      'Quando é necessária a transcrição de casamento brasileiro em Portugal, documentos exigidos e prazo ({{prazo:transcricao-casamento}}).',
     breadcrumbLabel: 'Transcrição de Casamento',
     heroTitle: 'Transcrição de Casamento em Portugal',
     heroSubtitle:
