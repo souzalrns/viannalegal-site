@@ -28,7 +28,7 @@ export const PRAZOS: PrazoRow[] = [
   { key: "uniao-de-facto", label: "União de facto", acp: null, crc: 59 },
   {
     key: "transcricao-casamento",
-    label: "Transcrição de casamento (etapa prévia)",
+    label: "Transcrição de casamento (etapa prévia; prazo da atuação do escritório)",
     acp: null,
     crc: null,
     texto: "1 a 4 meses",
