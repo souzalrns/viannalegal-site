@@ -56,7 +56,7 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 **Próximos passos (um de cada vez):**
 1. Prazos e fila: FEITO (PR de 29/11/2026, números sem fonte retirados; dúvida 21).
 2. Documentos: FEITO (29/11/2026). Fonte oficial não dá validades; só lista de documentos (dúvida 14).
-3. Quem mora no Brasil: FEITO (29/11/2026). Página reescrita só com fontes oficiais: canais de pedido, procuração, rede consular (sem tabela de estados), apostila pelos cartórios (sem valores). Pendências nas dúvidas 15 e 22 a 26.
+3. Quem mora no Brasil: FEITO (29/11/2026). Página reescrita só com fontes oficiais: canais de pedido, procuração, rede consular (sem tabela de estados), apostila pelos cartórios (sem valores). Completada em 29/11/2026 com artigos e anos de residência (copiados dos PDFs) e taxas do RERN. Pendências: dúvidas 15 (consulados por estado, emolumentos de apostila), 24 a 28.
 4. Vantagens e Depois da aprovação (passaporte, CC, nome; dúvida 16).
 5. Páginas próprias, definições e novas, segundo `LISTA-FINAL-PAGINAS.md` (50 páginas no total).
 6. Antes da produção: rever CTAs e casos nas páginas antigas (dúvida 18), teste de intrusão por empresa externa (dúvida 19), domínio, GA4, sitemap e reindexação (dúvida 20).
