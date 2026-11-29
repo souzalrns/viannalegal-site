@@ -79,6 +79,7 @@ export default async function ViaPage({ params }: Props) {
         <a href="/cidadania-portuguesa">Cidadania Portuguesa</a> / {content.breadcrumbLabel}
       </p>
       <h1>{content.heroTitle}</h1>
+      {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
       <div className="answer-block">
         {content.heroSubtitle}
         {content.heroDurationNote && (
@@ -100,6 +101,18 @@ export default async function ViaPage({ params }: Props) {
           <li key={i}>{item}</li>
         ))}
       </ul>
+
+      {content.leiTexto && content.leiTexto.length > 0 && (
+        <>
+          <h2>O que diz a lei</h2>
+          {content.leiTexto.map((l, i) => (
+            <div key={i}>
+              <h3>{l.titulo}</h3>
+              <blockquote>{l.citacao}</blockquote>
+            </div>
+          ))}
+        </>
+      )}
 
       <h2>Documentos necessários</h2>
       <table>
@@ -172,6 +185,18 @@ export default async function ViaPage({ params }: Props) {
       <p>
         <a href="/quiz-elegibilidade">Não sabe qual via se aplica ao seu caso? Faça o quiz de elegibilidade →</a>
       </p>
+
+      {content.fontes && content.fontes.length > 0 && (
+        <p>
+          <strong>Fontes:</strong>{" "}
+          {content.fontes.map((f, i) => (
+            <span key={f.label}>
+              {i > 0 && " · "}
+              <a href={f.url} target="_blank" rel="noopener noreferrer">{f.label}</a>
+            </span>
+          ))}
+        </p>
+      )}
     </main>
   );
 }
