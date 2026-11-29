@@ -44,6 +44,12 @@ Trabalho em `next-app/` (SSG). Prazos numa fonte única: `next-app/content/prazo
 
 **Regras de trabalho com o Luiz:** PRs sempre prontos para revisão, nunca rascunho; o Luiz faz o merge; incluir o link do PR em toda mensagem; não escrever além do limite de qualidade, parar e deixar a retoma escrita; só texto com fonte oficial verificada, o resto vai para `docs/DUVIDAS.md`.
 
+**Regras de redação combinadas com o Luiz (29/11/2026):**
+- A Kathia atua sozinha. Não escrever "escritório", "advogados" nem "assessoria" a atribuir prazos ou resultados; informar só o prazo.
+- Taxa oficial (IRN/RERN) não é honorários: pode constar, com fonte (https://irn.justica.gov.pt/Custos-dos-servicos, RERN) e rótulo "Taxa oficial". Tabela de honorários não pode.
+- Texto de lei só copiado dos PDFs oficiais (LO 1/2026 com Retificação 17/2026/1); nunca de memória.
+- Prazos só pela tabela única (`prazos-data.ts`); nunca escrever o número à mão.
+
 **Próximos passos (um de cada vez):**
 1. Prazos e fila: página alinhada à fonte única; fila 690.480 já atualizada.
 2. Documentos (validades só com fonte oficial; hoje dúvida 14).
