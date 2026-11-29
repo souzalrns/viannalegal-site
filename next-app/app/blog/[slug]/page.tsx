@@ -54,20 +54,24 @@ export default async function BlogPostPage({ params }: Props) {
     dateModified: content.dateModified ?? content.datePublished ?? "",
   });
 
+  const faqItems = content.faq.length > 0 ? content.faq : content.faqFromBody;
+  const citesIrn = content.bodyHtml.includes("quadros do IRN");
+
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
-      {content.faq.length > 0 && (
+      {faqItems.length > 0 && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={jsonLd(faqSchema(content.faq))}
+          dangerouslySetInnerHTML={jsonLd(faqSchema(faqItems))}
         />
       )}
 
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Actualizado em{" "}
+        Por {content.author ?? "ViannaLegal"}, advogada (OA n.º 56666p) · Atualizado em{" "}
         {content.dateModified ?? content.datePublished}
+        {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
       <div className="answer-block">{content.answerBlock}</div>
 
