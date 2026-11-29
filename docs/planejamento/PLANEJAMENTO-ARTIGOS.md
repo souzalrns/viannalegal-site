@@ -90,11 +90,11 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 
 | # | Página | Texto antigo no site | Ação | Notas |
 |---|---|---|---|---|
-| 46 | Urgência no IRN | (não existe) | NOVA | casos admitidos pelo IRN; sem prometer resultado |
+| 46 | Urgência no IRN | (não existe) | FEITO | casos admitidos pelo IRN; sem prometer resultado |
 | 47 | Taxas oficiais (/quanto-custa) | quanto-custa; quanto-custa-netos (fundido); quanto-custa-2026 (sai) | ALTERAR | RERN e IRN já conferidos; dúvidas 1 e 17 |
-| 48 | Regulamentação da Lei 1/2026 | (não existe) | NOVA | dúvida 12: decreto-lei aprovado em 29/10/2026, por publicar |
-| 49 | Inscrição e transcrição | (não existe) | NOVA | dúvida 11 |
-| 50 | Como provar o protocolo antes de 19/05 | (não existe) | NOVA | art. 7.º n.º 2 |
+| 48 | Regulamentação da Lei 1/2026 | (não existe) | FEITO | dúvida 12: decreto-lei aprovado em 29/10/2026, por publicar |
+| 49 | Inscrição e transcrição | (não existe) | FEITO | dúvida 11 |
+| 50 | Como provar o protocolo antes de 19/05 | (não existe) | FEITO | art. 7.º n.º 2 |
 
 ## Correções a aplicar em todos os artigos antigos
 
