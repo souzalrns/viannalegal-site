@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { webPageSchema, jsonLd } from "@/lib/schema";
+import { webPageSchema, faqSchema, jsonLd } from "@/lib/schema";
 
 const content = getPage("quem-mora-no-brasil");
 
@@ -17,17 +17,23 @@ export default function QuemMoraNoBrasilPage() {
     headline: content.title,
     description: content.description,
     path: content.routePath,
-    datePublished: "2026-06-25",
-    dateModified: "2026-06-25",
+    datePublished: content.datePublished ?? "2026-06-25",
+    dateModified: content.dateModified ?? content.datePublished ?? "2026-06-25",
   });
 
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
+      {content.faqFromBody.length > 0 && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(content.faqFromBody))} />
+      )}
       <p className="meta-line">
         <a href="/cidadania-portuguesa">Cidadania Portuguesa</a> / Morando no Brasil
       </p>
       <h1>{content.h1}</h1>
+      <p className="meta-line">
+        Por {content.author ?? "ViannaLegal"} · Atualizado em {content.dateModified ?? content.datePublished}
+      </p>
       <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
     </main>
