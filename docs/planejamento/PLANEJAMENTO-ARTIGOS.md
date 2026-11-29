@@ -48,9 +48,9 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 |---|---|---|---|---|
 | 12 | Bisnetos | bisnetos-via1-vs-via2 | ALTERAR | reescrever pela lei (naturalização com dispensa, art. 6.º n.º 8); apagar 'Via 1 × Via 2' e '28–36 meses' |
 | 13 | Vínculo efetivo | vinculo-efetivo-como-comprovar | ALTERAR | reescrever: tirar casos fictícios e o 'como criar vínculo' |
-| 14 | Processo parado | processo-parado-ha-anos; como-acelerar (fundido) | ALTERAR | sem '700 mil' |
-| 15 | Acompanhar processo | como-acompanhar-processo; como-acompanhar-o-andamento e atualizacao-de-dados (fundidos) | ALTERAR | só depois de confirmar o portal real |
-| 16 | Certidões em Portugal | como-buscar-certidoes-portuguesas; eportugal, descendentes-de-emigrantes, emigrantes-que-voltaram (fundidos) | ALTERAR | tirar menção ao escritório |
+| 14 | Processo parado | processo-parado-ha-anos; como-acelerar (fundido) | FEITO | sem '700 mil' |
+| 15 | Acompanhar processo | como-acompanhar-processo; como-acompanhar-o-andamento e atualizacao-de-dados (fundidos) | FEITO | só depois de confirmar o portal real |
+| 16 | Certidões em Portugal | como-buscar-certidoes-portuguesas; eportugal, descendentes-de-emigrantes, emigrantes-que-voltaram (fundidos) | FEITO | tirar menção ao escritório |
 | 17 | Certidão criminal | como-obter-a-certidao-de-antecedentes-criminais | FEITO | PR lote 1 (29/11/2026); só art. 6.º n.os 11, 14, 15; emissor no Brasil: dúvida 28 |
 | 18 | Passaporte | passaporte-portugues-como-solicitar | FEITO | PR lote 2 (29/11/2026); taxas dos consulados e gov.pt; dúvida 58 |
 | 19 | Corrigir erros em certidões | como-corrigir-erros-em-certidoes | FEITO | PR lote 1 (29/11/2026); só RERN arts. 10.º e 18.º; dúvidas 53 e 54 |
@@ -66,13 +66,13 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 | 29 | Imóveis | cidadania-e-aquisicao-de-imoveis | ALTERAR | citar AT/Finanças com data |
 | 30 | Herança | cidadania-e-heranca | ALTERAR | corrigir: isenção de Selo não depende da nacionalidade |
 | 31 | Serviço militar | cidadania-e-servico-militar-obrigatorio | ALTERAR | citar a lei |
-| 32 | Benefícios fiscais (IRS e IFICI) | beneficios-fiscais-para-novos-cidadaos | ALTERAR | fonte da Autoridade Tributária |
+| 32 | Benefícios fiscais (IRS e IFICI) | beneficios-fiscais-para-novos-cidadaos | FEITO | fonte da Autoridade Tributária |
 | 33 | Dupla nacionalidade não portuguesa | com-dupla-nacionalidade-nao-portuguesa | ALTERAR | retitular como pergunta; citar norma |
 | 34 | Indeferimentos e recurso | por-que-processos-sao-indeferidos-e-como-recorrer | ALTERAR | requisitos criminais; prazos de recurso (CPA/CPTA) |
 | 35 | Tradução juramentada | traducao-juramentada-de-documentos | FEITO | PR lote 1 (29/11/2026); quem certifica: dúvida 56 |
 | 36 | Protocolo antes de 19/05 | protocolo-antes-lei-1-2026-o-que-muda | ALTERAR | sem 'urgência de submeter'; declaração do IRN só com link |
 | 37 | Filhos nascidos em Portugal (5 anos) | filhos-nascidos-em-portugal-nova-lei-2026 | ALTERAR | resolver contradição de data; tirar CTA e '400%' |
-| 38 | Consulados | consulado-de-portugal-no-brasil | ALTERAR | verificar tabela no Portal Consular (dúvida 15) |
+| 38 | Consulados | consulado-de-portugal-no-brasil | FEITO | verificar tabela no Portal Consular (dúvida 15) |
 | 39 | Escolher advogado (o que verificar) | como-escolher-um-advogado-especialista | ALTERAR | reescrever como 'o que verificar'; sem 'especialista' |
 | 40 | Entrevista no IRN | como-preparar-a-entrevista-no-irn | FEITO | PR lote 2; retitulada «Existe entrevista?»; dúvida 59 |
 
