@@ -14,9 +14,8 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const TRUST = [
-  "Mais de 800 casos acompanhados",
+  "Advogada inscrita na Ordem dos Advogados (OA 56666p)",
   "Atuação presencial em Portugal",
-  "20+ anos de experiência jurídica",
 ];
 
 export default function HomePage() {
