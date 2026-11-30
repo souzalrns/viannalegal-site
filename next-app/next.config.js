@@ -92,7 +92,6 @@ const nextConfig = {
       { source: "/blog/quanto-custa-o-processo-de-cidadania-portuguesa-para-netos", destination: "/quanto-custa", permanent: true },
       { source: "/blog/cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento", destination: "/cidadania-portuguesa/conjuges", permanent: true },
       { source: "/blog/checklist-completa-de-documentos-para-netos-de-portugueses", destination: "/documentos", permanent: true },
-      { source: "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa", destination: "/documentos", permanent: true },
       { source: "/blog/cidadania-portuguesa-para-menores-de-idade-o-que-os-pais-precisam-saber", destination: "/cidadania-portuguesa/filhos-menores", permanent: true },
       { source: "/blog/beneficios-de-ter-passaporte-portugues-em-2026", destination: "/blog/dupla-cidadania-brasil-portugal-vantagens", permanent: true },
       { source: "/blog/cidadania-portuguesa-e-direito-de-votar-na-europa", destination: "/blog/dupla-cidadania-brasil-portugal-vantagens", permanent: true },
