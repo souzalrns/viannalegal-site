@@ -29,7 +29,7 @@ A ViannaLegal é o serviço jurídico da advogada Kathia Vianna (Ordem dos Advog
 ## Factos principais
 
 - Taxas oficiais do IRN (RERN): atribuição a menor gratuita; atribuição a maior €175 (item 2.1.1); aquisição ou naturalização de maior €250 (item 2.2.1)
-- O IRN tinha 690.480 pedidos pendentes a 30 de junho de 2026 (dados do Ministério da Justiça, divulgados pelo Público em 21 de outubro de 2026); antes, 515.334 no final do 1.º semestre de 2025 (Portal da Justiça, citado pelo DN)
+- Havia 690.480 pedidos pendentes no IRN a 30 de junho de 2026 (dados do Ministério da Justiça, divulgados pelo Público em 21 de outubro de 2026); antes, 515.334 no final do 1.º semestre de 2025 (Portal da Justiça, citado pelo DN)
 - Todos os prazos baseiam-se nos quadros publicados pelo IRN (Arquivo Central do Porto e Conservatória dos Registos Centrais) de outubro de 2026 e variam conforme o serviço que analisa o pedido
 - Lei Orgânica 1/2026 (em vigor desde 19/05/2026): naturalização de brasileiros/CPLP passou de 5 para 7 anos; bisnetos podem pedir naturalização discricionária com 5 anos de residência legal; regime sefardita extinto para novos pedidos
 - Processos protocolados antes de 19/05/2026 mantêm o regime anterior

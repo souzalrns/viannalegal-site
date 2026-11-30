@@ -71,9 +71,9 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     documentsNeeded: [
       { item: 'Certidão de nascimento do avô/avó português(a)', note: 'Em inteiro teor, emitida pela conservatória portuguesa de origem.' },
       { item: 'Certidão de nascimento e casamento do pai/mãe', note: 'Atualizadas e, se brasileiras, apostiladas com Apostila de Haia.' },
-      { item: 'Sua certidão de nascimento', note: 'Apostilada, com no máximo 12 meses de emissão na maioria dos casos.' },
+      { item: 'Sua certidão de nascimento', note: 'Apostilada com Apostila de Haia.' },
       { item: 'Documento de identificação válido', note: 'RG ou passaporte.' },
-      { item: 'Provas de vínculo efetivo', note: 'Passaportes com selos de entrada em Portugal, certificados de idioma, comprovantes de participação em associações lusófonas, entre outros.' },
+      { item: 'Provas de vínculo efetivo', note: 'A lei usa o conceito de ligação efetiva; a prova concreta depende da via e é apreciada pelo serviço.' },
       { item: 'Procuração para a advogada', note: 'Modelo fornecido por nós, reconhecida em cartório.' },
     ],
     timeline: [
@@ -468,7 +468,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       'Há necessidade de uso do casamento para fins legais em Portugal (herança, registo de imóveis, atos notariais).',
     ],
     documentsNeeded: [
-      { item: 'Certidão de casamento brasileira', note: 'Em inteiro teor, com no máximo 6-12 meses de emissão.' },
+      { item: 'Certidão de casamento brasileira', note: 'Em inteiro teor.' },
       { item: 'Apostila de Haia', note: 'Aplicada na certidão pelo cartório competente no Brasil.' },
       { item: 'Documentos de identidade de ambos os cônjuges', note: 'RG, passaporte ou cartão de cidadão.' },
       { item: 'Certidão de nascimento de ambos', note: 'Quando exigida pela conservatória responsável.' },
