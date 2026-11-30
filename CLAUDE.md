@@ -26,3 +26,4 @@ Não esperar o utilizador dizer “lê o STATUS”.
 
 - Manter schema FAQPage / SEO ao alterar artigos.
 - Não remover conteúdo legal sem substituição alinhada à legislação atual.
+- Dúvidas já respondidas pela Kathia fora do site: ver "REGISTO DE VALIDAÇÃO" em `docs/DUVIDAS.md`. Não as voltar a pedir (nem à Kathia, nem ao Luiz). RG com menos de 10 anos e certidão reprográfica + digitada: orientação interna do IRN (acesso informal), validada pela Kathia; no site entra como prática confirmada.

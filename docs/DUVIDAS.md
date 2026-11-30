@@ -6,6 +6,15 @@ Legenda de estado: ABERTA, RESOLVIDA.
 
 Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externas, uma interna) com os textos de `docs/fontes`. Onde divergiam, valeu o texto da lei/RERN; onde nenhum texto decide, valeu a opção mais prudente. Esta tabela é o registo de exceções: o que a lei já responde fecha-se aqui.
 
+## REGISTO DE VALIDAÇÃO COM A KATHIA (não voltar a perguntar: vale para qualquer agente ou IA)
+
+Atualizado em 30/11/2026, por indicação do Luiz.
+
+1. **Respostas dela fora do site.** A Kathia informou que já respondeu às dúvidas nas correções que fez fora do site. As respostas ao formulário (16 perguntas, gravadas a 30/11/2026) também estão na base: inscrição na Ordem (OAB 2002; Ordem dos Advogados 2016); aceitou as sugestões das perguntas 2 a 5, 7 a 12 e 14 a 16; resposta própria na 6 («A regra existe e a idade garante o deferimento», 75 anos) e na 13 («Isento da taxa», filhos de estrangeiros nascidos em Portugal). Não pedir de novo nenhum destes pontos.
+2. **Orientações internas do IRN, com acesso informal.** Os pontos abaixo são orientações internas do IRN a que a equipa tem acesso informal, e a Kathia validou-os: (a) o documento de identidade brasileiro (RG) aceite é o emitido há menos de 10 anos; (b) a certidão de nascimento exigida é a cópia reprográfica (fotografia da folha original do livro) e, quando a letra for ilegível, também a versão digitada, ambas apostiladas. Não há publicação oficial acessível que os sustente, por isso entram no site como **prática confirmada pela Kathia, não como norma**, e sem apresentar o IRN como fonte publicada.
+3. A confirmação de que esses pontos são orientação formal do IRN ou só prática ficou como dúvida 78.
+
+
 | # | Tema | Dúvida | O que está no site hoje | Decide | Estado |
 |---|---|---|---|---|---|
 | 1 | Taxa dos netos | Neto paga €175 (atribuição, RERN 2.1.1) ou €250? Só o €175 de filho foi confirmado **Decisão 30/11/2026:** Neto maior: €175 (RERN 2.1.1, atribuição a maior); menor: isento (art. 10.º n.º 1 g) e h)). €250 é aquisição (2.2.1). Conferido no RERN. | €175 maiores / isento menores | Luiz | RESOLVIDA |
@@ -85,4 +94,7 @@ Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externa
 | 75 | Macau e Goa: estatuto dos ascendentes | A lei consultada não tem regra própria para Macau/Goa. Página reescrita só com arts. 1.º, 6.º, 30.º, 31.º e DL 308-A/75 (título). Retirados «provavelmente sim», registos em arquivos e datas de transferência de soberania, sem fonte oficial. Falta fonte sobre a nacionalidade originária de nascidos em Macau e em Goa antes de 1961/1999 | só lei | Kathia | ABERTA |
 | 76 | Avô que perdeu a nacionalidade: efeito nos descendentes | Página limitada ao texto dos arts. 30.º, 31.º, 34.º, 35.º e 6.º n.º 6. Retirados os «cenários A e B» (nascimento antes/depois do casamento), sem fonte. Como o efeito retroativo do art. 30.º n.º 3 se projeta em filhos e netos exige leitura da Kathia | só lei | Kathia | ABERTA |
 | 77 | Dupla nacionalidade e EC 131/2023 | Página cita o MRE (perda brasileira só a pedido expresso). Retirados «certidão criminal dos EUA» e listas de países; a lei só exige certificados de registo criminal (art. 6.º n.º 11) | MRE, lei | Kathia | RESOLVIDA |
-
+| 78 | RG com menos de 10 anos e certidão reprográfica + digitada | Confirmar com a Kathia: (a) RG emitido há menos de 10 anos; (b) certidão de nascimento em cópia reprográfica, mais a digitada quando a letra é ilegível. Perguntar se há orientação formal do IRN (circular, ofício, página oficial: qual e onde) ou se é só prática dos serviços. Do resultado depende a redação: «prática confirmada» ou «exigência do IRN» | só prática, sem número de anos nem exigência do IRN | Kathia | ABERTA |
+| 79 | Checklist em PDF (/checklist-documentos-cidadania-portuguesa-2026.pdf) | Refazer o PDF a partir de /documentos. Confirmar com a Kathia cada item do PDF antigo: documento de identidade, antecedentes criminais (3 meses), procuração com reconhecimento e apostila, transcrição do casamento (2 a 4 meses), certificado de português A2, lista de erros que atrasam. Indicar, item a item, se é orientação formal ou prática do escritório | PDF antigo retirado (301 para /documentos) | Kathia | ABERTA |
+| 80 | «Mais de 1.200 casos» e número da cédula no PDF antigo | O PDF antigo dizia «mais de 1.200 casos» e «OA n.º 56666p»; o site usa «mais de 800 processos» (dúvida 7). Confirmar o número da cédula e não usar 1.200 | PDF antigo | Kathia | ABERTA |
+| 81 | Certificado de português A2+ como prova de vínculo (netos) | O PDF antigo apresenta-o como documento de vínculo efetivo; o site diz que a lei usa o conceito de ligação efetiva e a prova depende da via. Confirmar se a Kathia o pede por prática e se é orientação formal | só lei | Kathia | ABERTA |
