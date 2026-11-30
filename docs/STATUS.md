@@ -1,6 +1,6 @@
 # STATUS — viannalegal-site
 
-> Última atualização: 29/11/2026.
+> Última atualização: 30/11/2026.
 > Índice **deste repositório**. Ecossistema: `network-agents-setup/docs/STATUS-ECOSSISTEMA.md`.
 
 ## Identidade
@@ -35,6 +35,7 @@
 | Data | Nota |
 |------|------|
 | 19/08/2026 | STATUS inicial |
+| 30/11/2026 | Decisões sobre as dúvidas (cruzamento de três respostas com docs/fontes): 37 dúvidas fechadas em DUVIDAS.md, «800 casos / 20 anos» e «análise gratuita» retirados do site, prazo de regulamentação (16/08/2026) nas páginas, art. 17.º (presença pessoal no consulado) em «Quem mora no Brasil». Retoma: PDF da deliberação de urgência de 20/05/2026 (não localizado), Decreto-Lei 218/2026 a conferir, 9 páginas de texto antigo. |
 | 29/11/2026 | Lote 1 de ALTERAR (19, 20, 17, 35) reescrito; lote 2 (18, 40, 44, 45) feito; lote 3 (14, 15, 16, 38, 32) feito, com redirects 301 corrigidos e pilar de prazos emendado (dúvidas 62 a 66); pilares Vantagens (9) e Depois da aprovação (10) feitos (dúvidas 67 e 68); guia-mestre (1) feito (dúvida 69): todas as 50 páginas do plano ALTERAR estão feitas; P0 técnico da auditoria SEO/AEO/GEO feito (30/11/2026): taxas de «Quanto custa», redirects, llms.txt gerado no build, FAQ sem duplicar, breadcrumbs, sitemap com lastmod (dúvidas 70 a 72). Retoma: dúvidas abertas com a Kathia, PDFs em docs/fontes, reescrever as 9 páginas de texto antigo e aprofundar páginas comerciais; `public/llms.txt` da raiz (Vite) só muda no corte para o Next. Página "Quem mora no Brasil" reescrita (passo 3). Retoma: passo 4, Vantagens e Depois da aprovação (dúvida 16). Para fechar o passo 3: PDF oficial da LO 1/2026 (dúvida 22), taxas RERN/IRN (23), tabela de consulados e emolumentos de apostila (15) |
 
 ## Novo site Next.js (retoma em 29/11/2026)
