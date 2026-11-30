@@ -30,7 +30,7 @@ Leitura prática: só **4 páginas são escrita nova**. As outras 39 são revis�
 
 | # | Página | Texto antigo no site | Ação | Notas |
 |---|---|---|---|---|
-| 1 | Como tirar a cidadania (guia-mestre) | como-tirar-cidadania-portuguesa; absorve guia-definitivo (fundir) e guia-completo-2025 (sai) | ALTERAR | a fazer por último |
+| 1 | Como tirar a cidadania (guia-mestre) | como-tirar-cidadania-portuguesa; absorve guia-definitivo (fundir) e guia-completo-2025 (sai) | FEITO | a fazer por último |
 | 2 | Netos | netos-guia-completo-2026 e netos-guia-definitivo-2025 (fundidos) | FEITO | na main |
 | 3 | Filhos | filhos-guia-completo-2026 e menores-de-idade (fundidos) | FEITO | na main |
 | 4 | Cônjuges e união de facto | casamento-uniao-facto-2026, por-casamento-guia-completo, conjuges-3-ou-6-anos (fundidos); casais-uniao-de-facto | FEITO | na main |
