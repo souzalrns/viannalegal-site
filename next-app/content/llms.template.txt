@@ -1,0 +1,42 @@
+# ViannaLegal
+
+> Serviço jurídico dedicado à cidadania portuguesa para brasileiros, conduzido pela advogada Kathia Vianna (Ordem dos Advogados de Portugal, OA n.º 56666p).
+
+## Sobre
+
+A ViannaLegal é o serviço jurídico da advogada Kathia Vianna (Ordem dos Advogados de Portugal, OA n.º 56666p) em processos de atribuição e aquisição da nacionalidade portuguesa para brasileiros. Conteúdo atualizado com a Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026.
+
+## Serviços
+
+- [Cidadania para Netos de Portugueses](https://viannalegal.com.br/cidadania-portuguesa/netos): via de descendência com comprovação de vínculo efetivo; netos {{prazo:netos}} (quadros do IRN, out/2026)
+- [Cidadania para Filhos Menores](https://viannalegal.com.br/cidadania-portuguesa/filhos-menores): atribuição por filiação; inscrição {{prazo:filhos-menores-inscricao}}, transcrição {{prazo:filhos-menores-transcricao}} (quadros do IRN, out/2026)
+- [Cidadania para Filhos Maiores](https://viannalegal.com.br/cidadania-portuguesa/filhos-maiores): atribuição por filiação para adultos; inscrição {{prazo:filhos-maiores-inscricao}}, transcrição {{prazo:filhos-maiores-transcricao}} conforme o serviço do IRN (out/2026)
+- [Cidadania por Casamento ou União de Facto (Cônjuges e Companheiros)](https://viannalegal.com.br/cidadania-portuguesa/conjuges): aquisição por casamento ou união de facto (3+ anos); casamento {{prazo:casamento}} e união de facto {{prazo:uniao-de-facto}} na CRC (quadros do IRN, out/2026)
+- [Nacionalidade por Residência](https://viannalegal.com.br/cidadania-portuguesa/residencia): naturalização com 7 anos de residência legal (brasileiros/CPLP, Lei 1/2026); {{prazo:naturalizacao}} conforme o serviço do IRN (out/2026)
+- [Cidadania para Bisnetos](https://viannalegal.com.br/cidadania-portuguesa/bisnetos): naturalização discricionária (Art. 6.º n.º 8 da Lei Orgânica 1/2026) com 5 anos de residência legal em Portugal; o IRN não divulga prazo
+- [Transcrição de Casamento](https://viannalegal.com.br/cidadania-portuguesa/transcricao-casamento): registo de casamento em Portugal, {{prazo:transcricao-casamento}}
+- [Busca de Documentos e Pesquisa Genealógica](https://viannalegal.com.br/documentos): pesquisa em arquivos e Conservatórias portuguesas, incluindo registos anteriores a 1911
+
+## Recursos
+
+- [Guia Completo: Como Tirar Cidadania Portuguesa](https://viannalegal.com.br/blog/como-tirar-cidadania-portuguesa): artigo pilar atualizado com a Lei 1/2026
+- [Prazos Reais do IRN e Como Acompanhar o Processo](https://viannalegal.com.br/prazos-e-acompanhamento): backlog atual e guia de consulta no portal do IRN
+- [Cidadania Portuguesa Morando no Brasil](https://viannalegal.com.br/cidadania-portuguesa/quem-mora-no-brasil): quais vias funcionam a distância e consulados por estado
+- [Quiz de Elegibilidade](https://viannalegal.com.br/quiz-elegibilidade): diagnóstico em 2 minutos sobre qual via de cidadania se aplica
+- [Quem Somos](https://viannalegal.com.br/quem-somos): perfil da advogada Kathia Vianna
+- [Contato](https://viannalegal.com.br/contato): WhatsApp e formulário
+
+## Factos principais
+
+- Taxas oficiais do IRN (RERN): atribuição a menor gratuita; atribuição a maior €175 (item 2.1.1); aquisição ou naturalização de maior €250 (item 2.2.1)
+- O IRN tinha 690.480 pedidos pendentes a 30 de junho de 2026 (dados do Ministério da Justiça, divulgados pelo Público em 21 de outubro de 2026); antes, 515.334 no final do 1.º semestre de 2025 (Portal da Justiça, citado pelo DN)
+- Todos os prazos baseiam-se nos quadros publicados pelo IRN (Arquivo Central do Porto e Conservatória dos Registos Centrais) de outubro de 2026 e variam conforme o serviço que analisa o pedido
+- Lei Orgânica 1/2026 (em vigor desde 19/05/2026): naturalização de brasileiros/CPLP passou de 5 para 7 anos; bisnetos podem pedir naturalização discricionária com 5 anos de residência legal; regime sefardita extinto para novos pedidos
+- Processos protocolados antes de 19/05/2026 mantêm o regime anterior
+- Brasil e Portugal permitem dupla cidadania
+
+## Contato
+
+- Site: https://viannalegal.com.br
+- Email: kathia.vianna-56666p@adv.oa.pt
+- Advogada responsável: Kathia Vianna, OA n.º 56666p

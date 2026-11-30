@@ -39,7 +39,7 @@ export default function HomePage() {
             </ul>
             <div className="hero-ctas">
               <a className="btn btn-gold" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
-                Falar com a equipe
+                Falar com a Kathia
               </a>
               <a className="btn btn-outline" href="/quiz-elegibilidade">
                 Veja se tem direito

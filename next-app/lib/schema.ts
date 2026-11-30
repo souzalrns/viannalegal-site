@@ -15,7 +15,7 @@ export function organizationSchema() {
         areaServed: ["BR", "PT"],
         knowsLanguage: "pt-BR",
         description:
-          "Assessoria jurídica dedicada à cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com atuação presencial em Portugal.",
+          "Serviço jurídico dedicado à cidadania portuguesa para brasileiros, conduzida pela advogada Kathia Vianna (OA n.º 56666p), com atuação presencial em Portugal.",
       },
       {
         "@type": "WebSite",
@@ -140,4 +140,18 @@ export function jsonLd(schema: object) {
     .replace(/\u2028/g, "\\u2028")
     .replace(/\u2029/g, "\\u2029");
   return { __html: json };
+}
+
+/** BreadcrumbList: caminho hierárquico da página (início, secção, página). */
+export function breadcrumbSchema(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${SITE_URL}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
 }

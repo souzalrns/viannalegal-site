@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getBlogPost, getBlogSlugs } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { blogPostingSchema, faqSchema, jsonLd } from "@/lib/schema";
+import { blogPostingSchema, breadcrumbSchema, faqSchema, jsonLd } from "@/lib/schema";
+import { formatDatePt } from "@/lib/format";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -60,6 +61,16 @@ export default async function BlogPostPage({ params }: Props) {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={jsonLd(
+          breadcrumbSchema([
+            { name: "Início", path: "/" },
+            { name: "Blog", path: "/blog" },
+            { name: content.h1, path: content.routePath },
+          ]),
+        )}
+      />
       {faqItems.length > 0 && (
         <script
           type="application/ld+json"
@@ -70,14 +81,14 @@ export default async function BlogPostPage({ params }: Props) {
       <h1>{content.h1}</h1>
       <p className="meta-line">
         Por {content.author ?? "ViannaLegal"}, advogada (OA n.º 56666p) · Atualizado em{" "}
-        {content.dateModified ?? content.datePublished}
+        {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
       <div className="answer-block">{content.answerBlock}</div>
 
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
-      {content.faq.length > 0 && (
+      {content.faq.length > 0 && content.faqFromBody.length === 0 && (
         <section aria-label="Perguntas frequentes">
           <h2>Perguntas frequentes</h2>
           {content.faq.map((item) => (
