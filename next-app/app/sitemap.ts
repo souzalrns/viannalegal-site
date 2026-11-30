@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { serviceSlugs } from "@/content/vias-data";
-import { getBlogSlugs } from "@/lib/content";
+import { getBlogPost, getBlogSlugs } from "@/lib/content";
 
 const SITE_URL = "https://viannalegal.com.br";
 
@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogRoutes: MetadataRoute.Sitemap = getBlogSlugs().map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
+    lastModified: getBlogPost(slug).dateModified,
     changeFrequency: "monthly",
     priority: 0.6,
   }));

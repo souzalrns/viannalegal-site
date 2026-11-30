@@ -1,3 +1,4 @@
+import { formatDatePt } from "@/lib/format";
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
@@ -32,7 +33,7 @@ export default function QuemMoraNoBrasilPage() {
       </p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Atualizado em {content.dateModified ?? content.datePublished}
+        Por {content.author ?? "ViannaLegal"} · Atualizado em {formatDatePt(content.dateModified ?? content.datePublished)}
       </p>
       <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />

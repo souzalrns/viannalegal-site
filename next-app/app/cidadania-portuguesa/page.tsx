@@ -14,9 +14,9 @@ export const metadata: Metadata = buildMetadata({
 
 export default function CidadaniaPortuguesaPage() {
   const schema = serviceSchema({
-    name: "Assessoria em Cidadania Portuguesa",
+    name: "Serviço jurídico em Cidadania Portuguesa",
     description:
-      "Assessoria jurídica em todas as vias de atribuição e aquisição da nacionalidade portuguesa para brasileiros.",
+      "Serviço jurídico em todas as vias de atribuição e aquisição da nacionalidade portuguesa para brasileiros.",
     path: content.routePath,
   });
 
