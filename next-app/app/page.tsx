@@ -47,13 +47,17 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-          <picture className="hero-logo desktop-only">
-            <source srcSet="/kv-logo.webp" type="image/webp" />
-            <img src="/kv-logo.png" alt="Kathia Vianna — Advogada de Nacionalidade Portuguesa" width={420} height={420} />
-          </picture>
+          <div className="hero-logo desktop-only" aria-hidden="true" style={{ background: "var(--fundo)", borderRadius: "1rem", padding: "2rem" }}>
+            <img src="/kv-monogram-v2.svg" alt="" width={320} height={220} />
+          </div>
         </div>
       </section>
       <main>
+        <section aria-label="Biblioteca jurídica">
+          <h2>Guia de cidadania portuguesa</h2>
+          <p>Conheça as vias de nacionalidade, os documentos e as etapas do pedido.</p>
+          <p><a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo</a> · <a href="/blog">Biblioteca jurídica</a></p>
+        </section>
         <div className="answer-block">{content.answerBlock}</div>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </main>
