@@ -40,3 +40,9 @@ Todos os itens abaixo estão PENDENTES até comprovação.
 A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conforme dependências; F01-F03 continuamente; F04 somente após autorização; F05 após lançamento. SEO/GEO/AEO e conversão são critérios transversais desde o primeiro componente, não etapas tardias.
 ## Registro
 2026-12-01: escopo, marca e direção visual aprovados pelo titular do projeto. Auditoria visual Vite disponível em docs/auditoria-visual/ (PR #69); não representa o Next.js. Nenhuma implementação Next.js comprovada por este documento ainda.
+
+### Retoma 2026-12-01
+- A01 EM EXECUÇÃO: árvore Next inspecionada; Next 15.5.29, SSG blog, parser marked/gray-matter, fontes locais, KV PNG/WebP, sitemap, llms.txt, GA4, quiz e formulário existentes. Cabeçalho ainda textual ViannaLegal. STATUS desatualizado na tabela inicial; regras jurídicas e DUVIDAS preservadas.
+- A03 EM EXECUÇÃO: LISTA-FINAL-PAGINAS prevê 50 páginas e metas anteriores; reconciliar com Projeto-Mestre ampliado sem apagar conteúdo. Regra anterior de não angariação nos artigos prevalece até validação ética; CTAs informativos no piloto.
+- B03 EM EXECUÇÃO: componente server-rendered editorial-guide.tsx (55a0a8d), CSS responsivo (9446ec6), ativação na URL existente (d6e1adb). Mantém MDX, metadata e schema. Índice corresponde aos oito H2 existentes, não aos 18 capítulos futuros. Sem áudio fictício. Build, Playwright, contraste, acessibilidade e preview ainda não executados; não marcar concluído.
+- Próximo: validar build e preview, completar A01/A03, ajustar marca KV com asset original após inspeção, testar âncoras e layout mobile. Nenhum ficheiro Vite alterado. Não fazer merge automático.
