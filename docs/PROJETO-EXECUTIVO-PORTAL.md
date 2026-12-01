@@ -310,3 +310,7 @@ C01 / C03 / D02 — comparação das promessas editoriais declaradas no frontmat
 O guia e o hub têm a sobreposição estrutural mais forte: ambos comparam vias. No guia, a comparação deve orientar pela situação do leitor. No hub, deve orientar para a página de serviço e para a comparação operacional de prazos e taxas. Para as 44 URLs antigas redirecionadas, usar o mesmo critério: verificar se o destino responde à consulta original antes de consolidar texto ou criar uma nova página. Preservar URLs distintas quando resolvem perguntas distintas, mesmo que partilhem termos.
 
 Referência metodológica: brief SEO do `network-agents-setup` (intenção primária, promessa única e riscos de sobreposição). Aplicado diretamente aos ficheiros do portal; o runner não foi executado.
+
+### Primeiro lote redigido no guia central
+
+C03 / D02 — commit `5797eee`: redação inicial sobre a lei em vigor, os procedimentos pendentes e a escolha da via, com 830 palavras nessa parte, contadas com títulos e texto das ligações. A disposição transitória foi conferida no Diário da República. Preservadas as oito secções H2 e todas as ligações preexistentes. Pedidos pendentes entra como subtítulo provisório dentro da secção legal para preservar a numeração histórica das âncoras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e validação visual. A meta do guia completo permanece em 5.000 palavras.
