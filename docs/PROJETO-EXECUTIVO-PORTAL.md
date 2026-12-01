@@ -334,3 +334,7 @@ C03 / D02 — commit `16d57ff`: acrescentadas 692 palavras sobre orçamento, aco
 ### Redação inicial concluída no guia central
 
 C03 / D02 — commit `b90e7d9`: acrescentada orientação sobre registo português, primeiros documentos e continuidade da análise familiar, mais quatro perguntas frequentes e instruções para leitura das fontes. Os 18 tópicos previstos têm redação inicial. A estrutura mantém oito secções H2 e subtítulos internos nesta fase para preservar os oito atalhos históricos. Contagem provisória: 4.803 palavras antes de Fontes e mais 110 palavras de texto explicativo nessa secção, sem contar a lista de referências e o frontmatter. Meta editorial: 5.000 palavras. Na edição integral, rever repetições, coerência das respostas, distribuição das palavras e ligação aos artigos próprios. Fonte gov.pt sobre o primeiro Cartão de Cidadão acrescentada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build, validação do índice e inspeção visual.
+
+### Índice em dois níveis e revisão de repetições
+
+B03 / C03 / D02 — o guia passa a ligar as oito secções históricas e os 14 subtítulos no índice em desktop e telemóvel. As âncoras `capitulo-1` a `capitulo-8` foram preservadas. Removidas a abertura redundante e duas remissões repetidas na secção de incidentes. Corpo antes das fontes: 4772 palavras; mantidas as 110 palavras de orientação na secção Fontes. Meta editorial: 5.000 palavras. Verificação estrutural: 22 destinos únicos. Validação visual e revisão jurídica pendentes.
