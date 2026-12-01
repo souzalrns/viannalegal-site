@@ -162,3 +162,99 @@ C01 / C02 / C03 — primeira passagem da matriz editorial após integração do 
 | A12 | Depois da aprovação | 3.000 | P1 | Aprofundar o artigo geral e preservar a intenção própria do artigo de passaporte. |
 
 Os restantes títulos do anexo mantêm as metas originais. A matriz integral com URLs Vite e Next, extensão atual e decisão editorial continua em execução.
+
+
+### Inventário de URLs editoriais Vite → Next
+
+C02 / F04 — verificação estática no repositório, após o merge do PR #70. O sitemap Vite e os metadados do blog têm os mesmos **83 slugs**. A contagem informada de 84 fica por reconciliar com o site publicado, Search Console ou outro inventário. O guia já integra os 83. O Next tem 50 ficheiros de artigos, 38 com URL presente no inventário Vite e 12 com URL ausente desse inventário.
+
+- **38 URLs preservadas**, **44 com redirecionamento permanente** para 16 destinos existentes no código e **1 sem destino**. O código de configuração Next usa `permanent: true`, que corresponde a 308. A cobertura editorial de uma URL redirecionada ainda precisa de análise por intenção.
+- **Bisnetos, via 1 vs. via 2:** o destino permanece sujeito à revisão jurídica já registada em `next.config.js`. Tratar antes da migração pública.
+- **Guia principal:** linha de base de **708 palavras** no corpo antes da secção de fontes, contando títulos e texto das ligações, sem frontmatter, URLs ou marcadores de dados. Meta do Projeto-Mestre: **5.000 palavras** para os 18 capítulos.
+- Evidências: `public/sitemap.xml`, `src/data/allBlogPostsMeta.ts`, `next-app/content/blog/`, `next-app/next.config.js`, `next-app/app/sitemap.ts` e `next-app/content/vias-data.ts`. Esta passagem não mede respostas HTTP no preview nem confirma indexação.
+
+| URL Vite | Estado no Next | Destino configurado |
+|---|---|---|
+| `/blog/como-tirar-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/veto-tribunal-constitucional-dezembro-2025` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/guia-completo-cidadania-portuguesa-2025` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/vinculo-efetivo-como-comprovar` | Preservada | Mesma URL |
+| `/blog/backlog-irn-prazos-reais-2025` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/dupla-cidadania-brasil-portugal-vantagens` | Preservada | Mesma URL |
+| `/blog/documentos-cidadania-portuguesa-lista-completa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-por-casamento-guia-completo` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/cidadania-portuguesa-por-residencia-passo-a-passo` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-buscar-certidoes-portuguesas-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-netos-guia-definitivo-2025` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/como-acompanhar-processo-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/bisnetos-via1-vs-via2-cidadania-portuguesa` | Sem destino | Por definir |
+| `/blog/protocolo-antes-lei-1-2026-o-que-muda` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/700-mil-processos-irn-o-que-significa-para-voce` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/filhos-nascidos-em-portugal-nova-lei-2026` | Preservada | Mesma URL |
+| `/blog/nacionalidade-portuguesa-para-netos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/nacionalidade-portuguesa-para-filhos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/nacionalidade-portuguesa-por-casamento-uniao-facto-2026` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/quanto-custa-nacionalidade-portuguesa-2026` | Redirecionada | `/quanto-custa` |
+| `/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania` | Preservada | Mesma URL |
+| `/blog/naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-escolher-um-advogado-especialista-em-cidadania-portuguesa` | Redirecionada | `/blog/como-escolher-um-advogado-de-cidadania-portuguesa` |
+| `/blog/quanto-custa-o-processo-de-cidadania-portuguesa-para-netos` | Redirecionada | `/quanto-custa` |
+| `/blog/cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/checklist-completa-de-documentos-para-netos-de-portugueses` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-brasileiros-que-moram-no-brasil-em-2026` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-menores-de-idade-o-que-os-pais-precisam-saber` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-de-ter-passaporte-portugues-em-2026` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-direito-de-votar-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/cidadania-portuguesa-para-filhos-de-pais-separados` | Preservada | Mesma URL |
+| `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-avo-que-perdeu-a-nacionalidade` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-sao-paulo` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-rio-de-janeiro` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-sul-do-brasil` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-quem-mora-em-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-adotados-por-portugueses` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber` | Preservada | Mesma URL |
+| `/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens` | Preservada | Mesma URL |
+| `/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-casais-em-uniao-de-facto-uniao-estavel` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/como-acompanhar-o-andamento-do-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-servico-militar-obrigatorio` | Preservada | Mesma URL |
+| `/blog/como-acelerar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` |
+| `/blog/cidadania-portuguesa-para-cidadaos-da-cplp` | Preservada | Mesma URL |
+| `/blog/atualizacao-de-dados-no-processo-de-cidadania-ja-iniciado` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa` | Preservada | Mesma URL |
+| `/blog/como-usar-o-portal-eportugal-no-processo-de-cidadania` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/checklist-final-antes-de-entregar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-quem-tem-pai-falecido` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-nome-portugues-como-alterar-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-nordeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-acesso-a-universidade-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa` | Preservada | Mesma URL |
+| `/blog/tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-belo-horizonte-e-minas-gerais` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-curitiba-e-parana` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve` | Preservada | Mesma URL |
+| `/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer` | Preservada | Mesma URL |
+| `/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-mitos-e-verdades` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-brasilia-e-centro-oeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-fiscais-para-novos-cidadaos-portugueses` | Preservada | Mesma URL |
+| `/blog/como-preparar-a-entrevista-no-irn-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes-que-voltaram-a-portugal` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-e-acesso-a-beneficios-sociais-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-manter-a-cidadania-portuguesa-ativa-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-perguntas-finais-antes-de-comecar` | Preservada | Mesma URL |
