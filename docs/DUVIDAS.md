@@ -103,3 +103,17 @@ Aplicação das respostas do formulário (30/11/2026): 2 a 5, 7, 9, 10, 12 e 14 
 | 80 | «Mais de 1.200 casos» e número da cédula no PDF antigo | O PDF antigo dizia «mais de 1.200 casos» e «OA n.º 56666p»; o site usa «mais de 800 processos» (dúvida 7). Confirmar o número da cédula e não usar 1.200 | PDF antigo | Kathia | RESOLVIDA (Luiz: vale «mais de 800 processos»; cédula OA 56666p já no site) |
 | 81 | Certificado de português A2+ como prova de vínculo (netos) | O PDF antigo apresenta-o como documento de vínculo efetivo; o site diz que a lei usa o conceito de ligação efetiva e a prova depende da via. Confirmar se a Kathia o pede por prática e se é orientação formal | só lei | Kathia | **RESOLVIDA 30/11/2026:** A2 não se aplica a brasileiros (orientação formal do IRN); não usar como prova de vínculo |
 | 82 | Anos de advocacia | **Resolvida com o Luiz e a Kathia, 30/11/2026:** OAB (Brasil) desde 2002; Ordem dos Advogados de Portugal desde 2017 (é o que consta do site da Ordem; a indicação de 2016 no formulário não vale). «10 anos dedicados à nacionalidade» é arredondamento (faltam 3 a 4 meses). O site diz «mais de 20 anos de advocacia entre o Brasil e Portugal»; não dizer 24. Não voltar a perguntar | home, quem-somos, app/page.tsx | Luiz | RESOLVIDA |
+
+
+
+## Ronda 3 — guia «Como tirar a cidadania portuguesa» (respondida pela Kathia em 01/12/2026)
+
+| # | Dúvida | Resposta da Kathia | Aplicado em |
+|---|---|---|---|
+| G1 | «Conservatória intermediária» (cruza com 64) | Não usar a expressão; dizer só o que consta do art. 17.º | Guia de consulados, guia de acompanhamento (texto e rótulo do link de Maputo) |
+| G2 | O que conta como pedido «pendente» (cruza com 32 e 34) | Retirar o exemplo de agendamento e encomenda de certidões; ficar só com «guarde as provas de apresentação» | Guia, cap. 1 |
+| G3 | União estável como união de facto | A decisão judicial brasileira, confirmada em Portugal, serve (prática confirmada pela Kathia) | Guia, cap. 2 |
+| G4 | Impedimentos do art. 3.º, n.º 4 | Sim, uma frase com o artigo | Guia, cap. 2 (o artigo de casamento já os trazia) |
+| G5 | Presunção da língua (art. 6.º, n.º 10) | Sim, uma frase com o art. 6.º, n.º 10 | Guia, caps. Netos e Naturalização |
+| G6 | FAQ «morando no Brasil» | Correta | Mantida |
+| — | Prazos do IRN (cruza com 2 e 13) | Resolvida antes: informação oficial enviada mensalmente aos advogados, não pública. Citar os prazos com a data da informação | Sem alteração (já cita «outubro de 2026») |

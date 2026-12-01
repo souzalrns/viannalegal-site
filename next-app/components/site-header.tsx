@@ -21,8 +21,9 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <nav aria-label="Navegação principal" className="nav-bar container-width">
-        <a href="/" className="brand" aria-label="ViannaLegal, página inicial">
-          Vianna<span>Legal</span>
+        <a href="/" className="brand" aria-label="Kathia Vianna — Advogada, página inicial">
+          <img src="/kv-monogram-v2.svg" alt="" width={64} height={44} />
+          <span className="brand-name">Kathia Vianna<small>Advogada</small></span>
         </a>
 
         <div className="nav-links desktop-only">

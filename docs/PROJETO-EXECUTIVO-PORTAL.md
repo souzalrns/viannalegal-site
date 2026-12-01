@@ -1,0 +1,414 @@
+# Projeto executivo — Portal jurídico Kathia Vianna
+Versão inicial 2026-12-01. Escopo exclusivo: next-app/. Vite publicado intocável. Marca profissional Kathia Vianna — Advogada, monograma KV remodelado conforme opção 3 aprovada; domínio ViannaLegal.com.br. Prioridade máxima: tráfego orgânico qualificado, captação, conversão, SEO, GEO, AEO e recomendações por IA, sem prometer posicionamento.
+## Governança
+Este documento complementa, não substitui, o Projeto-Mestre e documentação existente. Reconciliar inventários antes de excluir ou fundir conteúdo. IDs permanentes; estados PENDENTE, EM EXECUÇÃO, BLOQUEADO, CONCLUÍDO. Para concluir, registrar evidência, arquivos, testes, commit/PR, data e responsável. Não apagar histórico. Não alterar produção, DNS ou indexação pública de preview sem aprovação. Merges de desenvolvimento autorizados desde que validados e sem impacto no site público. Revisão jurídica por Kathia antes de publicação. Sem promessas de resultados, urgência artificial ou avaliações inventadas. Alterações de desenvolvimento autorizadas; aprovação visual e publicação são gates separados.
+## Quadro executivo atual · 01/12/2026
+
+**Responsável pela coordenação e atualização deste quadro:** Codex. Kathia valida a matéria jurídica e Luiz decide a data de lançamento. A prioridade ativa é ampliar o conteúdo e testar a versão de desenvolvimento. O lançamento está adiado por decisão do titular. Este quadro substitui, para efeitos de acompanhamento, os estados históricos abaixo.
+
+| ID | Estado | Feito e evidência | Falta |
+|---|---|---|---|
+| A01 | EM EXECUÇÃO | Rotas e componentes principais do Next inventariados | Consolidar o mapa técnico e de reaproveitamento |
+| A02 | EM EXECUÇÃO | Amostras de HTML e renderização testadas | Baseline reproduzível de desempenho, acessibilidade, SEO e conversão |
+| A03 | EM EXECUÇÃO | Metas dos 12 pilares e matriz Vite → Next registadas | Conciliar o inventário com as 190 peças por intenção |
+| B01 | EM EXECUÇÃO | KV aprovado, cabeçalho, capa e favicon integrados | Assinatura vertical e verificação de contraste |
+| B02 | EM EXECUÇÃO | Componentes do guia, biblioteca, artigos e serviços reutilizados | Estender às restantes páginas e consolidar padrões |
+| B03 | CONCLUÍDO | Guia com 18 tópicos e índice de 22 destinos, validado em duas larguras no PR #71 | Acompanhamento visual de regressões em F02 |
+| B04 | CONCLUÍDO | 49 artigos agrupados em cinco temas, com pesquisa, filtros partilháveis e leituras relacionadas. HTML sem JavaScript verificado | Classificação dos novos artigos acompanha C04 |
+| B05 | EM EXECUÇÃO | Preview com home, menu responsivo e KV | Refinar primeira dobra, percurso por situação e hierarquia de contactos |
+| B06 | EM EXECUÇÃO | Artigos relacionados e sete serviços com atalhos internos, testados em duas larguras | Aprofundar serviços e uniformizar autoria, fontes e ligações contextuais |
+| B07 | EM EXECUÇÃO | Quiz, custos, contacto e perfil existem no Next | Remodelar páginas e verificar funcionamento integral e 404 |
+| C01 | EM EXECUÇÃO | Mapa de intenções dos primeiros capítulos e distinção guia/hub | Aplicar aos pilares e a cada redirecionamento |
+| C02 | EM EXECUÇÃO | 83 URLs Vite verificadas: 38 preservadas, 44 com redirecionamento e uma com destino pendente. Guia longo separado dos artigos incorporados | Reconciliar a 84.ª URL informada e verificar equivalência editorial dos destinos |
+| C03 | CONCLUÍDO | Guia integrado nos PRs #71 e #73, com revisão jurídica e respostas da ronda 3 registadas. 4.999 palavras antes das fontes pela contagem de 01/12 | Futuras atualizações legislativas passam por C05 |
+| C04 | EM EXECUÇÃO | Catálogo de 50 peças e metas dos pilares estabelecidas | Ampliar pilares, artigos, glossário, legislação e FAQ conforme o Projeto-Mestre |
+| C05 | EM EXECUÇÃO | Revisão do guia e ronda 3 registadas em DUVIDAS.md | Uniformizar datas, autoria, revisão, fontes e rotina de atualização |
+| D01 | EM EXECUÇÃO | Canonicals, sitemap, instruções de rastreio e noindex de preview implementados | Medir respostas HTTP e validar sitemap, robots, redirects e 404 em ambiente equivalente à produção |
+| D02 | EM EXECUÇÃO | Breadcrumbs, links internos e temas ligados às páginas de artigos | Auditar as páginas-alvo por intenção à medida que o acervo cresce |
+| D03 | EM EXECUÇÃO | Dados estruturados nos artigos e serviços | Validar consistência com conteúdo visível e cobertura do restante portal |
+| D04 | EM EXECUÇÃO | Respostas diretas, fontes e revisão do guia | Aplicar critérios aos pilares e artigos a expandir |
+| D05 | EM EXECUÇÃO | llms.txt e regras de rastreio existentes | Benchmark de descoberta e citações com evidências |
+| D06 | PENDENTE | — | Inventariar perfis, menções e referências externas |
+| E01 | EM EXECUÇÃO | Ligações ao quiz, contacto e WhatsApp implementadas | Testar percurso completo e eventos, sem enviar um lead real |
+| E02 | EM EXECUÇÃO | Quiz e formulário existentes | Conferir fluxos, dados mínimos e mensagens de erro |
+| E03 | EM EXECUÇÃO | CSP corrigida no #74 e consentimento prévio ao GA4 integrado no #75 | Validar deploy, revogação do consentimento, eventos e texto de privacidade com Kathia. Os checks do merge #75 devolveram limite de builds do Vercel |
+| E04 | PENDENTE | — | Estabelecer linha de base e plano de otimização |
+| F01 | EM EXECUÇÃO | Inspeções em desktop e telemóvel em páginas representativas | Métricas de desempenho e auditoria de acessibilidade |
+| F02 | EM EXECUÇÃO | Testes locais de navegação do guia e ensaios de consentimento documentados | Regressão no commit mais recente, retirada de consentimento e verificação global de links e schema |
+| F03 | EM EXECUÇÃO | PR #71 visualmente validado e integrado | Conferir o preview do commit com consentimento quando o Vercel voltar a aceitar builds |
+| F04 | EM EXECUÇÃO | Mapa inicial de migração registado | Validar destinos, 404, sitemap, robots, GA4 e rollback. Corte bloqueado até aprovação expressa |
+| F05 | PENDENTE | — | Monitorização após publicação autorizada |
+
+### Controlo editorial · acervo e perguntas
+
+| ID | Entrega | Estado verificável |
+|---|---|---|
+| C04.01 | [Catálogo de 190 peças com metas individuais](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) | 190 metas importadas. Conciliação peça a peça com o Vite e o Next em execução. |
+| C04.02 | Mercado prioritário | Fase 1 Brasil. Conteúdo específico de outros países ou nacionalidades na fase 2, incluindo os guias de país da lista alternativa. |
+| C04.03 | [Inventário de perguntas do público](planejamento/INVENTARIO-PERGUNTAS-PUBLICO.md) | 406 formulações recuperadas na extração inicial. Deduplicação por intenção, cobertura e destino pendentes. |
+| C04.04 | [Conciliação do acervo existente](planejamento/CONCILIACAO-ACERVO-VITE-NEXT-MESTRE.md) | 50 artigos Next e quatro páginas medidos, com 48 correspondências propostas no catálogo. O guia A1 está concluído; os demais dependem de validação de cobertura. As metas são orientadoras e diferenças pequenas são aceitáveis quando a intenção está coberta. |
+
+B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 palavras antes das fontes face à meta de 5.000. As 50 peças existentes no Next são um inventário de conteúdo, com estado editorial individual ainda em conciliação. C04 permanece em execução.
+
+### Continuidade ativa · pilares P0 e inventário
+
+As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
+
+| ID de execução | Entrega | Base atual | Meta | Próxima ação |
+|---|---|---:|---:|---|
+| C04.A6 | Documentos por via | 445 palavras no artigo da biblioteca | 4.500 | Primeiro lote ativo. Aprofundar o artigo documental por via. A página de busca e pesquisa genealógica, com 248 palavras na base, mantém a intenção de serviço |
+| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Expandir a página de custos com fontes e exemplos de orçamento que separem taxas e despesas |
+| C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
+| C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
+| C02.01 | Equivalência dos 44 redirecionamentos | Destinos existentes no código | 44 verificações | Verificar em paralelo com os pilares, pela pergunta respondida em cada URL antiga |
+
+Ao fechar um lote, atualizar o estado pelo mesmo ID, registar commit ou PR, evidência e pendência. A matriz integral deve guardar, por peça, a origem Vite/Next/Projeto-Mestre, URL principal, intenção, meta individual e decisão de reaproveitamento.
+
+## Backlog inicial · histórico de planeamento
+Os estados deste levantamento inicial foram sucedidos pelo quadro executivo acima.
+| ID | Entrega | Aceitação |
+|---|---|---|
+| A01 | Inventário Next.js, rotas, componentes, documentação e branches | Mapa real, conflitos e reaproveitamento documentados |
+| A02 | Baseline SEO, HTML, desempenho, acessibilidade e conversão | Métricas e evidências reproduzíveis |
+| A03 | Reconciliar Projeto-Mestre, inventários Vite/Next e backlog existente | Matriz de cobertura sem perda de conhecimento |
+| B01 | Tokens visuais e novo KV aprovado | Identidade profissional consistente, contraste AA |
+| B02 | Componentes editoriais compartilhados | Server components por padrão; responsivos |
+| B03 | Guia piloto com capa, 18 capítulos, índice lateral e navegação contextual | Desktop/mobile, teclado, âncoras, HTML completo; conteúdo demonstrativo identificado |
+| B04 | Biblioteca temática e pesquisa | Descoberta por assunto e intenção, sem páginas órfãs |
+| B05 | Home e navegação global | Marca KV evidente, acesso a serviços, biblioteca e ferramentas |
+| B06 | Artigo especializado e páginas de serviço | Autoria, fontes, atualização, CTA contextual |
+| B07 | Ferramentas, custos, contato, institucional e 404 | Coerência visual e funcional |
+| C01 | Mapa de intenções e clusters Brasil/Portugal | Consultas, páginas-alvo, intenção, lacunas e canibalização |
+| C02 | Inventário e recuperação dos textos antigos e novos | Contagem de palavras por conteúdo, origem, decisão e destino |
+| C03 | Guia central de 18 capítulos | Cobertura completa, sem meta artificial de tamanho |
+| C04 | Artigos especializados, glossário, legislação, FAQs | Cobertura do Projeto-Mestre, fontes primárias e revisão jurídica |
+| C05 | Fluxo editorial e atualização legislativa | Autor/revisor reais, datas, fontes, histórico |
+| D01 | SEO técnico | HTML sem JS, canonicals, sitemap, robots, redirects, metadados, status HTTP |
+| D02 | SEO on-page e links internos | H1, títulos, intenção, breadcrumbs e links rastreáveis |
+| D03 | Dados estruturados | Schema válido e fiel ao conteúdo visível; Person, WebSite, Article, BreadcrumbList quando aplicável |
+| D04 | GEO/AEO | Respostas diretas, entidades consistentes, fontes oficiais, conteúdo citável e acessível |
+| D05 | Descoberta por IA | Auditar políticas de crawlers, acesso público, referências externas legítimas; sem garantia de recomendação |
+| D06 | Autoridade externa | Perfis profissionais coerentes, menções e links legítimos, sem spam |
+| E01 | Jornada de conversão | CTA contextual, formulários e WhatsApp testados, sem padrões manipulativos |
+| E02 | Qualificação de leads | Quiz e formulários com minimização de dados e consentimento quando necessário |
+| E03 | Mensuração | Eventos de conversão, atribuição, Search Console, analytics e CRM quando disponíveis; privacidade |
+| E04 | Otimização contínua | Taxas de conversão e qualidade de leads, testes com hipóteses |
+| F01 | Performance e acessibilidade | CWV alvo LCP <=2,5s, INP <=200ms, CLS <=0,1 no p75 quando houver dados reais; WCAG 2.2 AA como alvo |
+| F02 | Testes | Build, lint, tipos, links, schema, Playwright desktop/mobile, HTML sem JS |
+| F03 | Preview e aprovação | Comparativo visual e checklist; preview noindex |
+| F04 | Migração | Mapa de URLs, redirects, rollback, aprovação explícita |
+| F05 | Pós-publicação | Monitorar indexação, erros, tráfego, leads e citações/recomendações em IA com amostra documentada |
+## Ordem
+A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conforme dependências; F01-F03 continuamente; F04 somente após autorização; F05 após lançamento. SEO/GEO/AEO e conversão são critérios transversais desde o primeiro componente, não etapas tardias.
+## Registro
+2026-12-01: escopo, marca e direção visual aprovados pelo titular do projeto. Auditoria visual Vite disponível em docs/auditoria-visual/ (PR #69); não representa o Next.js. Nenhuma implementação Next.js comprovada por este documento ainda.
+
+### Retoma 2026-12-01
+- A01 EM EXECUÇÃO: árvore Next inspecionada; Next 15.5.29, SSG blog, parser marked/gray-matter, fontes locais, KV PNG/WebP, sitemap, llms.txt, GA4, quiz e formulário existentes. Cabeçalho ainda textual ViannaLegal. STATUS desatualizado na tabela inicial; regras jurídicas e DUVIDAS preservadas.
+- A03 EM EXECUÇÃO: LISTA-FINAL-PAGINAS prevê 50 páginas e metas anteriores; reconciliar com Projeto-Mestre ampliado sem apagar conteúdo. Regra anterior de não angariação nos artigos prevalece até validação ética; CTAs informativos no piloto.
+- B03 EM EXECUÇÃO: componente server-rendered editorial-guide.tsx (55a0a8d), CSS responsivo (9446ec6), ativação na URL existente (d6e1adb). Mantém MDX, metadata e schema. Índice corresponde aos oito H2 existentes, não aos 18 capítulos futuros. Sem áudio fictício. Build, Playwright, contraste, acessibilidade e preview ainda não executados; não marcar concluído.
+- Próximo: validar build e preview, completar A01/A03, integrar novo KV após vetorização e validação, testar âncoras e layout mobile. Nenhum ficheiro Vite alterado. Merges de desenvolvimento autorizados após validação e confirmação de isolamento da produção.
+
+### Decisão de identidade visual
+- B01 EM EXECUÇÃO: titular aprovou opção 3 do novo logótipo: monograma KV serifado verde profundo, faixa dourada curva, nome KATHIA VIANNA e ADVOGADA. Esta decisão substitui a preservação obrigatória do desenho anterior, mantendo nome profissional e domínio.
+- B01.01 CONCLUÍDO: escolha da direção visual pelo titular.
+- B01.02 PENDENTE: vetor fiel ao desenho aprovado, versões horizontal, vertical, monocromática e favicon; verificar legibilidade em tamanhos reduzidos.
+- B01.03 PENDENTE: integração no cabeçalho, rodapé, metadados visuais e ícones Next.js; testar responsividade, contraste e desempenho. Não alterar Vite publicado.
+- A imagem conceptual ainda não foi incorporada ao repositório; não confundir aprovação visual com entrega dos assets finais.
+
+### Bloco de implementação — identidade e biblioteca
+- Projeto-Mestre recuperado: ViannaLegal_Projeto_Mestre_Reconstrucao_Ampliado.docx (30/11/2026). Preservar 190 títulos planejados, metas individuais, 12 clusters, ferramentas e anexo integral; reconciliar lista alternativa de 196 peças sem eliminar temas. Benchmark inicial de ~50 perguntas e repetição trimestral. Matriz integral ainda pendente.
+- B01.02 EM EXECUÇÃO: SVG provisório desenhado em código, inspirado na opção 3, não uma vetorização fiel certificada (a543ca9). B01.03 EM EXECUÇÃO: lockup horizontal no header (40d1182, 05a63f2), identificação no footer (db98f3e), monograma na home (39b44f3). Favicon e variantes finais pendentes.
+- B04 EM EXECUÇÃO: biblioteca na URL /blog, destaque do guia e cartões de todos os demais artigos, HTML estático (6301071, fa14e63). Clusters, filtros e pesquisa pendentes.
+- B05 EM EXECUÇÃO: navegação e ligações home-guia-biblioteca (39b44f3, dbdf8fe). Não alterados textos jurídicos. Home contém números de experiência/processos que contradizem STATUS; manter pendência de verificação documental/deontológica antes de produção.
+- F02 BLOQUEADO para execução local neste ambiente: alterações via API GitHub, sem build/preview comprovado. PR #70 aberto; verificar CI e Vercel antes de merge. Nenhuma alteração Vite ou publicação.
+
+### Autonomia de execução — 2026-12-01
+Titular autoriza commits, PRs e merges necessários ao desenvolvimento integral do Next.js. Antes de merge, verificar CI, conflitos, build e configuração de deploy para assegurar que main não publica alterações no site ativo. Substituição do Vite publicado somente após validação integral e aprovação de lançamento. Não solicitar aprovação por tarefa técnica rotineira.
+
+### Bloco editorial — artigos e acessibilidade
+- B06 EM EXECUÇÃO: modelo de artigos com breadcrumbs visíveis, hierarquia editorial, links internos e aviso informativo (dfa650f). Páginas de serviço ainda pendentes.
+- B03: corrigido destino não confirmado para biblioteca e adicionado aviso informativo (68c4b64).
+- F01 EM EXECUÇÃO: foco visível, preferência de movimento reduzido, menu móvel com scroll e tipografia (356b076). Testes ainda pendentes.
+- F02/F03: GitHub combined status do commit 356b076 retornou dois projetos Vercel pendentes (viannalegal-site e viannalegal-site-ht7m); nenhum workflow PR retornado. Não assumir build aprovado ou isolamento de produção. Merge retido até confirmação de ambos e configuração de deploy.
+
+### Validação do portal de desenvolvimento — 2026-12-01 · Codex · PR #70
+
+| ID | Estado | Evidência e continuidade |
+|---|---|---|
+| A03 | EM EXECUÇÃO | Projeto-Mestre ampliado de 30/11 recuperado. A sua arquitetura por intenção e a preservação das metas editoriais orientam a evolução. Conciliação dos 190 títulos e das rotas Vite/Next em aberto. |
+| B01.02 / B01.03 | EM EXECUÇÃO | Cloud Browser confirmou o KV provisório na home e no cabeçalho do preview. A capa exibia o KV dentro de um retângulo branco. O SVG inverso em marfim e dourado foi aplicado diretamente ao fundo verde da home e inspecionado no build local. O cabeçalho móvel mantém o KV sobre fundo claro. Validar o desenho final e o favicon contra a referência aprovada. |
+| B03 / C03 | EM EXECUÇÃO | O guia do Vercel mostrou oito âncoras e palavras partidas na tabela do capítulo 2. A folha de estilos do guia preserva palavras inteiras e permite rolar a tabela em ecrãs estreitos. As oito âncoras resolveram para destinos únicos em desktop e móvel. Os 18 capítulos do Projeto-Mestre e a comparação com o desenho aprovado continuam pendentes. |
+| B04 | EM EXECUÇÃO | A biblioteca do Vercel exibia o guia em destaque e cartões sem pesquisa. A branch acrescenta pesquisa por título e descrição, tolerante a acentos, contador acessível e estado vazio. Playwright confirmou filtragem, ausência de resultados e reposição dos 49 artigos. Os links permanecem no HTML inicial. Curadoria por tema e intenção pendente. |
+| B05–B07 | EM EXECUÇÃO | Cloud Browser abriu as oito rotas internas do cabeçalho. Playwright inspecionou a home, perfil, hub de cidadania, serviço de netos, custos, documentos, biblioteca, guia, artigo de certidões, prazos, quiz, contacto e privacidade em desktop e móvel. Serviços e ferramentas ainda usam a apresentação anterior do Next. O envio real de leads ficou fora deste ensaio. |
+| F02 | EM EXECUÇÃO | Build Next gerou 73 páginas e concluiu a checagem de tipos. O repositório Next carece de ESLint instalado. Playwright verificou 13 rotas em cada largura, com um H1 por página e sem transbordamento horizontal global. O ensaio sem JavaScript confirmou os 49 cartões e o corpo do guia. |
+| F03 | EM EXECUÇÃO | Cloud Browser comparou a home no domínio público, a home e a biblioteca Next e o guia no endereço direto informado pelo titular. O build local com VERCEL_ENV=preview devolveu X-Robots-Tag: noindex. Os dois checks Vercel do commit 38fbc8a estavam aprovados. A configuração efetiva dos projetos e o estado de merge ainda precisam ser confirmados antes de integrar em main. |
+
+Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.vercel.app/blog/como-tirar-cidadania-portuguesa#capitulo-2
+
+### Referência aprovada da marca — 2026-12-01 · PR #70
+
+- B01.01 CONCLUÍDO: titular identificou a opção 3 em `image(1).webp` (referência `libfile_64d0f82277a88191baf8a5825efc4ce4`). A assinatura original tem K serifado verde escuro, V dourado, curva dourada sob as letras e o nome KATHIA VIANNA sobre ADVOGADA com filetes.
+- B01.02 / B01.03 EM EXECUÇÃO: monograma redesenhado a partir da referência para cabeçalho e capa. Na capa verde, o K passa a marfim e o V e a curva preservam o dourado. A assinatura tipográfica completa e o favicon ainda requerem conferência com a referência.
+- Apresentar futuras opções de design numeradas para permitir aprovação por número.
+
+### Navegação das vias e favicon — 2026-12-01 · PR #70
+
+- B01.03 EM EXECUÇÃO: favicon SVG com o monograma da opção 3 em marfim e dourado, ligado aos metadados e ao manifesto Next. A assinatura vertical completa ainda requer implementação e conferência.
+- B06 / D02 / E01 EM EXECUÇÃO: as sete páginas de serviço têm navegação por secção, breadcrumb alinhado aos dados estruturados e saída contextual para o quiz e o guia. URLs, canonicals, textos, fontes e FAQs preservados. O envio de contacto e os eventos de conversão ficam para validação própria.
+- F02 / F03 EM EXECUÇÃO: build Next concluído. Playwright validou os sete serviços a 1440 px e a 390 px, incluindo um H1 por rota, ausência de transbordamento global, destinos únicos dos quatro atalhos, clique em Documentos, ligação ao quiz, favicon e noindex. Capturas locais inspecionadas em ambos os formatos. ESLint ainda indisponível neste Next.js.
+
+### Curadoria temática da biblioteca — 2026-12-01 · PR #70
+
+- B04 / D02 EM EXECUÇÃO: 49 artigos agrupados em cinco temas visíveis, com filtro combinável com a pesquisa. O guia mantém destaque próprio. Os 49 cartões e ligações continuam no HTML inicial e as URLs foram preservadas. A classificação dos artigos existentes em `next-app/content/library-topics.ts` é editorial e admite novos artigos no catálogo mesmo antes da sua classificação.
+- F02: build e Playwright em computador e telemóvel. Cinco temas testados com 5, 9, 10, 8 e 17 artigos, respetivamente. A combinação de «certidoes» com Documentos e genealogia devolveu seis artigos. A verificação sem JavaScript confirmou os 49 cartões.
+
+### Ligações internas entre artigos — 2026-12-01 · PR #70
+
+- B06 / D02: cada um dos 49 artigos do catálogo indica até três leituras do mesmo tema. A ordem prioriza artigos já citados no corpo, quando existem. O tema aparece no cabeçalho, o nome da biblioteca coincide com o breadcrumb estruturado e o guia aponta diretamente para Prazos e acompanhamento.
+- F02: build e Playwright. Confirmados 49 artigos com HTTP 200 e três sugestões únicas do mesmo tema, sem autorreferência e sem JavaScript. Capturas e cliques verificados em computador e telemóvel. URLs, canonicals e corpos dos artigos preservados.
+
+### Navegação por tema entre artigos e biblioteca — 2026-12-01 · PR #70
+
+- B04 / B06 / D02: o nome do tema e o atalho no fim do artigo abrem a biblioteca no filtro correspondente. O tema fica no endereço para partilha e recarga. O URL canónico permanece /blog e os 49 cartões continuam disponíveis sem JavaScript.
+- F02: build e Playwright em computador e telemóvel. Verificados clique no artigo, recarga, mudança e limpeza do tema, tolerância a parâmetro desconhecido e catálogo sem JavaScript. Capturas do destino inspecionadas.
+
+
+### Matriz de expansão do guia principal — 2026-12-01 · PR #70
+
+A03 / C02 / C03 — proposta editorial de 18 capítulos para a URL existente `/blog/como-tirar-cidadania-portuguesa`. A sequência abaixo traduz as intenções do Projeto-Mestre em capítulos e indica onde reaproveitar material do Next. Os textos de destino conservam a sua função de aprofundamento. A proposta não redefine a lista de 190 peças, as suas metas individuais ou os URLs do catálogo.
+
+| Capítulo | Intenção do leitor | Secção do guia atual | Material existente e trabalho necessário |
+|---|---|---|---|
+| 01. Entender a lei em vigor | Saber qual regime pode aplicar-se | §1 | Usar o [artigo sobre a alteração legislativa](/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou) e a [regulamentação](/blog/regulamentacao-da-lei-da-nacionalidade-1-2026). Explicitar a data de verificação. |
+| 02. Pedidos pendentes e transição | Identificar datas e comprovativos relevantes | §1 | Resumir [pedidos pendentes](/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica) e ligar à [prova do protocolo](/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026). Separar redação legal e interpretação. |
+| 03. Escolher a via e entender os conceitos | Comparar percursos de nacionalidade | §2 | Preservar a tabela e a ligação ao [quiz](/quiz-elegibilidade). Usar [atribuição e aquisição](/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa) para definir os conceitos. |
+| 04. Filhos de portugueses | Distinguir situações de maiores e menores | §2 | Aproveitar o [artigo de filiação](/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige) e o conteúdo sobre inscrição e transcrição de nascimento. |
+| 05. Netos de portugueses | Identificar requisitos e provas a conferir | §§2 e 6 | Usar o [artigo sobre netos](/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige) e o [artigo sobre vínculo](/blog/vinculo-efetivo-como-comprovar). Confrontar as formulações com a página de serviço antes de ampliar. |
+| 06. Bisnetos e cadeia familiar | Distinguir sequência familiar e via legal própria | §2 | Partir da [página de bisnetos](/cidadania-portuguesa/bisnetos). Manter a pendência jurídica sobre as vias identificada no projeto. |
+| 07. Casamento e união de facto | Entender diferenças documentais e de reconhecimento | §2 | Reaproveitar [casamento e união de facto](/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto). Indicar a transcrição quando aplicável. |
+| 08. Naturalização por residência | Saber que datas e elementos da residência verificar | §2 | Partir do [artigo de residência](/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige). Tratar as situações transitórias no capítulo 02. |
+| 09. Nascimento e outras situações familiares | Encontrar orientação para exceções | §2 | Agrupar as ligações atuais sobre nascimento em Portugal, adoção, ascendentes falecidos, perda da nacionalidade e Macau ou Goa. |
+| 10. Árvore familiar e certidões | Localizar o registo português e demonstrar a cadeia | §3 | Usar [erros na árvore](/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa), [certidões portuguesas](/blog/como-buscar-certidoes-portuguesas-portugal) e documentos perdidos. |
+| 11. Preparar e corrigir documentos | Montar a lista por via e tratar divergências | §3 | Reaproveitar a [lista documental](/blog/documentos-cidadania-portuguesa-lista-completa). Encaminhar para correções, tradução, antecedentes criminais e documentos digitais. |
+| 12. Apresentar o pedido | Identificar etapas e canais aplicáveis | §3 | Usar a [comparação Brasil/Portugal](/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens) e a [página Brasil](/cidadania-portuguesa/quem-mora-no-brasil). Validar os canais antes de expandir. |
+| 13. Custos e orçamento | Distinguir taxas de outras despesas | §5 | Remeter para [Quanto custa](/quanto-custa), preservando a fonte de cada taxa e a distinção de honorários e despesas. |
+| 14. Prazos e acompanhamento | Saber onde acompanhar e como interpretar a fila | §§3 e 4 | Centralizar dados no [painel de prazos](/prazos-e-acompanhamento) e usar [Como acompanhar](/blog/como-acompanhar-processo-cidadania-portuguesa) para as instruções. |
+| 15. Exigências, atrasos e indeferimento | Identificar o próximo passo conforme o estado do pedido | §§4 e 6 | Reunir as ligações para processo parado, entrevista, urgência e [indeferimentos e recursos](/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer). A cobertura de exigências precisa de levantamento próprio. |
+| 16. Depois da aprovação | Identificar os primeiros passos e documentos portugueses | §3 | Usar [Depois da aprovação](/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa). Manter passaporte e efeitos da dupla nacionalidade como leituras de aprofundamento. |
+| 17. Perguntas frequentes | Obter respostas curtas e localizáveis | §7 | Rever as cinco perguntas atuais e ligar cada uma ao capítulo que dá contexto. Manter a marcação estruturada alinhada com as respostas visíveis. |
+| 18. Fontes e atualização | Conferir o que fundamenta cada capítulo | §8 | Preservar Diário da República e Portal da Justiça. Acrescentar fontes primárias por assunto durante a revisão jurídica, com data de verificação. |
+
+**Conciliação de inventários.** A lista do repositório, de 29/11, planeia 50 páginas e relata 83 textos Vite no momento do levantamento. O catálogo Next verificado nesta branch tem 49 artigos mais o guia em destaque. Os 190 títulos do Projeto-Mestre constituem o plano editorial ampliado. Os números têm recortes diferentes e serão conciliados por intenção e URL. A lista de 29/11 indica a retirada de «Perguntas finais», mas a peça ainda consta no catálogo Next. Rever o seu destino antes de propor qualquer fusão ou redirecionamento.
+
+**Critério de implementação.** Preservar os oito destinos históricos `#capitulo-1` a `#capitulo-8` durante a migração do índice. Para a primeira expansão, preparar os capítulos 01–03 a partir dos textos existentes e validar a separação de intenções com os artigos de lei e de transição. O texto jurídico expandido e o layout final continuam pendentes de validação.
+
+
+### Metas editoriais dos 12 pilares — 2026-12-01
+
+C01 / C02 / C03 — primeira passagem da matriz editorial após integração do PR #70. Fonte: Projeto-Mestre ampliado de 30/11, anexo do blueprint, secção 2.A, pp. 16–17. As metas são individuais e correspondem ao corpo editorial. O guia central tem meta de 5.000 palavras para o conjunto de 18 capítulos. Medir a extensão atual antes da reescrita e registar a diferença. Decidir destinos por intenção antes de abrir novas URLs.
+
+| Posição no Projeto-Mestre | Pilar | Meta de palavras | Prioridade | Aproveitamento inicial |
+|---|---|---:|---|---|
+| A1 | Todas as vias e como escolher a sua | 5.000 | P0 | Expandir o guia atual em /blog/como-tirar-cidadania-portuguesa. |
+| A2 | Nacionalidade por descendência | 4.500 | P0 | Conciliar hub, serviços de filhos/netos/bisnetos e artigos. Destino próprio por definir. |
+| A3 | Casamento e união de facto | 4.000 | P0 | Conciliar artigo e serviço de cônjuges por intenção. |
+| A4 | Naturalização por residência | 4.000 | P1 | Conciliar artigo e serviço de residência por intenção. |
+| A5 | Nascidos em Portugal, filhos de estrangeiros | 3.000 | P1 | Avaliar aprofundamento do artigo atual sobre filhos nascidos em Portugal. |
+| A6 | Documentos por via | 4.500 | P0 | Conciliar a lista editorial ao serviço de busca e pesquisa genealógica, com intenções distintas. |
+| A7 | Custos da nacionalidade | 3.500 | P0 | Expandir /quanto-custa com fontes por tipo de custo. |
+| A8 | Prazos, fila e acompanhamento | 3.500 | P0 | Expandir /prazos-e-acompanhamento e manter o artigo operativo sobre consulta do pedido. |
+| A9 | Lei da Nacionalidade anotada | 5.000 | P0 | Avaliar expansão da lei anotada já existente na biblioteca. |
+| A10 | Nacionalidade para quem mora no Brasil | 3.500 | P0 | Aprofundar /cidadania-portuguesa/quem-mora-no-brasil. |
+| A11 | Pedido recusado ou parado | 3.000 | P1 | Conciliar os artigos de processo parado e indeferimento/recurso. |
+| A12 | Depois da aprovação | 3.000 | P1 | Aprofundar o artigo geral e preservar a intenção própria do artigo de passaporte. |
+
+Os restantes títulos do anexo mantêm as metas originais. A matriz integral com URLs Vite e Next, extensão atual e decisão editorial continua em execução.
+
+
+### Inventário de URLs editoriais Vite → Next
+
+C02 / F04 — verificação estática no repositório, após o merge do PR #70. O sitemap Vite e os metadados do blog têm os mesmos **83 slugs**. A contagem informada de 84 fica por reconciliar com o site publicado, Search Console ou outro inventário. O guia já integra os 83. O Next tem 50 ficheiros de artigos, 38 com URL presente no inventário Vite e 12 com URL ausente desse inventário.
+
+- **38 URLs preservadas**, **44 com redirecionamento permanente** para 16 destinos existentes no código e **1 sem destino**. O código de configuração Next usa `permanent: true`, que corresponde a 308. A cobertura editorial de uma URL redirecionada ainda precisa de análise por intenção.
+- **Bisnetos, via 1 vs. via 2:** o destino permanece sujeito à revisão jurídica já registada em `next.config.js`. Tratar antes da migração pública.
+- **Guia principal:** linha de base de **708 palavras** no corpo antes da secção de fontes, contando títulos e texto das ligações, sem frontmatter, URLs ou marcadores de dados. Meta do Projeto-Mestre: **5.000 palavras** para os 18 capítulos.
+- Evidências: `public/sitemap.xml`, `src/data/allBlogPostsMeta.ts`, `next-app/content/blog/`, `next-app/next.config.js`, `next-app/app/sitemap.ts` e `next-app/content/vias-data.ts`. Esta passagem não mede respostas HTTP no preview nem confirma indexação.
+
+| URL Vite | Estado no Next | Destino configurado |
+|---|---|---|
+| `/blog/como-tirar-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/veto-tribunal-constitucional-dezembro-2025` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/guia-completo-cidadania-portuguesa-2025` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/vinculo-efetivo-como-comprovar` | Preservada | Mesma URL |
+| `/blog/backlog-irn-prazos-reais-2025` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/dupla-cidadania-brasil-portugal-vantagens` | Preservada | Mesma URL |
+| `/blog/documentos-cidadania-portuguesa-lista-completa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-por-casamento-guia-completo` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/cidadania-portuguesa-por-residencia-passo-a-passo` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-buscar-certidoes-portuguesas-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-netos-guia-definitivo-2025` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/como-acompanhar-processo-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/bisnetos-via1-vs-via2-cidadania-portuguesa` | Sem destino | Por definir |
+| `/blog/protocolo-antes-lei-1-2026-o-que-muda` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/700-mil-processos-irn-o-que-significa-para-voce` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/filhos-nascidos-em-portugal-nova-lei-2026` | Preservada | Mesma URL |
+| `/blog/nacionalidade-portuguesa-para-netos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/nacionalidade-portuguesa-para-filhos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/nacionalidade-portuguesa-por-casamento-uniao-facto-2026` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/quanto-custa-nacionalidade-portuguesa-2026` | Redirecionada | `/quanto-custa` |
+| `/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania` | Preservada | Mesma URL |
+| `/blog/naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-escolher-um-advogado-especialista-em-cidadania-portuguesa` | Redirecionada | `/blog/como-escolher-um-advogado-de-cidadania-portuguesa` |
+| `/blog/quanto-custa-o-processo-de-cidadania-portuguesa-para-netos` | Redirecionada | `/quanto-custa` |
+| `/blog/cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/checklist-completa-de-documentos-para-netos-de-portugueses` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-brasileiros-que-moram-no-brasil-em-2026` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-menores-de-idade-o-que-os-pais-precisam-saber` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-de-ter-passaporte-portugues-em-2026` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-direito-de-votar-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/cidadania-portuguesa-para-filhos-de-pais-separados` | Preservada | Mesma URL |
+| `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-avo-que-perdeu-a-nacionalidade` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-sao-paulo` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-rio-de-janeiro` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-sul-do-brasil` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-quem-mora-em-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-adotados-por-portugueses` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber` | Preservada | Mesma URL |
+| `/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens` | Preservada | Mesma URL |
+| `/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-casais-em-uniao-de-facto-uniao-estavel` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/como-acompanhar-o-andamento-do-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-servico-militar-obrigatorio` | Preservada | Mesma URL |
+| `/blog/como-acelerar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` |
+| `/blog/cidadania-portuguesa-para-cidadaos-da-cplp` | Preservada | Mesma URL |
+| `/blog/atualizacao-de-dados-no-processo-de-cidadania-ja-iniciado` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa` | Preservada | Mesma URL |
+| `/blog/como-usar-o-portal-eportugal-no-processo-de-cidadania` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/checklist-final-antes-de-entregar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-quem-tem-pai-falecido` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-nome-portugues-como-alterar-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-nordeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-acesso-a-universidade-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa` | Preservada | Mesma URL |
+| `/blog/tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-belo-horizonte-e-minas-gerais` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-curitiba-e-parana` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve` | Preservada | Mesma URL |
+| `/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer` | Preservada | Mesma URL |
+| `/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-mitos-e-verdades` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-brasilia-e-centro-oeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-fiscais-para-novos-cidadaos-portugueses` | Preservada | Mesma URL |
+| `/blog/como-preparar-a-entrevista-no-irn-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes-que-voltaram-a-portugal` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-e-acesso-a-beneficios-sociais-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-manter-a-cidadania-portuguesa-ativa-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-perguntas-finais-antes-de-comecar` | Preservada | Mesma URL |
+
+
+### Recuperação do guia longo e orçamento dos capítulos
+
+C02 / C03 — cruzamento entre Vite publicado, Next em desenvolvimento e Projeto-Mestre. Na revisão de `src/data/artigoPilar.ts`, o texto integral exportado tem **cerca de 55.431 palavras** pela contagem de termos com letras ou números, preservando o texto dos links e removendo URLs. O Vite carrega a exportação inteira via `loadArtigoPilar`. Dentro da exportação, há um núcleo de guia com **cerca de 4.352 palavras** nas linhas 4–539 e uma sequência de **82 entradas com slug**, com metadados e corpos de artigos incorporados. Os 82 slugs coincidem com o inventário dos 83 artigos Vite quando se exclui o próprio guia. Isto distingue volume renderizado e corpus editorial de material exclusivo. A contagem da exportação inclui metadados dos blocos incorporados e é aproximada.
+
+A referência factual de partida é o Next, com revisão das fontes primárias nos pontos sensíveis. Do Vite interessa recuperar perguntas, checklists e estrutura de explicação. A lista incorporada permite identificar o material já publicado noutra URL antes de o repetir no guia. O Projeto-Mestre define a profundidade, a arquitetura e o orçamento de palavras. As quantidades abaixo são uma distribuição de trabalho, ajustável dentro da meta de **5.000 palavras**.
+
+| Capítulo da matriz | Material Vite a extrair (linhas de artigoPilar.ts) | Palavras propostas |
+|---|---|---:|
+| 01 | 96–112 | 260 |
+| 02 | 513–528; artigos de transição no acervo incorporado | 240 |
+| 03 | 16–47 e 113–153 | 330 |
+| 04 | 113–153; artigos de filiação | 300 |
+| 05 | 113–153; artigos de netos e vínculo | 340 |
+| 06 | 113–153; artigo Via 1/Via 2, sujeito a revisão | 270 |
+| 07 | 113–153 e 257–281; artigos de casamento | 310 |
+| 08 | 113–153; artigos de residência | 300 |
+| 09 | 257–281 e 508–528 | 270 |
+| 10 | 154–209 e 282–306; artigos de genealogia | 280 |
+| 11 | 210–235 e 419–452 | 330 |
+| 12 | 154–209 e 453–494; artigos consulares | 270 |
+| 13 | 236–256; artigos de custos | 240 |
+| 14 | 348–363 e 453–494 | 250 |
+| 15 | 282–306 e 348–363; artigo de indeferimentos | 300 |
+| 16 | 307–347; artigos de passaporte e pós-aprovação | 250 |
+| 17 | 364–418 | 260 |
+| 18 | Fontes intercaladas no acervo e identificação editorial do guia | 200 |
+| **Total** | | **5.000** |
+
+**Destino do material excedente.** O glossário (linhas 63–95) alimenta o glossário do portal. A tabela de erros (48–62) e o checklist (419–452) alimentam o pilar documental e a ferramenta de checklist. As perguntas de âmbito específico alimentam os respetivos artigos. Os dossiês apresentados como aprovados, os números antigos de prazos ou custos e as passagens sobre o portal de acompanhamento exigem conferência antes de eventual reaproveitamento. O bloco incorporado de bisnetos permanece sujeito à revisão jurídica registada na matriz de URLs.
+
+**Primeiro lote de redação.** Capítulos 01–03, com 830 palavras de referência. Conferir regime em vigor, transição e definições antes de redigir. Reaproveitar a resposta rápida e a comparação de vias. Preservar as ligações do Next para legislação, pedidos pendentes, atribuição/aquisição e quiz. Os textos jurídicos novos e a migração de âncoras ficam para implementação e validação.
+
+
+### Separação de intenções do primeiro lote do guia
+
+C01 / C03 / D02 — comparação das promessas editoriais declaradas no frontmatter. As consultas são hipóteses para orientar a redação. A concorrência por impressões e cliques deverá ser confirmada com dados de pesquisa quando disponíveis.
+
+| Consulta representativa | Página principal | Tratamento no guia |
+|---|---|---|
+| Como tirar a cidadania portuguesa? | `/blog/como-tirar-cidadania-portuguesa` | Explicar o percurso completo, da escolha da via aos passos depois da aprovação. |
+| Quais serviços e vias o escritório atende? | `/cidadania-portuguesa` | Ligar ao hub para o catálogo de serviços e a comparação operacional. |
+| O que mudou na Lei da Nacionalidade? | `/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou` | Cap. 01 dá o contexto e encaminha para a comparação por artigo. |
+| A regulamentação da Lei da Nacionalidade já foi publicada? | `/blog/regulamentacao-da-lei-da-nacionalidade-1-2026` | Cap. 01 liga à página que acompanha o estado da publicação, com data de verificação. |
+| Que lei se aplica ao meu pedido pendente? | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` | Cap. 02 ajuda a reconhecer uma questão de transição e remete para a análise do regime. |
+| Como provar quando o pedido foi apresentado? | `/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026` | Cap. 02 encaminha para o artigo que explica os comprovativos. |
+| Qual a diferença entre atribuição e aquisição? | `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Cap. 03 define os termos no contexto da escolha da via e remete para a explicação completa. |
+
+O guia e o hub têm a sobreposição estrutural mais forte: ambos comparam vias. No guia, a comparação deve orientar pela situação do leitor. No hub, deve orientar para a página de serviço e para a comparação operacional de prazos e taxas. Para as 44 URLs antigas redirecionadas, usar o mesmo critério: verificar se o destino responde à consulta original antes de consolidar texto ou criar uma nova página. Preservar URLs distintas quando resolvem perguntas distintas, mesmo que partilhem termos.
+
+Referência metodológica: brief SEO do `network-agents-setup` (intenção primária, promessa única e riscos de sobreposição). Aplicado diretamente aos ficheiros do portal; o runner não foi executado.
+
+### Primeiro lote redigido no guia central
+
+C03 / D02 — commit `5797eee`: redação inicial sobre a lei em vigor, os procedimentos pendentes e a escolha da via, com 830 palavras nessa parte, contadas com títulos e texto das ligações. A disposição transitória foi conferida no Diário da República. Preservadas as oito secções H2 e todas as ligações preexistentes. Pedidos pendentes entra como subtítulo provisório dentro da secção legal para preservar a numeração histórica das âncoras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e validação visual. A meta do guia completo permanece em 5.000 palavras.
+
+### Segundo lote redigido no guia central
+
+C03 / D02 — commit `61e8172`: 812 palavras sobre filhos, netos e bisnetos. Os três subtítulos entram na secção de escolha da via, preservando a sequência dos oito H2 existentes. O texto orienta a recolha dos factos e a leitura da cadeia familiar. Os requisitos detalhados continuam nos destinos especializados. Conferidos os arts. 1.º, 2.º e 6.º, n.º 8, no Diário da República. A naturalização de terceiro grau e a eventual sequência de pedidos das gerações intermédias são tratadas separadamente. A URL antiga Via 1/Via 2 continua com decisão pendente. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. A meta total do guia permanece em 5.000 palavras.
+
+### Terceiro lote redigido no guia central
+
+C03 / D02 — commit `505cc07`: 783 palavras sobre casamento e união de facto, naturalização por residência e situações familiares especiais. Mantidos os oito H2 históricos, com novos subtítulos no capítulo de escolha da via. Conferidos os arts. 1.º, 3.º, 5.º e 6.º no Diário da República. O guia orienta a recolha de dados, as cronologias e a escolha da leitura seguinte. Os artigos especializados conservam a análise detalhada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Meta total: 5.000 palavras. Próximo lote: árvore familiar, documentação e apresentação do pedido.
+
+### Quarto lote redigido no guia central
+
+C03 / D02 — commit `8c28e8e`: acrescentadas 679 palavras sobre árvore familiar e certidões, preparação e correção de documentos e apresentação do pedido. Mantidos os oito H2 históricos e a lista do passo a passo; novos subtítulos aprofundam as decisões antes da entrega e conduzem aos artigos especializados. A fonte do Portal da Justiça foi acrescentada para os canais de apresentação. O orçamento do lote inclui o material reaproveitado na lista original e será aferido na edição integral das 5.000 palavras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: custos, prazos, acompanhamento e incidentes.
+
+### Quinto lote redigido no guia central
+
+C03 / D02 — commit `16d57ff`: acrescentadas 692 palavras sobre orçamento, acompanhamento e incidentes. Preservados os oito H2 históricos e os marcadores da fonte única de prazos. Custos e prazos detalhados ficam nas páginas próprias. A consulta online e as suas exceções foram conferidas no Portal da Justiça. Os textos sobre incidentes orientam a leitura da notificação e a preservação de comprovativos, sem publicar prazos processuais genéricos. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: pós-aprovação, FAQ e fontes, seguido da edição integral e da conferência da meta de 5.000 palavras.
+
+### Redação inicial concluída no guia central
+
+C03 / D02 — commit `b90e7d9`: acrescentada orientação sobre registo português, primeiros documentos e continuidade da análise familiar, mais quatro perguntas frequentes e instruções para leitura das fontes. Os 18 tópicos previstos têm redação inicial. A estrutura mantém oito secções H2 e subtítulos internos nesta fase para preservar os oito atalhos históricos. Contagem provisória: 4.803 palavras antes de Fontes e mais 110 palavras de texto explicativo nessa secção, sem contar a lista de referências e o frontmatter. Meta editorial: 5.000 palavras. Na edição integral, rever repetições, coerência das respostas, distribuição das palavras e ligação aos artigos próprios. Fonte gov.pt sobre o primeiro Cartão de Cidadão acrescentada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build, validação do índice e inspeção visual.
+
+### Índice em dois níveis e revisão de repetições
+
+B03 / C03 / D02 — o guia passa a ligar as oito secções históricas e os 14 subtítulos no índice em desktop e telemóvel. As âncoras `capitulo-1` a `capitulo-8` foram preservadas. Removidas a abertura redundante e duas remissões repetidas na secção de incidentes. Corpo antes das fontes: 4772 palavras; mantidas as 110 palavras de orientação na secção Fontes. Meta editorial: 5.000 palavras. Verificação estrutural: 22 destinos únicos. Validação visual e revisão jurídica pendentes.
+
+### Inspeção visual do guia — 2026-12-01 · PR #71
+
+Ambiente: build local do ramo `editorial/guia-e-pilares` (commit 3dcb351), servido em localhost e testado com Playwright em Chrome, desktop 1440×900 e telemóvel 390×844 (o preview do Vercel não é acessível a partir do ambiente de teste; os dois builds do Vercel estavam em Ready). Fontes e imagens carregadas, sem scroll horizontal em nenhuma das resoluções.
+
+Resultado: 22/22 links do índice validados em desktop e telemóvel, clicando em cada link e aguardando o fim do scroll suave. Os oito atalhos antigos (`#capitulo-1` a `#capitulo-8`) existem e chegam ao título correto. O título fica visível abaixo do cabeçalho em todos os casos (folga de 45–46 px em desktop e 41–42 px em telemóvel; cabeçalho de 67 px e 71 px). O índice abre no telemóvel (`Índice do guia`) e lista os 22 destinos; em desktop o índice lateral e os recursos relacionados aparecem nas colunas esperadas.
+
+Fora do escopo deste PR, registado para o corte do domínio: a Content-Security-Policy atual em `next-app/next.config.js` bloqueia o script do Google Tag Manager (`script-src` sem `googletagmanager.com`), e aparece erro de consola em todas as páginas. A medição GA4 não funcionaria em produção sem ajustar a política. Revisão jurídica do texto do guia continua pendente.
+
+### Merge do PR #71 — 2026-12-01
+
+Inspeção visual aprovada (ver secção anterior), PR retirado de rascunho, dois builds do Vercel em Ready e `mergeable_state` limpo. PR #71 integrado na `main` por merge commit. O corte do domínio e a substituição do site Vite publicado continuam dependentes de aprovação separada.

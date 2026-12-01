@@ -1,0 +1,18 @@
+[
+{"id":"01-home","label":"Início","layout":"Home (hero, serviços, processo, depoimentos, FAQ)","path":"/"},
+{"id":"02-quem-somos","label":"Quem somos","layout":"Institucional (perfil da advogada)","path":"/quem-somos"},
+{"id":"03-hub-cidadania","label":"Hub Cidadania Portuguesa","layout":"Hub de serviços","path":"/cidadania-portuguesa"},
+{"id":"04-via-netos","label":"Via: Netos","layout":"Página de serviço (template ServicePage)","path":"/cidadania-portuguesa/netos"},
+{"id":"05-via-conjuges","label":"Via: Cônjuges","layout":"Página de serviço (template ServicePage)","path":"/cidadania-portuguesa/conjuges"},
+{"id":"06-busca-documentos","label":"Busca de documentos","layout":"Página de serviço dedicada","path":"/busca-documentos"},
+{"id":"07-blog-listagem","label":"Artigos (listagem)","layout":"Listagem de artigos","path":"/blog"},
+{"id":"08-artigo-padrao","label":"Artigo (modelo padrão)","layout":"Artigo de blog (BlogPost)","path":"/blog/quanto-custa-nacionalidade-portuguesa-2026"},
+{"id":"09-artigo-pilar","label":"Artigo-pilar (guia)","layout":"Artigo de blog, versão longa (BlogPost + pilar)","path":"/blog/como-tirar-cidadania-portuguesa","maxHeight":9000},
+{"id":"10-quiz","label":"Quiz de elegibilidade","layout":"Ferramenta interativa","path":"/quiz"},
+{"id":"11-quanto-custa","label":"Quanto custa","layout":"Página de tabelas de custos","path":"/quanto-custa"},
+{"id":"12-contato","label":"Contato","layout":"Formulário de contato","path":"/contato"},
+{"id":"13-politica-privacidade","label":"Política de privacidade","layout":"Página legal (texto corrido)","path":"/politica-privacidade"},
+{"id":"14-informacoes-legais","label":"Informações legais","layout":"Página legal (texto corrido)","path":"/informacoes-legais"},
+{"id":"15-termos-uso","label":"Termos de uso","layout":"Página legal (texto corrido)","path":"/termos-uso"},
+{"id":"16-404","label":"Página não encontrada (404)","layout":"Erro 404","path":"/pagina-que-nao-existe"}
+]
