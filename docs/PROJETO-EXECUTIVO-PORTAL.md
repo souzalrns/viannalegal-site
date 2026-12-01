@@ -346,3 +346,7 @@ Ambiente: build local do ramo `editorial/guia-e-pilares` (commit 3dcb351), servi
 Resultado: 22/22 links do índice validados em desktop e telemóvel, clicando em cada link e aguardando o fim do scroll suave. Os oito atalhos antigos (`#capitulo-1` a `#capitulo-8`) existem e chegam ao título correto. O título fica visível abaixo do cabeçalho em todos os casos (folga de 45–46 px em desktop e 41–42 px em telemóvel; cabeçalho de 67 px e 71 px). O índice abre no telemóvel (`Índice do guia`) e lista os 22 destinos; em desktop o índice lateral e os recursos relacionados aparecem nas colunas esperadas.
 
 Fora do escopo deste PR, registado para o corte do domínio: a Content-Security-Policy atual em `next-app/next.config.js` bloqueia o script do Google Tag Manager (`script-src` sem `googletagmanager.com`), e aparece erro de consola em todas as páginas. A medição GA4 não funcionaria em produção sem ajustar a política. Revisão jurídica do texto do guia continua pendente.
+
+### Merge do PR #71 — 2026-12-01
+
+Inspeção visual aprovada (ver secção anterior), PR retirado de rascunho, dois builds do Vercel em Ready e `mergeable_state` limpo. PR #71 integrado na `main` por merge commit. O corte do domínio e a substituição do site Vite publicado continuam dependentes de aprovação separada.
