@@ -258,3 +258,36 @@ C02 / F04 — verificação estática no repositório, após o merge do PR #70. 
 | `/blog/como-manter-a-cidadania-portuguesa-ativa-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
 | `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` | Preservada | Mesma URL |
 | `/blog/cidadania-portuguesa-perguntas-finais-antes-de-comecar` | Preservada | Mesma URL |
+
+
+### Recuperação do guia longo e orçamento dos capítulos
+
+C02 / C03 — cruzamento entre Vite publicado, Next em desenvolvimento e Projeto-Mestre. Na revisão de `src/data/artigoPilar.ts`, o texto integral exportado tem **cerca de 55.431 palavras** pela contagem de termos com letras ou números, preservando o texto dos links e removendo URLs. O Vite carrega a exportação inteira via `loadArtigoPilar`. Dentro da exportação, há um núcleo de guia com **cerca de 4.352 palavras** nas linhas 4–539 e uma sequência de **82 entradas com slug**, com metadados e corpos de artigos incorporados. Os 82 slugs coincidem com o inventário dos 83 artigos Vite quando se exclui o próprio guia. Isto distingue volume renderizado e corpus editorial de material exclusivo. A contagem da exportação inclui metadados dos blocos incorporados e é aproximada.
+
+A referência factual de partida é o Next, com revisão das fontes primárias nos pontos sensíveis. Do Vite interessa recuperar perguntas, checklists e estrutura de explicação. A lista incorporada permite identificar o material já publicado noutra URL antes de o repetir no guia. O Projeto-Mestre define a profundidade, a arquitetura e o orçamento de palavras. As quantidades abaixo são uma distribuição de trabalho, ajustável dentro da meta de **5.000 palavras**.
+
+| Capítulo da matriz | Material Vite a extrair (linhas de artigoPilar.ts) | Palavras propostas |
+|---|---|---:|
+| 01 | 96–112 | 260 |
+| 02 | 513–528; artigos de transição no acervo incorporado | 240 |
+| 03 | 16–47 e 113–153 | 330 |
+| 04 | 113–153; artigos de filiação | 300 |
+| 05 | 113–153; artigos de netos e vínculo | 340 |
+| 06 | 113–153; artigo Via 1/Via 2, sujeito a revisão | 270 |
+| 07 | 113–153 e 257–281; artigos de casamento | 310 |
+| 08 | 113–153; artigos de residência | 300 |
+| 09 | 257–281 e 508–528 | 270 |
+| 10 | 154–209 e 282–306; artigos de genealogia | 280 |
+| 11 | 210–235 e 419–452 | 330 |
+| 12 | 154–209 e 453–494; artigos consulares | 270 |
+| 13 | 236–256; artigos de custos | 240 |
+| 14 | 348–363 e 453–494 | 250 |
+| 15 | 282–306 e 348–363; artigo de indeferimentos | 300 |
+| 16 | 307–347; artigos de passaporte e pós-aprovação | 250 |
+| 17 | 364–418 | 260 |
+| 18 | Fontes intercaladas no acervo e identificação editorial do guia | 200 |
+| **Total** | | **5.000** |
+
+**Destino do material excedente.** O glossário (linhas 63–95) alimenta o glossário do portal. A tabela de erros (48–62) e o checklist (419–452) alimentam o pilar documental e a ferramenta de checklist. As perguntas de âmbito específico alimentam os respetivos artigos. Os dossiês apresentados como aprovados, os números antigos de prazos ou custos e as passagens sobre o portal de acompanhamento exigem conferência antes de eventual reaproveitamento. O bloco incorporado de bisnetos permanece sujeito à revisão jurídica registada na matriz de URLs.
+
+**Primeiro lote de redação.** Capítulos 01–03, com 830 palavras de referência. Conferir regime em vigor, transição e definições antes de redigir. Reaproveitar a resposta rápida e a comparação de vias. Preservar as ligações do Next para legislação, pedidos pendentes, atribuição/aquisição e quiz. Os textos jurídicos novos e a migração de âncoras ficam para implementação e validação.
