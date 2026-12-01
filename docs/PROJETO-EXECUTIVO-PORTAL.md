@@ -318,3 +318,7 @@ C03 / D02 — commit `5797eee`: redação inicial sobre a lei em vigor, os proce
 ### Segundo lote redigido no guia central
 
 C03 / D02 — commit `61e8172`: 812 palavras sobre filhos, netos e bisnetos. Os três subtítulos entram na secção de escolha da via, preservando a sequência dos oito H2 existentes. O texto orienta a recolha dos factos e a leitura da cadeia familiar. Os requisitos detalhados continuam nos destinos especializados. Conferidos os arts. 1.º, 2.º e 6.º, n.º 8, no Diário da República. A naturalização de terceiro grau e a eventual sequência de pedidos das gerações intermédias são tratadas separadamente. A URL antiga Via 1/Via 2 continua com decisão pendente. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. A meta total do guia permanece em 5.000 palavras.
+
+### Terceiro lote redigido no guia central
+
+C03 / D02 — commit `505cc07`: 783 palavras sobre casamento e união de facto, naturalização por residência e situações familiares especiais. Mantidos os oito H2 históricos, com novos subtítulos no capítulo de escolha da via. Conferidos os arts. 1.º, 3.º, 5.º e 6.º no Diário da República. O guia orienta a recolha de dados, as cronologias e a escolha da leitura seguinte. Os artigos especializados conservam a análise detalhada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Meta total: 5.000 palavras. Próximo lote: árvore familiar, documentação e apresentação do pedido.
