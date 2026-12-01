@@ -46,7 +46,7 @@ Este documento complementa, não substitui, o Projeto-Mestre e documentação ex
 | C04.01 | [Catálogo de 190 peças com metas individuais](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) | 190 metas importadas. Conciliação peça a peça com o Vite e o Next em execução. |
 | C04.02 | Mercado prioritário | Fase 1 Brasil. Conteúdo específico de outros países ou nacionalidades na fase 2, incluindo os guias de país da lista alternativa. |
 | C04.03 | [Inventário de perguntas do público](planejamento/INVENTARIO-PERGUNTAS-PUBLICO.md) | 406 formulações recuperadas na extração inicial. Deduplicação por intenção, cobertura e destino pendentes. |
-| C04.04 | Validação de cada artigo | Para concluir um artigo, registar a sua meta individual, contagem atual com método, URL, cobertura da intenção e evidência da revisão. |
+| C04.04 | [Conciliação do acervo existente](planejamento/CONCILIACAO-ACERVO-VITE-NEXT-MESTRE.md) | 50 artigos Next e quatro páginas medidos, com 48 correspondências propostas no catálogo. O guia A1 está concluído; os demais dependem de validação de cobertura. As metas são orientadoras e diferenças pequenas são aceitáveis quando a intenção está coberta. |
 
 B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 palavras antes das fontes face à meta de 5.000. As 50 peças existentes no Next são um inventário de conteúdo, com estado editorial individual ainda em conciliação. C04 permanece em execução.
 
