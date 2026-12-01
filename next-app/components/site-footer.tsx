@@ -6,7 +6,7 @@ export function SiteFooter() {
       <div className="container-width footer-grid">
         <div>
           <p className="footer-brand">
-            Vianna<span>Legal</span>
+            Kathia Vianna <span>— Advogada</span>
           </p>
           <p>Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal, n.º 56666p.</p>
         </div>
