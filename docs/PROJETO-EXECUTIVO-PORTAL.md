@@ -110,3 +110,33 @@ Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.verce
 
 - B04 / B06 / D02: o nome do tema e o atalho no fim do artigo abrem a biblioteca no filtro correspondente. O tema fica no endereço para partilha e recarga. O URL canónico permanece /blog e os 49 cartões continuam disponíveis sem JavaScript.
 - F02: build e Playwright em computador e telemóvel. Verificados clique no artigo, recarga, mudança e limpeza do tema, tolerância a parâmetro desconhecido e catálogo sem JavaScript. Capturas do destino inspecionadas.
+
+
+### Matriz de expansão do guia principal — 2026-12-01 · PR #70
+
+A03 / C02 / C03 — proposta editorial de 18 capítulos para a URL existente `/blog/como-tirar-cidadania-portuguesa`. A sequência abaixo traduz as intenções do Projeto-Mestre em capítulos e indica onde reaproveitar material do Next. Os textos de destino conservam a sua função de aprofundamento. A proposta não redefine a lista de 190 peças, as suas metas individuais ou os URLs do catálogo.
+
+| Capítulo | Intenção do leitor | Secção do guia atual | Material existente e trabalho necessário |
+|---|---|---|---|
+| 01. Entender a lei em vigor | Saber qual regime pode aplicar-se | §1 | Usar o [artigo sobre a alteração legislativa](/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou) e a [regulamentação](/blog/regulamentacao-da-lei-da-nacionalidade-1-2026). Explicitar a data de verificação. |
+| 02. Pedidos pendentes e transição | Identificar datas e comprovativos relevantes | §1 | Resumir [pedidos pendentes](/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica) e ligar à [prova do protocolo](/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026). Separar redação legal e interpretação. |
+| 03. Escolher a via e entender os conceitos | Comparar percursos de nacionalidade | §2 | Preservar a tabela e a ligação ao [quiz](/quiz-elegibilidade). Usar [atribuição e aquisição](/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa) para definir os conceitos. |
+| 04. Filhos de portugueses | Distinguir situações de maiores e menores | §2 | Aproveitar o [artigo de filiação](/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige) e o conteúdo sobre inscrição e transcrição de nascimento. |
+| 05. Netos de portugueses | Identificar requisitos e provas a conferir | §§2 e 6 | Usar o [artigo sobre netos](/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige) e o [artigo sobre vínculo](/blog/vinculo-efetivo-como-comprovar). Confrontar as formulações com a página de serviço antes de ampliar. |
+| 06. Bisnetos e cadeia familiar | Distinguir sequência familiar e via legal própria | §2 | Partir da [página de bisnetos](/cidadania-portuguesa/bisnetos). Manter a pendência jurídica sobre as vias identificada no projeto. |
+| 07. Casamento e união de facto | Entender diferenças documentais e de reconhecimento | §2 | Reaproveitar [casamento e união de facto](/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto). Indicar a transcrição quando aplicável. |
+| 08. Naturalização por residência | Saber que datas e elementos da residência verificar | §2 | Partir do [artigo de residência](/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige). Tratar as situações transitórias no capítulo 02. |
+| 09. Nascimento e outras situações familiares | Encontrar orientação para exceções | §2 | Agrupar as ligações atuais sobre nascimento em Portugal, adoção, ascendentes falecidos, perda da nacionalidade e Macau ou Goa. |
+| 10. Árvore familiar e certidões | Localizar o registo português e demonstrar a cadeia | §3 | Usar [erros na árvore](/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa), [certidões portuguesas](/blog/como-buscar-certidoes-portuguesas-portugal) e documentos perdidos. |
+| 11. Preparar e corrigir documentos | Montar a lista por via e tratar divergências | §3 | Reaproveitar a [lista documental](/blog/documentos-cidadania-portuguesa-lista-completa). Encaminhar para correções, tradução, antecedentes criminais e documentos digitais. |
+| 12. Apresentar o pedido | Identificar etapas e canais aplicáveis | §3 | Usar a [comparação Brasil/Portugal](/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens) e a [página Brasil](/cidadania-portuguesa/quem-mora-no-brasil). Validar os canais antes de expandir. |
+| 13. Custos e orçamento | Distinguir taxas de outras despesas | §5 | Remeter para [Quanto custa](/quanto-custa), preservando a fonte de cada taxa e a distinção de honorários e despesas. |
+| 14. Prazos e acompanhamento | Saber onde acompanhar e como interpretar a fila | §§3 e 4 | Centralizar dados no [painel de prazos](/prazos-e-acompanhamento) e usar [Como acompanhar](/blog/como-acompanhar-processo-cidadania-portuguesa) para as instruções. |
+| 15. Exigências, atrasos e indeferimento | Identificar o próximo passo conforme o estado do pedido | §§4 e 6 | Reunir as ligações para processo parado, entrevista, urgência e [indeferimentos e recursos](/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer). A cobertura de exigências precisa de levantamento próprio. |
+| 16. Depois da aprovação | Identificar os primeiros passos e documentos portugueses | §3 | Usar [Depois da aprovação](/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa). Manter passaporte e efeitos da dupla nacionalidade como leituras de aprofundamento. |
+| 17. Perguntas frequentes | Obter respostas curtas e localizáveis | §7 | Rever as cinco perguntas atuais e ligar cada uma ao capítulo que dá contexto. Manter a marcação estruturada alinhada com as respostas visíveis. |
+| 18. Fontes e atualização | Conferir o que fundamenta cada capítulo | §8 | Preservar Diário da República e Portal da Justiça. Acrescentar fontes primárias por assunto durante a revisão jurídica, com data de verificação. |
+
+**Conciliação de inventários.** A lista do repositório, de 29/11, planeia 50 páginas e relata 83 textos Vite no momento do levantamento. O catálogo Next verificado nesta branch tem 49 artigos mais o guia em destaque. Os 190 títulos do Projeto-Mestre constituem o plano editorial ampliado. Os números têm recortes diferentes e serão conciliados por intenção e URL. A lista de 29/11 indica a retirada de «Perguntas finais», mas a peça ainda consta no catálogo Next. Rever o seu destino antes de propor qualquer fusão ou redirecionamento.
+
+**Critério de implementação.** Preservar os oito destinos históricos `#capitulo-1` a `#capitulo-8` durante a migração do índice. Para a primeira expansão, preparar os capítulos 01–03 a partir dos textos existentes e validar a separação de intenções com os artigos de lei e de transição. O texto jurídico expandido e o layout final continuam pendentes de validação.
