@@ -140,3 +140,209 @@ A03 / C02 / C03 — proposta editorial de 18 capítulos para a URL existente `/b
 **Conciliação de inventários.** A lista do repositório, de 29/11, planeia 50 páginas e relata 83 textos Vite no momento do levantamento. O catálogo Next verificado nesta branch tem 49 artigos mais o guia em destaque. Os 190 títulos do Projeto-Mestre constituem o plano editorial ampliado. Os números têm recortes diferentes e serão conciliados por intenção e URL. A lista de 29/11 indica a retirada de «Perguntas finais», mas a peça ainda consta no catálogo Next. Rever o seu destino antes de propor qualquer fusão ou redirecionamento.
 
 **Critério de implementação.** Preservar os oito destinos históricos `#capitulo-1` a `#capitulo-8` durante a migração do índice. Para a primeira expansão, preparar os capítulos 01–03 a partir dos textos existentes e validar a separação de intenções com os artigos de lei e de transição. O texto jurídico expandido e o layout final continuam pendentes de validação.
+
+
+### Metas editoriais dos 12 pilares — 2026-12-01
+
+C01 / C02 / C03 — primeira passagem da matriz editorial após integração do PR #70. Fonte: Projeto-Mestre ampliado de 30/11, anexo do blueprint, secção 2.A, pp. 16–17. As metas são individuais e correspondem ao corpo editorial. O guia central tem meta de 5.000 palavras para o conjunto de 18 capítulos. Medir a extensão atual antes da reescrita e registar a diferença. Decidir destinos por intenção antes de abrir novas URLs.
+
+| Posição no Projeto-Mestre | Pilar | Meta de palavras | Prioridade | Aproveitamento inicial |
+|---|---|---:|---|---|
+| A1 | Todas as vias e como escolher a sua | 5.000 | P0 | Expandir o guia atual em /blog/como-tirar-cidadania-portuguesa. |
+| A2 | Nacionalidade por descendência | 4.500 | P0 | Conciliar hub, serviços de filhos/netos/bisnetos e artigos. Destino próprio por definir. |
+| A3 | Casamento e união de facto | 4.000 | P0 | Conciliar artigo e serviço de cônjuges por intenção. |
+| A4 | Naturalização por residência | 4.000 | P1 | Conciliar artigo e serviço de residência por intenção. |
+| A5 | Nascidos em Portugal, filhos de estrangeiros | 3.000 | P1 | Avaliar aprofundamento do artigo atual sobre filhos nascidos em Portugal. |
+| A6 | Documentos por via | 4.500 | P0 | Conciliar a lista editorial ao serviço de busca e pesquisa genealógica, com intenções distintas. |
+| A7 | Custos da nacionalidade | 3.500 | P0 | Expandir /quanto-custa com fontes por tipo de custo. |
+| A8 | Prazos, fila e acompanhamento | 3.500 | P0 | Expandir /prazos-e-acompanhamento e manter o artigo operativo sobre consulta do pedido. |
+| A9 | Lei da Nacionalidade anotada | 5.000 | P0 | Avaliar expansão da lei anotada já existente na biblioteca. |
+| A10 | Nacionalidade para quem mora no Brasil | 3.500 | P0 | Aprofundar /cidadania-portuguesa/quem-mora-no-brasil. |
+| A11 | Pedido recusado ou parado | 3.000 | P1 | Conciliar os artigos de processo parado e indeferimento/recurso. |
+| A12 | Depois da aprovação | 3.000 | P1 | Aprofundar o artigo geral e preservar a intenção própria do artigo de passaporte. |
+
+Os restantes títulos do anexo mantêm as metas originais. A matriz integral com URLs Vite e Next, extensão atual e decisão editorial continua em execução.
+
+
+### Inventário de URLs editoriais Vite → Next
+
+C02 / F04 — verificação estática no repositório, após o merge do PR #70. O sitemap Vite e os metadados do blog têm os mesmos **83 slugs**. A contagem informada de 84 fica por reconciliar com o site publicado, Search Console ou outro inventário. O guia já integra os 83. O Next tem 50 ficheiros de artigos, 38 com URL presente no inventário Vite e 12 com URL ausente desse inventário.
+
+- **38 URLs preservadas**, **44 com redirecionamento permanente** para 16 destinos existentes no código e **1 sem destino**. O código de configuração Next usa `permanent: true`, que corresponde a 308. A cobertura editorial de uma URL redirecionada ainda precisa de análise por intenção.
+- **Bisnetos, via 1 vs. via 2:** o destino permanece sujeito à revisão jurídica já registada em `next.config.js`. Tratar antes da migração pública.
+- **Guia principal:** linha de base de **708 palavras** no corpo antes da secção de fontes, contando títulos e texto das ligações, sem frontmatter, URLs ou marcadores de dados. Meta do Projeto-Mestre: **5.000 palavras** para os 18 capítulos.
+- Evidências: `public/sitemap.xml`, `src/data/allBlogPostsMeta.ts`, `next-app/content/blog/`, `next-app/next.config.js`, `next-app/app/sitemap.ts` e `next-app/content/vias-data.ts`. Esta passagem não mede respostas HTTP no preview nem confirma indexação.
+
+| URL Vite | Estado no Next | Destino configurado |
+|---|---|---|
+| `/blog/como-tirar-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/veto-tribunal-constitucional-dezembro-2025` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/guia-completo-cidadania-portuguesa-2025` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/vinculo-efetivo-como-comprovar` | Preservada | Mesma URL |
+| `/blog/backlog-irn-prazos-reais-2025` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/dupla-cidadania-brasil-portugal-vantagens` | Preservada | Mesma URL |
+| `/blog/documentos-cidadania-portuguesa-lista-completa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-por-casamento-guia-completo` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/cidadania-portuguesa-por-residencia-passo-a-passo` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-buscar-certidoes-portuguesas-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-netos-guia-definitivo-2025` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/como-acompanhar-processo-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/bisnetos-via1-vs-via2-cidadania-portuguesa` | Sem destino | Por definir |
+| `/blog/protocolo-antes-lei-1-2026-o-que-muda` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/700-mil-processos-irn-o-que-significa-para-voce` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/filhos-nascidos-em-portugal-nova-lei-2026` | Preservada | Mesma URL |
+| `/blog/nacionalidade-portuguesa-para-netos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/netos` |
+| `/blog/nacionalidade-portuguesa-para-filhos-guia-completo-2026` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/nacionalidade-portuguesa-por-casamento-uniao-facto-2026` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/quanto-custa-nacionalidade-portuguesa-2026` | Redirecionada | `/quanto-custa` |
+| `/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania` | Preservada | Mesma URL |
+| `/blog/naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026` | Redirecionada | `/cidadania-portuguesa/residencia` |
+| `/blog/como-escolher-um-advogado-especialista-em-cidadania-portuguesa` | Redirecionada | `/blog/como-escolher-um-advogado-de-cidadania-portuguesa` |
+| `/blog/quanto-custa-o-processo-de-cidadania-portuguesa-para-netos` | Redirecionada | `/quanto-custa` |
+| `/blog/cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/checklist-completa-de-documentos-para-netos-de-portugueses` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-brasileiros-que-moram-no-brasil-em-2026` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-menores-de-idade-o-que-os-pais-precisam-saber` | Redirecionada | `/cidadania-portuguesa/filhos-menores` |
+| `/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-de-ter-passaporte-portugues-em-2026` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-direito-de-votar-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/cidadania-portuguesa-para-filhos-de-pais-separados` | Preservada | Mesma URL |
+| `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-avo-que-perdeu-a-nacionalidade` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-sao-paulo` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-rio-de-janeiro` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-sul-do-brasil` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-quem-mora-em-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-adotados-por-portugueses` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber` | Preservada | Mesma URL |
+| `/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens` | Preservada | Mesma URL |
+| `/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-casais-em-uniao-de-facto-uniao-estavel` | Redirecionada | `/cidadania-portuguesa/conjuges` |
+| `/blog/como-acompanhar-o-andamento-do-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-servico-militar-obrigatorio` | Preservada | Mesma URL |
+| `/blog/como-acelerar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` |
+| `/blog/cidadania-portuguesa-para-cidadaos-da-cplp` | Preservada | Mesma URL |
+| `/blog/atualizacao-de-dados-no-processo-de-cidadania-ja-iniciado` | Redirecionada | `/blog/como-acompanhar-processo-cidadania-portuguesa` |
+| `/blog/atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026` | Redirecionada | `/cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa` | Preservada | Mesma URL |
+| `/blog/como-usar-o-portal-eportugal-no-processo-de-cidadania` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/checklist-final-antes-de-entregar-o-processo-de-cidadania-portuguesa` | Redirecionada | `/documentos` |
+| `/blog/cidadania-portuguesa-para-quem-tem-pai-falecido` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-e-nome-portugues-como-alterar-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-brasileiros-no-nordeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026` | Redirecionada | `/blog/como-tirar-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-e-acesso-a-universidade-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa` | Preservada | Mesma URL |
+| `/blog/tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026` | Redirecionada | `/prazos-e-acompanhamento` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-belo-horizonte-e-minas-gerais` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-curitiba-e-parana` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve` | Preservada | Mesma URL |
+| `/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer` | Preservada | Mesma URL |
+| `/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-mitos-e-verdades` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-brasileiros-em-brasilia-e-centro-oeste` | Redirecionada | `/cidadania-portuguesa/quem-mora-no-brasil` |
+| `/blog/cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal` | Preservada | Mesma URL |
+| `/blog/beneficios-fiscais-para-novos-cidadaos-portugueses` | Preservada | Mesma URL |
+| `/blog/como-preparar-a-entrevista-no-irn-para-cidadania-portuguesa` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-para-descendentes-de-emigrantes-que-voltaram-a-portugal` | Redirecionada | `/blog/como-buscar-certidoes-portuguesas-portugal` |
+| `/blog/cidadania-portuguesa-e-acesso-a-beneficios-sociais-na-europa` | Redirecionada | `/blog/dupla-cidadania-brasil-portugal-vantagens` |
+| `/blog/como-manter-a-cidadania-portuguesa-ativa-apos-a-aprovacao` | Redirecionada | `/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa` |
+| `/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos` | Preservada | Mesma URL |
+| `/blog/cidadania-portuguesa-perguntas-finais-antes-de-comecar` | Preservada | Mesma URL |
+
+
+### Recuperação do guia longo e orçamento dos capítulos
+
+C02 / C03 — cruzamento entre Vite publicado, Next em desenvolvimento e Projeto-Mestre. Na revisão de `src/data/artigoPilar.ts`, o texto integral exportado tem **cerca de 55.431 palavras** pela contagem de termos com letras ou números, preservando o texto dos links e removendo URLs. O Vite carrega a exportação inteira via `loadArtigoPilar`. Dentro da exportação, há um núcleo de guia com **cerca de 4.352 palavras** nas linhas 4–539 e uma sequência de **82 entradas com slug**, com metadados e corpos de artigos incorporados. Os 82 slugs coincidem com o inventário dos 83 artigos Vite quando se exclui o próprio guia. Isto distingue volume renderizado e corpus editorial de material exclusivo. A contagem da exportação inclui metadados dos blocos incorporados e é aproximada.
+
+A referência factual de partida é o Next, com revisão das fontes primárias nos pontos sensíveis. Do Vite interessa recuperar perguntas, checklists e estrutura de explicação. A lista incorporada permite identificar o material já publicado noutra URL antes de o repetir no guia. O Projeto-Mestre define a profundidade, a arquitetura e o orçamento de palavras. As quantidades abaixo são uma distribuição de trabalho, ajustável dentro da meta de **5.000 palavras**.
+
+| Capítulo da matriz | Material Vite a extrair (linhas de artigoPilar.ts) | Palavras propostas |
+|---|---|---:|
+| 01 | 96–112 | 260 |
+| 02 | 513–528; artigos de transição no acervo incorporado | 240 |
+| 03 | 16–47 e 113–153 | 330 |
+| 04 | 113–153; artigos de filiação | 300 |
+| 05 | 113–153; artigos de netos e vínculo | 340 |
+| 06 | 113–153; artigo Via 1/Via 2, sujeito a revisão | 270 |
+| 07 | 113–153 e 257–281; artigos de casamento | 310 |
+| 08 | 113–153; artigos de residência | 300 |
+| 09 | 257–281 e 508–528 | 270 |
+| 10 | 154–209 e 282–306; artigos de genealogia | 280 |
+| 11 | 210–235 e 419–452 | 330 |
+| 12 | 154–209 e 453–494; artigos consulares | 270 |
+| 13 | 236–256; artigos de custos | 240 |
+| 14 | 348–363 e 453–494 | 250 |
+| 15 | 282–306 e 348–363; artigo de indeferimentos | 300 |
+| 16 | 307–347; artigos de passaporte e pós-aprovação | 250 |
+| 17 | 364–418 | 260 |
+| 18 | Fontes intercaladas no acervo e identificação editorial do guia | 200 |
+| **Total** | | **5.000** |
+
+**Destino do material excedente.** O glossário (linhas 63–95) alimenta o glossário do portal. A tabela de erros (48–62) e o checklist (419–452) alimentam o pilar documental e a ferramenta de checklist. As perguntas de âmbito específico alimentam os respetivos artigos. Os dossiês apresentados como aprovados, os números antigos de prazos ou custos e as passagens sobre o portal de acompanhamento exigem conferência antes de eventual reaproveitamento. O bloco incorporado de bisnetos permanece sujeito à revisão jurídica registada na matriz de URLs.
+
+**Primeiro lote de redação.** Capítulos 01–03, com 830 palavras de referência. Conferir regime em vigor, transição e definições antes de redigir. Reaproveitar a resposta rápida e a comparação de vias. Preservar as ligações do Next para legislação, pedidos pendentes, atribuição/aquisição e quiz. Os textos jurídicos novos e a migração de âncoras ficam para implementação e validação.
+
+
+### Separação de intenções do primeiro lote do guia
+
+C01 / C03 / D02 — comparação das promessas editoriais declaradas no frontmatter. As consultas são hipóteses para orientar a redação. A concorrência por impressões e cliques deverá ser confirmada com dados de pesquisa quando disponíveis.
+
+| Consulta representativa | Página principal | Tratamento no guia |
+|---|---|---|
+| Como tirar a cidadania portuguesa? | `/blog/como-tirar-cidadania-portuguesa` | Explicar o percurso completo, da escolha da via aos passos depois da aprovação. |
+| Quais serviços e vias o escritório atende? | `/cidadania-portuguesa` | Ligar ao hub para o catálogo de serviços e a comparação operacional. |
+| O que mudou na Lei da Nacionalidade? | `/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou` | Cap. 01 dá o contexto e encaminha para a comparação por artigo. |
+| A regulamentação da Lei da Nacionalidade já foi publicada? | `/blog/regulamentacao-da-lei-da-nacionalidade-1-2026` | Cap. 01 liga à página que acompanha o estado da publicação, com data de verificação. |
+| Que lei se aplica ao meu pedido pendente? | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` | Cap. 02 ajuda a reconhecer uma questão de transição e remete para a análise do regime. |
+| Como provar quando o pedido foi apresentado? | `/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026` | Cap. 02 encaminha para o artigo que explica os comprovativos. |
+| Qual a diferença entre atribuição e aquisição? | `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Cap. 03 define os termos no contexto da escolha da via e remete para a explicação completa. |
+
+O guia e o hub têm a sobreposição estrutural mais forte: ambos comparam vias. No guia, a comparação deve orientar pela situação do leitor. No hub, deve orientar para a página de serviço e para a comparação operacional de prazos e taxas. Para as 44 URLs antigas redirecionadas, usar o mesmo critério: verificar se o destino responde à consulta original antes de consolidar texto ou criar uma nova página. Preservar URLs distintas quando resolvem perguntas distintas, mesmo que partilhem termos.
+
+Referência metodológica: brief SEO do `network-agents-setup` (intenção primária, promessa única e riscos de sobreposição). Aplicado diretamente aos ficheiros do portal; o runner não foi executado.
+
+### Primeiro lote redigido no guia central
+
+C03 / D02 — commit `5797eee`: redação inicial sobre a lei em vigor, os procedimentos pendentes e a escolha da via, com 830 palavras nessa parte, contadas com títulos e texto das ligações. A disposição transitória foi conferida no Diário da República. Preservadas as oito secções H2 e todas as ligações preexistentes. Pedidos pendentes entra como subtítulo provisório dentro da secção legal para preservar a numeração histórica das âncoras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e validação visual. A meta do guia completo permanece em 5.000 palavras.
+
+### Segundo lote redigido no guia central
+
+C03 / D02 — commit `61e8172`: 812 palavras sobre filhos, netos e bisnetos. Os três subtítulos entram na secção de escolha da via, preservando a sequência dos oito H2 existentes. O texto orienta a recolha dos factos e a leitura da cadeia familiar. Os requisitos detalhados continuam nos destinos especializados. Conferidos os arts. 1.º, 2.º e 6.º, n.º 8, no Diário da República. A naturalização de terceiro grau e a eventual sequência de pedidos das gerações intermédias são tratadas separadamente. A URL antiga Via 1/Via 2 continua com decisão pendente. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. A meta total do guia permanece em 5.000 palavras.
+
+### Terceiro lote redigido no guia central
+
+C03 / D02 — commit `505cc07`: 783 palavras sobre casamento e união de facto, naturalização por residência e situações familiares especiais. Mantidos os oito H2 históricos, com novos subtítulos no capítulo de escolha da via. Conferidos os arts. 1.º, 3.º, 5.º e 6.º no Diário da República. O guia orienta a recolha de dados, as cronologias e a escolha da leitura seguinte. Os artigos especializados conservam a análise detalhada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Meta total: 5.000 palavras. Próximo lote: árvore familiar, documentação e apresentação do pedido.
+
+### Quarto lote redigido no guia central
+
+C03 / D02 — commit `8c28e8e`: acrescentadas 679 palavras sobre árvore familiar e certidões, preparação e correção de documentos e apresentação do pedido. Mantidos os oito H2 históricos e a lista do passo a passo; novos subtítulos aprofundam as decisões antes da entrega e conduzem aos artigos especializados. A fonte do Portal da Justiça foi acrescentada para os canais de apresentação. O orçamento do lote inclui o material reaproveitado na lista original e será aferido na edição integral das 5.000 palavras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: custos, prazos, acompanhamento e incidentes.
+
+### Quinto lote redigido no guia central
+
+C03 / D02 — commit `16d57ff`: acrescentadas 692 palavras sobre orçamento, acompanhamento e incidentes. Preservados os oito H2 históricos e os marcadores da fonte única de prazos. Custos e prazos detalhados ficam nas páginas próprias. A consulta online e as suas exceções foram conferidas no Portal da Justiça. Os textos sobre incidentes orientam a leitura da notificação e a preservação de comprovativos, sem publicar prazos processuais genéricos. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: pós-aprovação, FAQ e fontes, seguido da edição integral e da conferência da meta de 5.000 palavras.
+
+### Redação inicial concluída no guia central
+
+C03 / D02 — commit `b90e7d9`: acrescentada orientação sobre registo português, primeiros documentos e continuidade da análise familiar, mais quatro perguntas frequentes e instruções para leitura das fontes. Os 18 tópicos previstos têm redação inicial. A estrutura mantém oito secções H2 e subtítulos internos nesta fase para preservar os oito atalhos históricos. Contagem provisória: 4.803 palavras antes de Fontes e mais 110 palavras de texto explicativo nessa secção, sem contar a lista de referências e o frontmatter. Meta editorial: 5.000 palavras. Na edição integral, rever repetições, coerência das respostas, distribuição das palavras e ligação aos artigos próprios. Fonte gov.pt sobre o primeiro Cartão de Cidadão acrescentada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build, validação do índice e inspeção visual.
+
+### Índice em dois níveis e revisão de repetições
+
+B03 / C03 / D02 — o guia passa a ligar as oito secções históricas e os 14 subtítulos no índice em desktop e telemóvel. As âncoras `capitulo-1` a `capitulo-8` foram preservadas. Removidas a abertura redundante e duas remissões repetidas na secção de incidentes. Corpo antes das fontes: 4772 palavras; mantidas as 110 palavras de orientação na secção Fontes. Meta editorial: 5.000 palavras. Verificação estrutural: 22 destinos únicos. Validação visual e revisão jurídica pendentes.
+
+### Inspeção visual do guia — 2026-12-01 · PR #71
+
+Ambiente: build local do ramo `editorial/guia-e-pilares` (commit 3dcb351), servido em localhost e testado com Playwright em Chrome, desktop 1440×900 e telemóvel 390×844 (o preview do Vercel não é acessível a partir do ambiente de teste; os dois builds do Vercel estavam em Ready). Fontes e imagens carregadas, sem scroll horizontal em nenhuma das resoluções.
+
+Resultado: 22/22 links do índice validados em desktop e telemóvel, clicando em cada link e aguardando o fim do scroll suave. Os oito atalhos antigos (`#capitulo-1` a `#capitulo-8`) existem e chegam ao título correto. O título fica visível abaixo do cabeçalho em todos os casos (folga de 45–46 px em desktop e 41–42 px em telemóvel; cabeçalho de 67 px e 71 px). O índice abre no telemóvel (`Índice do guia`) e lista os 22 destinos; em desktop o índice lateral e os recursos relacionados aparecem nas colunas esperadas.
+
+Fora do escopo deste PR, registado para o corte do domínio: a Content-Security-Policy atual em `next-app/next.config.js` bloqueia o script do Google Tag Manager (`script-src` sem `googletagmanager.com`), e aparece erro de consola em todas as páginas. A medição GA4 não funcionaria em produção sem ajustar a política. Revisão jurídica do texto do guia continua pendente.

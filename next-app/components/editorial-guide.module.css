@@ -16,10 +16,12 @@
 .reading article td:first-child { min-width: 7rem; }
 .reading article td:nth-child(2) { min-width: 12rem; }
 .reading article td:last-child { white-space: nowrap; }
-.reading article h2 { scroll-margin-top: 7rem; }
+.reading article h2[id], .reading article h3[id] { scroll-margin-top: 7rem; }
 .index { display: none; }
 .index ol, .mobileIndex ol, .context ul { list-style: none; padding: 0; }
 .index a, .mobileIndex a, .context a:not(:global(.btn)) { display: block; padding: .5rem 0; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.subindex { list-style: none; margin: 0 0 .45rem .25rem; padding-left: .75rem; border-left: 1px solid var(--borda); }
+.subindex a { font-size: .92em; }
 .mobileIndex { border: 1px solid var(--borda); padding: 1rem; border-radius: .5rem; }
 .mobileIndex summary { cursor: pointer; font-weight: 600; }
 .context { min-width: 0; }

@@ -3,14 +3,31 @@ import type { ContentPiece } from "@/lib/content";
 import { formatDatePt } from "@/lib/format";
 
 export function EditorialGuide({ content }: { content: ContentPiece }) {
-  // Existing trusted repository HTML; preserve the text and add stable section anchors.
-  const sections: { id: string; label: string }[] = [];
-  const html = content.bodyHtml.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, heading: string) => {
-    const id = "capitulo-" + (sections.length + 1);
-    sections.push({ id, label: heading.replace(/<[^>]*>/g, "") });
-    return `<h2 id="${id}">${heading}</h2>`;
+  const sections: { id: string; label: string; topics: { id: string; label: string }[] }[] = [];
+  const html = content.bodyHtml.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (original, level: string, heading: string) => {
+    const label = heading.replace(/<[^>]*>/g, "");
+    if (level === "2") {
+      const id = "capitulo-" + (sections.length + 1);
+      sections.push({ id, label, topics: [] });
+      return `<h2 id="${id}">${heading}</h2>`;
+    }
+
+    const section = sections[sections.length - 1];
+    if (!section) return original;
+    const id = section.id + "-topico-" + (section.topics.length + 1);
+    section.topics.push({ id, label });
+    return `<h3 id="${id}">${heading}</h3>`;
   });
-  const index = sections.map(({ id, label }) => <li key={id}><a href={"#" + id}>{label}</a></li>);
+  const index = sections.map(({ id, label, topics }) => (
+    <li key={id}>
+      <a href={"#" + id}>{label}</a>
+      {topics.length > 0 && (
+        <ul className={styles.subindex}>
+          {topics.map((topic) => <li key={topic.id}><a href={"#" + topic.id}>{topic.label}</a></li>)}
+        </ul>
+      )}
+    </li>
+  ));
   return (
     <div className={styles.guide}>
       <header className={styles.cover}>
