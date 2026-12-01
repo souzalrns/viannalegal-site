@@ -338,3 +338,11 @@ C03 / D02 — commit `b90e7d9`: acrescentada orientação sobre registo portugu�
 ### Índice em dois níveis e revisão de repetições
 
 B03 / C03 / D02 — o guia passa a ligar as oito secções históricas e os 14 subtítulos no índice em desktop e telemóvel. As âncoras `capitulo-1` a `capitulo-8` foram preservadas. Removidas a abertura redundante e duas remissões repetidas na secção de incidentes. Corpo antes das fontes: 4772 palavras; mantidas as 110 palavras de orientação na secção Fontes. Meta editorial: 5.000 palavras. Verificação estrutural: 22 destinos únicos. Validação visual e revisão jurídica pendentes.
+
+### Inspeção visual do guia — 2026-12-01 · PR #71
+
+Ambiente: build local do ramo `editorial/guia-e-pilares` (commit 3dcb351), servido em localhost e testado com Playwright em Chrome, desktop 1440×900 e telemóvel 390×844 (o preview do Vercel não é acessível a partir do ambiente de teste; os dois builds do Vercel estavam em Ready). Fontes e imagens carregadas, sem scroll horizontal em nenhuma das resoluções.
+
+Resultado: 22/22 links do índice validados em desktop e telemóvel, clicando em cada link e aguardando o fim do scroll suave. Os oito atalhos antigos (`#capitulo-1` a `#capitulo-8`) existem e chegam ao título correto. O título fica visível abaixo do cabeçalho em todos os casos (folga de 45–46 px em desktop e 41–42 px em telemóvel; cabeçalho de 67 px e 71 px). O índice abre no telemóvel (`Índice do guia`) e lista os 22 destinos; em desktop o índice lateral e os recursos relacionados aparecem nas colunas esperadas.
+
+Fora do escopo deste PR, registado para o corte do domínio: a Content-Security-Policy atual em `next-app/next.config.js` bloqueia o script do Google Tag Manager (`script-src` sem `googletagmanager.com`), e aparece erro de consola em todas as páginas. A medição GA4 não funcionaria em produção sem ajustar a política. Revisão jurídica do texto do guia continua pendente.
