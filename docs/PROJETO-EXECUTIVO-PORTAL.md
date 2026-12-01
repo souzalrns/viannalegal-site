@@ -2,8 +2,59 @@
 Versão inicial 2026-12-01. Escopo exclusivo: next-app/. Vite publicado intocável. Marca profissional Kathia Vianna — Advogada, monograma KV remodelado conforme opção 3 aprovada; domínio ViannaLegal.com.br. Prioridade máxima: tráfego orgânico qualificado, captação, conversão, SEO, GEO, AEO e recomendações por IA, sem prometer posicionamento.
 ## Governança
 Este documento complementa, não substitui, o Projeto-Mestre e documentação existente. Reconciliar inventários antes de excluir ou fundir conteúdo. IDs permanentes; estados PENDENTE, EM EXECUÇÃO, BLOQUEADO, CONCLUÍDO. Para concluir, registrar evidência, arquivos, testes, commit/PR, data e responsável. Não apagar histórico. Não alterar produção, DNS ou indexação pública de preview sem aprovação. Merges de desenvolvimento autorizados desde que validados e sem impacto no site público. Revisão jurídica por Kathia antes de publicação. Sem promessas de resultados, urgência artificial ou avaliações inventadas. Alterações de desenvolvimento autorizadas; aprovação visual e publicação são gates separados.
-## Backlog inicial
-Todos os itens abaixo estão PENDENTES até comprovação.
+## Quadro executivo atual · 01/12/2026
+
+**Responsável pela coordenação e atualização deste quadro:** Codex. Kathia valida a matéria jurídica e Luiz decide a data de lançamento. A prioridade ativa é ampliar o conteúdo e testar a versão de desenvolvimento. O lançamento está adiado por decisão do titular. Este quadro substitui, para efeitos de acompanhamento, os estados históricos abaixo.
+
+| ID | Estado | Feito e evidência | Falta |
+|---|---|---|---|
+| A01 | EM EXECUÇÃO | Rotas e componentes principais do Next inventariados | Consolidar o mapa técnico e de reaproveitamento |
+| A02 | EM EXECUÇÃO | Amostras de HTML e renderização testadas | Baseline reproduzível de desempenho, acessibilidade, SEO e conversão |
+| A03 | EM EXECUÇÃO | Metas dos 12 pilares e matriz Vite → Next registadas | Conciliar o inventário com as 190 peças por intenção |
+| B01 | EM EXECUÇÃO | KV aprovado, cabeçalho, capa e favicon integrados | Assinatura vertical e verificação de contraste |
+| B02 | EM EXECUÇÃO | Componentes do guia, biblioteca, artigos e serviços reutilizados | Estender às restantes páginas e consolidar padrões |
+| B03 | CONCLUÍDO | Guia com 18 tópicos e índice de 22 destinos, validado em duas larguras no PR #71 | Acompanhamento visual de regressões em F02 |
+| B04 | CONCLUÍDO | 49 artigos agrupados em cinco temas, com pesquisa, filtros partilháveis e leituras relacionadas. HTML sem JavaScript verificado | Classificação dos novos artigos acompanha C04 |
+| B05 | EM EXECUÇÃO | Preview com home, menu responsivo e KV | Refinar primeira dobra, percurso por situação e hierarquia de contactos |
+| B06 | EM EXECUÇÃO | Artigos relacionados e sete serviços com atalhos internos, testados em duas larguras | Aprofundar serviços e uniformizar autoria, fontes e ligações contextuais |
+| B07 | EM EXECUÇÃO | Quiz, custos, contacto e perfil existem no Next | Remodelar páginas e verificar funcionamento integral e 404 |
+| C01 | EM EXECUÇÃO | Mapa de intenções dos primeiros capítulos e distinção guia/hub | Aplicar aos pilares e a cada redirecionamento |
+| C02 | EM EXECUÇÃO | 83 URLs Vite verificadas: 38 preservadas, 44 com redirecionamento e uma com destino pendente. Guia longo separado dos artigos incorporados | Reconciliar a 84.ª URL informada e verificar equivalência editorial dos destinos |
+| C03 | CONCLUÍDO | Guia integrado nos PRs #71 e #73, com revisão jurídica e respostas da ronda 3 registadas. 4.999 palavras antes das fontes pela contagem de 01/12 | Futuras atualizações legislativas passam por C05 |
+| C04 | EM EXECUÇÃO | Catálogo de 50 peças e metas dos pilares estabelecidas | Ampliar pilares, artigos, glossário, legislação e FAQ conforme o Projeto-Mestre |
+| C05 | EM EXECUÇÃO | Revisão do guia e ronda 3 registadas em DUVIDAS.md | Uniformizar datas, autoria, revisão, fontes e rotina de atualização |
+| D01 | EM EXECUÇÃO | Canonicals, sitemap, instruções de rastreio e noindex de preview implementados | Medir respostas HTTP e validar sitemap, robots, redirects e 404 em ambiente equivalente à produção |
+| D02 | EM EXECUÇÃO | Breadcrumbs, links internos e temas ligados às páginas de artigos | Auditar as páginas-alvo por intenção à medida que o acervo cresce |
+| D03 | EM EXECUÇÃO | Dados estruturados nos artigos e serviços | Validar consistência com conteúdo visível e cobertura do restante portal |
+| D04 | EM EXECUÇÃO | Respostas diretas, fontes e revisão do guia | Aplicar critérios aos pilares e artigos a expandir |
+| D05 | EM EXECUÇÃO | llms.txt e regras de rastreio existentes | Benchmark de descoberta e citações com evidências |
+| D06 | PENDENTE | — | Inventariar perfis, menções e referências externas |
+| E01 | EM EXECUÇÃO | Ligações ao quiz, contacto e WhatsApp implementadas | Testar percurso completo e eventos, sem enviar um lead real |
+| E02 | EM EXECUÇÃO | Quiz e formulário existentes | Conferir fluxos, dados mínimos e mensagens de erro |
+| E03 | EM EXECUÇÃO | CSP corrigida no #74 e consentimento prévio ao GA4 integrado no #75 | Validar deploy, revogação do consentimento, eventos e texto de privacidade com Kathia. Os checks do merge #75 devolveram limite de builds do Vercel |
+| E04 | PENDENTE | — | Estabelecer linha de base e plano de otimização |
+| F01 | EM EXECUÇÃO | Inspeções em desktop e telemóvel em páginas representativas | Métricas de desempenho e auditoria de acessibilidade |
+| F02 | EM EXECUÇÃO | Testes locais de navegação do guia e ensaios de consentimento documentados | Regressão no commit mais recente, retirada de consentimento e verificação global de links e schema |
+| F03 | EM EXECUÇÃO | PR #71 visualmente validado e integrado | Conferir o preview do commit com consentimento quando o Vercel voltar a aceitar builds |
+| F04 | EM EXECUÇÃO | Mapa inicial de migração registado | Validar destinos, 404, sitemap, robots, GA4 e rollback. Corte bloqueado até aprovação expressa |
+| F05 | PENDENTE | — | Monitorização após publicação autorizada |
+
+### Continuidade ativa · pilares P0 e inventário
+
+As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
+
+| ID de execução | Entrega | Base atual | Meta | Próxima ação |
+|---|---|---:|---:|---|
+| C04.A6 | Documentos por via | 445 palavras no artigo da biblioteca | 4.500 | Primeiro lote ativo. Aprofundar o artigo documental por via. A página de busca e pesquisa genealógica, com 248 palavras na base, mantém a intenção de serviço |
+| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Expandir a página de custos com fontes e exemplos de orçamento que separem taxas e despesas |
+| C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
+| C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
+| C02.01 | Equivalência dos 44 redirecionamentos | Destinos existentes no código | 44 verificações | Verificar em paralelo com os pilares, pela pergunta respondida em cada URL antiga |
+
+Ao fechar um lote, atualizar o estado pelo mesmo ID, registar commit ou PR, evidência e pendência. A matriz integral deve guardar, por peça, a origem Vite/Next/Projeto-Mestre, URL principal, intenção, meta individual e decisão de reaproveitamento.
+
+## Backlog inicial · histórico de planeamento
+Os estados deste levantamento inicial foram sucedidos pelo quadro executivo acima.
 | ID | Entrega | Aceitação |
 |---|---|---|
 | A01 | Inventário Next.js, rotas, componentes, documentação e branches | Mapa real, conflitos e reaproveitamento documentados |
