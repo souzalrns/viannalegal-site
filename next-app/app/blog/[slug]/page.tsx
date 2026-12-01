@@ -1,3 +1,5 @@
+import { libraryTopics } from "@/content/library-topics";
+import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getBlogPost, getBlogSlugs } from "@/lib/content";
@@ -58,15 +60,24 @@ export default async function BlogPostPage({ params }: Props) {
   const faqItems = content.faq.length > 0 ? content.faq : content.faqFromBody;
   const citesIrn = content.bodyHtml.includes("quadros do IRN");
 
+  const isGuide = slug === "como-tirar-cidadania-portuguesa";
+  const topic = libraryTopics.find(({ slugs }) => slugs.includes(slug));
+  const availableSlugs = new Set(getBlogSlugs());
+  const relatedSlugs = topic?.slugs.filter((candidate) => candidate !== slug && availableSlugs.has(candidate)) ?? [];
+  const relatedPosts = relatedSlugs
+    .sort((a, b) => Number(content.bodyHtml.includes(`href="/blog/${b}"`)) - Number(content.bodyHtml.includes(`href="/blog/${a}"`)))
+    .slice(0, 3)
+    .map(getBlogPost);
+
   return (
-    <main>
+    <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={jsonLd(
           breadcrumbSchema([
             { name: "Início", path: "/" },
-            { name: "Blog", path: "/blog" },
+            { name: "Biblioteca jurídica", path: "/blog" },
             { name: content.h1, path: content.routePath },
           ]),
         )}
@@ -78,9 +89,12 @@ export default async function BlogPostPage({ params }: Props) {
         />
       )}
 
+      {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
+      <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
+      <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"}, advogada (OA n.º 56666p) · Atualizado em{" "}
+        Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
@@ -99,6 +113,27 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </section>
       )}
+      <aside className="article-related" aria-labelledby="related-reading">
+        <h2 id="related-reading">Continue a leitura</h2>
+        {relatedPosts.length > 0 && (
+          <ul className="article-related-posts">
+            {relatedPosts.map((post) => (
+              <li key={post.slug}>
+                <a href={post.routePath}>{post.h1}</a>
+                <p>{post.description}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+        <ul className="article-resource-links">
+          <li><a href="/blog/como-tirar-cidadania-portuguesa">Guia de cidadania portuguesa</a></li>
+          <li><a href="/cidadania-portuguesa">Vias de nacionalidade</a></li>
+          {topic && <li><a href={`/blog?tema=${topic.id}#library-results-heading`}>Mais artigos sobre {topic.label.toLowerCase()}</a></li>}
+          <li><a href="/blog">Todos os artigos</a></li>
+        </ul>
+      </aside>
+      <p className="meta-line">Conteúdo informativo — não substitui a análise jurídica individual.</p>
+      </div>}
     </main>
   );
 }

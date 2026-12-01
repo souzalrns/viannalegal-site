@@ -8,11 +8,11 @@ export function whatsappUrl(message: string = WHATSAPP_MESSAGE): string {
 }
 
 export const NAV_ITEMS = [
-  { label: "Quem Somos", href: "/quem-somos" },
+  { label: "Quem sou", href: "/quem-somos" },
   { label: "Cidadania", href: "/cidadania-portuguesa" },
   { label: "Quanto Custa", href: "/quanto-custa" },
   { label: "Documentos", href: "/documentos" },
-  { label: "Artigos", href: "/blog" },
-  { label: "Quiz — Descubra seu direito", href: "/quiz-elegibilidade", highlight: true },
+  { label: "Biblioteca jurídica", href: "/blog" },
+  { label: "Elegibilidade", href: "/quiz-elegibilidade", highlight: true },
   { label: "Contato", href: "/contato" },
 ] as const;
