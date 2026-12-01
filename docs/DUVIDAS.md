@@ -86,3 +86,15 @@ Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externa
 | 76 | Avô que perdeu a nacionalidade: efeito nos descendentes | Página limitada ao texto dos arts. 30.º, 31.º, 34.º, 35.º e 6.º n.º 6. Retirados os «cenários A e B» (nascimento antes/depois do casamento), sem fonte. Como o efeito retroativo do art. 30.º n.º 3 se projeta em filhos e netos exige leitura da Kathia | só lei | Kathia | ABERTA |
 | 77 | Dupla nacionalidade e EC 131/2023 | Página cita o MRE (perda brasileira só a pedido expresso). Retirados «certidão criminal dos EUA» e listas de países; a lei só exige certificados de registo criminal (art. 6.º n.º 11) | MRE, lei | Kathia | RESOLVIDA |
 
+
+## Ronda 3 — guia «Como tirar a cidadania portuguesa» (respondida pela Kathia em 01/12/2026)
+
+| # | Dúvida | Resposta da Kathia | Aplicado em |
+|---|---|---|---|
+| G1 | «Conservatória intermediária» (cruza com 64) | Não usar a expressão; dizer só o que consta do art. 17.º | Guia de consulados, guia de acompanhamento (texto e rótulo do link de Maputo) |
+| G2 | O que conta como pedido «pendente» (cruza com 32 e 34) | Retirar o exemplo de agendamento e encomenda de certidões; ficar só com «guarde as provas de apresentação» | Guia, cap. 1 |
+| G3 | União estável como união de facto | A decisão judicial brasileira, confirmada em Portugal, serve (prática confirmada pela Kathia) | Guia, cap. 2 |
+| G4 | Impedimentos do art. 3.º, n.º 4 | Sim, uma frase com o artigo | Guia, cap. 2 (o artigo de casamento já os trazia) |
+| G5 | Presunção da língua (art. 6.º, n.º 10) | Sim, uma frase com o art. 6.º, n.º 10 | Guia, caps. Netos e Naturalização |
+| G6 | FAQ «morando no Brasil» | Correta | Mantida |
+| — | Prazos do IRN (cruza com 2 e 13) | Resolvida antes: informação oficial enviada mensalmente aos advogados, não pública. Citar os prazos com a data da informação | Sem alteração (já cita «outubro de 2026») |
