@@ -291,3 +291,22 @@ A referência factual de partida é o Next, com revisão das fontes primárias n
 **Destino do material excedente.** O glossário (linhas 63–95) alimenta o glossário do portal. A tabela de erros (48–62) e o checklist (419–452) alimentam o pilar documental e a ferramenta de checklist. As perguntas de âmbito específico alimentam os respetivos artigos. Os dossiês apresentados como aprovados, os números antigos de prazos ou custos e as passagens sobre o portal de acompanhamento exigem conferência antes de eventual reaproveitamento. O bloco incorporado de bisnetos permanece sujeito à revisão jurídica registada na matriz de URLs.
 
 **Primeiro lote de redação.** Capítulos 01–03, com 830 palavras de referência. Conferir regime em vigor, transição e definições antes de redigir. Reaproveitar a resposta rápida e a comparação de vias. Preservar as ligações do Next para legislação, pedidos pendentes, atribuição/aquisição e quiz. Os textos jurídicos novos e a migração de âncoras ficam para implementação e validação.
+
+
+### Separação de intenções do primeiro lote do guia
+
+C01 / C03 / D02 — comparação das promessas editoriais declaradas no frontmatter. As consultas são hipóteses para orientar a redação. A concorrência por impressões e cliques deverá ser confirmada com dados de pesquisa quando disponíveis.
+
+| Consulta representativa | Página principal | Tratamento no guia |
+|---|---|---|
+| Como tirar a cidadania portuguesa? | `/blog/como-tirar-cidadania-portuguesa` | Explicar o percurso completo, da escolha da via aos passos depois da aprovação. |
+| Quais serviços e vias o escritório atende? | `/cidadania-portuguesa` | Ligar ao hub para o catálogo de serviços e a comparação operacional. |
+| O que mudou na Lei da Nacionalidade? | `/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou` | Cap. 01 dá o contexto e encaminha para a comparação por artigo. |
+| A regulamentação da Lei da Nacionalidade já foi publicada? | `/blog/regulamentacao-da-lei-da-nacionalidade-1-2026` | Cap. 01 liga à página que acompanha o estado da publicação, com data de verificação. |
+| Que lei se aplica ao meu pedido pendente? | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` | Cap. 02 ajuda a reconhecer uma questão de transição e remete para a análise do regime. |
+| Como provar quando o pedido foi apresentado? | `/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026` | Cap. 02 encaminha para o artigo que explica os comprovativos. |
+| Qual a diferença entre atribuição e aquisição? | `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | Cap. 03 define os termos no contexto da escolha da via e remete para a explicação completa. |
+
+O guia e o hub têm a sobreposição estrutural mais forte: ambos comparam vias. No guia, a comparação deve orientar pela situação do leitor. No hub, deve orientar para a página de serviço e para a comparação operacional de prazos e taxas. Para as 44 URLs antigas redirecionadas, usar o mesmo critério: verificar se o destino responde à consulta original antes de consolidar texto ou criar uma nova página. Preservar URLs distintas quando resolvem perguntas distintas, mesmo que partilhem termos.
+
+Referência metodológica: brief SEO do `network-agents-setup` (intenção primária, promessa única e riscos de sobreposição). Aplicado diretamente aos ficheiros do portal; o runner não foi executado.
