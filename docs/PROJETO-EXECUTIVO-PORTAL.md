@@ -412,3 +412,7 @@ Fora do escopo deste PR, registado para o corte do domínio: a Content-Security-
 ### Merge do PR #71 — 2026-12-01
 
 Inspeção visual aprovada (ver secção anterior), PR retirado de rascunho, dois builds do Vercel em Ready e `mergeable_state` limpo. PR #71 integrado na `main` por merge commit. O corte do domínio e a substituição do site Vite publicado continuam dependentes de aprovação separada.
+
+### C04.A6 · Primeira revisão do pilar documental
+
+Commit `531e3e8`. Revisão inicial de 445 para 1.025 palavras antes de Fontes. Abertura direta, tabela por situação, orientações de conferência para brasileiros e ligação contextual à pesquisa genealógica. A FAQ visível é a origem das respostas estruturadas. A seção de fontes aponta para instruções por via; a passagem sobre certificados criminais remete ao artigo próprio e à retificação oficial. Mantidos a URL e o âmbito informativo. Build local e Playwright em computador e telemóvel: dois quadros, um H1, leitura sem JavaScript, sem transbordamento global e ligação de serviço validada. Capturas revistas. Aprofundamento até à cobertura do pilar, com meta orientadora de 4.500 palavras, e revisão jurídica da nova versão continuam em execução.
