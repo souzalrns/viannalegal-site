@@ -314,3 +314,7 @@ Referência metodológica: brief SEO do `network-agents-setup` (intenção prim�
 ### Primeiro lote redigido no guia central
 
 C03 / D02 — commit `5797eee`: redação inicial sobre a lei em vigor, os procedimentos pendentes e a escolha da via, com 830 palavras nessa parte, contadas com títulos e texto das ligações. A disposição transitória foi conferida no Diário da República. Preservadas as oito secções H2 e todas as ligações preexistentes. Pedidos pendentes entra como subtítulo provisório dentro da secção legal para preservar a numeração histórica das âncoras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e validação visual. A meta do guia completo permanece em 5.000 palavras.
+
+### Segundo lote redigido no guia central
+
+C03 / D02 — commit `61e8172`: 812 palavras sobre filhos, netos e bisnetos. Os três subtítulos entram na secção de escolha da via, preservando a sequência dos oito H2 existentes. O texto orienta a recolha dos factos e a leitura da cadeia familiar. Os requisitos detalhados continuam nos destinos especializados. Conferidos os arts. 1.º, 2.º e 6.º, n.º 8, no Diário da República. A naturalização de terceiro grau e a eventual sequência de pedidos das gerações intermédias são tratadas separadamente. A URL antiga Via 1/Via 2 continua com decisão pendente. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. A meta total do guia permanece em 5.000 palavras.
