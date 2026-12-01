@@ -1,3 +1,4 @@
+import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getBlogPost, getBlogSlugs } from "@/lib/content";
@@ -58,8 +59,9 @@ export default async function BlogPostPage({ params }: Props) {
   const faqItems = content.faq.length > 0 ? content.faq : content.faqFromBody;
   const citesIrn = content.bodyHtml.includes("quadros do IRN");
 
+  const isGuide = slug === "como-tirar-cidadania-portuguesa";
   return (
-    <main>
+    <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       <script
         type="application/ld+json"
@@ -78,6 +80,7 @@ export default async function BlogPostPage({ params }: Props) {
         />
       )}
 
+      {isGuide ? <EditorialGuide content={content} /> : <>
       <h1>{content.h1}</h1>
       <p className="meta-line">
         Por {content.author ?? "ViannaLegal"}, advogada (OA n.º 56666p) · Atualizado em{" "}
@@ -99,6 +102,7 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </section>
       )}
+      </>}
     </main>
   );
 }
