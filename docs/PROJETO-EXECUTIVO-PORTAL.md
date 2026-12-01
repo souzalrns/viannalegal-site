@@ -83,3 +83,9 @@ Titular autoriza commits, PRs e merges necessários ao desenvolvimento integral 
 | F03 | EM EXECUÇÃO | Cloud Browser comparou a home no domínio público, a home e a biblioteca Next e o guia no endereço direto informado pelo titular. O build local com VERCEL_ENV=preview devolveu X-Robots-Tag: noindex. Os dois checks Vercel do commit 38fbc8a estavam aprovados. A configuração efetiva dos projetos e o estado de merge ainda precisam ser confirmados antes de integrar em main. |
 
 Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.vercel.app/blog/como-tirar-cidadania-portuguesa#capitulo-2
+
+### Referência aprovada da marca — 2026-12-01 · PR #70
+
+- B01.01 CONCLUÍDO: titular identificou a opção 3 em `image(1).webp` (referência `libfile_64d0f82277a88191baf8a5825efc4ce4`). A assinatura original tem K serifado verde escuro, V dourado, curva dourada sob as letras e o nome KATHIA VIANNA sobre ADVOGADA com filetes.
+- B01.02 / B01.03 EM EXECUÇÃO: monograma redesenhado a partir da referência para cabeçalho e capa. Na capa verde, o K passa a marfim e o V e a curva preservam o dourado. A assinatura tipográfica completa e o favicon ainda requerem conferência com a referência.
+- Apresentar futuras opções de design numeradas para permitir aprovação por número.
