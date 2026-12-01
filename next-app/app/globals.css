@@ -192,7 +192,7 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .btn-outline { border: 1px solid rgba(255,255,255,.3); color: #fff; background: transparent; }
 .btn-outline:hover { background: rgba(255,255,255,.1); }
 .hero-logo { justify-content: center; }
-.hero-logo img { width: 100%; max-width: 380px; height: auto; opacity: .92; }
+.hero-logo img { width: 100%; max-width: 320px; height: auto; }
 
 /* Editorial identity pilot */
 .site-header { background: var(--fundo); color: var(--verde); box-shadow: none; border-bottom: 1px solid var(--borda); }
@@ -211,6 +211,15 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .library-feature h2 { color:#fff; margin-top:0; }
 .library-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap:1rem; list-style:none; padding:0; }
 .library-grid li { background:#fff; border:1px solid var(--borda); border-radius:.6rem; padding:1.25rem; }
+.library-search { display: grid; gap: .35rem; max-width: 34rem; margin-bottom: 1.5rem; }
+.library-search label { font-weight: 600; }
+.library-search input {
+  width: 100%; min-height: 48px; padding: .65rem .85rem;
+  font: inherit; color: var(--texto); background: #fff;
+  border: 1px solid var(--texto-suave); border-radius: .4rem;
+}
+.library-search p { margin: 0; color: var(--texto-suave); font-size: .9rem; }
+.library-grid h3 { margin: 0; }
 .library-grid a { font-family:var(--font-display); font-size:1.2rem; font-weight:600; }
 .library-grid p { font-size:.9rem; color:var(--texto-suave); }
 

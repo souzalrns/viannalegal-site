@@ -69,3 +69,17 @@ Titular autoriza commits, PRs e merges necessários ao desenvolvimento integral 
 - B03: corrigido destino não confirmado para biblioteca e adicionado aviso informativo (68c4b64).
 - F01 EM EXECUÇÃO: foco visível, preferência de movimento reduzido, menu móvel com scroll e tipografia (356b076). Testes ainda pendentes.
 - F02/F03: GitHub combined status do commit 356b076 retornou dois projetos Vercel pendentes (viannalegal-site e viannalegal-site-ht7m); nenhum workflow PR retornado. Não assumir build aprovado ou isolamento de produção. Merge retido até confirmação de ambos e configuração de deploy.
+
+### Validação do portal de desenvolvimento — 2026-12-01 · Codex · PR #70
+
+| ID | Estado | Evidência e continuidade |
+|---|---|---|
+| A03 | EM EXECUÇÃO | Projeto-Mestre ampliado de 30/11 recuperado. A sua arquitetura por intenção e a preservação das metas editoriais orientam a evolução. Conciliação dos 190 títulos e das rotas Vite/Next em aberto. |
+| B01.02 / B01.03 | EM EXECUÇÃO | Cloud Browser confirmou o KV provisório na home e no cabeçalho do preview. A capa exibia o KV dentro de um retângulo branco. O SVG inverso em marfim e dourado foi aplicado diretamente ao fundo verde da home e inspecionado no build local. O cabeçalho móvel mantém o KV sobre fundo claro. Validar o desenho final e o favicon contra a referência aprovada. |
+| B03 / C03 | EM EXECUÇÃO | O guia do Vercel mostrou oito âncoras e palavras partidas na tabela do capítulo 2. A folha de estilos do guia preserva palavras inteiras e permite rolar a tabela em ecrãs estreitos. As oito âncoras resolveram para destinos únicos em desktop e móvel. Os 18 capítulos do Projeto-Mestre e a comparação com o desenho aprovado continuam pendentes. |
+| B04 | EM EXECUÇÃO | A biblioteca do Vercel exibia o guia em destaque e cartões sem pesquisa. A branch acrescenta pesquisa por título e descrição, tolerante a acentos, contador acessível e estado vazio. Playwright confirmou filtragem, ausência de resultados e reposição dos 49 artigos. Os links permanecem no HTML inicial. Curadoria por tema e intenção pendente. |
+| B05–B07 | EM EXECUÇÃO | Cloud Browser abriu as oito rotas internas do cabeçalho. Playwright inspecionou a home, perfil, hub de cidadania, serviço de netos, custos, documentos, biblioteca, guia, artigo de certidões, prazos, quiz, contacto e privacidade em desktop e móvel. Serviços e ferramentas ainda usam a apresentação anterior do Next. O envio real de leads ficou fora deste ensaio. |
+| F02 | EM EXECUÇÃO | Build Next gerou 73 páginas e concluiu a checagem de tipos. O repositório Next carece de ESLint instalado. Playwright verificou 13 rotas em cada largura, com um H1 por página e sem transbordamento horizontal global. O ensaio sem JavaScript confirmou os 49 cartões e o corpo do guia. |
+| F03 | EM EXECUÇÃO | Cloud Browser comparou a home no domínio público, a home e a biblioteca Next e o guia no endereço direto informado pelo titular. O build local com VERCEL_ENV=preview devolveu X-Robots-Tag: noindex. Os dois checks Vercel do commit 38fbc8a estavam aprovados. A configuração efetiva dos projetos e o estado de merge ainda precisam ser confirmados antes de integrar em main. |
+
+Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.vercel.app/blog/como-tirar-cidadania-portuguesa#capitulo-2

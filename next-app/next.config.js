@@ -30,7 +30,11 @@ const nextConfig = {
   poweredByHeader: false,
 
   async headers() {
-    return [{ source: "/(.*)", headers: SECURITY_HEADERS }];
+    const headers = [...SECURITY_HEADERS];
+    if (process.env.VERCEL_ENV === "preview") {
+      headers.push({ key: "X-Robots-Tag", value: "noindex" });
+    }
+    return [{ source: "/(.*)", headers }];
   },
 
   // 301s aprovados no M0/M4 — ver redirects.json para o histórico completo.

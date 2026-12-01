@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LibrarySearch } from "@/components/library-search";
 import { getBlogPost, getBlogSlugs } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
@@ -26,15 +27,13 @@ export default function BlogIndexPage() {
         prazos baseiam-se nos quadros do IRN de outubro de 2026.
       </div>
       <section className="library-feature"><h2>Guia de referência</h2><p>Vias de nacionalidade, documentos e etapas do pedido.</p><a className="btn btn-gold" href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia</a></section>
-      <h2>Explore os artigos</h2>
-      <ul className="library-grid">
-        {posts.filter(p => p.slug !== "como-tirar-cidadania-portuguesa").map((p) => (
-          <li key={p.slug}>
-            <a href={p.routePath}>{p.h1}</a>
-            <p>{p.description}</p>
-          </li>
-        ))}
-      </ul>
+      <LibrarySearch
+        entries={posts.filter((post) => post.slug !== "como-tirar-cidadania-portuguesa").map((post) => ({
+          href: post.routePath,
+          title: post.h1,
+          description: post.description,
+        }))}
+      />
     </main>
   );
 }

@@ -47,8 +47,8 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-          <div className="hero-logo desktop-only" aria-hidden="true" style={{ background: "var(--fundo)", borderRadius: "1rem", padding: "2rem" }}>
-            <img src="/kv-monogram-v2.svg" alt="" width={320} height={220} />
+          <div className="hero-logo desktop-only" aria-hidden="true">
+            <img src="/kv-monogram-v2-inverse.svg" alt="" width={320} height={220} />
           </div>
         </div>
       </section>
