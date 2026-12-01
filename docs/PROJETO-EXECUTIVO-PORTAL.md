@@ -1,5 +1,5 @@
 # Projeto executivo — Portal jurídico Kathia Vianna
-Versão inicial 2026-12-01. Escopo exclusivo: next-app/. Vite publicado intocável. Marca profissional Kathia Vianna — Advogada, monograma KV original; domínio ViannaLegal.com.br. Não redesenhar marca. Prioridade máxima: tráfego orgânico qualificado, captação, conversão, SEO, GEO, AEO e recomendações por IA, sem prometer posicionamento.
+Versão inicial 2026-12-01. Escopo exclusivo: next-app/. Vite publicado intocável. Marca profissional Kathia Vianna — Advogada, monograma KV remodelado conforme opção 3 aprovada; domínio ViannaLegal.com.br. Prioridade máxima: tráfego orgânico qualificado, captação, conversão, SEO, GEO, AEO e recomendações por IA, sem prometer posicionamento.
 ## Governança
 Este documento complementa, não substitui, o Projeto-Mestre e documentação existente. Reconciliar inventários antes de excluir ou fundir conteúdo. IDs permanentes; estados PENDENTE, EM EXECUÇÃO, BLOQUEADO, CONCLUÍDO. Para concluir, registrar evidência, arquivos, testes, commit/PR, data e responsável. Não apagar histórico. Não alterar produção, DNS ou indexação pública de preview sem aprovação. Revisão jurídica por Kathia antes de publicação. Sem promessas de resultados, urgência artificial ou avaliações inventadas. Alterações de desenvolvimento autorizadas; aprovação visual e publicação são gates separados.
 ## Backlog inicial
@@ -9,7 +9,7 @@ Todos os itens abaixo estão PENDENTES até comprovação.
 | A01 | Inventário Next.js, rotas, componentes, documentação e branches | Mapa real, conflitos e reaproveitamento documentados |
 | A02 | Baseline SEO, HTML, desempenho, acessibilidade e conversão | Métricas e evidências reproduzíveis |
 | A03 | Reconciliar Projeto-Mestre, inventários Vite/Next e backlog existente | Matriz de cobertura sem perda de conhecimento |
-| B01 | Tokens visuais e KV original | Identidade profissional consistente, contraste AA |
+| B01 | Tokens visuais e novo KV aprovado | Identidade profissional consistente, contraste AA |
 | B02 | Componentes editoriais compartilhados | Server components por padrão; responsivos |
 | B03 | Guia piloto com capa, 18 capítulos, índice lateral e navegação contextual | Desktop/mobile, teclado, âncoras, HTML completo; conteúdo demonstrativo identificado |
 | B04 | Biblioteca temática e pesquisa | Descoberta por assunto e intenção, sem páginas órfãs |
@@ -45,4 +45,11 @@ A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conf
 - A01 EM EXECUÇÃO: árvore Next inspecionada; Next 15.5.29, SSG blog, parser marked/gray-matter, fontes locais, KV PNG/WebP, sitemap, llms.txt, GA4, quiz e formulário existentes. Cabeçalho ainda textual ViannaLegal. STATUS desatualizado na tabela inicial; regras jurídicas e DUVIDAS preservadas.
 - A03 EM EXECUÇÃO: LISTA-FINAL-PAGINAS prevê 50 páginas e metas anteriores; reconciliar com Projeto-Mestre ampliado sem apagar conteúdo. Regra anterior de não angariação nos artigos prevalece até validação ética; CTAs informativos no piloto.
 - B03 EM EXECUÇÃO: componente server-rendered editorial-guide.tsx (55a0a8d), CSS responsivo (9446ec6), ativação na URL existente (d6e1adb). Mantém MDX, metadata e schema. Índice corresponde aos oito H2 existentes, não aos 18 capítulos futuros. Sem áudio fictício. Build, Playwright, contraste, acessibilidade e preview ainda não executados; não marcar concluído.
-- Próximo: validar build e preview, completar A01/A03, ajustar marca KV com asset original após inspeção, testar âncoras e layout mobile. Nenhum ficheiro Vite alterado. Não fazer merge automático.
+- Próximo: validar build e preview, completar A01/A03, integrar novo KV após vetorização e validação, testar âncoras e layout mobile. Nenhum ficheiro Vite alterado. Não fazer merge automático.
+
+### Decisão de identidade visual
+- B01 EM EXECUÇÃO: titular aprovou opção 3 do novo logótipo: monograma KV serifado verde profundo, faixa dourada curva, nome KATHIA VIANNA e ADVOGADA. Esta decisão substitui a preservação obrigatória do desenho anterior, mantendo nome profissional e domínio.
+- B01.01 CONCLUÍDO: escolha da direção visual pelo titular.
+- B01.02 PENDENTE: vetor fiel ao desenho aprovado, versões horizontal, vertical, monocromática e favicon; verificar legibilidade em tamanhos reduzidos.
+- B01.03 PENDENTE: integração no cabeçalho, rodapé, metadados visuais e ícones Next.js; testar responsividade, contraste e desempenho. Não alterar Vite publicado.
+- A imagem conceptual ainda não foi incorporada ao repositório; não confundir aprovação visual com entrega dos assets finais.
