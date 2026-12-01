@@ -193,3 +193,14 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .btn-outline:hover { background: rgba(255,255,255,.1); }
 .hero-logo { justify-content: center; }
 .hero-logo img { width: 100%; max-width: 380px; height: auto; opacity: .92; }
+
+/* Editorial identity pilot */
+.site-header { background: var(--fundo); color: var(--verde); box-shadow: none; border-bottom: 1px solid var(--borda); }
+.brand { display:flex; align-items:center; gap:.55rem; color:var(--verde); flex-shrink:0; }
+.brand img { width:3.4rem; height:auto; }
+.brand .brand-name { color:var(--verde); font-size:1.15rem; line-height:1.2; }
+.brand-name small { display:block; font-family:var(--font-body); font-size:.65rem; letter-spacing:.2em; text-transform:uppercase; color:var(--verde); }
+.nav-links a { color:var(--verde); border-left:0; padding:0 .45rem; }
+.nav-links a:hover, .nav-links .nav-highlight { color:var(--verde-escuro) !important; text-decoration:underline; }
+.menu-toggle { color:var(--verde); }
+@media (min-width:1024px) and (max-width:1279px) { .site-header .desktop-only { display:none !important; } .site-header .mobile-only { display:block !important; } .site-header .mobile-menu { display:none !important; } .site-header .mobile-menu.is-open { display:flex !important; } }
