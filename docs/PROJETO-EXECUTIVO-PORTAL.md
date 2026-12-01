@@ -39,6 +39,17 @@ Este documento complementa, não substitui, o Projeto-Mestre e documentação ex
 | F04 | EM EXECUÇÃO | Mapa inicial de migração registado | Validar destinos, 404, sitemap, robots, GA4 e rollback. Corte bloqueado até aprovação expressa |
 | F05 | PENDENTE | — | Monitorização após publicação autorizada |
 
+### Controlo editorial · acervo e perguntas
+
+| ID | Entrega | Estado verificável |
+|---|---|---|
+| C04.01 | [Catálogo de 190 peças com metas individuais](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) | 190 metas importadas. Conciliação peça a peça com o Vite e o Next em execução. |
+| C04.02 | Mercado prioritário | Fase 1 Brasil. Conteúdo específico de outros países ou nacionalidades na fase 2, incluindo os guias de país da lista alternativa. |
+| C04.03 | [Inventário de perguntas do público](planejamento/INVENTARIO-PERGUNTAS-PUBLICO.md) | 406 formulações recuperadas na extração inicial. Deduplicação por intenção, cobertura e destino pendentes. |
+| C04.04 | Validação de cada artigo | Para concluir um artigo, registar a sua meta individual, contagem atual com método, URL, cobertura da intenção e evidência da revisão. |
+
+B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 palavras antes das fontes face à meta de 5.000. As 50 peças existentes no Next são um inventário de conteúdo, com estado editorial individual ainda em conciliação. C04 permanece em execução.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
