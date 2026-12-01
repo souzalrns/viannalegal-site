@@ -80,10 +80,12 @@ export default async function BlogPostPage({ params }: Props) {
         />
       )}
 
-      {isGuide ? <EditorialGuide content={content} /> : <>
+      {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
+      <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
+      <p className="library-eyebrow">Biblioteca jurídica · Artigo</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"}, advogada (OA n.º 56666p) · Atualizado em{" "}
+        Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
@@ -102,7 +104,9 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </section>
       )}
-      </>}
+      <aside className="article-related" aria-label="Continue a leitura"><h2>Continue a leitura</h2><ul><li><a href="/blog/como-tirar-cidadania-portuguesa">Guia de cidadania portuguesa</a></li><li><a href="/cidadania-portuguesa">Vias de nacionalidade</a></li><li><a href="/blog">Todos os artigos</a></li></ul></aside>
+      <p className="meta-line">Conteúdo informativo — não substitui a análise jurídica individual.</p>
+      </div>}
     </main>
   );
 }
