@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: Props) {
 
       {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
       <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
-      <p className="library-eyebrow">{topic?.label ?? "Biblioteca jurídica"}</p>
+      <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
         Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
@@ -128,6 +128,7 @@ export default async function BlogPostPage({ params }: Props) {
         <ul className="article-resource-links">
           <li><a href="/blog/como-tirar-cidadania-portuguesa">Guia de cidadania portuguesa</a></li>
           <li><a href="/cidadania-portuguesa">Vias de nacionalidade</a></li>
+          {topic && <li><a href={`/blog?tema=${topic.id}#library-results-heading`}>Mais artigos sobre {topic.label.toLowerCase()}</a></li>}
           <li><a href="/blog">Todos os artigos</a></li>
         </ul>
       </aside>

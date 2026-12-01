@@ -105,3 +105,8 @@ Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.verce
 
 - B06 / D02: cada um dos 49 artigos do catálogo indica até três leituras do mesmo tema. A ordem prioriza artigos já citados no corpo, quando existem. O tema aparece no cabeçalho, o nome da biblioteca coincide com o breadcrumb estruturado e o guia aponta diretamente para Prazos e acompanhamento.
 - F02: build e Playwright. Confirmados 49 artigos com HTTP 200 e três sugestões únicas do mesmo tema, sem autorreferência e sem JavaScript. Capturas e cliques verificados em computador e telemóvel. URLs, canonicals e corpos dos artigos preservados.
+
+### Navegação por tema entre artigos e biblioteca — 2026-12-01 · PR #70
+
+- B04 / B06 / D02: o nome do tema e o atalho no fim do artigo abrem a biblioteca no filtro correspondente. O tema fica no endereço para partilha e recarga. O URL canónico permanece /blog e os 49 cartões continuam disponíveis sem JavaScript.
+- F02: build e Playwright em computador e telemóvel. Verificados clique no artigo, recarga, mudança e limpeza do tema, tolerância a parâmetro desconhecido e catálogo sem JavaScript. Capturas do destino inspecionadas.

@@ -264,3 +264,5 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
   margin: 2rem 0;
 }
 .service-next h2 { flex-basis: 100%; margin: 0; }
+
+#library-results-heading { scroll-margin-top: 6rem; }

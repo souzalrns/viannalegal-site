@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 interface LibraryEntry {
   href: string;
@@ -21,6 +21,25 @@ interface LibraryTopic {
 export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; topics: LibraryTopic[] }) {
   const [query, setQuery] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
+  useEffect(() => {
+    function restoreTopic() {
+      const requested = new URLSearchParams(window.location.search).get("tema");
+      setSelectedTopic(topics.find(({ id }) => id === requested)?.id ?? "");
+    }
+
+    restoreTopic();
+    window.addEventListener("popstate", restoreTopic);
+    return () => window.removeEventListener("popstate", restoreTopic);
+  }, [topics]);
+
+  function selectTopic(id: string) {
+    const url = new URL(window.location.href);
+    if (id) url.searchParams.set("tema", id);
+    else url.searchParams.delete("tema");
+    window.history.replaceState(window.history.state, "", url);
+    setSelectedTopic(id);
+  }
+
   const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
   const results = entries.filter(({ title, description, topic }) => {
     if (selectedTopic && topic !== selectedTopic) return false;
@@ -45,7 +64,7 @@ export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; to
           </div>
           <div>
             <label htmlFor="library-topic">Tema</label>
-            <select id="library-topic" value={selectedTopic} onChange={(event) => setSelectedTopic(event.target.value)}>
+            <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
               <option value="">Todos os temas</option>
               {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
             </select>
