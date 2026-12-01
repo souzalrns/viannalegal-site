@@ -95,3 +95,8 @@ Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.verce
 - B01.03 EM EXECUÇÃO: favicon SVG com o monograma da opção 3 em marfim e dourado, ligado aos metadados e ao manifesto Next. A assinatura vertical completa ainda requer implementação e conferência.
 - B06 / D02 / E01 EM EXECUÇÃO: as sete páginas de serviço têm navegação por secção, breadcrumb alinhado aos dados estruturados e saída contextual para o quiz e o guia. URLs, canonicals, textos, fontes e FAQs preservados. O envio de contacto e os eventos de conversão ficam para validação própria.
 - F02 / F03 EM EXECUÇÃO: build Next concluído. Playwright validou os sete serviços a 1440 px e a 390 px, incluindo um H1 por rota, ausência de transbordamento global, destinos únicos dos quatro atalhos, clique em Documentos, ligação ao quiz, favicon e noindex. Capturas locais inspecionadas em ambos os formatos. ESLint ainda indisponível neste Next.js.
+
+### Curadoria temática da biblioteca — 2026-12-01 · PR #70
+
+- B04 / D02 EM EXECUÇÃO: 49 artigos agrupados em cinco temas visíveis, com filtro combinável com a pesquisa. O guia mantém destaque próprio. Os 49 cartões e ligações continuam no HTML inicial e as URLs foram preservadas. A classificação dos artigos existentes em `next-app/content/library-topics.ts` é editorial e admite novos artigos no catálogo mesmo antes da sua classificação.
+- F02: build e Playwright em computador e telemóvel. Cinco temas testados com 5, 9, 10, 8 e 17 artigos, respetivamente. A combinação de «certidoes» com Documentos e genealogia devolveu seis artigos. A verificação sem JavaScript confirmou os 49 cartões.
