@@ -53,3 +53,10 @@ A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conf
 - B01.02 PENDENTE: vetor fiel ao desenho aprovado, versões horizontal, vertical, monocromática e favicon; verificar legibilidade em tamanhos reduzidos.
 - B01.03 PENDENTE: integração no cabeçalho, rodapé, metadados visuais e ícones Next.js; testar responsividade, contraste e desempenho. Não alterar Vite publicado.
 - A imagem conceptual ainda não foi incorporada ao repositório; não confundir aprovação visual com entrega dos assets finais.
+
+### Bloco de implementação — identidade e biblioteca
+- Projeto-Mestre recuperado: ViannaLegal_Projeto_Mestre_Reconstrucao_Ampliado.docx (30/11/2026). Preservar 190 títulos planejados, metas individuais, 12 clusters, ferramentas e anexo integral; reconciliar lista alternativa de 196 peças sem eliminar temas. Benchmark inicial de ~50 perguntas e repetição trimestral. Matriz integral ainda pendente.
+- B01.02 EM EXECUÇÃO: SVG provisório desenhado em código, inspirado na opção 3, não uma vetorização fiel certificada (a543ca9). B01.03 EM EXECUÇÃO: lockup horizontal no header (40d1182, 05a63f2), identificação no footer (db98f3e), monograma na home (39b44f3). Favicon e variantes finais pendentes.
+- B04 EM EXECUÇÃO: biblioteca na URL /blog, destaque do guia e cartões de todos os demais artigos, HTML estático (6301071, fa14e63). Clusters, filtros e pesquisa pendentes.
+- B05 EM EXECUÇÃO: navegação e ligações home-guia-biblioteca (39b44f3, dbdf8fe). Não alterados textos jurídicos. Home contém números de experiência/processos que contradizem STATUS; manter pendência de verificação documental/deontológica antes de produção.
+- F02 BLOQUEADO para execução local neste ambiente: alterações via API GitHub, sem build/preview comprovado. PR #70 aberto; verificar CI e Vercel antes de merge. Nenhuma alteração Vite ou publicação.
