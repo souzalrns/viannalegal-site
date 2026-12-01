@@ -56,7 +56,7 @@ As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX an
 
 | ID de execução | Entrega | Base atual | Meta | Próxima ação |
 |---|---|---:|---:|---|
-| C04.A6 | Documentos por via | 445 palavras no artigo da biblioteca | 4.500 | Primeiro lote ativo. Aprofundar o artigo documental por via. A página de busca e pesquisa genealógica, com 248 palavras na base, mantém a intenção de serviço |
+| C04.A6 | Documentos por via | 4.061 palavras na branch editorial, a partir de 445 | 4.500 orientadoras | Redação e validação técnica concluídas no PR #76. Revisão jurídica da versão ampliada pendente |
 | C04.A7 | Custos da nacionalidade | 265 | 3.500 | Expandir a página de custos com fontes e exemplos de orçamento que separem taxas e despesas |
 | C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
 | C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
@@ -416,3 +416,7 @@ Inspeção visual aprovada (ver secção anterior), PR retirado de rascunho, doi
 ### C04.A6 · Primeira revisão do pilar documental
 
 Commit `531e3e8`. Revisão inicial de 445 para 1.025 palavras antes de Fontes. Abertura direta, tabela por situação, orientações de conferência para brasileiros e ligação contextual à pesquisa genealógica. A FAQ visível é a origem das respostas estruturadas. A seção de fontes aponta para instruções por via; a passagem sobre certificados criminais remete ao artigo próprio e à retificação oficial. Mantidos a URL e o âmbito informativo. Build local e Playwright em computador e telemóvel: dois quadros, um H1, leitura sem JavaScript, sem transbordamento global e ligação de serviço validada. Capturas revistas. Aprofundamento até à cobertura do pilar, com meta orientadora de 4.500 palavras, e revisão jurídica da nova versão continuam em execução.
+
+### C04.A6 · Pilar documental pronto para revisão jurídica
+
+PR #76, commit `c2c51a6`. Redação concluída com 4.061 palavras antes das fontes. A versão inclui árvore documental por via, documentos por ato, emissão no Brasil e em Portugal, apostila e tradução, validade e formatos, divergências, checklist e sete perguntas frequentes. A meta de 4.500 é orientadora; a versão atual cobre o escopo do pilar. O texto preserva a URL e liga à página comercial de genealogia onde a busca do assento é o próximo passo. Compilação local gerou 73 páginas estáticas; Playwright confirmou leitura sem JavaScript, dois quadros, ausência de transbordamento global e ligação de serviço em desktop e telemóvel. Capturas revistas. A nova versão aguarda revisão jurídica da Kathia.
