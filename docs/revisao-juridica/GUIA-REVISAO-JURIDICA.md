@@ -43,13 +43,13 @@ Também atualizado `date_modified` para 2026-12-01.
 4. **Prazos**: o guia usa quadros do IRN de outubro de 2026 (`content/prazos-data.ts`); a fonte não está em `docs/fontes/`. Confirmar a data e a origem dos quadros antes de publicar.
 5. **Art. 3.º, n.º 4** (casamento/união de facto dependem da não verificação das situações das als. f) a h) do art. 6.º, n.º 1): o guia não o menciona. Decidir se deve constar.
 
-## 4. Não verificado (precisa de acesso à web)
-O acesso do ambiente de revisão ao Portal da Justiça ficou dependente de aprovação não concedida. Por isso **não foram confirmadas**:
-- «O Portal da Justiça indica envio por correio para um balcão Nacionalidade e submissão online por mandatário, advogado ou solicitador» (cap. 3).
-- «A Justiça informa que o acompanhamento online tem exceções, incluindo a atribuição por inscrição do nascimento no registo civil português» (cap. 4).
-- Existência e destino dos links externos do guia (Diário da República, Portal da Justiça, gov.pt Cartão de Cidadão).
-- Passos do Cartão de Cidadão e do passaporte (cap. 6) — remetem ao gov.pt.
-Recomendação: conferir estas quatro frases e os links na fonte antes do corte do domínio.
+## 4. Verificação na web (feita em 2026-12-01 após aprovação do acesso)
+| Frase/link do guia | Resultado |
+|---|---|
+| Portal da Justiça: envio por correio para um balcão Nacionalidade e submissão online por mandatários | **Confirmado.** A página indica dois canais não presenciais: online por «mandatários (advogados e solicitadores)», para todas as tipologias, e por correio para um balcão Nacionalidade. Ajuste de redação feito neste PR («mandatários (advogados e solicitadores)»). A página não menciona consulados como canal de submissão: o guia só remete para as instruções do posto, sem afirmar que o consulado recebe o pedido por este canal. |
+| Acompanhamento online com exceções, incluindo a atribuição por inscrição do nascimento no registo civil português | **Confirmado.** As exceções incluem a atribuição por inscrição do nascimento no registo civil português (incluindo consulados) e certos pedidos de transcrição/inscrição tardia (Estado Português da Índia antes de 1962; Angola, Cabo Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe e Timor-Leste antes de 1975). O guia só cita a primeira, o que não é errado. |
+| gov.pt «Pedir o primeiro Cartão de Cidadão» | **Link ativo e título coincide.** O texto do «como e onde» não foi legível na verificação. |
+| Links do Diário da República (Lei Orgânica 1/2026 e Lei 37/81 consolidada) | **Não confirmados.** As páginas exigem JavaScript e a verificação automática não leu o conteúdo. Conferir abrindo no navegador. |
 
 ## 5. Observações editoriais (sem alteração)
 - A página usa «cidadania» e a lei «nacionalidade»; coerente com a pesquisa do público, mantido.
