@@ -63,3 +63,9 @@ A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conf
 
 ### Autonomia de execução — 2026-12-01
 Titular autoriza commits, PRs e merges necessários ao desenvolvimento integral do Next.js. Antes de merge, verificar CI, conflitos, build e configuração de deploy para assegurar que main não publica alterações no site ativo. Substituição do Vite publicado somente após validação integral e aprovação de lançamento. Não solicitar aprovação por tarefa técnica rotineira.
+
+### Bloco editorial — artigos e acessibilidade
+- B06 EM EXECUÇÃO: modelo de artigos com breadcrumbs visíveis, hierarquia editorial, links internos e aviso informativo (dfa650f). Páginas de serviço ainda pendentes.
+- B03: corrigido destino não confirmado para biblioteca e adicionado aviso informativo (68c4b64).
+- F01 EM EXECUÇÃO: foco visível, preferência de movimento reduzido, menu móvel com scroll e tipografia (356b076). Testes ainda pendentes.
+- F02/F03: GitHub combined status do commit 356b076 retornou dois projetos Vercel pendentes (viannalegal-site e viannalegal-site-ht7m); nenhum workflow PR retornado. Não assumir build aprovado ou isolamento de produção. Merge retido até confirmação de ambos e configuração de deploy.
