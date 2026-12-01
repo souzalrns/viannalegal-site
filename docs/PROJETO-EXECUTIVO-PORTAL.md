@@ -322,3 +322,7 @@ C03 / D02 — commit `61e8172`: 812 palavras sobre filhos, netos e bisnetos. Os 
 ### Terceiro lote redigido no guia central
 
 C03 / D02 — commit `505cc07`: 783 palavras sobre casamento e união de facto, naturalização por residência e situações familiares especiais. Mantidos os oito H2 históricos, com novos subtítulos no capítulo de escolha da via. Conferidos os arts. 1.º, 3.º, 5.º e 6.º no Diário da República. O guia orienta a recolha de dados, as cronologias e a escolha da leitura seguinte. Os artigos especializados conservam a análise detalhada. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Meta total: 5.000 palavras. Próximo lote: árvore familiar, documentação e apresentação do pedido.
+
+### Quarto lote redigido no guia central
+
+C03 / D02 — commit `8c28e8e`: acrescentadas 679 palavras sobre árvore familiar e certidões, preparação e correção de documentos e apresentação do pedido. Mantidos os oito H2 históricos e a lista do passo a passo; novos subtítulos aprofundam as decisões antes da entrega e conduzem aos artigos especializados. A fonte do Portal da Justiça foi acrescentada para os canais de apresentação. O orçamento do lote inclui o material reaproveitado na lista original e será aferido na edição integral das 5.000 palavras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: custos, prazos, acompanhamento e incidentes.
