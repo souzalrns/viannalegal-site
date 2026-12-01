@@ -213,3 +213,12 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .library-grid li { background:#fff; border:1px solid var(--borda); border-radius:.6rem; padding:1.25rem; }
 .library-grid a { font-family:var(--font-display); font-size:1.2rem; font-weight:600; }
 .library-grid p { font-size:.9rem; color:var(--texto-suave); }
+
+.editorial-article { max-width: 46rem; margin-inline:auto; }
+.article-breadcrumb { font-size:.85rem; margin-bottom:2rem; color:var(--texto-suave); }
+.editorial-article article { line-height:1.85; }
+.article-related { border-top:1px solid var(--borda); margin-top:3rem; padding:1rem 0; }
+.article-related ul { padding-left:1.2rem; }
+:focus-visible { outline:3px solid var(--dourado-escuro); outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn,.whatsapp-float { transition:none; } }
+.site-header .mobile-menu { max-height:calc(100dvh - 5rem); overflow-y:auto; }
