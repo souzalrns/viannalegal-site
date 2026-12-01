@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { faqSchema, jsonLd } from "@/lib/schema";
 import { servicesContent, serviceSlugs } from "@/content/vias-data";
 
@@ -27,8 +27,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ogType: "website",
   });
 }
-
-const SITE_URL = "https://viannalegal.com.br";
 
 export default async function ViaPage({ params }: Props) {
   const { slug } = await params;
@@ -66,18 +64,23 @@ export default async function ViaPage({ params }: Props) {
     description: content.metaDescription,
   };
 
-  // answer-first: primeira frase do intro + a duração, extraível por sistemas de resposta.
-  const answerBlock = `${content.whoQualifiesIntro} Prazo estimado: ${content.heroDuration}.`;
+  const sections = [
+    { id: "requisitos", label: "Requisitos" },
+    { id: "documentos", label: "Documentos" },
+    { id: "etapas", label: "Etapas e prazos" },
+    { id: "perguntas", label: "Perguntas frequentes" },
+  ];
 
   return (
-    <main>
+    <main className="service-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(content.faqs.map((f) => ({ q: f.question, a: f.answer }))))} />
 
-      <p className="meta-line">
-        <a href="/cidadania-portuguesa">Cidadania Portuguesa</a> / {content.breadcrumbLabel}
-      </p>
+      <nav className="meta-line" aria-label="Localização">
+        <a href="/">Início</a> / <a href="/cidadania-portuguesa">Cidadania portuguesa</a> /{" "}
+        <span aria-current="page">{content.breadcrumbLabel}</span>
+      </nav>
       <h1>{content.heroTitle}</h1>
       {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
       <div className="answer-block">
@@ -89,13 +92,19 @@ export default async function ViaPage({ params }: Props) {
         )}
       </div>
 
-      <p style={{ fontWeight: 600 }}>Prazo estimado: {content.heroDuration}</p>
+      <nav className="service-index" aria-label="Nesta página">
+        <ul>
+          {sections.map(({ id, label }) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}
+        </ul>
+      </nav>
+
+      <p className="service-duration"><strong>Prazo estimado</strong> {content.heroDuration}</p>
 
       {content.intro.map((p, i) => (
         <p key={i}>{p}</p>
       ))}
 
-      <h2>{content.whoQualifiesIntro}</h2>
+      <h2 id="requisitos">{content.whoQualifiesIntro}</h2>
       <ul>
         {content.whoQualifies.map((item, i) => (
           <li key={i}>{item}</li>
@@ -114,7 +123,7 @@ export default async function ViaPage({ params }: Props) {
         </>
       )}
 
-      <h2>Documentos necessários</h2>
+      <h2 id="documentos">Documentos necessários</h2>
       <table>
         <thead>
           <tr>
@@ -132,7 +141,7 @@ export default async function ViaPage({ params }: Props) {
         </tbody>
       </table>
 
-      <h2>Linha do tempo do processo</h2>
+      <h2 id="etapas">Linha do tempo do processo</h2>
       <table>
         <thead>
           <tr>
@@ -157,7 +166,7 @@ export default async function ViaPage({ params }: Props) {
         ))}
       </ul>
 
-      <h2>Perguntas frequentes</h2>
+      <h2 id="perguntas">Perguntas frequentes</h2>
       {content.faqs.map((f, i) => (
         <div className="faq-item" key={i}>
           <h3>{f.question}</h3>
@@ -182,9 +191,11 @@ export default async function ViaPage({ params }: Props) {
         </>
       )}
 
-      <p>
-        <a href="/quiz-elegibilidade">Não sabe qual via se aplica ao seu caso? Faça o quiz de elegibilidade →</a>
-      </p>
+      <aside className="service-next">
+        <h2>Qual via se aplica ao seu caso?</h2>
+        <a className="btn btn-gold" href="/quiz-elegibilidade">Fazer o quiz de elegibilidade</a>
+        <a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia de cidadania</a>
+      </aside>
 
       {content.fontes && content.fontes.length > 0 && (
         <p>

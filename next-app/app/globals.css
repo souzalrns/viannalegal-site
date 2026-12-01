@@ -231,3 +231,29 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 :focus-visible { outline:3px solid var(--dourado-escuro); outline-offset:3px; }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn,.whatsapp-float { transition:none; } }
 .site-header .mobile-menu { max-height:calc(100dvh - 5rem); overflow-y:auto; }
+
+.service-page { max-width: 56rem; }
+.service-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding: .5rem 0;
+  margin: 0 0 1.5rem;
+  border-block: 1px solid var(--borda);
+  list-style: none;
+}
+.service-index a { display: flex; align-items: center; min-height: 44px; }
+.service-page h2[id] { scroll-margin-top: 6rem; }
+.service-duration { padding: .85rem 1rem; background: var(--creme); }
+.service-duration strong { margin-right: .4rem; }
+.service-page th, .service-page td { vertical-align: top; }
+.service-next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  background: var(--creme);
+  padding: 1.25rem;
+  margin: 2rem 0;
+}
+.service-next h2 { flex-basis: 100%; margin: 0; }

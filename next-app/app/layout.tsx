@@ -10,7 +10,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  icons: { icon: [{ url: "/favicon.ico" }, { url: "/favicon.svg", type: "image/svg+xml" }] },
+  icons: { icon: { url: "/favicon.svg", type: "image/svg+xml" } },
   manifest: "/manifest.json",
   other: { "theme-color": "#0f2d23" },
 };

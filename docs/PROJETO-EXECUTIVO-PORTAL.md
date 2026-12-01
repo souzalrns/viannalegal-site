@@ -89,3 +89,9 @@ Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.verce
 - B01.01 CONCLUÍDO: titular identificou a opção 3 em `image(1).webp` (referência `libfile_64d0f82277a88191baf8a5825efc4ce4`). A assinatura original tem K serifado verde escuro, V dourado, curva dourada sob as letras e o nome KATHIA VIANNA sobre ADVOGADA com filetes.
 - B01.02 / B01.03 EM EXECUÇÃO: monograma redesenhado a partir da referência para cabeçalho e capa. Na capa verde, o K passa a marfim e o V e a curva preservam o dourado. A assinatura tipográfica completa e o favicon ainda requerem conferência com a referência.
 - Apresentar futuras opções de design numeradas para permitir aprovação por número.
+
+### Navegação das vias e favicon — 2026-12-01 · PR #70
+
+- B01.03 EM EXECUÇÃO: favicon SVG com o monograma da opção 3 em marfim e dourado, ligado aos metadados e ao manifesto Next. A assinatura vertical completa ainda requer implementação e conferência.
+- B06 / D02 / E01 EM EXECUÇÃO: as sete páginas de serviço têm navegação por secção, breadcrumb alinhado aos dados estruturados e saída contextual para o quiz e o guia. URLs, canonicals, textos, fontes e FAQs preservados. O envio de contacto e os eventos de conversão ficam para validação própria.
+- F02 / F03 EM EXECUÇÃO: build Next concluído. Playwright validou os sete serviços a 1440 px e a 390 px, incluindo um H1 por rota, ausência de transbordamento global, destinos únicos dos quatro atalhos, clique em Documentos, ligação ao quiz, favicon e noindex. Capturas locais inspecionadas em ambos os formatos. ESLint ainda indisponível neste Next.js.
