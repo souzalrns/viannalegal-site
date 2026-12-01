@@ -266,3 +266,14 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .service-next h2 { flex-basis: 100%; margin: 0; }
 
 #library-results-heading { scroll-margin-top: 6rem; }
+
+/* Aviso de cookies: cartão pequeno no canto, sem overlay, sem bloquear a leitura */
+.cookie-card { position: fixed; left: 16px; bottom: 16px; z-index: 40; max-width: 340px; background: #fff; border: 1px solid var(--borda); border-radius: 12px; padding: 12px 14px; box-shadow: 0 6px 24px rgba(20,58,47,.14); font-size: .85rem; line-height: 1.4; color: var(--texto); }
+.cookie-card p { margin: 0 0 10px; }
+.cookie-card a { color: var(--verde); text-decoration: underline; }
+.cookie-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cookie-actions button { height: 40px; border-radius: 8px; border: 1.5px solid var(--verde); background: #fff; color: var(--verde); font: 600 .85rem var(--font-body); cursor: pointer; }
+.cookie-actions button:last-child { background: var(--verde); color: #fff; }
+.cookie-actions button:focus-visible, .cookie-prefs:focus-visible { outline: 2px solid var(--dourado-escuro); outline-offset: 2px; }
+.cookie-prefs { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
+@media (max-width: 640px) { .cookie-card { left: 10px; right: 84px; bottom: 10px; max-width: none; } }

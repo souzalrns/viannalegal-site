@@ -1,4 +1,5 @@
 import { NAV_ITEMS } from "@/lib/site-config";
+import { CookiePrefsButton } from "@/components/cookie-consent";
 
 export function SiteFooter() {
   return (
@@ -20,6 +21,9 @@ export function SiteFooter() {
             ))}
             <li>
               <a href="/politica-privacidade">Política de Privacidade</a>
+            </li>
+            <li>
+              <CookiePrefsButton />
             </li>
           </ul>
         </div>
