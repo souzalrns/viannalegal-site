@@ -1,15 +1,15 @@
 /** @type {import('next').NextConfig} */
 // Cabeçalhos de segurança: os mesmos do site actual (vercel.json da raiz), mais
-// o que esta versão precisa. Sem Google Analytics nem Google Fonts aqui; o
-// formulário de contacto fala com a API do Web3Forms (connect-src). O Next
+// o que esta versão precisa. Google Analytics 4 (gtag, ver app/layout.tsx) está
+// permitido em script-src e connect-src; sem Google Fonts aqui. O formulário de contacto fala com a API do Web3Forms (connect-src). O Next
 // injecta scripts inline para a hidratação, daí o 'unsafe-inline' em script-src.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self'",
-  "connect-src 'self' https://api.web3forms.com",
+  "connect-src 'self' https://api.web3forms.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
