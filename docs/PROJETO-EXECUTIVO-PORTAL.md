@@ -1,0 +1,42 @@
+# Projeto executivo — Portal jurídico Kathia Vianna
+Versão inicial 2026-12-01. Escopo exclusivo: next-app/. Vite publicado intocável. Marca profissional Kathia Vianna — Advogada, monograma KV original; domínio ViannaLegal.com.br. Não redesenhar marca. Prioridade máxima: tráfego orgânico qualificado, captação, conversão, SEO, GEO, AEO e recomendações por IA, sem prometer posicionamento.
+## Governança
+Este documento complementa, não substitui, o Projeto-Mestre e documentação existente. Reconciliar inventários antes de excluir ou fundir conteúdo. IDs permanentes; estados PENDENTE, EM EXECUÇÃO, BLOQUEADO, CONCLUÍDO. Para concluir, registrar evidência, arquivos, testes, commit/PR, data e responsável. Não apagar histórico. Não alterar produção, DNS ou indexação pública de preview sem aprovação. Revisão jurídica por Kathia antes de publicação. Sem promessas de resultados, urgência artificial ou avaliações inventadas. Alterações de desenvolvimento autorizadas; aprovação visual e publicação são gates separados.
+## Backlog inicial
+Todos os itens abaixo estão PENDENTES até comprovação.
+| ID | Entrega | Aceitação |
+|---|---|---|
+| A01 | Inventário Next.js, rotas, componentes, documentação e branches | Mapa real, conflitos e reaproveitamento documentados |
+| A02 | Baseline SEO, HTML, desempenho, acessibilidade e conversão | Métricas e evidências reproduzíveis |
+| A03 | Reconciliar Projeto-Mestre, inventários Vite/Next e backlog existente | Matriz de cobertura sem perda de conhecimento |
+| B01 | Tokens visuais e KV original | Identidade profissional consistente, contraste AA |
+| B02 | Componentes editoriais compartilhados | Server components por padrão; responsivos |
+| B03 | Guia piloto com capa, 18 capítulos, índice lateral e navegação contextual | Desktop/mobile, teclado, âncoras, HTML completo; conteúdo demonstrativo identificado |
+| B04 | Biblioteca temática e pesquisa | Descoberta por assunto e intenção, sem páginas órfãs |
+| B05 | Home e navegação global | Marca KV evidente, acesso a serviços, biblioteca e ferramentas |
+| B06 | Artigo especializado e páginas de serviço | Autoria, fontes, atualização, CTA contextual |
+| B07 | Ferramentas, custos, contato, institucional e 404 | Coerência visual e funcional |
+| C01 | Mapa de intenções e clusters Brasil/Portugal | Consultas, páginas-alvo, intenção, lacunas e canibalização |
+| C02 | Inventário e recuperação dos textos antigos e novos | Contagem de palavras por conteúdo, origem, decisão e destino |
+| C03 | Guia central de 18 capítulos | Cobertura completa, sem meta artificial de tamanho |
+| C04 | Artigos especializados, glossário, legislação, FAQs | Cobertura do Projeto-Mestre, fontes primárias e revisão jurídica |
+| C05 | Fluxo editorial e atualização legislativa | Autor/revisor reais, datas, fontes, histórico |
+| D01 | SEO técnico | HTML sem JS, canonicals, sitemap, robots, redirects, metadados, status HTTP |
+| D02 | SEO on-page e links internos | H1, títulos, intenção, breadcrumbs e links rastreáveis |
+| D03 | Dados estruturados | Schema válido e fiel ao conteúdo visível; Person, WebSite, Article, BreadcrumbList quando aplicável |
+| D04 | GEO/AEO | Respostas diretas, entidades consistentes, fontes oficiais, conteúdo citável e acessível |
+| D05 | Descoberta por IA | Auditar políticas de crawlers, acesso público, referências externas legítimas; sem garantia de recomendação |
+| D06 | Autoridade externa | Perfis profissionais coerentes, menções e links legítimos, sem spam |
+| E01 | Jornada de conversão | CTA contextual, formulários e WhatsApp testados, sem padrões manipulativos |
+| E02 | Qualificação de leads | Quiz e formulários com minimização de dados e consentimento quando necessário |
+| E03 | Mensuração | Eventos de conversão, atribuição, Search Console, analytics e CRM quando disponíveis; privacidade |
+| E04 | Otimização contínua | Taxas de conversão e qualidade de leads, testes com hipóteses |
+| F01 | Performance e acessibilidade | CWV alvo LCP <=2,5s, INP <=200ms, CLS <=0,1 no p75 quando houver dados reais; WCAG 2.2 AA como alvo |
+| F02 | Testes | Build, lint, tipos, links, schema, Playwright desktop/mobile, HTML sem JS |
+| F03 | Preview e aprovação | Comparativo visual e checklist; preview noindex |
+| F04 | Migração | Mapa de URLs, redirects, rollback, aprovação explícita |
+| F05 | Pós-publicação | Monitorar indexação, erros, tráfego, leads e citações/recomendações em IA com amostra documentada |
+## Ordem
+A01-A03; B01-B03 (aprovação piloto); B04-B07; C01-C05 em paralelo com D/E conforme dependências; F01-F03 continuamente; F04 somente após autorização; F05 após lançamento. SEO/GEO/AEO e conversão são critérios transversais desde o primeiro componente, não etapas tardias.
+## Registro
+2026-12-01: escopo, marca e direção visual aprovados pelo titular do projeto. Auditoria visual Vite disponível em docs/auditoria-visual/ (PR #69); não representa o Next.js. Nenhuma implementação Next.js comprovada por este documento ainda.
