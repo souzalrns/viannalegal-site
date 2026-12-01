@@ -230,7 +230,11 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .article-breadcrumb { font-size:.85rem; margin-bottom:2rem; color:var(--texto-suave); }
 .editorial-article article { line-height:1.85; }
 .article-related { border-top:1px solid var(--borda); margin-top:3rem; padding:1rem 0; }
-.article-related ul { padding-left:1.2rem; }
+.article-related-posts { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.article-related-posts li { padding: .85rem 1rem; border: 1px solid var(--borda); border-radius: .5rem; }
+.article-related-posts a { font-weight: 600; }
+.article-related-posts p { margin: .25rem 0 0; color: var(--texto-suave); font-size: .9rem; }
+.article-resource-links { padding-left: 1.2rem; }
 :focus-visible { outline:3px solid var(--dourado-escuro); outline-offset:3px; }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn,.whatsapp-float { transition:none; } }
 .site-header .mobile-menu { max-height:calc(100dvh - 5rem); overflow-y:auto; }

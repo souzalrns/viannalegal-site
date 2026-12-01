@@ -35,7 +35,7 @@ export function EditorialGuide({ content }: { content: ContentPiece }) {
         </div>
         <aside className={styles.context}>
           <p className={styles.eyebrow}>Recursos relacionados</p>
-          <ul><li><a href="/documentos">Documentos necessários</a></li><li><a href="/quanto-custa">Taxas oficiais</a></li><li><a href="/blog">Artigos sobre prazos e acompanhamento</a></li></ul>
+          <ul><li><a href="/documentos">Documentos necessários</a></li><li><a href="/quanto-custa">Taxas oficiais</a></li><li><a href="/prazos-e-acompanhamento">Prazos e acompanhamento</a></li></ul>
           <div className={styles.resource}><h2>Qual é a sua via?</h2><p>Conheça as vias de nacionalidade e os requisitos aplicáveis.</p><a className="btn btn-gold" href="/cidadania-portuguesa">Consultar as vias</a></div>
         </aside>
       </div>

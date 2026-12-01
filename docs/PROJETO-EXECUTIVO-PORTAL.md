@@ -100,3 +100,8 @@ Preview inspecionado: https://viannalegal-site-ht7m-5rdccnive-souza-vianna.verce
 
 - B04 / D02 EM EXECUÇÃO: 49 artigos agrupados em cinco temas visíveis, com filtro combinável com a pesquisa. O guia mantém destaque próprio. Os 49 cartões e ligações continuam no HTML inicial e as URLs foram preservadas. A classificação dos artigos existentes em `next-app/content/library-topics.ts` é editorial e admite novos artigos no catálogo mesmo antes da sua classificação.
 - F02: build e Playwright em computador e telemóvel. Cinco temas testados com 5, 9, 10, 8 e 17 artigos, respetivamente. A combinação de «certidoes» com Documentos e genealogia devolveu seis artigos. A verificação sem JavaScript confirmou os 49 cartões.
+
+### Ligações internas entre artigos — 2026-12-01 · PR #70
+
+- B06 / D02: cada um dos 49 artigos do catálogo indica até três leituras do mesmo tema. A ordem prioriza artigos já citados no corpo, quando existem. O tema aparece no cabeçalho, o nome da biblioteca coincide com o breadcrumb estruturado e o guia aponta diretamente para Prazos e acompanhamento.
+- F02: build e Playwright. Confirmados 49 artigos com HTTP 200 e três sugestões únicas do mesmo tema, sem autorreferência e sem JavaScript. Capturas e cliques verificados em computador e telemóvel. URLs, canonicals e corpos dos artigos preservados.

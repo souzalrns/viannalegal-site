@@ -1,3 +1,4 @@
+import { libraryTopics } from "@/content/library-topics";
 import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -60,6 +61,14 @@ export default async function BlogPostPage({ params }: Props) {
   const citesIrn = content.bodyHtml.includes("quadros do IRN");
 
   const isGuide = slug === "como-tirar-cidadania-portuguesa";
+  const topic = libraryTopics.find(({ slugs }) => slugs.includes(slug));
+  const availableSlugs = new Set(getBlogSlugs());
+  const relatedSlugs = topic?.slugs.filter((candidate) => candidate !== slug && availableSlugs.has(candidate)) ?? [];
+  const relatedPosts = relatedSlugs
+    .sort((a, b) => Number(content.bodyHtml.includes(`href="/blog/${b}"`)) - Number(content.bodyHtml.includes(`href="/blog/${a}"`)))
+    .slice(0, 3)
+    .map(getBlogPost);
+
   return (
     <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
@@ -68,7 +77,7 @@ export default async function BlogPostPage({ params }: Props) {
         dangerouslySetInnerHTML={jsonLd(
           breadcrumbSchema([
             { name: "Início", path: "/" },
-            { name: "Blog", path: "/blog" },
+            { name: "Biblioteca jurídica", path: "/blog" },
             { name: content.h1, path: content.routePath },
           ]),
         )}
@@ -82,7 +91,7 @@ export default async function BlogPostPage({ params }: Props) {
 
       {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
       <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
-      <p className="library-eyebrow">Biblioteca jurídica · Artigo</p>
+      <p className="library-eyebrow">{topic?.label ?? "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
         Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
@@ -104,7 +113,24 @@ export default async function BlogPostPage({ params }: Props) {
           ))}
         </section>
       )}
-      <aside className="article-related" aria-label="Continue a leitura"><h2>Continue a leitura</h2><ul><li><a href="/blog/como-tirar-cidadania-portuguesa">Guia de cidadania portuguesa</a></li><li><a href="/cidadania-portuguesa">Vias de nacionalidade</a></li><li><a href="/blog">Todos os artigos</a></li></ul></aside>
+      <aside className="article-related" aria-labelledby="related-reading">
+        <h2 id="related-reading">Continue a leitura</h2>
+        {relatedPosts.length > 0 && (
+          <ul className="article-related-posts">
+            {relatedPosts.map((post) => (
+              <li key={post.slug}>
+                <a href={post.routePath}>{post.h1}</a>
+                <p>{post.description}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+        <ul className="article-resource-links">
+          <li><a href="/blog/como-tirar-cidadania-portuguesa">Guia de cidadania portuguesa</a></li>
+          <li><a href="/cidadania-portuguesa">Vias de nacionalidade</a></li>
+          <li><a href="/blog">Todos os artigos</a></li>
+        </ul>
+      </aside>
       <p className="meta-line">Conteúdo informativo — não substitui a análise jurídica individual.</p>
       </div>}
     </main>
