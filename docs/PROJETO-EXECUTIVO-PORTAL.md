@@ -326,3 +326,7 @@ C03 / D02 — commit `505cc07`: 783 palavras sobre casamento e união de facto, 
 ### Quarto lote redigido no guia central
 
 C03 / D02 — commit `8c28e8e`: acrescentadas 679 palavras sobre árvore familiar e certidões, preparação e correção de documentos e apresentação do pedido. Mantidos os oito H2 históricos e a lista do passo a passo; novos subtítulos aprofundam as decisões antes da entrega e conduzem aos artigos especializados. A fonte do Portal da Justiça foi acrescentada para os canais de apresentação. O orçamento do lote inclui o material reaproveitado na lista original e será aferido na edição integral das 5.000 palavras. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: custos, prazos, acompanhamento e incidentes.
+
+### Quinto lote redigido no guia central
+
+C03 / D02 — commit `16d57ff`: acrescentadas 692 palavras sobre orçamento, acompanhamento e incidentes. Preservados os oito H2 históricos e os marcadores da fonte única de prazos. Custos e prazos detalhados ficam nas páginas próprias. A consulta online e as suas exceções foram conferidas no Portal da Justiça. Os textos sobre incidentes orientam a leitura da notificação e a preservação de comprovativos, sem publicar prazos processuais genéricos. Estado: texto em desenvolvimento, pendente de revisão jurídica, build e inspeção visual. Próximo bloco: pós-aprovação, FAQ e fontes, seguido da edição integral e da conferência da meta de 5.000 palavras.
