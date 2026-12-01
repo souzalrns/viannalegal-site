@@ -32,12 +32,9 @@ Contexto: o texto foi conferido com a Lei Orgânica 1/2026 (e a Retificação 17
 - **Pergunta:** deve constar no guia? Em que termos?
 - **Opções:** (A) Sim, uma frase com o artigo. (B) Não; só no artigo especializado. (C) Outra: ______
 
-## 5. Quadros de prazos do IRN (outubro de 2026)
-- **Onde:** guia, capítulo 4 «Prazos», e página /prazos-e-acompanhamento (dúvida 2 e 13).
-- **Texto até agora:** prazos para netos, filhos, casamento e naturalização «segundo os quadros do IRN de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais)».
-- **O que falta:** a fonte desses quadros não está nos ficheiros de fontes do projeto; só a atribuição.
-- **Pergunta:** pode confirmar a origem e se ainda valem (ou enviar o documento)? Mantemos o intervalo indicativo?
-- **Opções:** (A) Confirmado, manter. (B) Atualizar com estes valores: ______ (C) Retirar os números e deixar só o método de interpretação.
+## 5. Quadros de prazos do IRN (outubro de 2026): RESOLVIDA (não enviar à Kathia)
+- **Decisão do Luiz (01/12/2026):** a Kathia já confirmou que os prazos de análise são enviados mensalmente pelo IRN aos advogados. É fonte oficial, mas não pública. O site apenas cita os prazos e indica a data da informação («informação do IRN de outubro de 2026»), sem mais perguntas.
+- **Onde aplicar:** guia, capítulo 4 «Prazos», e página /prazos-e-acompanhamento (dúvidas 2 e 13); manter o intervalo indicativo e atualizar a data a cada novo envio mensal.
 
 ## 6. Presunção de português para brasileiros (art. 6.º, n.º 10)
 - **Onde:** guia, capítulos «Netos» e «Naturalização por residência».
