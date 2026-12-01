@@ -15,7 +15,7 @@ export const metadata: Metadata = buildMetadata({
 
 const TRUST = [
   "Advogada inscrita na Ordem dos Advogados (OA 56666p)",
-  "20 anos de advocacia entre o Brasil e Portugal, 10 dedicados à nacionalidade portuguesa",
+  "mais de 20 anos de advocacia entre o Brasil e Portugal, 10 dedicados à nacionalidade portuguesa",
   "Mais de 800 processos acompanhados",
   "Atuação presencial em Portugal",
 ];
