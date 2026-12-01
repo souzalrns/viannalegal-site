@@ -140,3 +140,25 @@ A03 / C02 / C03 — proposta editorial de 18 capítulos para a URL existente `/b
 **Conciliação de inventários.** A lista do repositório, de 29/11, planeia 50 páginas e relata 83 textos Vite no momento do levantamento. O catálogo Next verificado nesta branch tem 49 artigos mais o guia em destaque. Os 190 títulos do Projeto-Mestre constituem o plano editorial ampliado. Os números têm recortes diferentes e serão conciliados por intenção e URL. A lista de 29/11 indica a retirada de «Perguntas finais», mas a peça ainda consta no catálogo Next. Rever o seu destino antes de propor qualquer fusão ou redirecionamento.
 
 **Critério de implementação.** Preservar os oito destinos históricos `#capitulo-1` a `#capitulo-8` durante a migração do índice. Para a primeira expansão, preparar os capítulos 01–03 a partir dos textos existentes e validar a separação de intenções com os artigos de lei e de transição. O texto jurídico expandido e o layout final continuam pendentes de validação.
+
+
+### Metas editoriais dos 12 pilares — 2026-12-01
+
+C01 / C02 / C03 — primeira passagem da matriz editorial após integração do PR #70. Fonte: Projeto-Mestre ampliado de 30/11, anexo do blueprint, secção 2.A, pp. 16–17. As metas são individuais e correspondem ao corpo editorial. O guia central tem meta de 5.000 palavras para o conjunto de 18 capítulos. Medir a extensão atual antes da reescrita e registar a diferença. Decidir destinos por intenção antes de abrir novas URLs.
+
+| Posição no Projeto-Mestre | Pilar | Meta de palavras | Prioridade | Aproveitamento inicial |
+|---|---|---:|---|---|
+| A1 | Todas as vias e como escolher a sua | 5.000 | P0 | Expandir o guia atual em /blog/como-tirar-cidadania-portuguesa. |
+| A2 | Nacionalidade por descendência | 4.500 | P0 | Conciliar hub, serviços de filhos/netos/bisnetos e artigos. Destino próprio por definir. |
+| A3 | Casamento e união de facto | 4.000 | P0 | Conciliar artigo e serviço de cônjuges por intenção. |
+| A4 | Naturalização por residência | 4.000 | P1 | Conciliar artigo e serviço de residência por intenção. |
+| A5 | Nascidos em Portugal, filhos de estrangeiros | 3.000 | P1 | Avaliar aprofundamento do artigo atual sobre filhos nascidos em Portugal. |
+| A6 | Documentos por via | 4.500 | P0 | Conciliar a lista editorial ao serviço de busca e pesquisa genealógica, com intenções distintas. |
+| A7 | Custos da nacionalidade | 3.500 | P0 | Expandir /quanto-custa com fontes por tipo de custo. |
+| A8 | Prazos, fila e acompanhamento | 3.500 | P0 | Expandir /prazos-e-acompanhamento e manter o artigo operativo sobre consulta do pedido. |
+| A9 | Lei da Nacionalidade anotada | 5.000 | P0 | Avaliar expansão da lei anotada já existente na biblioteca. |
+| A10 | Nacionalidade para quem mora no Brasil | 3.500 | P0 | Aprofundar /cidadania-portuguesa/quem-mora-no-brasil. |
+| A11 | Pedido recusado ou parado | 3.000 | P1 | Conciliar os artigos de processo parado e indeferimento/recurso. |
+| A12 | Depois da aprovação | 3.000 | P1 | Aprofundar o artigo geral e preservar a intenção própria do artigo de passaporte. |
+
+Os restantes títulos do anexo mantêm as metas originais. A matriz integral com URLs Vite e Next, extensão atual e decisão editorial continua em execução.
