@@ -1,0 +1,54 @@
+id: viannalegal-guia-a1-lacunas
+version: 1
+deliverable_type: seo_article
+delivery: internal
+objective: >
+  Escrever as 4 lacunas do guia principal de cidadania portuguesa do ViannaLegal, com resposta direta
+  no topo e fonte oficial em cada ponto: (1) posso fazer sozinho ou preciso de assessoria; (2) qual via
+  tende a ser mais rápida no meu caso, sem prometer prazo; (3) documentos básicos de filhos e netos no
+  quadro inicial; (4) acesso visível à checklist em PDF. Não inventar norma: só afirmar o que a fonte
+  primária sustenta; o que não tiver fonte vai marcado como "a confirmar" para a advogada.
+audience: >
+  Brasileiros que querem a cidadania portuguesa e comparam o nosso guia com o de um concorrente.
+knowledge_refs:
+  - skills/marketing/copy_answer_first/SKILL.md
+  - skills/marketing/seo_brief/SKILL.md
+budget:
+  max_steps: 6
+steps:
+  - id: research
+    knowledge:
+      kb: marketing
+      query: \"nacionalidade pedido canais conservatória Portal da Justiça advogado representação certidões netos filhos documentos\"
+    action: research
+    tools_allowed: [read_repo_file]
+    output_artifact: artifacts/01-research.md
+  - id: seo_brief
+    knowledge:
+      kb: marketing
+      query: \"nacionalidade pedido sozinho assessoria via mais rápida prazos documentos filhos netos\"
+    action: seo_brief
+    depends_on: [research]
+    tools_allowed: [read_repo_file]
+    output_artifact: artifacts/02-seo-brief.json
+    output_schema: SeoBrief
+  - id: copy
+    knowledge:
+      kb: marketing
+      query: \"nacionalidade pedido sozinho assessoria via mais rápida prazos documentos filhos netos\"
+    action: copy_answer_first
+    depends_on: [seo_brief]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/02-seo-brief.json]
+    output_artifact: artifacts/03-copy.md
+    output_schema: CopyAnswerFirst
+  - id: critic
+    knowledge:
+      kb: marketing
+      query: \"nacionalidade pedido requisitos fonte artigo lei\"
+    action: critic
+    depends_on: [copy]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/02-seo-brief.json, artifacts/03-copy.md]
+    output_artifact: artifacts/04-critic.json
+    output_schema: CriticReport
