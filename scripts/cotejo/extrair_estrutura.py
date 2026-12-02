@@ -1,7 +1,9 @@
 """Extrai a ESTRUTURA de artigos públicos (título, cabeçalhos, perguntas) para cotejo editorial.
 
 Guarda só URL, título, H1, H2/H3, perguntas (cabeçalhos com "?" e FAQPage em JSON-LD) e
-os links EXTERNOS (URL e texto âncora curto), separados em oficiais e outros.
+os links EXTERNOS (URL e texto âncora curto), separados em oficiais e outros,
+mais sinais de SEO: meta description (até 300 caracteres), meta keywords, canonical, datas, autor
+e o NÚMERO de palavras (o texto do corpo nunca é guardado).
 Nunca guarda o texto dos parágrafos nem valores/números do corpo do artigo.
 Respeita robots.txt e espera pelo menos 1 segundo entre pedidos.
 
@@ -99,6 +101,39 @@ def links_externos(soup: BeautifulSoup, host: str) -> tuple[list[str], list[str]
     return list(dict.fromkeys(oficiais)), list(dict.fromkeys(outros))
 
 
+def meta(soup: BeautifulSoup, *chaves: str) -> str:
+    for c in chaves:
+        t = soup.find("meta", attrs={"name": c}) or soup.find("meta", attrs={"property": c})
+        if t and t.get("content"):
+            return " ".join(t["content"].split())
+    return ""
+
+
+def datas_jsonld(soup: BeautifulSoup) -> tuple[str, str, str]:
+    achados = {"datePublished": "", "dateModified": "", "author": ""}
+
+    def visita(no):
+        if isinstance(no, list):
+            for x in no:
+                visita(x)
+        elif isinstance(no, dict):
+            for k in achados:
+                v = no.get(k)
+                if isinstance(v, dict):
+                    v = v.get("name")
+                if v and not achados[k]:
+                    achados[k] = str(v)
+            for v in no.values():
+                visita(v)
+
+    for s in soup.find_all("script", type="application/ld+json"):
+        try:
+            visita(json.loads(s.string or ""))
+        except (ValueError, TypeError):
+            continue
+    return achados["datePublished"], achados["dateModified"], achados["author"]
+
+
 def estrutura(html: str, host: str = "") -> dict:
     soup = BeautifulSoup(html, "html.parser")
     titulo = soup.title.get_text(strip=True) if soup.title else ""
@@ -107,7 +142,18 @@ def estrutura(html: str, host: str = "") -> dict:
     perguntas = [t for t in subs if t.endswith("?")] + perguntas_jsonld(soup)
     perguntas = list(dict.fromkeys(perguntas))
     of, ou = links_externos(soup, host)
+    pub, mod, autor = datas_jsonld(soup)
+    corpo = soup.find("article") or soup.find("main") or soup.body or soup
+    palavras = len(corpo.get_text(" ", strip=True).split())  # só o número; o texto não é guardado
+    canon = soup.find("link", rel="canonical")
     return {
+        "meta_description": meta(soup, "description", "og:description")[:300],
+        "meta_keywords": meta(soup, "keywords"),
+        "canonical": canon["href"] if canon and canon.get("href") else "",
+        "data_publicacao": pub or meta(soup, "article:published_time"),
+        "data_modificacao": mod or meta(soup, "article:modified_time"),
+        "autor": autor or meta(soup, "author"),
+        "palavras": palavras,
         "titulo": titulo,
         "h1": h1,
         "cabecalhos": " | ".join(subs),
@@ -132,7 +178,9 @@ async def main(sitemap: str, saida: str, limite: int) -> None:
         urls = urls[:limite]
     print(f"{len(urls)} URLs no sitemap", flush=True)
 
-    campos = ["url", "estado", "titulo", "h1", "cabecalhos", "perguntas", "links_oficiais", "links_outros"]
+    campos = ["url", "estado", "titulo", "h1", "cabecalhos", "perguntas",
+              "meta_description", "meta_keywords", "canonical", "data_publicacao", "data_modificacao",
+              "autor", "palavras", "links_oficiais", "links_outros"]
     host_site = dominio(sitemap.replace(",", " ").split()[0])
     cfg = CrawlerRunConfig(verbose=False)
     with open(saida, "w", newline="", encoding="utf-8") as f:
