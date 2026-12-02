@@ -1,0 +1,273 @@
+[
+  {
+    "artigo": "next-app/content/blog/como-tirar-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-conseguir-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-02",
+      "secao": "Vias, documentos, filas, passo a passo, ferramentas e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "vias-para-cidadania-portuguesa",
+        "pergunta": "Quais são as vias para conseguir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais são as vias para conseguir a cidadania portuguesa?",
+        "comparacao": "Organiza as vias principais e liga a leituras específicas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "2. Qual é a sua via",
+        "resposta": "Um brasileiro pode pedir por filiação, como neto de português, por casamento ou união estável, ou por naturalização por residência",
+        "condicao": "A lei prevê modalidades próprias",
+        "passo": "Abra a página da via que corresponde ao seu caso",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "supera",
+        "ganho": "A tabela resolve a dúvida sobre o bisneto sem sugerir atribuição direta ou promessa de deferimento.",
+        "diferencial": "Naturalização que o Governo pode conceder ao descendente de terceiro grau"
+      },
+      {
+        "id": "quanto-tempo-demora-nacionalidade",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "comparacao": "Distingue conservatórias, datas em análise e meses de distância; oferece um recorte datado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "4. Prazos",
+        "resposta": "A espera varia conforme a modalidade e o serviço que analisa o pedido",
+        "condicao": "sujeitos ao serviço e ao mês do quadro",
+        "passo": "comece por verificar o estado e se foi emitida alguma notificação",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — consulta individual do estado; não é fonte para os números da fila"
+        },
+        "resultado": "supera",
+        "ganho": "Separa o que o leitor pode verificar no processo individual e o que a compilação permite inferir. Identifica a falta de acesso público ao original.",
+        "diferencial": "O original de outubro não está disponível para consulta pública"
+      },
+      {
+        "id": "neto-portugues-requisitos",
+        "pergunta": "Como funciona a cidadania portuguesa por neto em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Para neto de português e FAQ sobre netos",
+        "comparacao": "Identifica o ascendente português, a ligação efetiva e documentos. A FAQ resume parte das condições da lei nova.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Netos de portugueses",
+        "resposta": "com nacionalidade portuguesa originária que não a tenha perdido",
+        "condicao": "Para pedidos já pendentes na data da alteração legislativa, confira primeiro a regra transitória",
+        "passo": "comece pela certidão de nascimento da sua mãe",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.os 1 e 3, art. 6.º, n.º 1, als. c) a h), e n.º 10"
+        },
+        "resultado": "supera",
+        "ganho": "Liga a explicação da lei nova à prova das três gerações e demonstra como identificar a certidão em falta.",
+        "diferencial": "É ela que permite comprovar a ligação entre a sua mãe e o seu avô"
+      },
+      {
+        "id": "apresentar-pedido-por-conta-propria",
+        "pergunta": "Preciso de assessoria ou posso conseguir a cidadania portuguesa sozinho?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre apresentar sozinho",
+        "comparacao": "Indica os canais disponíveis a particulares, sem detalhar a cumulação de condições para dispensar presença no consulado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso pedir a cidadania portuguesa por conta própria?",
+        "resposta": "pode apresentar o pedido sem contratar advogado, pelo canal disponível para a sua via",
+        "condicao": "Só há dispensa se a impossibilidade física prolongada ou permanente estiver comprovada e o agente também não puder deslocar-se para recolher a declaração",
+        "passo": "Confira se o canal aceita o seu pedido antes de expedir originais",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º; Lei da Nacionalidade, art. 17.º; Portaria 344/2023 (ligações na secção)"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue os canais, explica a condição consular e orienta quando uma consulta faz sentido, sem tratar advogado como condição geral.",
+        "diferencial": "a presença física do requerente é a regra"
+      },
+      {
+        "id": "taxas-gerais-nacionalidade",
+        "pergunta": "Quanto custa conseguir a cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre custos",
+        "comparacao": "Indica as taxas-base e oferece uma calculadora estadual de documentos, vantagem própria dessa referência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "5. Custos",
+        "resposta": "a atribuição a maior custa €175 e a aquisição ou naturalização a maior custa €250",
+        "condicao": "Nas rubricas gerais",
+        "passo": "tabela de taxas e isenções por via",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN, art. 18.º, itens 2.1.1 e 2.2.1"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "residir-na-uniao-europeia",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre residência na UE",
+        "comparacao": "Responde diretamente com exemplos de países. Não explicita as condições acima de três meses.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso morar noutro país da União Europeia?",
+        "resposta": "a nacionalidade portuguesa dá acesso às regras de livre circulação dos cidadãos da União Europeia",
+        "condicao": "Para estadas superiores a três meses, as condições e os registos variam segundo o país e a situação da pessoa",
+        "passo": "verifique as regras para o seu perfil",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe — direito de residência dos cidadãos europeus"
+        },
+        "resultado": "supera",
+        "ganho": "Diz o que muda para trabalhador, estudante ou pessoa sem atividade, com o passo oficial seguinte.",
+        "diferencial": "se vai trabalhar, estudar ou viver sem atividade profissional"
+      },
+      {
+        "id": "comparar-vias-nacionalidade",
+        "pergunta": "Qual é o caminho mais rápido para conseguir cidadania europeia sendo brasileiro?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre caminho mais rápido",
+        "comparacao": "Oferece dados históricos de filas de filhos e netos, sem mostrar como comparar os atos prévios de duas vias aplicáveis à mesma pessoa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Qual via pode ser mais rápida no meu caso?",
+        "resposta": "separe o tempo de preparação da espera depois da entrega",
+        "condicao": "Só compare vias cujos requisitos você pode comprovar",
+        "passo": "anote essa etapa antes de comparar as filas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º e 3.º, para elegibilidade nos dois percursos do exemplo"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra por que a preparação documental pode mudar a ordem das opções de uma pessoa, sem prometer qual pedido será decidido primeiro.",
+        "diferencial": "a via pelo casamento ainda depende de verificar a transcrição"
+      },
+      {
+        "id": "requisito-temporal-casamento",
+        "pergunta": "A cidadania portuguesa por casamento exige tempo de união?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre tempo de união",
+        "comparacao": "Distingue casamento e união e aponta a etapa do registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Casamento e união de facto",
+        "resposta": "mais de três anos e que a declaração seja prestada enquanto o casamento subsiste",
+        "condicao": "exige mais de três anos à data da declaração e uma decisão judicial de reconhecimento emitida pelo tribunal competente",
+        "passo": "confirme se o casamento já consta do registo civil português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 3.º, n.os 1, 3 e 4"
+        },
+        "resultado": "supera",
+        "ganho": "Acrescenta quando a declaração deve ser feita e explica o papel da decisão brasileira confirmada em Portugal, prática já validada.",
+        "diferencial": "serve a decisão judicial brasileira confirmada em Portugal"
+      },
+      {
+        "id": "certidao-que-prova-cada-elo",
+        "pergunta": "Qual certidão comprova cada elo quando o progenitor intermediário nasceu no Brasil?",
+        "origem": "corpo",
+        "secao_concorrente": "Para neto de português",
+        "comparacao": "Lista três gerações; a utilidade aumenta ao distinguir o que prova cada certidão e qual documento ainda obter.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Netos de portugueses",
+        "resposta": "É ela que permite comprovar a ligação entre a sua mãe e o seu avô",
+        "condicao": "Se o progenitor nasceu no estrangeiro, a certidão dele deve ser apresentada",
+        "passo": "comece pela certidão de nascimento da sua mãe",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718696",
+          "referencia": "Regulamento, arts. 10.º-A, n.º 3, e 37.º, e instruções do Modelo 1D (05/2026)"
+        },
+        "resultado": "supera",
+        "ganho": "Evita começar pelo documento já identificável e torna a lacuna documental visível num caso familiar concreto.",
+        "diferencial": "Os serviços podem obter o assento quando conseguirem identificá-lo"
+      },
+      {
+        "id": "checklist-documentos-por-via",
+        "pergunta": "O que devo decidir antes de encomendar certidões?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos e chamada para a checklist",
+        "comparacao": "Oferece uma checklist externa de descendência. Uma sequência pública pode orientar a primeira decisão sem sair do guia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Checklist antes de encomendar certidões",
+        "resposta": "Escolha a via e o regime",
+        "condicao": "Se já havia um procedimento pendente em 19 de maio de 2026",
+        "passo": "guarde os comprovativos da apresentação antes de aplicar uma lista feita para a lei nova",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º, n.º 2, para a escolha do regime na etapa 1"
+        },
+        "resultado": "supera",
+        "ganho": "Checklist web começa pela via e pelo regime, e orienta o leitor a verificar o que já tem antes de comprar certidões.",
+        "diferencial": "Anote a divergência concreta antes de encomendar uma nova via ou pedir retificação"
+      },
+      {
+        "id": "periodos-interpolados-residencia-brasileiros",
+        "pergunta": "Períodos separados de residência legal contam para brasileiros?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Cidadania portuguesa por naturalização",
+        "comparacao": "Explica os sete anos da modalidade geral. A soma de períodos com intervalos é uma necessidade ligada à mesma decisão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Naturalização por residência",
+        "resposta": "a lei permite somar períodos seguidos ou interpolados",
+        "condicao": "que decorram num intervalo máximo de nove anos",
+        "passo": "Faça a linha do tempo com os comprovativos de cada período",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 15.º, n.os 1 e 3"
+        },
+        "resultado": "supera",
+        "ganho": "Explica como organizar períodos interrompidos antes de contar elegibilidade.",
+        "diferencial": "Faça a linha do tempo com os comprovativos de cada período"
+      },
+      {
+        "id": "manter-nacionalidade-brasileira",
+        "pergunta": "Vou perder a nacionalidade brasileira se me tornar português?",
+        "origem": "oportunidade",
+        "secao_concorrente": "O que a cidadania portuguesa garante ao brasileiro",
+        "comparacao": "O bloco foca os benefícios europeus. A outra referência editorial trata expressamente a perda da nacionalidade brasileira.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Vou perder a nacionalidade brasileira se me tornar português?",
+        "resposta": "A simples aquisição da nacionalidade portuguesa não causa a perda da nacionalidade brasileira",
+        "condicao": "Se o seu caso envolve uma renúncia anterior ou uma terceira nacionalidade",
+        "passo": "consulte o guia sobre dupla nacionalidade",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "referencia": "Emenda Constitucional brasileira n.º 131/2023, art. 1.º, que altera o art. 12, § 4.º da Constituição"
+        },
+        "resultado": "equivale"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como tirar cidadania portuguesa brasileiros 2026 guia requisitos documentos netos prazos",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-portuguesa-para-brasileiros",
+      "comparacao_final": "Para um brasileiro que precisa escolher uma via e decidir o próximo passo, escolheria este guia. A Cidadania e Visto é mais útil para obter uma estimativa estadual com calculadora. O Exame Nacionalidade explica dupla nacionalidade e caminhos do Brasil em linguagem direta. A ViannaLegal combina regra transitória, quadro de prova por geração, distinção dos canais e da presença consular, e exemplo que separa a preparação da fila. Cada exceção determinante tem fonte oficial próxima e o leitor tem um próximo passo sem depender de contratar assistência.",
+      "ganhos": [
+        "apresentar-pedido-por-conta-propria",
+        "certidao-que-prova-cada-elo",
+        "comparar-vias-nacionalidade",
+        "residir-na-uniao-europeia"
+      ]
+    }
+  }
+]

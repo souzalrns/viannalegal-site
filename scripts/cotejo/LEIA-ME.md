@@ -14,3 +14,5 @@ Actions → «Cotejo - extrair estrutura de artigos (Crawl4AI)» → Run workflo
 - Respeita o `robots.txt` (linhas `bloqueado_robots` ficam registadas) e espera 1 s entre pedidos.
 - É para cotejar perguntas e estrutura. Os valores e as normas confirmam-se sempre na fonte primária, nunca no concorrente.
 - Não testado contra o site real na criação: o primeiro passo é o teste de 10 URLs.
+
+Use o [método de revisão editorial](METODO-COTEJO-LACUNAS.md) para ler as páginas, aprovar cobertura pergunta a pergunta e demonstrar os ganhos no HTML da ViannaLegal. A extração estrutural é uma entrada desse trabalho.

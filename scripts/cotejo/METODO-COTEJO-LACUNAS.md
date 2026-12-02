@@ -1,38 +1,71 @@
-# Método de lacunas: cada artigo contra a concorrência
+# Cotejo editorial com a Cidadania e Visto
 
-Objetivo: que nenhum artigo nosso fique atrás da concorrência em perguntas e informação. A revisão deixa de ser pontual e passa a ter o mesmo passo-a-passo em todos os artigos.
+Entregar num único PR a leitura comparativa, a revisão das páginas, a validação do HTML e as decisões que ainda dependem de terceiros. O objetivo é cobrir as perguntas úteis da Cidadania e Visto e demonstrar pelo menos um ganho concreto por página comparada para o leitor brasileiro.
 
-## Passos (por artigo)
-1. **Triagem automática** (`lacunas.py`). Compara com o nosso MDX: cabeçalhos e perguntas do concorrente (já extraídos por `extrair_estrutura.py`), fontes oficiais que ele cita e nós não, extensão e data de atualização, e pesquisas reais do Search Console sem título nosso que as trate (`--gsc`). Mapa dos artigos em `mapa-artigos.csv`.
-2. **Leitura humana ou de agente** das páginas do concorrente. A triagem só vê cabeçalhos; profundidade como «justificação judicial» ou «Torre do Tombo» só se vê lendo o corpo. Cada ponto lido entra em `--termos`, e os elementos (checklist, calculadora, teste, sumário) em `--elementos`; o relatório diz OK ou FALTA.
-3. **Registo de respostas** (`--respostas`). Para cada pergunta da concorrência: onde está a resposta no nosso artigo, se é `direta` ou `via_link`, e a fonte que a sustenta. `parcial`, `ausente` ou sem fonte contam como aberta. O vocabulário só serve de triagem e nunca prova resposta.
-3b. **Elementos na página renderizada** (`--pagina`). Quiz, checklist, índice, data, autoria e chamadas à ação conferem-se no HTML gerado, não no MDX.
-4. **Pesquisas reais** (Search Console, ver `docs/planejamento/SEARCH-CONSOLE-2026-11-30.md`): o artigo responde às pesquisas em que já aparecemos?
-5. **Fonte primária** para cada lacuna aceite (lei, RERN, portal oficial). Sem fonte, a lacuna fica registada e não entra no artigo.
-6. **Oportunidade**: perguntas que a concorrência também não responde, só com fonte oficial.
-7. **Redação nas nossas palavras**; nada copiado do concorrente.
-8. **Porta de qualidade**: repetir `lacunas.py ... --maximo 0 --respostas respostas.csv --pagina out/.../index.html` e anexar o resultado no PR. Falhas abertas devem ser zero ou justificadas uma a uma.
+## Da pesquisa ao PR
+
+1. **Mapear as páginas reais.** Em `mapa-artigos.csv`, ligar cada MDX à página mais relevante da Cidadania e Visto. Usar várias URLs quando cobrem intenções diferentes do mesmo artigo. Acrescentar ao registo os destinos canónicos já definidos no Projeto Executivo e no Projeto Mestre. Usar o CSV do workflow «Cotejo - extrair estrutura de artigos» (artefacto `estrutura-csv`, 14 dias). Se o conteúdo da página mudou, atualizar a extração antes do fecho.
+2. **Ler o corpo do concorrente.** Percorrer a página pública e registar o que ela de facto explica, o que fica incompleto, as exceções e quais ferramentas funcionam. Registar a data e a secção do cotejo de cada ponto, com avaliação em palavras próprias. Incluir perguntas do corpo que a extração não encontrou e oportunidades concretas. Confrontar as consultas do Search Console, quando disponíveis. O concorrente serve para medir a cobertura e a utilidade. Para valores e regras jurídicas, consultar a fonte primária.
+3. **Dar um destino principal a cada intenção.** Reutilizar o mesmo identificador de intenção entre as páginas do lote. Concentrar os detalhes no responsável já definido no portal e encaminhar o leitor a partir das demais. Só usar `via_link` se a ligação partir da secção pertinente e o destino renderizado responder à pergunta. Rever conflitos também com artigos fora do lote.
+4. **Pesquisar, escrever e validar na mesma execução.** Para cada pergunta, conferir a fonte primária com artigo, edição ou data, o regime aplicável, e o registo de validação da Kathia em `docs/DUVIDAS.md`. Escrever a resposta logo no início, a condição que pode mudar a decisão e um próximo passo. Para ganhar utilidade, acrescentar apenas o que ajuda: exemplo brasileiro, quadro de decisões, documento que prova cada elo, recurso testado ou explicação de uma exceção. Manter a autoria e a data de revisão, o CTA de acordo com o contexto, a meta orientadora de extensão e as fontes junto às afirmações. Guardar as perguntas dependentes de fonte em `docs/DUVIDAS.md`. Manter as regras do projeto sobre formulários e pagamentos do IRN e sobre idade do RG.
+5. **Validar no HTML.** Executar o build da mesma revisão. Conferir os trechos registados, a FAQ visível e no JSON-LD, os marcadores, os links e os elementos que o leitor vai usar. Testar em navegador links, ferramentas e CTAs incluídos. Rever cada comparação no relatório antes de aprovar: um trecho real ainda pode ser genérico, uma fonte oficial pode não provar a afirmação e o trecho escolhido pode omitir uma exceção. Corrigir até passar. Se uma fonte externa impedir o fecho, documentar o item e deixar a execução com código 1.
+6. **Tomar a decisão final por artigo.** Pesquisar na web a pergunta que o público brasileiro faria e ler a melhor alternativa pertinente, além da Cidadania e Visto. Só fechar quando a resposta a ambas for sim: «Entre os melhores artigos encontrados na internet para esta pergunta, este é o melhor?» e «É o artigo que eu escolheria recomendar ao leitor e citar como referência?». Justificar com uma diferença verificável, olhando cobertura, fonte, clareza, próximos passos e ferramentas quando forem relevantes. Se alguma resposta for não, corrigir os pontos e repetir a avaliação na mesma revisão. Anexar o relatório, a lista de páginas e o critério usado no PR.
 
 ## Como correr
+
+Triagem inicial ou consulta de relatórios antigos (sem decisão de aprovação):
+
+```bash
+python scripts/cotejo/lacunas.py --csv estrutura.csv --mapa scripts/cotejo/mapa-artigos.csv --saida triagem.md
 ```
-python scripts/cotejo/lacunas.py --csv estrutura.csv --mapa scripts/cotejo/mapa-artigos.csv --saida relatorio.md
-python scripts/cotejo/lacunas.py --csv estrutura.csv --artigo next-app/content/blog/X.mdx --url https://... --termos "termo a;termo b" --elementos "checklist;calculadora" --gsc pesquisas.csv --maximo 0
+
+Revisão por evidências, a partir da raiz do repositório, com BeautifulSoup instalado:
+
+```bash
+cd next-app && npm run build
+cd ..
+python scripts/cotejo/lacunas.py \
+  --csv estrutura.csv --mapa mapa-do-lote.csv \
+  --revisao revisao-do-lote.json --html-dir next-app/.next/server/app \
+  --maximo 0 --saida revisao-do-lote.md
 ```
-`estrutura.csv` sai do workflow «Cotejo - extrair estrutura de artigos» (artefacto `estrutura-csv`, 14 dias).
 
-## Limites
-- Compara vocabulário, não o sentido. «Tratado» só diz que o tema está num título nosso, não que a resposta é boa.
-- Não substitui a validação jurídica.
-- O teste de fontes compara domínio e caminho; um link equivalente noutro domínio (ex.: página em vez de PDF) conta como em falta. Rever à mão.
-- Porta estrita: se uma URL do mapa não estiver no CSV, ou a extração não estiver ok, o script termina com código 2. Um zero sem comparação não vale.
-- `--termos` e `--elementos` aceitam alternativas com `|` (ex.: `retificação|corrigir certidões`).
-- Cabeçalhos de layout (newsletter, relacionados, mais lidas) e links oficiais repetidos são ignorados.
+Para uma página, substituir `--mapa` por `--artigo next-app/content/blog/X.mdx --url https://www.cidadaniaevisto.com.br/blog/...`. Repetir `--url` se preciso. `--html-dir` serve também para localizar os destinos internos e aceita a pasta `out/` quando o build é exportado. `--pagina` permite indicar o HTML de um único artigo explicitamente. `--gsc` recebe consultas, impressões e posição. `--termos` e `--elementos` aceitam listas separadas por `;` e alternativas separadas por `|`. Em revisão estrita, termos, títulos e links oficiais do concorrente são diagnóstico. Os elementos explicitamente pedidos são procurados no texto renderizado e devem ter o funcionamento testado em navegador se forem interativos.
 
-## Lições da revisão por 14 agentes e do reensaio do GPT (02/12/2026)
+## Registo JSON
 
-1. **Higiene automática (sempre ligada).** O script confere, sem concorrente: marcadores `{{...}}` por resolver na página renderizada, FAQ visível contra o FAQPage do JSON-LD (e `faq: []` vazio no frontmatter), links internos sem destino (inclui rotas dinâmicas `[slug]`, validadas contra os dados) e promessas ou claims de posicionamento («garantido», «fonte única», «o melhor»...). Cada alerta conta como falha até ser corrigido ou justificado.
-2. **Revisão por agentes: só com resumo.** Gerar o resumo com `resumo-guia.py` e dá-lo a cada revisor; o artigo só se abre para conferir um ponto (grep). Sem isto, cada agente relê tudo: a corrida de 14 agentes custou cerca de 94 a 102 mil tokens por agente.
-3. **Unanimidade não é prova.** Agentes com o mesmo resumo, modelo e pedido concordam entre si. Toda afirmação de um agente (por exemplo «a FAQ já responde») confirma-se com grep no texto antes de entrar no relatório. Na corrida, um agente errou ao dizer que achava «sozinho» na FAQ.
-4. **Teto de consumo antes de lançar.** Lançar em ondas de 4 agentes, medir o consumo da primeira onda e só então decidir as seguintes. Lançar 14 em paralelo não permite parar a meio.
-5. **Resposta só conta com norma.** Para cada pergunta de decisão («posso fazer sozinho?», «via mais rápida?»), a resposta cita o artigo (ex.: Regulamento da Nacionalidade, art. 31.º) ou fica marcada «a confirmar»; fonte de portal que não trata do ponto («a página não diz») não sustenta a resposta.
-6. **Ordem de leitura de um artigo novo:** `resumo-guia.py` → `lacunas.py` (com `--pagina`, `--respostas`, `--termos`, `--elementos`) → revisão por papéis (compliance, ai_visibility, critic_item13, lider_site_seo no mínimo) → texto → `lacunas.py --maximo 0`.
+Uma lista de objetos, um por par `artigo` / `url`. Cada objeto tem `leitura` com `data` (AAAA-MM-DD) e `secao` inspecionada, e uma lista `pontos`. Cada ponto tem `id` estável (slug da intenção), `pergunta`, `origem`, `secao_concorrente`, `comparacao` (resumo próprio do que a referência cobre ou deixa em aberto) e `estado`.
+
+| Campo | Como preencher |
+|---|---|
+| `origem` | `csv` para cada pergunta exportada, com a pergunta exata. `corpo` para pontos encontrados na leitura. `oportunidade` para uma necessidade que a referência não cobre. Registar pelo menos um ponto além do CSV. |
+| `estado` | `validado`, `pendente` ou `excluido`. Para `pendente`, indicar em `motivo` o que falta. Usar `excluido` apenas se a intenção estiver fora do escopo e justificar em `motivo`. Ausência de fonte ou de resposta fica pendente. |
+| `tipo`, `destino`, `secao` | `direta` na própria página ou `via_link` no destino principal. Usar o caminho canónico no portal e o título visível da resposta. Para `via_link`, indicar também `secao_origem`; o HTML deve conter uma ligação nessa secção. |
+| `resposta`, `condicao`, `passo` | Trechos literais do **nosso** HTML na secção indicada. Se não existir condição relevante, justificar em `sem_condicao`. |
+| `fonte` | Objeto com `referencia` precisa e `url` institucional ou `arquivo` primário em `docs/fontes/`. A secção tem de mostrar a referência ou conter o link. Confirmar manualmente que a fonte sustenta a afirmação. |
+| `resultado` | `equivale` ou `supera`. Para `supera`, explicar em `ganho` como o leitor toma uma decisão melhor e indicar em `diferencial` o trecho do nosso HTML que o demonstra. Pelo menos um ponto deve comprovar ganho em cada comparação. |
+
+Modelo de ponto em aberto, sem publicar nem dar crédito a uma resposta ainda ausente:
+
+```json
+{
+  "id": "apresentar-pedido-por-conta-propria",
+  "pergunta": "Preciso de assessoria ou posso conseguir a cidadania portuguesa sozinho?",
+  "origem": "csv",
+  "secao_concorrente": "Perguntas Frequentes sobre Cidadania Portuguesa",
+  "comparacao": "A referência responde em termos de canais. O leitor também precisa distinguir a apresentação por correio da presença pessoal no consulado.",
+  "estado": "pendente",
+  "motivo": "Falta a resposta direta e verificável no HTML."
+}
+```
+
+### Decisão final por artigo
+
+Incluir `decisao_final` em apenas um dos pares de cada artigo. O fecho usa todos os pares desse artigo na execução. Registar `consulta` (pesquisa real), `url_alternativa` (uma página pertinente de outro site), `comparacao_final` (diferença que decide a escolha), e os booleanos `melhor_entre_consultados` e `recomendaria`. Com dois `true`, indicar em `ganhos` os IDs que provam a escolha no HTML. Com qualquer `false`, listar as correções em `melhorias`. A escolha vale para as páginas consultadas e para a pergunta pesquisada.
+
+### Critério de aprovação
+
+- **Código 0**, em revisão com `--maximo 0`, significa que os registos, os trechos do HTML, a higiene, os ganhos e a decisão final passaram nos testes automáticos. A validade jurídica e o mérito de cada comparação continuam a exigir a revisão do PR.
+- **Código 1** indica evidência ou cobertura em falta. `--respostas` continua legível em triagem para consulta histórica, sem servir como prova.
+- **Código 2** indica entrada inválida, HTML da página auditada ausente ou sem correspondência canónica, URL sem extração ou nenhuma página comparada. Uma triagem concluída não é uma aprovação editorial.
+- O script não copia nem armazena o corpo do concorrente. A leitura comparativa e a conferência das fontes são feitas na própria revisão. Confirme afirmações de revisores automáticos com `rg` no texto ou verificação no HTML. Use `resumo-guia.py` para limitar leituras repetidas, e reabra o trecho original quando precisar confirmar algo.
