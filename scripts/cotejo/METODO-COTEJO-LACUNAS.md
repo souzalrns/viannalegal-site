@@ -27,3 +27,12 @@ python scripts/cotejo/lacunas.py --csv estrutura.csv --artigo next-app/content/b
 - Porta estrita: se uma URL do mapa não estiver no CSV, ou a extração não estiver ok, o script termina com código 2. Um zero sem comparação não vale.
 - `--termos` e `--elementos` aceitam alternativas com `|` (ex.: `retificação|corrigir certidões`).
 - Cabeçalhos de layout (newsletter, relacionados, mais lidas) e links oficiais repetidos são ignorados.
+
+## Lições da revisão por 14 agentes e do reensaio do GPT (02/12/2026)
+
+1. **Higiene automática (sempre ligada).** O script confere, sem concorrente: marcadores `{{...}}` por resolver na página renderizada, FAQ visível contra o FAQPage do JSON-LD (e `faq: []` vazio no frontmatter), links internos sem destino (inclui rotas dinâmicas `[slug]`, validadas contra os dados) e promessas ou claims de posicionamento («garantido», «fonte única», «o melhor»...). Cada alerta conta como falha até ser corrigido ou justificado.
+2. **Revisão por agentes: só com resumo.** Gerar o resumo com `resumo-guia.py` e dá-lo a cada revisor; o artigo só se abre para conferir um ponto (grep). Sem isto, cada agente relê tudo: a corrida de 14 agentes custou cerca de 94 a 102 mil tokens por agente.
+3. **Unanimidade não é prova.** Agentes com o mesmo resumo, modelo e pedido concordam entre si. Toda afirmação de um agente (por exemplo «a FAQ já responde») confirma-se com grep no texto antes de entrar no relatório. Na corrida, um agente errou ao dizer que achava «sozinho» na FAQ.
+4. **Teto de consumo antes de lançar.** Lançar em ondas de 4 agentes, medir o consumo da primeira onda e só então decidir as seguintes. Lançar 14 em paralelo não permite parar a meio.
+5. **Resposta só conta com norma.** Para cada pergunta de decisão («posso fazer sozinho?», «via mais rápida?»), a resposta cita o artigo (ex.: Regulamento da Nacionalidade, art. 31.º) ou fica marcada «a confirmar»; fonte de portal que não trata do ponto («a página não diz») não sustenta a resposta.
+6. **Ordem de leitura de um artigo novo:** `resumo-guia.py` → `lacunas.py` (com `--pagina`, `--respostas`, `--termos`, `--elementos`) → revisão por papéis (compliance, ai_visibility, critic_item13, lider_site_seo no mínimo) → texto → `lacunas.py --maximo 0`.
