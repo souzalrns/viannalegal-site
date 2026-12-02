@@ -27,6 +27,7 @@ nosso, não que a resposta é boa. Leitura da resposta e fonte primária são pa
 """
 import argparse
 import csv
+import json
 import re
 import sys
 import unicodedata
@@ -146,6 +147,10 @@ def texto_renderizado(caminho: str) -> str:
     return BeautifulSoup(open(caminho, encoding="utf-8").read(), "html.parser").get_text(" ", strip=True)
 
 
+def html_bruto(caminho: str) -> str:
+    return open(caminho, encoding="utf-8").read() if caminho else ""
+
+
 def ler_respostas(caminho: str) -> list[dict]:
     return list(csv.DictReader(open(caminho, encoding="utf-8"))) if caminho else []
 
@@ -176,9 +181,94 @@ def estado_resposta(pergunta: str, respostas: list[dict], artigo: str) -> tuple[
     return tipo or "sem_registo", escolhida
 
 
+PROMESSAS = re.compile(r"garantid|garantimos|garantia de (aprova|resultado|prazo)|100 ?%|sem risco|aprova[cç][aã]o (certa|garantida)|"
+                       r"fonte [uú]nica|o melhor|a melhor|n[uú]mero 1|l[ií]der de mercado|sem erros?\b", re.I)
+
+
+def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
+    """Verificações que não dependem da concorrente: o que os 14 agentes e o GPT só viram à mão."""
+    md, falhas = ["**Higiene do artigo (independente do concorrente):**", ""], 0
+
+    # 1. marcadores por resolver
+    toks = sorted(set(re.findall(r"\{\{[^}]+\}\}", bruto)))
+    if html:
+        sobra = sorted(set(re.findall(r"\{\{[^}]+\}\}", html)))
+        md.append(f"- {'FALHA' if sobra else 'OK   '} marcadores {{{{...}}}} por resolver na página renderizada: {len(sobra)}"
+                  + (f" ({', '.join(sobra[:5])})" if sobra else ""))
+        falhas += len(sobra)
+    else:
+        md.append(f"- AVISO {len(toks)} marcadores {{{{...}}}} no MDX; sem --pagina não se sabe se resolvem")
+
+    # 2. FAQ visível vs FAQPage em JSON-LD
+    m = re.search(r"^#{2,3} .*perguntas frequentes.*$", bruto, re.I | re.M)
+    visiveis = 0
+    if m:
+        resto = bruto[m.end():]
+        fim = re.search(r"^## ", resto, re.M)
+        bloco = resto[: fim.start()] if fim else resto
+        visiveis = len(re.findall(r"^(?:#{3,4} .*\?|\*\*.*\?\*\*)\s*$", bloco, re.M))
+    fm_vazio = bool(re.search(r"^faq:\s*\[\s*\]\s*$", bruto, re.M))
+    if html:
+        ld = 0
+        for blob in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S):
+            try:
+                dados = json.loads(blob)
+            except ValueError:
+                continue
+            for d in (dados if isinstance(dados, list) else dados.get("@graph", [dados])):
+                if isinstance(d, dict) and d.get("@type") == "FAQPage":
+                    ld += len(d.get("mainEntity", []))
+        ok = visiveis == ld
+        md.append(f"- {'OK   ' if ok else 'FALHA'} FAQ visível: {visiveis} perguntas; FAQPage no JSON-LD: {ld}"
+                  + (" (frontmatter faq: [] vazio)" if fm_vazio else ""))
+        falhas += 0 if ok else 1
+    else:
+        md.append(f"- AVISO FAQ visível: {visiveis} perguntas"
+                  + ("; frontmatter faq: [] vazio, confirmar que o FAQPage sai da secção" if fm_vazio else "")
+                  + "; sem --pagina o JSON-LD não foi conferido")
+
+    # 3. links internos que não existem
+    raiz = artigo.parent.parent.parent
+    app, pub = raiz / "app", raiz / "public"
+    slugs_dinamicos = set()
+    for f in (raiz / "content").glob("*.ts"):
+        slugs_dinamicos |= set(re.findall(r"slug:\s*['\"]([\w-]+)['\"]", f.read_text(encoding="utf-8")))
+
+    def existe(alvo: str) -> bool:
+        if alvo == "/":
+            return True
+        partes = alvo.strip("/").split("/")
+        if alvo.startswith("/blog/"):
+            return (artigo.parent / f"{partes[1]}.mdx").is_file()
+        if alvo.lower().endswith((".pdf", ".png", ".jpg", ".svg", ".webp", ".txt")):
+            return (pub / alvo.strip("/")).is_file()
+        if (app / "/".join(partes)).is_dir():
+            return True
+        pai = app / "/".join(partes[:-1])  # rota dinâmica [slug] com o slug definido nos dados
+        return len(partes) > 1 and (pai / "[slug]").is_dir() and partes[-1] in slugs_dinamicos
+
+    quebrados = [a for a in sorted(set(re.findall(r"\]\((/[^)\s#]*)", bruto))) if not existe(a)]
+    md.append(f"- {'FALHA' if quebrados else 'OK   '} links internos sem destino: {len(quebrados)}"
+              + (f" ({', '.join(quebrados[:6])})" if quebrados else ""))
+    falhas += len(quebrados)
+
+    # 4. promessas e claims de posicionamento sem suporte
+    achados = []
+    for i, linha in enumerate(bruto.splitlines(), 1):
+        if linha.lstrip().startswith(("---", "<")):
+            continue
+        for mm in PROMESSAS.finditer(linha):
+            achados.append(f"l.{i}: «{mm.group(0)}»")
+    md.append(f"- {'REVER ' if achados else 'OK   '} promessas ou claims de posicionamento: {len(achados)}"
+              + (f" ({'; '.join(achados[:6])})" if achados else "") + (" (cada um tem de ser justificado)" if achados else ""))
+    falhas += len(achados)
+    md.append("")
+    return md, falhas
+
+
 def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos: list[str],
               gsc: list[tuple[str, int, float]], renderizado: str = "", respostas: list[dict] | None = None,
-              ) -> tuple[str, int]:
+              renderizado_html: str = "") -> tuple[str, int]:
     nosso = ler_mdx(artigo)
     md, falhas = [f"## {artigo.name}", ""], 0
     n = norm(nosso["texto"] + " " + renderizado)
@@ -226,6 +316,9 @@ def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos
         sem = [(q, i, p) for q, i, p in gsc if len(termos(q)) >= 2 and len(termos(q) & t_tit) / len(termos(q)) < PESQUISA_TRATADA]
         md += ["**Pesquisas reais sem título nosso que as trate (impressões, posição):**", ""]
         md += [f"- {q} ({i}, pos. {p:g})" for q, i, p in sorted(sem, key=lambda x: -x[1])[:15]] + [""]
+    h_md, h_f = higiene(artigo, renderizado_html, artigo.read_text(encoding="utf-8"))
+    md += h_md
+    falhas += h_f
     md += ["**Passos humanos obrigatórios (não automatizáveis):**", "",
            "- [ ] Cada lacuna aceite tem fonte primária (lei, RERN, portal oficial) antes de entrar.",
            "- [ ] Nada copiado do concorrente; só a pergunta, nunca a resposta.",
@@ -272,7 +365,7 @@ def main() -> int:
                 ausentes += 1
                 print(f"ERRO: {u} não está no CSV (ou a extração não está 'ok'): nada foi comparado", file=sys.stderr)
         if linhas:
-            texto, f = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc, renderizado, respostas)
+            texto, f = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc, renderizado, respostas, html_bruto(a.pagina))
             partes.append(texto)
             total += f
     saida = "# Relatório de lacunas\n\n" + "\n".join(partes)
