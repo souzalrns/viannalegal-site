@@ -75,6 +75,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Lote 3 concluído como diagnóstico.** [14 artigos em 12 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-03.md) sobre descendência, filhos, netos, menores e adoção. Total acumulado: 54 das 474 entradas do sitemap do blog. As lacunas prioritárias são cronologia da aquisição do progenitor, representação do menor e efeitos da adoção. Próximo lote: casamento, união de facto, transcrição e reconhecimento de atos estrangeiros.
 
+**C04.06 · Lote 4 concluído como diagnóstico.** [13 artigos em 10 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) sobre casamento, união de facto, transcrição e reconhecimento de atos estrangeiros. Total acumulado: 67 das 474 entradas do sitemap do blog. Próximo lote: residência, naturalização, regime transitório e pedidos pendentes. Redação e validação jurídica do lote em aberto.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
