@@ -485,3 +485,9 @@ A página `/quanto-custa` passou de 265 para 2.002 palavras antes das fontes. Di
 ### C04.A8 · Fonte única dos prazos · 02/12/2026
 
 A tabela existente foi validada pelo Luiz. Os valores de união de facto e de transcrição do casamento permanecem como estão em `next-app/content/prazos-data.ts`. Nos artigos e FAQs, usar `{{prazo:chave}}`; para a reprodução da tabela, usar `{{prazos:tabela}}`. O quiz, as páginas de via e o llms.txt usam a mesma fonte. A conferência substituiu valores repetidos da transcrição do casamento e somas fixas no quiz e separou as chaves de casamento e união de facto. Prazos de validade documental e requisitos legais seguem as fontes próprias. Após uma atualização da tabela, gerar novamente o Next para que as páginas estáticas reflitam os valores novos.
+
+### C04.06 · Triagem inicial das 374 URLs restantes
+
+Os slugs do [inventário](planejamento/INVENTARIO-CIDADANIA-E-VISTO.csv) permitiram classificar 374 URLs provisoriamente. Foram identificadas 59 do núcleo de nacionalidade e registo civil, 138 de vistos e residência, 40 de fiscalidade e atividade económica, 30 de adaptação, 14 de turismo e cultura e 93 com tema por confirmar. As 152 ocorrências com sobreposição ou sem correspondência estão marcadas para revisão manual. As prioridades são de triagem.
+
+A classificação por perguntas e cabeçalhos do artefato 15562910789 está pendente por indisponibilidade do executor. Os 92 artigos já mapeados permanecem como referência para o cruzamento das perguntas. Começar pelo núcleo Brasil–Portugal e verificar os casos ambíguos. As classificações provisórias não certificam cobertura nem validação jurídica.
