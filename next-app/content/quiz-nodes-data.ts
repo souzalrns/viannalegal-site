@@ -349,7 +349,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🛡️', tag: 'Estratégia recomendada',
     title: 'Via ascendente — dois processos de filho, sem vínculo',
-    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto ({{prazo:netos}} + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português — 7 meses no Porto — e depois você pede como filho(a), mais 7 meses: cerca de 14 meses no total, sem comprovar vínculo com Portugal. Se os pedidos forem analisados em Lisboa, cada pedido de filho maior pode levar até 34 meses (total de até 68 meses), e a comparação com a via de neto muda. Os prazos baseiam-se em informação do IRN (quadros de outubro de 2026); a assessoria compara as duas opções no seu caso.',
+    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto ({{prazo:netos}} + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português e depois você também pede como filho(a). A referência para duas inscrições de filhos maiores é de {{prazo:filhos-maiores-inscricao x2}}, sem contar a preparação entre pedidos. Compare com a via de neto e consulte a tabela de prazos do portal para ver o quadro de referência.',
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
       'Certidão de nascimento do pai/mãe (apostilada)',
@@ -422,7 +422,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '✨', tag: 'Excelente — caminho claro',
     title: 'Bisavô português e avô vivo — cadeia de filhos',
-    desc: 'Esta é a situação mais favorável. O avô/avó é filho(a) direto do bisavô português — pode pedir como filho(a) em {{prazo:filhos-maiores-inscricao}}. Depois o pai/mãe pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Por fim você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: 21 a 102 meses para três processos. Nenhum precisa comprovar vínculo com Portugal.',
+    desc: 'Esta é a situação mais favorável. O avô/avó é filho(a) direto do bisavô português — pode pedir como filho(a) em {{prazo:filhos-maiores-inscricao}}. Depois o pai/mãe pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Por fim você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: {{prazo:filhos-maiores-inscricao x3}} para três processos. Nenhum precisa comprovar vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento do avô/avó (apostilada)',
@@ -440,7 +440,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🇵🇹', tag: 'Caminho disponível',
     title: 'Bisavô português, avô falecido, pai/mãe vivo — via de neto',
-    desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: 43 a 90 meses. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
+    desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. As duas etapas são sucessivas e a preparação entre pedidos pode acrescentar tempo. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento e óbito do avô/avó (apostiladas)',
@@ -582,7 +582,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '💍', tag: 'Elegível',
     title: 'Casamento com português(a) — você tem direito',
-    desc: 'Com 3 ou mais anos de casamento ou união de facto com cidadão(ã) português(a), você tem direito à nationalidade portuguesa. Prazo estimado: {{prazo:casamento}} no casamento e na união de facto (mais 1 a 4 meses de transcrição prévia do casamento). Pode ser feito 100% do Brasil.',
+    desc: 'Com 3 ou mais anos de casamento ou união de facto com cidadão(ã) português(a), você tem direito à nationalidade portuguesa. Prazo de referência: {{prazo:casamento}} para casamento e {{prazo:uniao-de-facto}} para união de facto. Se o casamento precisar de transcrição prévia, acrescente {{prazo:transcricao-casamento}}. Pode ser feito 100% do Brasil.',
     docs: [
       'Certidão de casamento (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
