@@ -505,3 +505,11 @@ A classificação por perguntas e cabeçalhos do artefato 15562910789 está pend
 **C04.06 · Núcleo residual com destinos confirmados.** [11 artigos agrupados em cinco intenções](planejamento/COTEJO-CONCORRENTE-NUCLEO-RESIDUAL.md), com indicação de cobertura atual e fontes primárias de partida. Acumulado: 103 mapeados por grupos, 59 por intenção dominante e 304 triados, dos quais 124 assinalados para revisão individual. Próximo bloco: ambiguidades e fronteira entre nacionalidade, vistos e residência. Redação e validação jurídica em aberto.
 
 **C04.06 · Fronteira de nacionalidade, vistos e residência.** [60 das 124 URLs ambíguas revistas em dez grupos](planejamento/COTEJO-CONCORRENTE-AMBIGUIDADES-60.md). Estado exclusivo: 103 mapeadas por grupos, 59 por intenção dominante, 60 com destino revisto neste recorte e 244 com triagem estrutural sem confirmação, das quais 64 sinalizadas para leitura individual. A principal convergência é a contagem da residência legal, com destino no artigo de naturalização. O levantamento fino e a validação de fontes continuam em aberto.
+
+### C03 / A1 · Guia principal revisto após o levantamento C04.06
+
+Aplicados os grupos N04/N10, V02–V04 e CQ11–CQ15 da matriz. O guia orienta como passar da imagem de pesquisa à certidão, comparar propostas de acompanhamento jurídico, usar a data de análise do IRN e preparar o orçamento antes de encomendar documentos. Acrescentado um convite contextual para avaliação do caso e uma FAQ sobre comparar duas vias.
+
+Perguntas internas do Projeto-Mestre cruzadas: Q001 e Q005–Q009 (escolha da via e requisitos), Q002 e Q010–Q014 (preparação, custos, contratação e documentos), Q003–Q004 (exigências, indeferimento, consulta, lei aplicável). A nova FAQ cobre a comparação de vias. As perguntas especializadas continuam com os destinos da matriz; a ação de atualizar contacto durante um processo e a validação de casos jurídicos específicos exigem tratamento nos artigos operacionais próprios. Preservei os prazos, o regime jurídico já validado e os títulos do índice.
+
+Build local de preview com 74/74 páginas. Playwright em computador e telemóvel confirmou âncoras válidas no HTML, largura, FAQ visível e no JSON-LD e navegação até /contato. Capturas revistas. O build local continua a emitir o aviso de ESLint ausente.
