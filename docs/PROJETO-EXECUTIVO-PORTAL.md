@@ -79,6 +79,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Lote 5 concluído como diagnóstico.** [Sete artigos em nove grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-05.md) sobre residência, naturalização, regime transitório e pedidos pendentes. Total acumulado: 74 das 474 entradas do sitemap do blog. Próximo lote: exigências, processos parados, urgência, indeferimentos e recursos. Redação e validação jurídica em aberto.
 
+**C04.06 · Lote 6 concluído como diagnóstico.** [Seis artigos em nove grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-06.md) sobre exigências, processos parados, urgência, indeferimentos e recursos. Total acumulado: 80 das 474 entradas do sitemap do blog. Próximo lote: atos depois da aprovação, Cartão de Cidadão, passaporte e direitos. Redação e validação jurídica em aberto.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
