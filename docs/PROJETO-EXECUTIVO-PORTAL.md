@@ -521,3 +521,9 @@ Base 0a2a30c, com o guia do PR #102 integrado. Em **C04.A6**, CQ02–CQ04 e Q010
 Em **C04.A7**, CQ11–CQ12, Q002 e Q201 orientaram o orçamento por item, a FAQ sobre apostila e o exemplo com a taxa já publicada para o Amazonas. Convite discreto para esclarecer a via e os atos prévios. Cerca de 2.463 palavras antes das fontes (meta 3.500). A ampliação da base estadual depende de confirmação das rubricas e vigências. Nenhuma taxa nova foi incorporada.
 
 Build local de preview com 74/74 páginas e aviso de ESLint ausente. Playwright em computador e telemóvel confirmou FAQ visível e no JSON-LD, ausência de transbordamento horizontal global e funcionamento dos links de serviço e contacto. Capturas revistas.
+
+### C04.A8 · Leitura da fila após o cotejo
+
+Base 7217cb0, com C04.A6 e C04.A7 integrados pelo #103. Aplicados CQ13–CQ16, V01/V04 e as dúvidas Q001/Q004. O pilar explica modalidade, conservatória, mês do quadro e a diferença entre fila e consulta individual. FAQ aborda o caso em que a data em análise já passou; a consulta operacional continua no artigo próprio. Acrescentado convite contextual de avaliação conforme a fase e comunicação. Valores da tabela validada preservados. Histórico por mês e expansão do pilar continuam pendentes de dados primários.
+
+Build local 74/74 com aviso de ESLint ausente. Playwright em computador e telemóvel confirmou ausência de transbordamento, FAQ no texto e no JSON-LD, valor de união de facto na tabela e navegação até contacto. Capturas revistas.
