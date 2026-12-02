@@ -50,6 +50,25 @@ Este documento complementa, não substitui, o Projeto-Mestre e documentação ex
 
 B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 palavras antes das fontes face à meta de 5.000. As 50 peças existentes no Next são um inventário de conteúdo, com estado editorial individual ainda em conciliação. C04 permanece em execução.
 
+### Paridade editorial e reputação · 02/12/2026
+
+**C04.05 · Inventário concorrente.** [559 URLs únicas anunciadas em quatro sitemaps](planejamento/INVENTARIO-CIDADANIA-E-VISTO.csv): 474 artigos, 51 serviços, 31 páginas gerais e três páginas individuais de depoimentos. A coluna de estado fica em aberto até ao cotejo individual. URLs do sitemap contam como inventário, sem deduzir indexação, tráfego ou validação jurídica. Fontes: robots.txt e sitemaps geral, de blog, de serviços e de depoimentos do Cidadania e Visto, consultados em 02/12/2026.
+
+**C04.06 · Paridade por pergunta.** Ligar cada pergunta concorrente ao Projeto-Mestre, às 406 formulações recuperadas e às páginas Vite e Next. Cada linha deve ficar com intenção, pergunta, URL concorrente, URL de destino, fase, cobertura e evidência da lacuna. Aproveitar o acervo e agrupar intenções equivalentes na mesma página. Marcar cobertura plena após leitura do texto e verificação das fontes. Páginas de serviço correspondem a ofertas efetivamente prestadas. Prioridade Brasil–Portugal; conteúdos específicos de outros mercados na fase 2.
+
+| ID | Área do concorrente | Base ViannaLegal e próximo trabalho |
+|---|---|---|
+| C04.A6 | Certidões, requisitos por via, erros, apostila e tradução, checklist | Artigo e PDF existentes. Fechar alinhamento do PDF e validar perguntas por via, tipos de certidão e percurso cartório–apostila–protocolo. |
+| C04.A7 | Calculadora por estado com vigência e fontes | Pilar em revisão no PR #77. Criar base própria de emolumentos brasileiros rastreável à rubrica oficial, calculadora por documento e estado e exemplos com emissão e apostila separadas. |
+| C04.A8 | Fila por serviço e via, histórico, filtros e exportação | Preservar dados validados e expandir o pilar a partir da fonte única do PR #80. Publicar metodologia, mês de referência, encaminhamento e histórico conforme quadros autorizados. Distinguir fila, prazo observado e conclusão. |
+| C04.06 | Descendência, cônjuges, residência e situações menos frequentes | Cruzar filhos e netos maiores/menores, filho de naturalizado, adoção, nascidos em Portugal, reaquisição, convolação e urgência com o guia, serviços e inventário de dúvidas. |
+| C04.06 | Genealogia, registo civil e transcrições | Cruzar busca Brasil/Portugal, assentos, pesquisa avançada, retificações, registos tardios e restauração, filiação, homologação de decisões e atos relativos a casamento, óbito e divórcio. |
+| C04.06 | Vistos, residência, AIMA e vida em Portugal | Inventariar as perguntas relevantes ao público brasileiro. Classificar profundidade e prioridade após o núcleo de nacionalidade; informar sobre serviços conforme escopo profissional real. |
+| E02 | Testes públicos, orçamento por serviço e área do cliente | Melhorar o quiz existente com próximos passos por resposta; validar o percurso do formulário. Verificar a integração possível com o Vianna Gestão sem expor dados internos. |
+| D06 | Avaliações, imprensa, parcerias, newsletter e autoria | Inventariar sinais próprios verificáveis. Documentar cédulas, prática Brasil–Portugal e experiência sustentada por registos; desenvolver autoria e revisão, política editorial e metodologia pública. |
+
+**D06 · Reputação independente.** Preparar como primeiro ativo citável um boletim de filas com metodologia, data e gráficos reutilizáveis; acompanhar por notas técnicas em português e pelo histórico de correções. Mapear imprensa Brasil–Portugal, entidades relevantes e perfis profissionais oficiais. Medir menções editoriais, ligações obtidas e origem dos contactos. Avaliações devem corresponder a experiências genuínas, sem incentivos ou seleção de respostas positivas, e qualquer processo de solicitação, exposição de testemunhos ou apresentação de resultados deve passar por verificação das regras da advocacia aplicáveis e do segredo profissional. Referências: Estatuto da Ordem dos Advogados, art. 94.º; Provimento OAB 205/2021; política de conteúdo do Google Maps.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
