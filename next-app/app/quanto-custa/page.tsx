@@ -4,6 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 import { faqSchema, jsonLd } from "@/lib/schema";
 
 const content = getPage("quanto-custa");
+const faq = content.faqFromBody.length > 0 ? content.faqFromBody : content.faq;
 
 export const metadata: Metadata = buildMetadata({
   path: content.routePath,
@@ -15,17 +16,17 @@ export const metadata: Metadata = buildMetadata({
 export default function QuantoCustaPage() {
   return (
     <main>
-      {content.faq.length > 0 && (
+      {faq.length > 0 && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={jsonLd(faqSchema(content.faq))}
+          dangerouslySetInnerHTML={jsonLd(faqSchema(faq))}
         />
       )}
       <h1>{content.h1}</h1>
       <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
-      {content.faq.length > 0 && (
+      {content.faqFromBody.length === 0 && content.faq.length > 0 && (
         <section aria-label="Perguntas frequentes">
           {content.faq.map((item) => (
             <div className="faq-item" key={item.q}>

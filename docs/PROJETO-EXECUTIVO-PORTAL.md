@@ -69,6 +69,20 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **D06 · Reputação independente.** Preparar como primeiro ativo citável um boletim de filas com metodologia, data e gráficos reutilizáveis; acompanhar por notas técnicas em português e pelo histórico de correções. Mapear imprensa Brasil–Portugal, entidades relevantes e perfis profissionais oficiais. Medir menções editoriais, ligações obtidas e origem dos contactos. Avaliações devem corresponder a experiências genuínas, sem incentivos ou seleção de respostas positivas, e qualquer processo de solicitação, exposição de testemunhos ou apresentação de resultados deve passar por verificação das regras da advocacia aplicáveis e do segredo profissional. Referências: Estatuto da Ordem dos Advogados, art. 94.º; Provimento OAB 205/2021; política de conteúdo do Google Maps.
 
+**C04.06 · Lote 1 concluído como diagnóstico.** [17 artigos cruzados com 23 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-01.md), com destino e critérios de conclusão para documentos, custos e prazos. As 17 entradas foram identificadas no inventário. Seguem pendentes a implementação das melhorias, a validação de dados estaduais e o cotejo dos demais artigos. Próximo lote: genealogia, assentos e divergências de registo.
+
+**C04.06 · Lote 2 concluído como diagnóstico.** [23 artigos em 12 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-02.md) sobre genealogia, assentos e divergências de registo. Total acumulado: 40 artigos dos 474 artigos inventariados; 434 a cruzar pela contagem de URLs de blog do inventário inicial, que inclui pelo menos uma categoria. Próximo lote: descendência, filhos e netos, incluindo menores e filiação. Redação e verificação das fontes permanecem em execução.
+
+**C04.06 · Lote 3 concluído como diagnóstico.** [14 artigos em 12 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-03.md) sobre descendência, filhos, netos, menores e adoção. Total acumulado: 54 das 474 entradas do sitemap do blog. As lacunas prioritárias são cronologia da aquisição do progenitor, representação do menor e efeitos da adoção. Próximo lote: casamento, união de facto, transcrição e reconhecimento de atos estrangeiros.
+
+**C04.06 · Lote 4 concluído como diagnóstico.** [13 artigos em 10 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) sobre casamento, união de facto, transcrição e reconhecimento de atos estrangeiros. Total acumulado: 67 das 474 entradas do sitemap do blog. Próximo lote: residência, naturalização, regime transitório e pedidos pendentes. Redação e validação jurídica do lote em aberto.
+
+**C04.06 · Lote 5 concluído como diagnóstico.** [Sete artigos em nove grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-05.md) sobre residência, naturalização, regime transitório e pedidos pendentes. Total acumulado: 74 das 474 entradas do sitemap do blog. Próximo lote: exigências, processos parados, urgência, indeferimentos e recursos. Redação e validação jurídica em aberto.
+
+**C04.06 · Lote 6 concluído como diagnóstico.** [Seis artigos em nove grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-06.md) sobre exigências, processos parados, urgência, indeferimentos e recursos. Total acumulado: 80 das 474 entradas do sitemap do blog. Próximo lote: atos depois da aprovação, Cartão de Cidadão, passaporte e direitos. Redação e validação jurídica em aberto.
+
+**C04.06 · Lote 7 concluído como diagnóstico.** [Oito artigos em oito grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-07.md) sobre pós-aprovação, Cartão de Cidadão, passaporte e direitos. Total acumulado: 88 das 474 entradas do sitemap do blog. Próximo lote: consulados, canais de apresentação e atendimento no Brasil. Redação e validação jurídica em aberto.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
@@ -76,7 +90,7 @@ As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX an
 | ID de execução | Entrega | Base atual | Meta | Próxima ação |
 |---|---|---:|---:|---|
 | C04.A6 | Documentos por via | 4.773 palavras no PR #76, seguidas de revisão de estilo | 4.500 orientadoras | Artigo integrado no #76. Revisão cruzada com o PDF #68, passagem regulamentar e estilo documentados abaixo. Harmonização do PDF pendente |
-| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Próximo lote ativo. Ampliar a página com fontes e exemplos de orçamento que separem taxas e despesas |
+| C04.A7 | Custos da nacionalidade | 2.002 palavras, a partir de 265 | 3.500 orientadoras | Primeira expansão e validação em computador e telemóvel feitas. Revisão jurídica final pendente |
 | C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
 | C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
 | C02.01 | Equivalência dos 44 redirecionamentos | Destinos existentes no código | 44 verificações | Verificar em paralelo com os pilares, pela pergunta respondida em cada URL antiga |
@@ -461,6 +475,10 @@ Comparação dos cinco blocos do PDF do PR #68 com o artigo do PR #76. As duas c
 | 5. Erros frequentes | Ambos tratam de divergências, apostila e validade. Qualificar no PDF o alerta sobre procuração conforme o ato e a representação. Preservar a data de 19/05/2026 e a ressalva sobre pedidos pendentes. |
 
 A consulta ao Diário da República de 02/12/2026 confirmou a previsão de adaptação do Regulamento no art. 4.º da Lei Orgânica n.º 1/2026. A publicação da alteração não foi localizada na consulta. O artigo regista a data da verificação e aponta para a página dedicada; repetir a consulta antes do corte. A revisão editorial reduziu «confira» e «confirme» de 39 para 25 ocorrências no artigo. A harmonização do ficheiro descarregável do Next fica como seguimento de C04.A6, antes de fechar a revisão editorial do pilar.
+
+### C04.A7 · Pilar de custos ampliado · 02/12/2026
+
+A página `/quanto-custa` passou de 265 para 2.002 palavras antes das fontes. Distingue emolumentos, despesas documentais e honorários, com quatro cenários para o público brasileiro e seis perguntas frequentes. A página de documentos continua a detalhar a preparação documental. A FAQ visível alimenta o JSON-LD. Build de preview local e Playwright em computador e telemóvel confirmaram leitura sem JavaScript, um H1, ausência de transbordamento horizontal, duas tabelas, seis perguntas sem duplicação e ligação para `/documentos`. Capturas inspecionadas. Ficam pendentes a revisão jurídica final e a decisão editorial sobre aprofundamento até à meta orientadora.
 
 ### C04.A8 · Fonte única dos prazos · 02/12/2026
 
