@@ -87,6 +87,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Retoma da redação.** A [matriz de execução](planejamento/MATRIZ-EXECUCAO-C04-06.md) liga os grupos já levantados às rotas Vite, destinos Next, códigos e metas do Projeto-Mestre. Usar a matriz ao redigir; atualizar a cobertura por peça e só investigar novamente quando faltar evidência ou surgir uma pergunta nova. A fila de ambiguidades e o cotejo fino continuam em aberto.
 
+**C04.06 · Fecho temático.** [180 destinos registados no inventário](planejamento/COTEJO-FECHO-TEMATICO-180.md). Seis entradas alimentam A5, C9/H8/H21/H22, M10 ou A8. A integração do PR #99 completa a fila de leituras individuais. A partir da matriz de execução, a prioridade é redigir e validar as perguntas relevantes com fonte primária.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
