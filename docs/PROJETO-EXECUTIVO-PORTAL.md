@@ -71,6 +71,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Lote 1 concluído como diagnóstico.** [17 artigos cruzados com 23 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-01.md), com destino e critérios de conclusão para documentos, custos e prazos. As 17 entradas foram identificadas no inventário. Seguem pendentes a implementação das melhorias, a validação de dados estaduais e o cotejo dos demais artigos. Próximo lote: genealogia, assentos e divergências de registo.
 
+**C04.06 · Lote 2 concluído como diagnóstico.** [23 artigos em 12 grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-02.md) sobre genealogia, assentos e divergências de registo. Total acumulado: 40 artigos dos 474 artigos inventariados; 434 a cruzar pela contagem de URLs de blog do inventário inicial, que inclui pelo menos uma categoria. Próximo lote: descendência, filhos e netos, incluindo menores e filiação. Redação e verificação das fontes permanecem em execução.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
