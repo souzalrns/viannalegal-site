@@ -89,6 +89,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Fecho temático.** [180 destinos registados no inventário](planejamento/COTEJO-FECHO-TEMATICO-180.md). Seis entradas alimentam A5, C9/H8/H21/H22, M10 ou A8. A integração do PR #99 completa a fila de leituras individuais. A partir da matriz de execução, a prioridade é redigir e validar as perguntas relevantes com fonte primária.
 
+**C04.06 · Consolidação do levantamento concorrente.** O histórico da main confirma a integração dos PRs #81 a #98 e #100. O [fecho das leituras individuais](planejamento/COTEJO-CONCORRENTE-AMBIGUIDADES-FINAL.md) recupera as 64 decisões do PR #99, cuja base era a branch do #97. O [inventário consolidado](planejamento/INVENTARIO-CIDADANIA-E-VISTO.csv) contém 466 artigos encaminhados: 103 por grupos, 59 por intenção dominante, 124 pela fila ambígua e 180 por tema. A [matriz de execução](planejamento/MATRIZ-EXECUCAO-C04-06.md) é o ponto de retoma da redação, com referências ao Vite, ao Next e ao Projeto-Mestre. A redação e a verificação de fontes continuam por peça.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
