@@ -56,7 +56,7 @@ As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX an
 
 | ID de execução | Entrega | Base atual | Meta | Próxima ação |
 |---|---|---:|---:|---|
-| C04.A6 | Documentos por via | 4773 palavras na main, a partir de 445 | 4.500 orientadoras | Redação, revisão e merge concluídos no PR #76. Conferência cruzada com o PDF #68 e revisão de estilo remanescentes |
+| C04.A6 | Documentos por via | 4.773 palavras no PR #76, seguidas de revisão de estilo | 4.500 orientadoras | Artigo integrado no #76. Revisão cruzada com o PDF #68, passagem regulamentar e estilo documentados abaixo. Harmonização do PDF pendente |
 | C04.A7 | Custos da nacionalidade | 265 | 3.500 | Próximo lote ativo. Ampliar a página com fontes e exemplos de orçamento que separem taxas e despesas |
 | C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
 | C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
@@ -423,7 +423,22 @@ PR #76, commit `c2c51a6`. Redação concluída com 4.061 palavras antes das font
 
 ### Estado consolidado · 02/12/2026
 
-- **C04.A6:** PR #76 integrado em `c735583`. Contagem atual: **4.773 palavras** antes de Fontes. Os pontos validados pela Kathia estão registados em DUVIDAS.md. A orientação de três meses é atribuída ao IRN e a recomendação sobre versão digitada é descrita como prática. A página sobre validade documental tem MDX e URL próprios no Next. A comparação linha a linha com o PDF #68 e a conferência da passagem regulamentar permanecem em aberto. O build local de 74 páginas foi reportado na sessão de revisão.
+- **C04.A6:** PR #76 integrado em `c735583`. Contagem atual: **4.773 palavras** antes de Fontes. Os pontos validados pela Kathia estão registados em DUVIDAS.md. A orientação de três meses é atribuída ao IRN e a recomendação sobre versão digitada é descrita como prática. A página sobre validade documental tem MDX e URL próprios no Next. A comparação linha a linha com o PDF #68 e a conferência da passagem regulamentar foram efetuadas na revisão subsequente (ver abaixo). O build local de 74 páginas foi reportado na sessão de revisão.
 - **C04 / C05:** continuar a redação e acumular dúvidas por tema em DUVIDAS.md para **uma única ronda final**, em formulário com resposta livre em cada pergunta, antes do corte. Não encaminhar rondas parcelares. Nas páginas sobre urgência, correção de nome, genealogia e fiscalidade, dar prioridade à confirmação das fontes e isolar ou retirar afirmações que permaneçam sem apoio. Os 37 itens em aberto e os 28 atribuídos à Kathia são a contagem comunicada na retoma, sujeita à reconciliação do registo.
 - **E03 / F02 / F03:** PRs #74 e #75 integrados. Os dois checks do Vercel no merge #76 indicam limite de builds. Continuam pendentes a validação do texto de privacidade, o teste de retirada de consentimento e a confirmação de dados em GA4 após publicação autorizada.
 - **F04:** lançamento adiado. Preparar o roteiro de migração e manter a autorização expressa do titular como condição para o corte do domínio. Links do Diário da República ainda por verificar: variante consolidada da Lei 37/81 e DL 308-A/75. Ensaio externo pré-lançamento permanece como recomendação registada.
+
+
+### C04.A6 · Conferência do artigo com o checklist · 02/12/2026
+
+Comparação dos cinco blocos do PDF do PR #68 com o artigo do PR #76. As duas cópias do PDF tinham o mesmo SHA-256 na revisão.
+
+| Bloco do PDF | Resultado e ação |
+|---|---|
+| 1. Documentos de base | Formato da certidão, identificação após os 14 anos, documento recente e legível e tradução estão alinhados. Na próxima revisão do PDF, atribuir os três meses da certidão criminal à orientação do IRN confirmada pela Kathia, explicitar que a procuração só entra se houver representação e usar «dos 12 aos 60 anos incompletos» para a validade de dez anos da CIN. |
+| 2. Filhos | Ambos partem do assento do progenitor. Acrescentar ao PDF a possibilidade de indicar a conservatória, o ano e o número quando as instruções permitem dispensar a certidão. Esclarecer que a certidão de casamento dos pais entra conforme o caso. |
+| 3. Netos | Cadeia documental e ligação efetiva alinhadas. O artigo detalha a remissão para o art. 6.º e a presunção de língua; o PDF permanece uma lista de partida. Acrescentar a ressalva sobre a identificação do assento português, quando admitida. |
+| 4. Casamento e união de facto | A decisão judicial, a transcrição quando aplicável e os documentos principais estão cobertos. Acrescentar ao PDF o tratamento da decisão brasileira confirmada em Portugal, já tratado no artigo e validado na terceira ronda. |
+| 5. Erros frequentes | Ambos tratam de divergências, apostila e validade. Qualificar no PDF o alerta sobre procuração conforme o ato e a representação. Preservar a data de 19/05/2026 e a ressalva sobre pedidos pendentes. |
+
+A consulta ao Diário da República de 02/12/2026 confirmou a previsão de adaptação do Regulamento no art. 4.º da Lei Orgânica n.º 1/2026. A publicação da alteração não foi localizada na consulta. O artigo regista a data da verificação e aponta para a página dedicada; repetir a consulta antes do corte. A revisão editorial reduziu «confira» e «confirme» de 39 para 25 ocorrências no artigo. A harmonização do ficheiro descarregável do Next fica como seguimento de C04.A6, antes de fechar a revisão editorial do pilar.
