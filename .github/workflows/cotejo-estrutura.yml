@@ -1,0 +1,48 @@
+name: Cotejo - extrair estrutura de artigos (Crawl4AI)
+
+# Lê um sitemap público e devolve um CSV com URL, título, cabeçalhos e perguntas.
+# Não guarda texto de parágrafos nem números do corpo. Respeita robots.txt, 1 pedido/s.
+# Sem chaves de API e sem custo (Crawl4AI é código aberto, corre no runner; não usa a versão Cloud).
+on:
+  workflow_dispatch:
+    inputs:
+      sitemap:
+        description: "URL do sitemap (ou índice de sitemaps)"
+        default: "https://www.cidadaniaevisto.com.br/sitemap.xml"
+      max_urls:
+        description: "Limite de URLs (0 = todas). Comece por 10 para testar."
+        default: "10"
+
+permissions:
+  contents: read
+
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar Crawl4AI (versão fixa) e o navegador
+        run: |
+          pip install "crawl4ai==0.9.6"
+          python -m playwright install --with-deps chromium
+      - name: Extrair estrutura
+        env:
+          SITEMAP: ${{ github.event.inputs.sitemap }}
+          MAX_URLS: ${{ github.event.inputs.max_urls }}
+        run: python scripts/cotejo/extrair_estrutura.py "$SITEMAP" estrutura.csv "$MAX_URLS"
+      - name: Resumo
+        run: |
+          python - <<'PY'
+          import csv, collections
+          r = list(csv.DictReader(open("estrutura.csv", encoding="utf-8")))
+          print(len(r), "linhas;", dict(collections.Counter(x["estado"] for x in r)))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: estrutura-csv
+          path: estrutura.csv
+          retention-days: 14
