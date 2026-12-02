@@ -8,7 +8,7 @@ Os artigos do concorrente estão em `/blog/sitemap.xml` (o `/sitemap.xml` princi
 Actions → «Cotejo - extrair estrutura de artigos (Crawl4AI)» → Run workflow. Comece com `max_urls` = 10; se o resumo mostrar linhas `ok`, repita com 0 (todas). O CSV fica como artefacto `estrutura-csv` (14 dias).
 
 ## O que guarda
-`url`, `estado`, `titulo`, `h1`, `cabecalhos` (H2/H3), `perguntas` (cabeçalhos com «?» e FAQPage). **Nunca** o texto dos parágrafos nem os valores do corpo do artigo.
+`url`, `estado`, `titulo`, `h1`, `cabecalhos` (H2/H3), `perguntas` (cabeçalhos com «?» e FAQPage), `links_oficiais` e `links_outros` (links externos com texto âncora curto; oficiais = .gov.pt, .gov.br, .jus.br, .europa.eu, Diário da República e afins). O log mostra o resumo dos links oficiais. **Nunca** o texto dos parágrafos nem os valores do corpo do artigo.
 
 ## Regras
 - Respeita o `robots.txt` (linhas `bloqueado_robots` ficam registadas) e espera 1 s entre pedidos.

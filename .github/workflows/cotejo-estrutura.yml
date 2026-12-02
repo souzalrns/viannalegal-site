@@ -41,6 +41,21 @@ jobs:
           r = list(csv.DictReader(open("estrutura.csv", encoding="utf-8")))
           print(len(r), "linhas;", dict(collections.Counter(x["estado"] for x in r)))
           PY
+      - name: Links oficiais (imprime no log, sem texto de artigos)
+        run: |
+          python - <<'PY'
+          import csv, collections, re
+          r = list(csv.DictReader(open("estrutura.csv", encoding="utf-8")))
+          urls = collections.Counter()
+          for x in r:
+              for item in filter(None, x["links_oficiais"].split(" | ")):
+                  urls[re.sub(r" \[.*\]$", "", item)] += 1
+          dom = collections.Counter(u.split("/")[2] for u in urls.elements())
+          print("LINKS OFICIAIS: %d URLs distintas em %d páginas" % (len(urls), sum(1 for x in r if x["links_oficiais"])))
+          print("DOMINIOS:", dict(dom.most_common()))
+          for u, n in urls.most_common():
+              print(n, u)
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: estrutura-csv

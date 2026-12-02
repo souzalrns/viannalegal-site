@@ -1,6 +1,7 @@
 """Extrai a ESTRUTURA de artigos públicos (título, cabeçalhos, perguntas) para cotejo editorial.
 
-Guarda só URL, título, H1, H2/H3 e perguntas (cabeçalhos com "?" e FAQPage em JSON-LD).
+Guarda só URL, título, H1, H2/H3, perguntas (cabeçalhos com "?" e FAQPage em JSON-LD) e
+os links EXTERNOS (URL e texto âncora curto), separados em oficiais e outros.
 Nunca guarda o texto dos parágrafos nem valores/números do corpo do artigo.
 Respeita robots.txt e espera pelo menos 1 segundo entre pedidos.
 
@@ -15,7 +16,7 @@ import time
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urldefrag
 
 from bs4 import BeautifulSoup
 from crawl4ai import AsyncWebCrawler, CrawlerRunConfig
@@ -67,18 +68,52 @@ def perguntas_jsonld(soup: BeautifulSoup) -> list[str]:
     return qs
 
 
-def estrutura(html: str) -> dict:
+OFICIAL_SUFIXOS = (".gov.pt", ".gov.br", ".jus.br", ".europa.eu", ".gov")
+OFICIAL_DOMINIOS = {
+    "diariodarepublica.pt", "dre.pt", "tribunalconstitucional.pt",
+    "parlamento.pt", "presidencia.pt",
+}
+
+
+def dominio(url: str) -> str:
+    d = (urlparse(url).netloc or "").lower().split(":")[0]
+    return d[4:] if d.startswith("www.") else d
+
+
+def eh_oficial(d: str) -> bool:
+    return d in OFICIAL_DOMINIOS or d.endswith(OFICIAL_SUFIXOS)
+
+
+def links_externos(soup: BeautifulSoup, host: str) -> tuple[list[str], list[str]]:
+    oficiais, outros = [], []
+    for a in soup.find_all("a", href=True):
+        href = urldefrag(a["href"].strip())[0]
+        if not href.startswith(("http://", "https://")):
+            continue
+        d = dominio(href)
+        if not d or d == host:
+            continue
+        ancora = " ".join(a.get_text(" ", strip=True).split())[:80]
+        item = f"{href} [{ancora}]" if ancora else href
+        (oficiais if eh_oficial(d) else outros).append(item)
+    return list(dict.fromkeys(oficiais)), list(dict.fromkeys(outros))
+
+
+def estrutura(html: str, host: str = "") -> dict:
     soup = BeautifulSoup(html, "html.parser")
     titulo = soup.title.get_text(strip=True) if soup.title else ""
     h1 = " | ".join(h.get_text(" ", strip=True) for h in soup.find_all("h1"))
     subs = [h.get_text(" ", strip=True) for h in soup.find_all(["h2", "h3"])]
     perguntas = [t for t in subs if t.endswith("?")] + perguntas_jsonld(soup)
     perguntas = list(dict.fromkeys(perguntas))
+    of, ou = links_externos(soup, host)
     return {
         "titulo": titulo,
         "h1": h1,
         "cabecalhos": " | ".join(subs),
         "perguntas": " | ".join(perguntas),
+        "links_oficiais": " | ".join(of),
+        "links_outros": " | ".join(ou),
     }
 
 
@@ -97,21 +132,22 @@ async def main(sitemap: str, saida: str, limite: int) -> None:
         urls = urls[:limite]
     print(f"{len(urls)} URLs no sitemap", flush=True)
 
-    campos = ["url", "estado", "titulo", "h1", "cabecalhos", "perguntas"]
+    campos = ["url", "estado", "titulo", "h1", "cabecalhos", "perguntas", "links_oficiais", "links_outros"]
+    host_site = dominio(sitemap.replace(",", " ").split()[0])
     cfg = CrawlerRunConfig(verbose=False)
     with open(saida, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=campos)
         w.writeheader()
         async with AsyncWebCrawler() as crawler:
             for i, u in enumerate(urls, 1):
-                linha = {"url": u, "estado": "", "titulo": "", "h1": "", "cabecalhos": "", "perguntas": ""}
+                linha = dict.fromkeys(campos, ""); linha["url"] = u
                 if not rp.can_fetch(UA, u):
                     linha["estado"] = "bloqueado_robots"
                 else:
                     try:
                         r = await crawler.arun(url=u, config=cfg)
                         if r.success and r.html:
-                            linha.update(estrutura(r.html))
+                            linha.update(estrutura(r.html, host_site))
                             linha["estado"] = "ok"
                         else:
                             linha["estado"] = f"erro_{r.status_code or 'desconhecido'}"
