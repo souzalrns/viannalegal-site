@@ -49,7 +49,13 @@ class PortaEditorial(unittest.TestCase):
         ponto_corpo = {**self.ponto, "id": "identificar-linha", "origem": "corpo",
                        "pergunta": "Qual registo preciso identificar?"}
         self.registo = [{"artigo": self.artigo, "url": URL, "leitura": {
-            "data": "2026-01-01", "secao": "Documentos"}, "pontos": [self.ponto, ponto_corpo]}]
+            "data": "2026-01-01", "secao": "Documentos"}, "pontos": [self.ponto, ponto_corpo],
+            "decisao_final": {
+                "melhor_entre_consultados": True, "recomendaria": True,
+                "consulta": "documentos e número do assento", "url_alternativa": "https://justica.gov.pt/assentos",
+                "comparacao_final": "A outra página enumera os documentos. A nossa explica como identificar o registo.",
+                "ganhos": ["certidao-para-o-pedido"],
+            }}]
 
     def criar_pagina(self, slug, corpo):
         mdx = f"{slug}.mdx"
@@ -74,6 +80,31 @@ class PortaEditorial(unittest.TestCase):
         r = self.correr("--artigo", self.artigo, "--url", URL)
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
         self.assertIn("VALIDADA [supera]", r.stdout)
+        self.assertIn("FINALIZADO", r.stdout)
+
+    def test_decisao_negativa_bloqueia_com_melhoria(self):
+        decisao = self.registo[0]["decisao_final"]
+        decisao.update(recomendaria=False, melhorias=["Incluir um exemplo de assento incompleto."])
+        r = self.correr("--artigo", self.artigo, "--url", URL)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("A corrigir · Incluir um exemplo de assento incompleto.", r.stdout)
+        self.assertNotIn("FINALIZADO", r.stdout)
+
+    def test_decisao_ausente_ou_sem_ganho_validado(self):
+        self.registo[0]["decisao_final"]["ganhos"] = ["intencao-nao-validada"]
+        r = self.correr("--artigo", self.artigo, "--url", URL)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("ganho validado no HTML neste artigo", r.stdout)
+        del self.registo[0]["decisao_final"]
+        r = self.correr("--artigo", self.artigo, "--url", URL)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("Registar uma única decisão final por artigo", r.stdout)
+
+    def test_so_o_concorrente_principal_nao_aprova_a_decisao_final(self):
+        self.registo[0]["decisao_final"]["url_alternativa"] = URL
+        r = self.correr("--artigo", self.artigo, "--url", URL)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("referência complementar deve vir de outro site", r.stdout)
 
     def test_trecho_forjado_ou_fora_da_secao(self):
         for trecho in ("Um parágrafo sem resposta", "Texto que nunca foi publicado"):
@@ -90,6 +121,7 @@ class PortaEditorial(unittest.TestCase):
         r = self.correr("--artigo", self.artigo, "--url", URL)
         self.assertEqual(r.returncode, 1)
         self.assertIn("FALHA FAQ visível: 1 perguntas; FAQPage no JSON-LD: 1", r.stdout)
+        self.assertNotIn("FINALIZADO", r.stdout)
 
     def test_sem_registo_ou_sem_extracao(self):
         r = self.correr("--artigo", self.artigo, "--url", URL, usar_registo=False)

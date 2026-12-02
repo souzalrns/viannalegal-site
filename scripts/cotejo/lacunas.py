@@ -365,7 +365,7 @@ def main() -> int:
     if a.revisao and not estrita:
         ap.error("--revisao exige --maximo 0")
     if estrita:
-        from evidencias import Pagina, avaliar, caminho_html, ler_revisoes, rota_mdx, url_concorrente
+        from evidencias import Pagina, avaliar, caminho_html, decisao_final, ler_revisoes, rota_mdx, url_concorrente
         try:
             revisoes = ler_revisoes(a.revisao)
         except (OSError, ValueError) as exc:
@@ -421,18 +421,26 @@ def main() -> int:
         except (OSError, ValueError) as exc:
             ap.error(str(exc))
         partes.append(texto)
-        total += falhas
+        falhas_artigo = falhas
         if estrita:
+            ganhos, decisoes = set(), []
             for linha in linhas:
                 url = linha["url"].rstrip("/")
                 revisao = revisoes.get((artigo, url))
                 if revisao is None:
                     partes.append(f"- ABERTA · Sem revisão documentada de {artigo} contra {url}\n")
-                    total += 1
+                    falhas_artigo += 1
                     continue
-                evidencias, falhas = avaliar(revisao, itens(linha, "perguntas"), rota, carregar)
-                partes.append("\n".join(evidencias))
-                total += falhas
+                if "decisao_final" in revisao:
+                    decisoes.append(revisao["decisao_final"])
+                resultado, falhas, ganhos_parciais = avaliar(revisao, itens(linha, "perguntas"), rota, carregar)
+                partes.append("\n".join(resultado))
+                falhas_artigo += falhas
+                ganhos.update(ganhos_parciais)
+            resultado, falhas = decisao_final(decisoes, ganhos, falhas_artigo or len(linhas) != len(urls))
+            partes.append("\n".join(resultado))
+            falhas_artigo += falhas
+        total += falhas_artigo
     modo = f"Revisão por evidências · {total} ocorrência(s)" if estrita else "Triagem · não aprova a revisão editorial"
     saida = f"# Relatório de lacunas\n\n{modo}\n\n" + "\n".join(partes)
     if a.saida == "-":

@@ -218,7 +218,7 @@ def avaliar(revisao, perguntas_csv, rota, carregar):
         apontar("registar pelo menos um ponto encontrado no corpo ou uma oportunidade adicional")
     qs_csv = {texto_normalizado(q): q for q in perguntas_csv}
     qs_reg = set()
-    ganhos = 0
+    ganhos = set()
     for ponto in pontos:
         pergunta = campo(ponto, "pergunta")
         origem = campo(ponto, "origem")
@@ -239,7 +239,8 @@ def avaliar(revisao, perguntas_csv, rota, carregar):
             md.append(f"- EXCLUÍDA · {pergunta} · {campo(ponto, 'motivo')}")
             continue
         resultado = campo(ponto, "resultado")
-        ganhos += resultado == "supera"
+        if resultado == "supera":
+            ganhos.add(ponto["id"])
         md.append(f"- VALIDADA [{resultado}] · {pergunta} → {ponto['destino']} · {ponto['secao']}")
         fonte = ponto["fonte"]
         md.extend([
@@ -257,4 +258,56 @@ def avaliar(revisao, perguntas_csv, rota, carregar):
     if not ganhos:
         apontar("nenhum ganho concreto comprovado em relação a esta página do concorrente")
     md.append("")
-    return md, falhas
+    return md, falhas, ganhos
+
+
+def decisao_final(registos, ganhos, falhas_anteriores):
+    """Fecha o artigo inteiro depois de todas as comparações."""
+    md = [
+        "### Decisão final do artigo",
+        "",
+        "**Entre os melhores artigos encontrados na internet para esta pergunta, este é o melhor?**",
+        "",
+        "**É o artigo que eu escolheria recomendar ao leitor e citar como referência?**",
+        "",
+    ]
+    if len(registos) != 1 or not isinstance(registos[0], dict):
+        md += ["**CORRIGIR E REAVALIAR.** Registar uma única decisão final por artigo.", ""]
+        return md, 1
+
+    registo = registos[0]
+    erros = []
+    melhor = registo.get("melhor_entre_consultados")
+    recomenda = registo.get("recomendaria")
+    for rotulo, resposta in (("Melhor entre os consultados", melhor), ("Recomendaria e citaria", recomenda)):
+        estado = "Sim" if resposta is True else "Não" if resposta is False else "Por responder"
+        md.append(f"- {rotulo} · {estado}")
+        if type(resposta) is not bool:
+            erros.append(f"responder sim ou não a «{rotulo}»")
+    consulta = campo(registo, "consulta")
+    alternativa = campo(registo, "url_alternativa")
+    comparacao = campo(registo, "comparacao_final")
+    p = urlparse(alternativa)
+    if not consulta or p.scheme != "https" or not p.hostname or p.username or not p.path.strip("/") or not comparacao:
+        erros.append("registar a pesquisa, um artigo alternativo relevante e a diferença que decide a escolha")
+    elif p.hostname.removeprefix("www.") in {CONCORRENTE, "viannalegal.com.br"}:
+        erros.append("a referência complementar deve vir de outro site")
+    else:
+        md.extend([f"- Pesquisa · {consulta}", f"- Alternativa · {alternativa}", f"- Comparação final · {comparacao}"])
+
+    if melhor is True and recomenda is True:
+        ids = registo.get("ganhos")
+        if not isinstance(ids, list) or not ids or any(not isinstance(i, str) or i not in ganhos for i in ids):
+            erros.append("ligar a decisão a pelo menos um ganho validado no HTML neste artigo")
+        else:
+            md.append(f"- Ganhos verificados · {', '.join(ids)}")
+    elif melhor is False or recomenda is False:
+        melhorias = registo.get("melhorias")
+        if not isinstance(melhorias, list) or not melhorias or any(not isinstance(m, str) or not m.strip() for m in melhorias):
+            erros.append("indicar as correções concretas a fazer antes de voltar a avaliar")
+        else:
+            md.extend(f"- A corrigir · {m.strip()}" for m in melhorias)
+    md.extend(f"- ABERTA · {erro}" for erro in erros)
+    passou = melhor is True and recomenda is True and not erros
+    md += ["", "**FINALIZADO.**" if passou and not falhas_anteriores else "**CORRIGIR E REAVALIAR.**", ""]
+    return md, int(not passou)
