@@ -83,6 +83,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Lote 7 concluído como diagnóstico.** [Oito artigos em oito grupos de perguntas](planejamento/COTEJO-CONCORRENTE-LOTE-07.md) sobre pós-aprovação, Cartão de Cidadão, passaporte e direitos. Total acumulado: 88 das 474 entradas do sitemap do blog. Próximo lote: consulados, canais de apresentação e atendimento no Brasil. Redação e validação jurídica em aberto.
 
+**C04.06 · Extração e lote 8.** [Análise do CSV e cotejo de quatro artigos](planejamento/COTEJO-CONCORRENTE-LOTE-08.md). O job extraiu 475 URLs de blog com sucesso: 466 artigos identificados e nove categorias. O inventário inclui agora a entrada de avô falecido e marca as categorias. Acumulado: 92 dos 466 artigos mapeados; 374 por cruzar. Fontes candidatas, redação e validação jurídica em aberto. Próximo bloco: classificar as entradas restantes por intenção e prioridade.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
