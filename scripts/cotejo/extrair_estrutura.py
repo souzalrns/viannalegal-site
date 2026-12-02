@@ -4,7 +4,8 @@ Guarda só URL, título, H1, H2/H3 e perguntas (cabeçalhos com "?" e FAQPage em
 Nunca guarda o texto dos parágrafos nem valores/números do corpo do artigo.
 Respeita robots.txt e espera pelo menos 1 segundo entre pedidos.
 
-Uso: python extrair_estrutura.py <sitemap.xml> <saida.csv> [max_urls]
+Uso: python extrair_estrutura.py "<sitemap1> [sitemap2 ...]" <saida.csv> [max_urls]
+(vários sitemaps separados por espaço ou vírgula)
 """
 import asyncio
 import csv
@@ -87,7 +88,11 @@ async def main(sitemap: str, saida: str, limite: int) -> None:
     rp.set_url(f"{host.scheme}://{host.netloc}/robots.txt")
     rp.read()
 
-    urls = urls_do_sitemap(sitemap)
+    urls = []
+    for sm in sitemap.replace(",", " ").split():
+        urls += urls_do_sitemap(sm)
+        time.sleep(PAUSA)
+    urls = list(dict.fromkeys(urls))
     if limite:
         urls = urls[:limite]
     print(f"{len(urls)} URLs no sitemap", flush=True)

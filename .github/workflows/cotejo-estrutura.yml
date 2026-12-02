@@ -7,8 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       sitemap:
-        description: "URL do sitemap (ou índice de sitemaps)"
-        default: "https://www.cidadaniaevisto.com.br/sitemap.xml"
+        description: "Sitemap(s), separados por espaço. O principal só tem páginas institucionais; os artigos estão em /blog/sitemap.xml"
+        default: "https://www.cidadaniaevisto.com.br/blog/sitemap.xml"
       max_urls:
         description: "Limite de URLs (0 = todas). Comece por 10 para testar."
         default: "10"

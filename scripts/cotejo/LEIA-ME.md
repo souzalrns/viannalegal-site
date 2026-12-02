@@ -3,6 +3,8 @@
 Ferramenta: [Crawl4AI](https://github.com/unclecode/crawl4ai) 0.9.6 (Apache-2.0), código aberto, corre no runner da GitHub Action. Não se usa a versão Cloud (paga).
 
 ## Como correr
+Os artigos do concorrente estão em `/blog/sitemap.xml` (o `/sitemap.xml` principal só tem 31 páginas institucionais; `/servicos/sitemap.xml` e `/depoimentos/sitemap.xml` existem à parte). O `robots.txt` deles permite o rastreio, exceto `/admin`, `/api/` e `/busca`.
+
 Actions → «Cotejo - extrair estrutura de artigos (Crawl4AI)» → Run workflow. Comece com `max_urls` = 10; se o resumo mostrar linhas `ok`, repita com 0 (todas). O CSV fica como artefacto `estrutura-csv` (14 dias).
 
 ## O que guarda
