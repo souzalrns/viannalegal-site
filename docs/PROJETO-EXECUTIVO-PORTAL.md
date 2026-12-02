@@ -57,7 +57,7 @@ As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX an
 | ID de execução | Entrega | Base atual | Meta | Próxima ação |
 |---|---|---:|---:|---|
 | C04.A6 | Documentos por via | 4773 palavras na main, a partir de 445 | 4.500 orientadoras | Redação, revisão e merge concluídos no PR #76. Conferência cruzada com o PDF #68 e revisão de estilo remanescentes |
-| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Próximo lote ativo. Ampliar a página com fontes e exemplos de orçamento que separem taxas e despesas |
+| C04.A7 | Custos da nacionalidade | 2.002 palavras, a partir de 265 | 3.500 orientadoras | Primeira expansão e validação em computador e telemóvel feitas. Revisão jurídica final pendente |
 | C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
 | C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
 | C02.01 | Equivalência dos 44 redirecionamentos | Destinos existentes no código | 44 verificações | Verificar em paralelo com os pilares, pela pergunta respondida em cada URL antiga |
@@ -427,3 +427,7 @@ PR #76, commit `c2c51a6`. Redação concluída com 4.061 palavras antes das font
 - **C04 / C05:** continuar a redação e acumular dúvidas por tema em DUVIDAS.md para **uma única ronda final**, em formulário com resposta livre em cada pergunta, antes do corte. Não encaminhar rondas parcelares. Nas páginas sobre urgência, correção de nome, genealogia e fiscalidade, dar prioridade à confirmação das fontes e isolar ou retirar afirmações que permaneçam sem apoio. Os 37 itens em aberto e os 28 atribuídos à Kathia são a contagem comunicada na retoma, sujeita à reconciliação do registo.
 - **E03 / F02 / F03:** PRs #74 e #75 integrados. Os dois checks do Vercel no merge #76 indicam limite de builds. Continuam pendentes a validação do texto de privacidade, o teste de retirada de consentimento e a confirmação de dados em GA4 após publicação autorizada.
 - **F04:** lançamento adiado. Preparar o roteiro de migração e manter a autorização expressa do titular como condição para o corte do domínio. Links do Diário da República ainda por verificar: variante consolidada da Lei 37/81 e DL 308-A/75. Ensaio externo pré-lançamento permanece como recomendação registada.
+
+### C04.A7 · Pilar de custos ampliado · 02/12/2026
+
+A página `/quanto-custa` passou de 265 para 2.002 palavras antes das fontes. Distingue emolumentos, despesas documentais e honorários, com quatro cenários para o público brasileiro e seis perguntas frequentes. A página de documentos continua a detalhar a preparação documental. A FAQ visível alimenta o JSON-LD. Build de preview local e Playwright em computador e telemóvel confirmaram leitura sem JavaScript, um H1, ausência de transbordamento horizontal, duas tabelas, seis perguntas sem duplicação e ligação para `/documentos`. Capturas inspecionadas. Ficam pendentes a revisão jurídica final e a decisão editorial sobre aprofundamento até à meta orientadora.
