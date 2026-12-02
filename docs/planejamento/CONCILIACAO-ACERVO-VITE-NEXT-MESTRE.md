@@ -2,7 +2,7 @@
 
 Base: `0d8bbfd`. Foram medidos os 50 MDX do blog Next e quatro páginas úteis ao cruzamento. Método: corpo MDX antes de Fontes, sem frontmatter, URLs e marcadores de dados, contando títulos e texto das ligações. A coluna Vite indica quantas das 83 URLs inventariadas partilham a rota ou apontam para ela na configuração atual. A lista nominal das origens está no Projeto Executivo. Um vínculo de URL não comprova equivalência de intenção.
 
-As correspondências identificam o candidato mais próximo no catálogo. Só A1 está concluído nesta matriz. Metas de palavras são orientadoras. Diferenças pequenas são aceitáveis quando a resposta é completa, útil e sustentada pelas fontes. Lacunas de conteúdo são avaliadas pela intenção, cobertura e revisão. Fase 2: artigos específicos da CPLP e Macau/Goa. Conteúdo para brasileiros com outra nacionalidade permanece na fase 1.
+As correspondências identificam o candidato mais próximo no catálogo. A1 está concluído. A6 tem redação revista e integrada no PR #76, com conferência cruzada do checklist pendente. Metas de palavras são orientadoras. Diferenças pequenas são aceitáveis quando a resposta é completa, útil e sustentada pelas fontes. Lacunas de conteúdo são avaliadas pela intenção, cobertura e revisão. Fase 2: artigos específicos da CPLP e Macau/Goa. Conteúdo para brasileiros com outra nacionalidade permanece na fase 1.
 
 | URL Next | Palavras atuais | ID mestre candidato | Meta | URLs Vite associadas | Estado |
 |---|---:|---|---:|---:|---|
@@ -37,7 +37,7 @@ As correspondências identificam o candidato mais próximo no catálogo. Só A1 
 | `/blog/como-tirar-cidadania-portuguesa` | 4999 | A1 | 5000 | 3 | Concluído |
 | `/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve` | 362 | I4 | 2000 | 1 | Conferir cobertura e aprofundar |
 | `/blog/diferenca-entre-atribuicao-e-aquisicao-de-cidadania-portuguesa` | 969 | Por definir | — | 1 | Triagem de intenção |
-| `/blog/documentos-cidadania-portuguesa-lista-completa` | 445 | A6 | 4500 | 1 | Conferir cobertura e aprofundar |
+| `/blog/documentos-cidadania-portuguesa-lista-completa` | 4773 | A6 | 4500 | 1 | Redação revista e integrada no PR #76; verificação cruzada com o checklist em aberto |
 | `/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa` | 488 | H15 | 1500 | 1 | Conferir cobertura e aprofundar |
 | `/blog/dupla-cidadania-brasil-portugal-vantagens` | 642 | M10 | 2500 | 5 | Conferir cobertura e aprofundar |
 | `/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa` | 498 | C15 | 2200 | 1 | Conferir cobertura e aprofundar |

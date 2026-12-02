@@ -56,8 +56,8 @@ As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX an
 
 | ID de execução | Entrega | Base atual | Meta | Próxima ação |
 |---|---|---:|---:|---|
-| C04.A6 | Documentos por via | 4.061 palavras na branch editorial, a partir de 445 | 4.500 orientadoras | Redação e validação técnica concluídas no PR #76. Revisão jurídica da versão ampliada pendente |
-| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Expandir a página de custos com fontes e exemplos de orçamento que separem taxas e despesas |
+| C04.A6 | Documentos por via | 4773 palavras na main, a partir de 445 | 4.500 orientadoras | Redação, revisão e merge concluídos no PR #76. Conferência cruzada com o PDF #68 e revisão de estilo remanescentes |
+| C04.A7 | Custos da nacionalidade | 265 | 3.500 | Próximo lote ativo. Ampliar a página com fontes e exemplos de orçamento que separem taxas e despesas |
 | C04.A8 | Prazos, fila e acompanhamento | 623 | 3.500 | Expandir o pilar de prazos, com dados datados. O artigo de consulta do processo mantém a função operativa |
 | C04.A9 | Lei anotada | 2.134 | 5.000 | Rever cobertura por artigo, verificar fontes e distinguir da notícia sobre o que mudou na lei |
 | C02.01 | Equivalência dos 44 redirecionamentos | Destinos existentes no código | 44 verificações | Verificar em paralelo com os pilares, pela pergunta respondida em cada URL antiga |
@@ -420,3 +420,10 @@ Commit `531e3e8`. Revisão inicial de 445 para 1.025 palavras antes de Fontes. A
 ### C04.A6 · Pilar documental pronto para revisão jurídica
 
 PR #76, commit `c2c51a6`. Redação concluída com 4.061 palavras antes das fontes. A versão inclui árvore documental por via, documentos por ato, emissão no Brasil e em Portugal, apostila e tradução, validade e formatos, divergências, checklist e sete perguntas frequentes. A meta de 4.500 é orientadora; a versão atual cobre o escopo do pilar. O texto preserva a URL e liga à página comercial de genealogia onde a busca do assento é o próximo passo. Compilação local gerou 73 páginas estáticas; Playwright confirmou leitura sem JavaScript, dois quadros, ausência de transbordamento global e ligação de serviço em desktop e telemóvel. Capturas revistas. A nova versão aguarda revisão jurídica da Kathia.
+
+### Estado consolidado · 02/12/2026
+
+- **C04.A6:** PR #76 integrado em `c735583`. Contagem atual: **4.773 palavras** antes de Fontes. Os pontos validados pela Kathia estão registados em DUVIDAS.md. A orientação de três meses é atribuída ao IRN e a recomendação sobre versão digitada é descrita como prática. A página sobre validade documental tem MDX e URL próprios no Next. A comparação linha a linha com o PDF #68 e a conferência da passagem regulamentar permanecem em aberto. O build local de 74 páginas foi reportado na sessão de revisão.
+- **C04 / C05:** continuar a redação e acumular dúvidas por tema em DUVIDAS.md para **uma única ronda final**, em formulário com resposta livre em cada pergunta, antes do corte. Não encaminhar rondas parcelares. Nas páginas sobre urgência, correção de nome, genealogia e fiscalidade, dar prioridade à confirmação das fontes e isolar ou retirar afirmações que permaneçam sem apoio. Os 37 itens em aberto e os 28 atribuídos à Kathia são a contagem comunicada na retoma, sujeita à reconciliação do registo.
+- **E03 / F02 / F03:** PRs #74 e #75 integrados. Os dois checks do Vercel no merge #76 indicam limite de builds. Continuam pendentes a validação do texto de privacidade, o teste de retirada de consentimento e a confirmação de dados em GA4 após publicação autorizada.
+- **F04:** lançamento adiado. Preparar o roteiro de migração e manter a autorização expressa do titular como condição para o corte do domínio. Links do Diário da República ainda por verificar: variante consolidada da Lei 37/81 e DL 308-A/75. Ensaio externo pré-lançamento permanece como recomendação registada.
