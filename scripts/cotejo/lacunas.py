@@ -11,7 +11,10 @@ Verificações (cada uma nasceu de uma falha real das comparações de 02/12/202
   5. Fontes oficiais            -> citadas por ele e não por nós
   6. Extensão e frescura        -> palavras e data de atualização
   7. Pesquisas reais (--gsc)    -> pesquisas nossas sem título que as trate
-Porta de qualidade: com --maximo N, termina com código 1 se as falhas passarem de N.
+Porta de qualidade: com --maximo N, termina com código 1 se as falhas passarem de N, e com código 2
+se alguma URL faltar no CSV ou nada for comparado (um zero sem comparação não vale).
+Perguntas: com --respostas, cada pergunta do concorrente tem de ter linha (onde está a resposta, se é
+direta ou via link, e a fonte); parcial, ausente ou sem fonte contam como falha aberta.
 
 Uso:
   python lacunas.py --csv estrutura.csv --mapa mapa-artigos.csv --saida relatorio.md
@@ -35,6 +38,8 @@ e ou que se como qual quais quando onde porque porquê mais menos muito pouco se
 posso pode precisa preciso fazer faz meu minha seu sua isso este esta esse essa pedir pedido
 quanto quantos entre ate apos antes depois ja nao sim tambem so mas ainda sao foi era ha dar tentar""".split())
 
+RUIDO = re.compile(r"newsletter|assinar|relacionad|continuar lendo|mais lidas|institucional|comece agora|"
+                   r"nao perca|orcamento em|solicitar sua|redes sociais|^portugal$|^brasil$", re.I)
 PESQUISA_TRATADA = 0.5  # fração dos termos da pesquisa que tem de estar nos títulos nossos
 
 
@@ -87,8 +92,8 @@ def classificar(nosso: dict, lista: list[str]) -> list[tuple[str, str]]:
     out = []
     for item in lista:
         t = termos(item)
-        if len(t) < 2:
-            continue  # cabeçalho genérico, sem conteúdo comparável
+        if len(t) < 2 or RUIDO.search(norm(item)):
+            continue  # cabeçalho genérico ou de layout (newsletter, relacionados...)
         c_tit, c_txt = len(t & t_tit) / len(t), len(t & t_all) / len(t)
         out.append((item, "tratado" if c_tit >= 0.5 else "citado" if c_txt >= 0.6 else "lacuna"))
     return out
@@ -105,8 +110,12 @@ def chave_link(url: str) -> str:
 def links_em_falta(linha: dict, texto: str) -> list[str]:
     t = texto.lower()
     falta = []
+    vistos = set()
     for l in itens(linha, "links_oficiais"):
         k = chave_link(l)
+        if k in vistos:
+            continue
+        vistos.add(k)
         host_path = "/".join(k.split("/")[:2])  # domínio + 1.º segmento
         if k not in t and host_path not in t:
             falta.append(k)
@@ -123,15 +132,56 @@ def ler_gsc(caminho: str) -> list[tuple[str, int, float]]:
     return out
 
 
+def presente(expr: str, n: str) -> bool:
+    """'a|b|c' = qualquer uma das alternativas (ex.: retificação|corrigir)."""
+    return any(norm(x.strip()) in n for x in expr.split("|") if x.strip())
+
+
 def lista(titulo: str, itens_: list[str]) -> list[str]:
     return [f"**{titulo}**", ""] + [f"- {i}" for i in itens_] + [""] if itens_ else []
 
 
+def texto_renderizado(caminho: str) -> str:
+    from bs4 import BeautifulSoup
+    return BeautifulSoup(open(caminho, encoding="utf-8").read(), "html.parser").get_text(" ", strip=True)
+
+
+def ler_respostas(caminho: str) -> list[dict]:
+    return list(csv.DictReader(open(caminho, encoding="utf-8"))) if caminho else []
+
+
+RESOLVIDA = {"direta", "via_link", "nao_aplicavel"}
+
+
+def estado_resposta(pergunta: str, respostas: list[dict], artigo: str) -> tuple[str, dict]:
+    """Casa a pergunta do concorrente com uma linha do registo: texto igual, ou Jaccard dos termos ≥ 0,7
+    (termos genéricos como «cidadania portuguesa 2026» não bastam para casar perguntas diferentes)."""
+    t = termos(pergunta)
+    melhor, escolhida = 0.0, None
+    for r in respostas:
+        if r.get("artigo", artigo) not in (artigo, Path(artigo).name, ""):
+            continue
+        if norm(r["pergunta"]).strip() == norm(pergunta).strip():
+            melhor, escolhida = 1.0, r
+            break
+        tr = termos(r["pergunta"])
+        j = len(t & tr) / len(t | tr) if t | tr else 0.0
+        if j > melhor:
+            melhor, escolhida = j, r
+    if escolhida is None or melhor < 0.7:
+        return "sem_registo", {}
+    tipo = (escolhida.get("tipo") or "").strip()
+    if tipo in RESOLVIDA and not (escolhida.get("fonte") or "").strip():
+        return "sem_fonte", escolhida
+    return tipo or "sem_registo", escolhida
+
+
 def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos: list[str],
-              gsc: list[tuple[str, int, float]]) -> tuple[str, int]:
+              gsc: list[tuple[str, int, float]], renderizado: str = "", respostas: list[dict] | None = None,
+              ) -> tuple[str, int]:
     nosso = ler_mdx(artigo)
     md, falhas = [f"## {artigo.name}", ""], 0
-    n = norm(nosso["texto"])
+    n = norm(nosso["texto"] + " " + renderizado)
     for l in linhas:
         cab = classificar(nosso, itens(l, "h1", "cabecalhos"))
         per = classificar(nosso, itens(l, "perguntas"))
@@ -148,18 +198,27 @@ def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos
                f"Perguntas: {sum(e == 'tratado' for _, e in per)} tratadas, "
                f"{sum(e == 'citado' for _, e in per)} só citadas, **{len(lac_p)} lacunas**.", ""]
         md += lista("Lacunas de tema (cabeçalhos):", lac_c) + lista("Lacunas de FAQ (perguntas):", lac_p)
+        if respostas is not None:
+            md += ["**Respostas às perguntas dele (o vocabulário não prova resposta; só o registo prova):**", ""]
+            for q, _ in per:
+                est_r, reg = estado_resposta(q, respostas, str(artigo))
+                onde = reg.get("resposta_em", "") if reg else ""
+                ok = est_r in RESOLVIDA
+                md.append(f"- {'OK   ' if ok else 'ABERTA'} [{est_r}] {q}" + (f" → {onde}" if onde else ""))
+                falhas += 0 if ok else 1
+            md.append("")
         md += lista("Só citados (rever se a resposta existe):", cit)
         falta_l = links_em_falta(l, nosso["texto"])
         md += lista("Fontes oficiais que ele cita e nós não:", falta_l)
-        falhas += len(lac_c) + len(lac_p) + len(falta_l)
+        falhas += len(lac_c) + (len(lac_p) if respostas is None else 0) + len(falta_l)
     if termos_obr:
         md += ["**Termos obrigatórios (lidos por uma pessoa no corpo do concorrente):**", ""]
-        res = [(t, norm(t) in n) for t in termos_obr]
+        res = [(t, presente(t, n)) for t in termos_obr]
         md += [f"- {'OK   ' if ok else 'FALTA'} {t}" for t, ok in res] + [""]
         falhas += sum(not ok for _, ok in res)
     if elementos:
         md += ["**Elementos que ele tem (checklist, calculadora, teste, sumário...):**", ""]
-        res = [(e, norm(e) in n) for e in elementos]
+        res = [(e, presente(e, n)) for e in elementos]
         md += [f"- {'OK   ' if ok else 'FALTA'} {e}" for e, ok in res] + [""]
         falhas += sum(not ok for _, ok in res)
     if gsc:
@@ -186,6 +245,9 @@ def main() -> int:
     ap.add_argument("--termos", help="termos obrigatórios separados por ';'")
     ap.add_argument("--elementos", help="elementos obrigatórios separados por ';' (ex.: checklist;calculadora;teste)")
     ap.add_argument("--gsc", help="CSV do Search Console: pesquisa,impressões,posição")
+    ap.add_argument("--pagina", help="HTML renderizado do nosso artigo (out/ do next build) para conferir elementos")
+    ap.add_argument("--respostas", help="CSV artigo,pergunta,resposta_em,tipo,fonte: tipo=direta|via_link|parcial|ausente|nao_aplicavel")
+    ap.add_argument("--permitir-ausentes", action="store_true", help="não falhar se uma URL faltar no CSV")
     ap.add_argument("--maximo", type=int, help="falhas toleráveis; acima disto o código de saída é 1")
     ap.add_argument("--saida", default="-")
     a = ap.parse_args()
@@ -200,14 +262,17 @@ def main() -> int:
     lista_t = [t.strip() for t in (a.termos or "").split(";") if t.strip()]
     lista_e = [t.strip() for t in (a.elementos or "").split(";") if t.strip()]
     gsc = ler_gsc(a.gsc) if a.gsc else []
-    partes, total = [], 0
+    partes, total, ausentes = [], 0, 0
+    renderizado = texto_renderizado(a.pagina) if a.pagina else ""
+    respostas = ler_respostas(a.respostas) if a.respostas else None
     for artigo, urls in pares.items():
         linhas = [est[u] for u in urls if u in est]
         for u in urls:
             if u not in est:
-                print(f"AVISO: {u} não está no CSV (ou não está 'ok')", file=sys.stderr)
+                ausentes += 1
+                print(f"ERRO: {u} não está no CSV (ou a extração não está 'ok'): nada foi comparado", file=sys.stderr)
         if linhas:
-            texto, f = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc)
+            texto, f = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc, renderizado, respostas)
             partes.append(texto)
             total += f
     saida = "# Relatório de lacunas\n\n" + "\n".join(partes)
@@ -215,6 +280,12 @@ def main() -> int:
         print(saida)
     else:
         Path(a.saida).write_text(saida, encoding="utf-8")
+    if ausentes and not a.permitir_ausentes:
+        print(f"FALHA: {ausentes} URL(s) sem extração; o zero não vale", file=sys.stderr)
+        return 2
+    if not partes:
+        print("FALHA: nenhuma página comparada", file=sys.stderr)
+        return 2
     if a.maximo is not None and total > a.maximo:
         print(f"FALHA: {total} falhas (máximo {a.maximo})", file=sys.stderr)
         return 1
