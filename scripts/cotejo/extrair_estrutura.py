@@ -1,0 +1,130 @@
+"""Extrai a ESTRUTURA de artigos públicos (título, cabeçalhos, perguntas) para cotejo editorial.
+
+Guarda só URL, título, H1, H2/H3 e perguntas (cabeçalhos com "?" e FAQPage em JSON-LD).
+Nunca guarda o texto dos parágrafos nem valores/números do corpo do artigo.
+Respeita robots.txt e espera pelo menos 1 segundo entre pedidos.
+
+Uso: python extrair_estrutura.py "<sitemap1> [sitemap2 ...]" <saida.csv> [max_urls]
+(vários sitemaps separados por espaço ou vírgula)
+"""
+import asyncio
+import csv
+import json
+import sys
+import time
+import urllib.request
+import urllib.robotparser
+import xml.etree.ElementTree as ET
+from urllib.parse import urlparse
+
+from bs4 import BeautifulSoup
+from crawl4ai import AsyncWebCrawler, CrawlerRunConfig
+
+UA = "ViannaLegalCotejo/1.0 (estudo editorial; contacto: viannalegal.com.br)"
+PAUSA = 1.0
+
+
+def ler(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def urls_do_sitemap(url: str, vistos=None) -> list[str]:
+    vistos = vistos if vistos is not None else set()
+    if url in vistos:
+        return []
+    vistos.add(url)
+    raiz = ET.fromstring(ler(url))
+    locs = [e.text.strip() for e in raiz.iter() if e.tag.endswith("}loc") and e.text]
+    if raiz.tag.endswith("sitemapindex"):
+        out = []
+        for sub in locs:
+            out += urls_do_sitemap(sub, vistos)
+            time.sleep(PAUSA)
+        return out
+    return locs
+
+
+def perguntas_jsonld(soup: BeautifulSoup) -> list[str]:
+    qs = []
+
+    def visita(no):
+        if isinstance(no, list):
+            for x in no:
+                visita(x)
+        elif isinstance(no, dict):
+            if no.get("@type") == "Question" and no.get("name"):
+                qs.append(str(no["name"]).strip())
+            for v in no.values():
+                visita(v)
+
+    for s in soup.find_all("script", type="application/ld+json"):
+        try:
+            visita(json.loads(s.string or ""))
+        except (ValueError, TypeError):
+            continue
+    return qs
+
+
+def estrutura(html: str) -> dict:
+    soup = BeautifulSoup(html, "html.parser")
+    titulo = soup.title.get_text(strip=True) if soup.title else ""
+    h1 = " | ".join(h.get_text(" ", strip=True) for h in soup.find_all("h1"))
+    subs = [h.get_text(" ", strip=True) for h in soup.find_all(["h2", "h3"])]
+    perguntas = [t for t in subs if t.endswith("?")] + perguntas_jsonld(soup)
+    perguntas = list(dict.fromkeys(perguntas))
+    return {
+        "titulo": titulo,
+        "h1": h1,
+        "cabecalhos": " | ".join(subs),
+        "perguntas": " | ".join(perguntas),
+    }
+
+
+async def main(sitemap: str, saida: str, limite: int) -> None:
+    host = urlparse(sitemap)
+    rp = urllib.robotparser.RobotFileParser()
+    rp.set_url(f"{host.scheme}://{host.netloc}/robots.txt")
+    rp.read()
+
+    urls = []
+    for sm in sitemap.replace(",", " ").split():
+        urls += urls_do_sitemap(sm)
+        time.sleep(PAUSA)
+    urls = list(dict.fromkeys(urls))
+    if limite:
+        urls = urls[:limite]
+    print(f"{len(urls)} URLs no sitemap", flush=True)
+
+    campos = ["url", "estado", "titulo", "h1", "cabecalhos", "perguntas"]
+    cfg = CrawlerRunConfig(verbose=False)
+    with open(saida, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=campos)
+        w.writeheader()
+        async with AsyncWebCrawler() as crawler:
+            for i, u in enumerate(urls, 1):
+                linha = {"url": u, "estado": "", "titulo": "", "h1": "", "cabecalhos": "", "perguntas": ""}
+                if not rp.can_fetch(UA, u):
+                    linha["estado"] = "bloqueado_robots"
+                else:
+                    try:
+                        r = await crawler.arun(url=u, config=cfg)
+                        if r.success and r.html:
+                            linha.update(estrutura(r.html))
+                            linha["estado"] = "ok"
+                        else:
+                            linha["estado"] = f"erro_{r.status_code or 'desconhecido'}"
+                    except Exception as e:  # noqa: BLE001
+                        linha["estado"] = f"erro_{type(e).__name__}"
+                w.writerow(linha)
+                f.flush()
+                if i % 25 == 0:
+                    print(f"{i}/{len(urls)}", flush=True)
+                await asyncio.sleep(PAUSA)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    asyncio.run(main(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 0))
