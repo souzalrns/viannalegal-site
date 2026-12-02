@@ -513,3 +513,11 @@ Aplicados os grupos N04/N10, V02–V04 e CQ11–CQ15 da matriz. O guia orienta c
 Perguntas internas do Projeto-Mestre cruzadas: Q001 e Q005–Q009 (escolha da via e requisitos), Q002 e Q010–Q014 (preparação, custos, contratação e documentos), Q003–Q004 (exigências, indeferimento, consulta, lei aplicável). A nova FAQ cobre a comparação de vias. As perguntas especializadas continuam com os destinos da matriz; a ação de atualizar contacto durante um processo e a validação de casos jurídicos específicos exigem tratamento nos artigos operacionais próprios. Preservei os prazos, o regime jurídico já validado e os títulos do índice.
 
 Build local de preview com 74/74 páginas. Playwright em computador e telemóvel confirmou âncoras válidas no HTML, largura, FAQ visível e no JSON-LD e navegação até /contato. Capturas revistas. O build local continua a emitir o aviso de ESLint ausente.
+
+### C04.A6 e C04.A7 · Revisão pós-cotejo do concorrente
+
+Base 0a2a30c, com o guia do PR #102 integrado. Em **C04.A6**, CQ02–CQ04 e Q010–Q014 orientaram o quadro dos três formatos, a resposta sobre breve relato e a orientação para esclarecer a emissão antes da apostila. A busca documental e os custos têm links contextuais. O artigo fica com cerca de 5.007 palavras antes das fontes (meta 4.500). A harmonização do PDF permanece pendente.
+
+Em **C04.A7**, CQ11–CQ12, Q002 e Q201 orientaram o orçamento por item, a FAQ sobre apostila e o exemplo com a taxa já publicada para o Amazonas. Convite discreto para esclarecer a via e os atos prévios. Cerca de 2.463 palavras antes das fontes (meta 3.500). A ampliação da base estadual depende de confirmação das rubricas e vigências. Nenhuma taxa nova foi incorporada.
+
+Build local de preview com 74/74 páginas e aviso de ESLint ausente. Playwright em computador e telemóvel confirmou FAQ visível e no JSON-LD, ausência de transbordamento horizontal global e funcionamento dos links de serviço e contacto. Capturas revistas.
