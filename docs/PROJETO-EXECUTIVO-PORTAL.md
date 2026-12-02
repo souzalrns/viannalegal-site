@@ -527,3 +527,9 @@ Build local de preview com 74/74 páginas e aviso de ESLint ausente. Playwright 
 Base 7217cb0, com C04.A6 e C04.A7 integrados pelo #103. Aplicados CQ13–CQ16, V01/V04 e as dúvidas Q001/Q004. O pilar explica modalidade, conservatória, mês do quadro e a diferença entre fila e consulta individual. FAQ aborda o caso em que a data em análise já passou; a consulta operacional continua no artigo próprio. Acrescentado convite contextual de avaliação conforme a fase e comunicação. Valores da tabela validada preservados. Histórico por mês e expansão do pilar continuam pendentes de dados primários.
 
 Build local 74/74 com aviso de ESLint ausente. Playwright em computador e telemóvel confirmou ausência de transbordamento, FAQ no texto e no JSON-LD, valor de união de facto na tabela e navegação até contacto. Capturas revistas.
+
+### C04.06 · Certidões portuguesas, descoberta do assento
+
+Base 66620d5, com A8 integrado pelo #104. Aplicados G01–G07, V02–V03, F05 e Q02 do fecho temático; perguntas internas Q012 e Q198. O artigo H8 recebe a pesquisa de C9/H21/H22 em secção própria: documentos brasileiros, freguesia, variantes, exemplo fictício, custódia, DigitArq/CRAV e diferença entre imagem e emissão. Três FAQs e ligação contextual para o serviço de busca. Cerca de 1.123 palavras antes das fontes, abaixo da meta orientadora H8 de 2.500; aprofundamento dos casos de custódia e prova específica continua em aberto.
+
+Build local 74/74 com aviso de ESLint ausente. Playwright em computador e telemóvel confirmou FAQ visível e no JSON-LD, largura, navegação para /documentos e estado HTTP. Capturas revistas.
