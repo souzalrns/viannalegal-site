@@ -56,6 +56,11 @@ jobs:
           for u, n in urls.most_common():
               print(n, u)
           PY
+      - name: CSV no log (base64, para ler sem descarregar o artefacto)
+        run: |
+          echo "CSV_BASE64_INICIO"
+          gzip -9 -c estrutura.csv | base64 -w 120
+          echo "CSV_BASE64_FIM"
       - uses: actions/upload-artifact@v4
         with:
           name: estrutura-csv
