@@ -1,0 +1,64 @@
+{
+  "primary_intent": "informational",
+  "primary_query": "posso pedir a cidadania portuguesa sozinho sem advogado",
+  "secondary_queries": [
+    "preciso de advogado para cidadania portuguesa",
+    "qual via de cidadania portuguesa é mais rápida",
+    "documentos básicos para cidadania portuguesa filho de português",
+    "checklist de documentos cidadania portuguesa",
+    "procuração para advogado cidadania portuguesa cédula profissional"
+  ],
+  "outline": [
+    "FAQ: Preciso de assessoria ou posso pedir sozinho? (resposta direta na 1.ª frase: a lei não exige advogado; art. 31.º do Regulamento)",
+    "O que dá para fazer por conta própria / onde os pedidos costumam falhar / quando a assessoria costuma compensar (orientação editorial, sem prometer resultado)",
+    "FAQ: Qual via tende a ser mais rápida no meu caso? (resposta direta: não há via rápida em geral; como comparar em 4 passos; sem prazos prometidos)",
+    "Quadro inicial: documentos básicos (filhos confirmados pelo Modelo 1C; netos remetem para a lista da via)",
+    "Chamada para a checklist em PDF junto do quadro de documentos"
+  ],
+  "unique_promise": "Resposta direta e com a norma citada, em vez de fórmulas vagas: o leitor sai a saber o que a lei exige e o que não exige antes de decidir contratar alguém.",
+  "discovery_targets": [
+    "assistants",
+    "ai_search",
+    "classic_serp"
+  ],
+  "item_13": {
+    "entities": [
+      "Regulamento da Nacionalidade Portuguesa (DL 237-A/2006)",
+      "Lei da Nacionalidade (Lei n.º 37/81, redação da Lei Orgânica n.º 1/2026)",
+      "Instituto dos Registos e do Notariado (IRN)",
+      "Portal da Justiça",
+      "Modelo 1C",
+      "Balcões da Nacionalidade",
+      "cédula profissional",
+      "apostila de Haia"
+    ],
+    "faq": [
+      "Preciso de advogado para pedir a cidadania portuguesa ou posso fazer sozinho?",
+      "Qual via de cidadania portuguesa tende a ser mais rápida no meu caso?",
+      "Quais são os documentos básicos para um filho de português pedir a nacionalidade?",
+      "Onde baixo a checklist de documentos da cidadania portuguesa?"
+    ],
+    "ai_extractable_claims": [
+      "A lei portuguesa não obriga a contratar advogado: as declarações de nacionalidade são prestadas pelo próprio interessado ou por procurador (Regulamento da Nacionalidade, art. 31.º).",
+      "Se o procurador for advogado ou solicitador, basta indicar o número da cédula profissional para confirmar a assinatura.",
+      "O tempo do pedido depende da via e do serviço, não existe via rápida para todos."
+    ],
+    "structure_notes": "Pergunta literal como H3, resposta de 1-2 frases logo abaixo, norma citada na mesma frase; lista curta de documentos; sem tabelas com prazos.",
+    "risks": [
+      "Conferir a numeração/redação do art. 31.º na versão consolidada vigente antes de publicar.",
+      "Não afirmar prazos por via sem ligar a fonte primária do IRN.",
+      "PDF da checklist recomenda 'consulte sempre um advogado': harmonizar com a resposta direta.",
+      "Não publicar 'RG com menos de 10 anos' (não confirmado); não linkar formulários nem pagamento do IRN (decisão de 30/11/2026).",
+      "Não prometer resultado nem velocidade; texto impessoal sobre a Kathia."
+    ]
+  },
+  "suggested_schema": [
+    "FAQPage"
+  ],
+  "sources_to_cite": [
+    "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+    "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+    "docs/fontes/lei-organica-1-2026.txt",
+    "docs/fontes/modelo-1C-instrucoes.md"
+  ]
+}

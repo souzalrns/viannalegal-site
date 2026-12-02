@@ -1,0 +1,29 @@
+{
+  "scores": {
+    "resposta_direta": 5,
+    "fonte_primaria": 4,
+    "fidelidade_ao_repo": 4,
+    "ausencia_de_promessas": 5,
+    "completude": 3
+  },
+  "media": 4.2,
+  "blockers": [
+    "Art. 31.º do Regulamento da Nacionalidade confirmado só na compilação da PGDL (último alterado pelo DL 26/2022); falta conferir se algum diploma de 2026 (após a Lei Orgânica 1/2026) o alterou antes de publicar.",
+    "Linha «Netos» do quadro de documentos sem lista: depende do Modelo 1D e do artigo do Regulamento sobre a instrução do requerimento, que não foram lidos.",
+    "Prazos por via: sem fonte primária do IRN ligada, o passo 2 da FAQ fica remetido ao pilar de prazos (correto), mas não pode citar números.",
+    "O PDF da checklist diz «consulte sempre um advogado»: colide com a resposta direta; harmonizar o ficheiro antes de o destacar."
+  ],
+  "suggestions": [
+    "Trocar o link da linha «Netos» para a lista já usada no guia (/blog/documentos-cidadania-portuguesa-lista-completa) e confirmar que a rota /documentos é a mesma intenção.",
+    "O parágrafo «quando a assessoria costuma compensar» é orientação editorial, não norma: a advogada valida ou corta.",
+    "A frase sobre reconhecimento de assinatura vem do Modelo 1C (uso interno, sem link público): manter sem ligar o formulário.",
+    "Acrescentar FAQPage ao publicar, sem repetir a mesma pergunta em dois sítios do guia."
+  ],
+  "checks_ok": [
+    "Nenhuma frase copiada da concorrente; nenhuma promessa de resultado ou prazo.",
+    "Não publica «RG com menos de 10 anos»; não linka formulários nem pagamento do IRN.",
+    "Texto impessoal sobre a Kathia; cada afirmação jurídica tem artigo ou documento oficial."
+  ],
+  "publish_ready": false,
+  "summary": "As 2 respostas diretas e a chamada para a checklist estão boas para revisão jurídica. Não está pronto para publicar: faltam a conferência da vigência do art. 31.º, a lista de documentos para netos e a harmonização do PDF."
+}
