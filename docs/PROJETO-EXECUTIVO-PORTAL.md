@@ -85,6 +85,8 @@ B04 certifica a biblioteca como funcionalidade. C03 certifica o guia, com 4.999 
 
 **C04.06 · Extração e lote 8.** [Análise do CSV e cotejo de quatro artigos](planejamento/COTEJO-CONCORRENTE-LOTE-08.md). O job extraiu 475 URLs de blog com sucesso: 466 artigos identificados e nove categorias. O inventário inclui agora a entrada de avô falecido e marca as categorias. Acumulado: 92 dos 466 artigos mapeados; 374 por cruzar. Fontes candidatas, redação e validação jurídica em aberto. Próximo bloco: classificar as entradas restantes por intenção e prioridade.
 
+**C04.06 · Retoma da redação.** A [matriz de execução](planejamento/MATRIZ-EXECUCAO-C04-06.md) liga os grupos já levantados às rotas Vite, destinos Next, códigos e metas do Projeto-Mestre. Usar a matriz ao redigir; atualizar a cobertura por peça e só investigar novamente quando faltar evidência ou surgir uma pergunta nova. A fila de ambiguidades e o cotejo fino continuam em aberto.
+
 ### Continuidade ativa · pilares P0 e inventário
 
 As metas são as do Projeto-Mestre. A contagem inicial abaixo usa o corpo MDX antes de Fontes e exclui frontmatter, URLs e marcadores de dados. A ordem é editorial e as páginas finais são avaliadas contra a intenção de pesquisa, as fontes e a profundidade.
