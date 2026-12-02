@@ -13,7 +13,7 @@ PYTHONPATH=/tmp/vl-a1-python python scripts/cotejo/lacunas.py \
   --pagina next-app/.next/server/app/blog/como-tirar-cidadania-portuguesa.html \
   --termos 'posso fazer sozinho;qual é o caminho mais rápido;quanto custa;União Europeia;certidão de nascimento do requerente;retificação|corrigir erros em certidões;transcrição de casamento;Arquivo Distrital;Cartão de Cidadão' \
   --elementos 'checklist;calculadora;teste de elegibilidade|quiz de elegibilidade;sumário|índice do guia;data de atualização|atualizado em;Kathia Vianna;pedir uma avaliação do seu caso' \
-  --maximo 0 --saida /tmp/vl-a1-relatorio.md
+  --gsc /tmp/vl-a1-pesquisas.csv --maximo 0 --saida /tmp/vl-a1-relatorio.md
 ```
 
 **Código de saída 1.** Nove alertas contados e duas perguntas abertas. Três respostas diretas, três por link, uma ausente, uma parcial. As contagens lexicais (zero perguntas ausentes por vocabulário) não descrevem a cobertura editorial. O teste de controlo com URL ausente retornou código 2. HTML gerado no servidor com 74/74 páginas; aviso de ESLint ausente. BeautifulSoup 4.12.3 instalado temporariamente para leitura do HTML.
@@ -36,4 +36,4 @@ Alertas informativos de vocabulário: divergências de grafia e prevenção de p
 
 ## Search Console
 
-A propriedade abriu no ecrã de autenticação Google no Cloud Browser. A sessão não tem acesso autenticado e o ficheiro versionado em [Search Console 30/11](../SEARCH-CONSOLE-2026-11-30.md) contém páginas, não consultas. `--gsc` não foi executado. Com uma exportação autêntica da aba Consultas filtrada pela URL do guia, normalizar por cabeçalho para consulta, impressões e posição antes de passar `--gsc pesquisas.csv`. O código 1 deste ensaio decorre das lacunas acima; o requisito global de código 0 permanece aberto.
+Autenticação concluída. Exportação CSV da propriedade `https://viannalegal.com.br/`, Pesquisa Web, últimos três meses, filtro Página com URL exata `https://viannalegal.com.br/blog/como-tirar-cidadania-portuguesa`. A aba Consultas mostrou «Nenhum dado». O `Consultas.csv` exportado continha apenas o cabeçalho, com **zero linhas**. O `Filtros.csv` confirmou o tipo de pesquisa, o período e a página. O ficheiro de entrada foi normalizado por cabeçalho para consulta, impressões e posição, e `--gsc` foi executado. Não houve consultas disponíveis para comparar com os títulos nesta amostra. O código final permaneceu **1**, com os nove alertas acima.
