@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
+import { CalculadoraDocumentos } from "@/components/calculadora-documentos";
 import { faqSchema, jsonLd } from "@/lib/schema";
 
 const content = getPage("quanto-custa");
@@ -24,6 +25,7 @@ export default function QuantoCustaPage() {
       )}
       <h1>{content.h1}</h1>
       <div className="answer-block">{content.answerBlock}</div>
+      <CalculadoraDocumentos />
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
       {content.faqFromBody.length === 0 && content.faq.length > 0 && (

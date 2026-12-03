@@ -326,18 +326,62 @@
         "resultado": "supera",
         "ganho": "Torna visível que custo é por requerente e que item de pesquisa pode ser comum.",
         "diferencial": "Permite distinguir despesas comuns de pesquisa, documentos próprios de cada requerente e taxas"
+      },
+      {
+        "id": "subtotal-por-cartorio",
+        "pergunta": "Como calcular certidões e apostilas sem duplicar a emissão?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Apostilamento pela Convenção de Haia",
+        "comparacao": "O concorrente oferece lookup por estado. A versão ViannaLegal combina estimativa citada de duas UFs com valor manual, distingue a emissão e explica como orçar cartórios distintos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Como simular as despesas brasileiras",
+        "resposta": "multiplica a quantidade de apostilas pelo preço unitário e soma o total das certidões",
+        "condicao": "Se houver apostilas com valores diferentes",
+        "passo": "faça um cálculo para cada cartório e some apenas as parcelas",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "CNJ, Resolução 228/2016, art. 18"
+        },
+        "resultado": "supera",
+        "ganho": "Aceita o preço final confirmado pelo cartório e separa as parcelas.",
+        "diferencial": "Pode substituir a referência na calculadora pelo orçamento com todos os encargos"
+      },
+      {
+        "id": "vet-cambio-real",
+        "pergunta": "Como comparar duas cotações em reais para a mesma taxa em euros?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Resumo: Quanto Custa para Tirar a Cidadania Portuguesa em 2026",
+        "comparacao": "A referência remete à variação cambial. A página revista explica qual indicador inclui as outras parcelas do pagamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Compare o desembolso em reais sem perder a referência em euros",
+        "resposta": "o Valor Efetivo Total (VET) considera a taxa de câmbio, o IOF e as tarifas",
+        "condicao": "Se o meio de pagamento envolver uma operação de câmbio no Brasil",
+        "passo": "peça o custo total em reais antes de escolher",
+        "fonte": {
+          "url": "https://www.bcb.gov.br/meubc/faqs/p/como-faco-para-enviar-recursos-para-o-exterior-ou-para-receber-recursos-do-exterior-em-moeda-estrangeira",
+          "referencia": "Banco Central, componentes do VET"
+        },
+        "resultado": "supera",
+        "ganho": "Mantém rubrica e moeda de origem e compara o custo efetivo do câmbio.",
+        "diferencial": "atualize a parcela em reais e conserve a rubrica original"
       }
     ],
     "decisao_final": {
       "melhor_entre_consultados": true,
       "recomendaria": true,
       "consulta": "quanto custa cidadania portuguesa por via apostila Brasil",
-      "url_alternativa": "https://irn.justica.gov.pt/Custos-dos-servicos",
-      "comparacao_final": "O IRN publica as taxas e o concorrente tem uma ferramenta estadual melhor para lookup. A ViannaLegal é uma referência mais útil para montar um orçamento verificável por ato, requerente e moeda, distinguir rubricas e tratar eventual cobrança indevida.",
+      "url_alternativa": "https://testenacionalidade.com/guia/custo-total-da-cidadania-portuguesa-a-partir-do-brasil",
+      "comparacao_final": "A alternativa fornece exemplos documentais por estado e a Cidadania e Visto cobre mais localidades na calculadora. A ViannaLegal dá um orçamento verificável por ato, requerente e moeda, com valores manuais para qualquer localidade, encargos explicitados e orientação para eventual cobrança indevida. Recomendaria esta página para orçar o próprio caso, considerando a amplitude desigual das bases estaduais.",
       "ganhos": [
         "restituicao-apos-indeferimento",
         "orcamento-real-por-moeda",
-        "orcamento-por-pessoa"
+        "orcamento-por-pessoa",
+        "subtotal-por-cartorio",
+        "vet-cambio-real"
       ]
     }
   },
