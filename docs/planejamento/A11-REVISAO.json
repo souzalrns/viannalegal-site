@@ -1,0 +1,387 @@
+[
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/processo-de-cidadania-portuguesa-parado",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, quadros, critérios, exemplos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "fila-e-diligencia",
+        "pergunta": "Como sei se o meu processo está parado ou só esperando na fila?",
+        "origem": "csv",
+        "secao_concorrente": "Como sei se o meu processo está parado ou só esperando na fila?",
+        "comparacao": "A referência explica a comparação com a fila. A nossa versão explica também quando priorizar a obtenção da notificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Está parado ou ainda na fila?",
+        "resposta": "Compare a data de apresentação com a fila da mesma modalidade e do mesmo serviço",
+        "condicao": "Se coincidirem, solicite informação sobre a instrução",
+        "passo": "Guarde o estado e a data da consulta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça, significado dos quatro estados"
+        },
+        "resultado": "supera",
+        "ganho": "A triagem orienta o leitor mesmo quando o quadro já alcançou a data.",
+        "diferencial": "Peça a cópia da comunicação, confira o destinatário e procure o prazo nela indicado",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "prazo-inercia",
+        "pergunta": "Quanto tempo de espera é necessário para entrar com ação judicial?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo de espera é necessário para entrar com ação judicial?",
+        "comparacao": "A referência distingue fila e prazo legal. A nossa versão indica os artigos aplicáveis à fase do procedimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quando vale avaliar uma ação judicial?",
+        "resposta": "é necessário identificar o ato devido, a entidade competente e quando terminou o prazo legal de decisão",
+        "condicao": "Em caso de inércia, o art. 69.º, n.º 1, do CPTA prevê um ano",
+        "passo": "Identifique esse termo antes de decidir esperar por nova resposta",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475",
+          "referencia": "CPTA, arts. 66.º a 69.º"
+        },
+        "resultado": "supera",
+        "ganho": "O artigo distingue a tramitação de declarações da naturalização.",
+        "diferencial": "Uma naturalização tem tramitação própria no art. 27.º",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "custo-acao",
+        "pergunta": "Quanto custa entrar com uma ação judicial em Portugal contra o IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa entrar com uma ação judicial em Portugal contra o IRN?",
+        "comparacao": "A referência indica as parcelas. O nosso texto acrescenta a mudança da redação aplicável em dezembro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quanto pode custar a via judicial?",
+        "resposta": "Separe taxa de justiça, outros encargos processuais e honorários",
+        "condicao": "O cálculo da taxa depende do valor, da complexidade e das regras aplicáveis ao processo",
+        "passo": "Peça um orçamento por escrito que indique o que está incluído",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254",
+          "referencia": "DL 164/2026, arts. 8.º e 9.º; RCP na mesma secção"
+        },
+        "resultado": "supera",
+        "ganho": "Alerta para o marco de vigência das alterações às custas.",
+        "diferencial": "a partir da sua entrada em vigor em 1 de dezembro",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "acao-urgente",
+        "pergunta": "Qual ação judicial é mais rápida?",
+        "origem": "csv",
+        "secao_concorrente": "Qual ação judicial é mais rápida?",
+        "comparacao": "A referência compara a velocidade. O nosso artigo explica quando a tramitação urgente pode ser usada e mantém a duração em aberto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quando vale avaliar uma ação judicial?",
+        "resposta": "é uma via judicial urgente",
+        "condicao": "a tutela cautelar é impossível ou insuficiente no caso",
+        "passo": "Documente o direito em causa, o acontecimento com data concreta",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475-45818275",
+          "referencia": "CPTA, art. 109.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "legitimidade-prioridade",
+        "pergunta": "Quem pode pedir urgência administrativa pela nova deliberação do IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Quem pode pedir urgência administrativa pela nova deliberação do IRN?",
+        "comparacao": "Ambas explicam quem pode requerer. O guia próprio concentra a lista completa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quando se pode pedir urgência ao IRN?",
+        "resposta": "admite o pedido pelo requerente, pelo representante legal ou por procurador com poderes específicos",
+        "condicao": "O conservador responsável decide",
+        "passo": "Apresente prova do fundamento no processo",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade#page=2",
+          "referencia": "IRN, deliberação de 20/05/2026, n.os 2 a 5"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "prioridade-e-acao",
+        "pergunta": "O pedido administrativo de urgência substitui a ação judicial?",
+        "origem": "csv",
+        "secao_concorrente": "O pedido administrativo de urgência substitui a ação judicial?",
+        "comparacao": "O concorrente descreve as vias como alternativas. A distinção de objetos evita que a via administrativa seja confundida com gestão do prazo judicial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quando vale avaliar uma ação judicial?",
+        "resposta": "Um pedido administrativo de prioridade e uma ação judicial têm objetos diferentes",
+        "condicao": "A ação depende dos pressupostos e do prazo do meio judicial concreto",
+        "passo": "Peça avaliação desse prazo independentemente da prioridade se houver risco de caducidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475",
+          "referencia": "CPTA, arts. 66.º a 69.º; Deliberação do IRN na mesma secção"
+        },
+        "resultado": "supera",
+        "ganho": "Avisa sobre avaliação autónoma da data judicial.",
+        "diferencial": "Peça avaliação desse prazo independentemente da prioridade",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "idade-75",
+        "pergunta": "Idade avançada do requerente garante a urgência?",
+        "origem": "csv",
+        "secao_concorrente": "Idade avançada do requerente garante a urgência?",
+        "comparacao": "A conclusão coincide com o concorrente e está sustentada pela deliberação oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quando se pode pedir urgência ao IRN?",
+        "resposta": "A idade é um fundamento atendível e a prioridade depende de decisão",
+        "condicao": "idade igual ou superior a 75 anos",
+        "passo": "reúna a identificação e confirme quem deve apresentar o pedido",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade#page=2",
+          "referencia": "IRN, ponto 2, al. g), e pontos 3 a 7"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      },
+      {
+        "id": "informacao-no-servico",
+        "pergunta": "Que dados reunir antes de solicitar informação ao serviço responsável?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Próximo passo: uma análise honesta do seu caso",
+        "comparacao": "O concorrente diz que vale contactar. A nossa versão organiza identificação, diligência e prova de contacto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como pedir informação sem perder o histórico",
+        "resposta": "faça um pedido identificável e objetivo",
+        "condicao": "Depois de confirmar o serviço responsável",
+        "passo": "Reúna a referência do procedimento, data e canal de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322-115721804",
+          "referencia": "CPA, art. 82.º"
+        },
+        "resultado": "supera",
+        "ganho": "O leitor sai com dados e perguntas para identificar a diligência.",
+        "diferencial": "Peça confirmação da última diligência, se existe comunicação ao requerente ou mandatário",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "processo cidadania portuguesa parado atraso ação judicial pedir informação IRN",
+      "url_alternativa": "https://maricato.com.br/conteudo/processo-de-nacionalidade-parado-o-que-fazer",
+      "comparacao_final": "A Maricato oferece uma escala de medidas e lembra o direito à informação. A página revista liga esta escala a quatro situações do portal, à exceção da inscrição, à prioridade dos 75 anos, à prova e às custas vigentes no momento da ação. A recomendação é para a triagem inicial do leitor.",
+      "ganhos": [
+        "fila-e-diligencia",
+        "prazo-inercia",
+        "custo-acao",
+        "prioridade-e-acao",
+        "informacao-no-servico"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-indeferida-o-que-fazer",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, quadros, critérios, exemplos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "quando-consultar-advogado",
+        "pergunta": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "comparacao": "A associação indica consulta jurídica. A nossa versão identifica elementos para fazer a primeira consulta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Em que situações é preciso advogado?",
+        "resposta": "Uma avaliação jurídica é especialmente útil",
+        "condicao": "quando existe dúvida sobre a natureza do ato, o regime transitório ou um prazo em curso",
+        "passo": "indique a via, a data da notificação e o fundamento resumido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475",
+          "referencia": "CPTA, art. 11.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "prazo-por-ato",
+        "pergunta": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "comparacao": "O concorrente apresenta prazos de reação. O nosso texto indica como identificar o marco e diferencia suprir falta, pronunciar e impugnar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Qual é o prazo para responder ou impugnar?",
+        "resposta": "O prazo tem de corresponder ao ato e ao meio usado",
+        "condicao": "três meses para particulares impugnarem atos anuláveis",
+        "passo": "Guarde a notificação, o comprovativo da entrega ou da disponibilização",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475",
+          "referencia": "CPTA, arts. 58.º a 60.º; RNP e CPA na mesma secção"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue prazo de reação do momento em que o estado online mudou.",
+        "diferencial": "Não faça a contagem pela data em que viu pela primeira vez a fase",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "divergencia-nome",
+        "pergunta": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "origem": "csv",
+        "secao_concorrente": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "comparacao": "O concorrente sugere retificar. A nossa versão verifica os registos e o fundamento antes de decidir se a correção é necessária.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como analisar o motivo que consta na decisão",
+        "resposta": "Uma divergência de grafia pode suscitar dúvida sobre a identidade ou a filiação",
+        "condicao": "quando a via depende de ligar várias gerações",
+        "passo": "Compare o nome, a data, a filiação e os averbamentos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º e 14.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "novo-pedido-data",
+        "pergunta": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "comparacao": "O concorrente compara reapresentação e recurso. A nossa versão explicita o efeito potencial na lei aplicável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Impugnar a decisão ou apresentar novo pedido?",
+        "resposta": "Um novo procedimento tem data própria",
+        "condicao": "quando a causa inicial puder ser resolvida e a via continuar disponível",
+        "passo": "Compare os requisitos das duas datas antes de deixar caducar uma possibilidade de reação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "A regra transitória não acompanha um novo pedido.",
+        "diferencial": "não transfere essa data a um novo pedido",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "reacao-administrativa-judicial",
+        "pergunta": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "comparacao": "A referência reúne três respostas. A nossa versão distingue pronúncia, impugnação administrativa e meio judicial no mesmo quadro de decisão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Qual é o prazo para responder ou impugnar?",
+        "resposta": "A reclamação, quando admitida, é dirigida ao autor do ato",
+        "condicao": "o recurso hierárquico pressupõe uma relação hierárquica e um ato recorrível",
+        "passo": "Procure confirmar a admissibilidade, o prazo e os efeitos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322",
+          "referencia": "CPA, arts. 185.º, 190.º, 191.º e 193.º; CPTA e RNP na mesma secção"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "advogado-representacao",
+        "pergunta": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "comparacao": "A referência generaliza a exigência de advogado no tribunal. A nossa versão indica a regra de remissão usada para o caso concreto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Em que situações é preciso advogado?",
+        "resposta": "a constituição de mandatário segue as regras do Código de Processo Civil",
+        "condicao": "Nos tribunais administrativos, a constituição de mandatário",
+        "passo": "Confirme se a via exige advogado e quem pode representá-lo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475",
+          "referencia": "CPTA, art. 11.º; CPC, art. 40.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "antecedentes-penais",
+        "pergunta": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "comparacao": "A referência responde que pode impedir. A versão revista aponta a modalidade, a redação, a retificação e a apreciação própria.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como analisar o motivo que consta na decisão",
+        "resposta": "A existência de antecedente exige leitura da modalidade",
+        "condicao": "o n.º 11, retificado, refere pena de prisão efetiva superior a três anos",
+        "passo": "Reúna a decisão criminal e a informação sobre trânsito em julgado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º; retificação na mesma secção"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "duracao-reacao",
+        "pergunta": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "comparacao": "Ambas indicam que a duração varia. A nossa versão separa tempo no processo e prazo que corre para o interessado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quanto tempo demora a decisão sobre a reação?",
+        "resposta": "Uma reclamação, um recurso administrativo e uma ação no tribunal têm tramitações distintas",
+        "condicao": "Prazos previstos para determinados atos não são estimativas de conclusão",
+        "passo": "Peça uma estimativa apenas após identificar a via",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322",
+          "referencia": "CPA, arts. 192.º e 198.º; RNP na mesma secção"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      },
+      {
+        "id": "carta-devolvida",
+        "pergunta": "O que acontece se a carta registada de notificação voltar?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Passo a Passo: o que fazer imediatamente após a cidadania portuguesa indeferida",
+        "comparacao": "O concorrente orienta a anotar a receção. A nova secção trata o caso em que não houve entrega material da carta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "A carta não chegou ao Brasil ou foi devolvida. O prazo espera?",
+        "resposta": "a devolução ou a ausência do destinatário pode não impedir que a notificação produza efeito",
+        "condicao": "Se a carta tiver sido remetida para o domicílio escolhido",
+        "passo": "peça ao serviço a data, o endereço e a referência da expedição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719294",
+          "referencia": "RNP, art. 41.º, n.os 7 a 9"
+        },
+        "resultado": "supera",
+        "ganho": "O leitor identifica a regra de notificação e a prova postal a pedir.",
+        "diferencial": "preserve o envelope quando o tiver",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa indeferida notificação audiência recurso artigo 41",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+      "comparacao_final": "O regulamento consolidado é a referência normativa da tramitação. Para decidir o próximo passo, a versão revista organiza a leitura por ato e prazo, inclui o efeito potencial de carta devolvida e distingue novo pedido, lei aplicável e impugnação.",
+      "ganhos": [
+        "prazo-por-ato",
+        "novo-pedido-data",
+        "carta-devolvida"
+      ]
+    }
+  }
+]
