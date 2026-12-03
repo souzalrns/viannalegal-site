@@ -166,3 +166,14 @@ Conferido e fechado (não repetir): art. 7.º n.º 2 da LO 1/2026; tabela de pra
 | 96 | «A Polícia Federal indica 90 dias» para o antecedente que emite (documentos): não conferido na página gov.br. Cruza com 57 e com a orientação do IRN de 3 meses confirmada pela Kathia | ABERTA | Claude |
 | 97 | Orientação do IRN sobre pedido de restituição da taxa após indeferimento (quanto-custa): não aberta a página «Informações relevantes para os processos de nacionalidade». Não prometer devolução enquanto não houver fonte | ABERTA | Claude |
 
+## Ronda 7 — auditoria do PR #121 (A9 e A10) (03/12/2026)
+
+Conferido e fechado (não repetir): entrada em vigor da LO 1/2026 a 19/05/2026 (dia seguinte à publicação); os dois arts. 7.º (Lei: processo de naturalização e Imposto do Selo; LO: pedidos pendentes); art. 6.º n.os 7 (revogado) e 8; art. 1.º n.os 1 f) e 3; art. 17.º.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 98 | «Quem mora no Brasil» diz «Contratar advogado não é uma condição geral» sem o «em regra» do guia. Alinhar a redação quando a Kathia validar a dúvida 83 | ABERTA | Claude, após a dúvida 83 |
+| 99 | Portaria 344/2023, citada em «Quem mora no Brasil»: prazo de cinco dias para enviar por correio os originais emitidos no estrangeiro e comprovativo com data e hora de Portugal continental. Não conferidos no texto da portaria | ABERTA | Claude |
+| 100 | Página gov.pt «atribuição a residente no estrangeiro» e páginas do Portal da Justiça citadas em «Quem mora no Brasil»: não abertas na auditoria | ABERTA | Claude |
+| 101 | Tabela de jurisdição consular por estado (cruza com 64): pendente porque o PDF oficial não abriu. Páginas A9 e A10 abaixo da meta de extensão (registado no Projeto Executivo). Citações por IA: medir após a publicação | ABERTA | Claude, após o corte |
+
