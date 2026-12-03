@@ -1,0 +1,1018 @@
+[
+  {
+    "artigo": "next-app/content/blog/como-buscar-certidoes-portuguesas-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/assento-de-bastimo-do-portugues-em-portugal-como-fazer",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Passo a passo do batismo, divergências, busca sem resultado e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "batismo-versus-registo",
+        "pergunta": "Assento de batismo e certidão de nascimento são a mesma coisa?",
+        "origem": "csv",
+        "secao_concorrente": "Assento de batismo e certidão de nascimento são a mesma coisa?",
+        "comparacao": "Ambas distinguem os atos. A nossa remete à exigência documental da via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Assento de batismo e certidão de nascimento são o mesmo documento?",
+        "resposta": "O assento paroquial regista o batismo",
+        "passo": "localize o livro e confirme qual prova os serviços aceitam na sua via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "custodia-batismo",
+        "pergunta": "Onde pedir o assento de batismo de um português nascido antes de 1911?",
+        "origem": "csv",
+        "secao_concorrente": "Onde pedir o assento de batismo de um português nascido antes de 1911?",
+        "comparacao": "Ambas indicam os arquivos. A nossa usa o detentor do livro e a referência concreta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Assento de batismo do português: onde procurar e como pedir",
+        "resposta": "procure também nos livros paroquiais",
+        "passo": "confirme que livros existem para a freguesia e o período",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Usa a cobertura por paróquia e datas para evitar a suposição de uma fronteira uniforme.",
+        "diferencial": "confirme que livros existem para a freguesia e o período"
+      },
+      {
+        "id": "imagem-de-catalogo",
+        "pergunta": "Posso usar a imagem do FamilySearch ou do Digitarq no processo?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a imagem do FamilySearch ou do Digitarq no processo?",
+        "comparacao": "Tratam a imagem como pista, com confirmação documental.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "O registo do FamilySearch serve como certidão?",
+        "resposta": "Uma imagem de catálogo ajuda a identificar o documento e o livro original",
+        "passo": "confirme o que a sua via aceita",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "legalizacao-certidao-pt",
+        "pergunta": "A certidão de batismo portuguesa precisa de apostila?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de batismo portuguesa precisa de apostila?",
+        "comparacao": "A resposta aplica-se ao pedido português. Para uso no Brasil, a seção de formato orienta a confirmação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Preciso de apostila na certidão portuguesa?",
+        "resposta": "refere-se à certidão estrangeira",
+        "passo": "A exigência de apostila do Portal da Justiça refere-se à certidão estrangeira",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "preco-arquivo",
+        "pergunta": "Quanto custa a certidão de batismo no Arquivo Distrital?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa a certidão de batismo no Arquivo Distrital?",
+        "comparacao": "O concorrente dá exemplo de tabela. A nossa separa os atos e faculta o regulamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Quanto custa a certidão de um livro paroquial?",
+        "resposta": "A emissão de arquivo segue a tabela da instituição",
+        "passo": "pergunte se pagará também pela pesquisa ou reprodução",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "nomes-batismo",
+        "pergunta": "O nome no batismo é diferente do nome nas certidões brasileiras. O que fazer?",
+        "origem": "csv",
+        "secao_concorrente": "O nome no batismo é diferente do nome nas certidões brasileiras. O que fazer?",
+        "comparacao": "O concorrente propõe limiares práticos. A nossa indica como confirmar o mesmo facto e tratar o erro demonstrável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "O que fazer quando o batismo e a certidão brasileira divergem",
+        "resposta": "Compare primeiro o que cada documento declara",
+        "passo": "compare os pais, a localidade e os acontecimentos posteriores",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Distingue data de nascimento de data de batismo antes de considerar retificação.",
+        "diferencial": "compare os pais, a localidade e os acontecimentos posteriores"
+      },
+      {
+        "id": "ficha-arquivo",
+        "pergunta": "Como montar uma ficha de pesquisa com data estimada?",
+        "origem": "corpo",
+        "secao_concorrente": "Como pedir o assento de batismo",
+        "comparacao": "A ficha organiza a qualidade da data e a referência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "O que enviar ao arquivo para localizar o registo",
+        "resposta": "Identifique separadamente o concelho",
+        "passo": "Acrescente as grafias alternativas num campo separado",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Dá modelo legível para iniciar pesquisa ou certificação.",
+        "diferencial": "Acrescente as grafias alternativas num campo separado"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Localizar e pedir assento português de antepassado",
+      "url_alternativa": "https://www.familysearch.org/en/search/collection/1913408",
+      "comparacao_final": "A coleção FamilySearch permite pesquisar imagens no acervo identificado. A nossa página guia o leitor brasileiro desde a pista até à confirmação do registo e ao pedido certo, com triagem quando o catálogo não tem índice.",
+      "ganhos": [
+        "custodia-batismo",
+        "ficha-arquivo",
+        "nomes-batismo"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-buscar-certidoes-portuguesas-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/pedir-certidao-em-portugal-online",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Civil Online, busca anterior a 1911, formatos, pagamento, código e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "sem-cc",
+        "pergunta": "Posso pedir certidão de nascimento de um antepassado português pelo Civil Online sem ter documentos portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir certidão de nascimento de um antepassado português pelo Civil Online sem ter documentos portugueses?",
+        "comparacao": "Ambas permitem o pedido sem credencial portuguesa, sujeito às restrições aplicáveis.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Consigo pedir a certidão portuguesa sem Cartão de Cidadão?",
+        "resposta": "indica pedido online sem autenticação",
+        "passo": "confirme a referência antes de pagar",
+        "fonte": {
+          "url": "https://registo.justica.gov.pt/Cidadaos/Nascimento/Certidao-de-Nascimento",
+          "referencia": "Registos, certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "quando-codigo",
+        "pergunta": "Quanto tempo demora para receber o código da certidão após o pagamento?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora para receber o código da certidão após o pagamento?",
+        "comparacao": "A nossa segue o evento de disponibilização publicado e evita previsão de um tempo de resposta universal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Como sei quando o código da certidão fica disponível?",
+        "resposta": "a consulta fica disponível após o pagamento",
+        "passo": "peça informação ao serviço antes de abrir outro pedido",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+          "referencia": "gov.pt, serviço de certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "codigo-no-pedido",
+        "pergunta": "A certidão digital com código do Civil Online é aceita em processos de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão digital com código do Civil Online é aceita em processos de cidadania portuguesa?",
+        "comparacao": "O código é tratado no Civil Online. No pedido, mostramos também a via de consulta pelo identificador do assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "No pedido de nacionalidade",
+        "resposta": "a certidão de nascimento portuguesa pode ser dispensada",
+        "passo": "confira se a regra é aplicável ao seu documento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "civil-online-sem-assento",
+        "pergunta": "O que fazer se o Civil Online não localizar o assento do meu antepassado?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer se o Civil Online não localizar o assento do meu antepassado?",
+        "comparacao": "A pesquisa complementar depende do catálogo, da referência e da custódia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Não encontrei o assento no catálogo. O que faço?",
+        "resposta": "Verifique grafias, datas e localidades próximas",
+        "passo": "consulte a entidade detentora sobre os livros disponíveis",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "custodia-batismo",
+        "pergunta": "Como pedir certidão de antepassado nascido antes de 1911 em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Como pedir certidão de antepassado nascido antes de 1911 em Portugal?",
+        "comparacao": "Ambas encaminham a busca para livros paroquiais e arquivos conforme o período.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Assento de batismo do português: onde procurar e como pedir",
+        "resposta": "procure também nos livros paroquiais",
+        "passo": "confirme que livros existem para a freguesia e o período",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "formato-para-brasil",
+        "pergunta": "Posso usar a certidão obtida pelo Civil Online para apostilar e enviar para o Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a certidão obtida pelo Civil Online para apostilar e enviar para o Brasil?",
+        "comparacao": "Ambas distinguem o uso interno do uso no Brasil. A nossa localiza o responsável pela confirmação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Cópia integral, modelo internacional e prova para o Brasil",
+        "resposta": "O código de consulta que funciona em Portugal e a forma que uma autoridade estrangeira exige são questões distintas",
+        "passo": "peça à entidade brasileira que confirme o formato e a legalização exigidos",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-certidao-em-modelo-internacional",
+          "referencia": "gov.pt, certidão em modelo internacional"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Distingue consulta eletrónica, formato de certidão e legalização por finalidade.",
+        "diferencial": "peça à entidade brasileira que confirme o formato e a legalização exigidos"
+      },
+      {
+        "id": "decidir-pesquisa",
+        "pergunta": "Qual a diferença entre pedir certidão pelo Civil Online e contratar uma assessoria para emissão de certidões?",
+        "origem": "csv",
+        "secao_concorrente": "Qual a diferença entre pedir certidão pelo Civil Online e contratar uma assessoria para emissão de certidões?",
+        "comparacao": "Compara uma emissão de registo identificado com uma pesquisa ainda em aberto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Quando é útil pedir ajuda para localizar um assento?",
+        "resposta": "Pode começar por conta própria quando tem localidade, data e nomes dos pais",
+        "passo": "peça uma pesquisa delimitada e indique o que já consultou",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "certidao-em-maos",
+        "pergunta": "Próximo Passo: Certidão em Mãos, E Agora?",
+        "origem": "csv",
+        "secao_concorrente": "Próximo Passo: Certidão em Mãos, E Agora?",
+        "comparacao": "A pergunta aponta para o que fazer com a certidão. A nossa encaminha por finalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "No pedido de nacionalidade",
+        "resposta": "minuta do IRN lista as certidões do interessado",
+        "passo": "Uma referência parcial pode exigir uma pesquisa complementar",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "instrucoes-civil",
+        "pergunta": "O que fazer quando paguei e ainda não consigo consultar a certidão?",
+        "origem": "corpo",
+        "secao_concorrente": "Erros comuns ao pedir certidão online",
+        "comparacao": "Acrescenta como evitar um segundo pagamento após pedido já apresentado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Como fazer o pedido pelo Civil Online",
+        "resposta": "Com a referência da conservatória, ano e número, pode distinguir o assento de casos homónimos",
+        "passo": "peça informação ao serviço com os dados do pedido",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+          "referencia": "gov.pt, serviço de certidão de nascimento"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Usa o comprovativo de um pedido existente para resolver a consulta.",
+        "diferencial": "peça informação ao serviço com os dados do pedido"
+      }
+    ]
+  },
+  {
+    "artigo": "next-app/content/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/retificacao-certidao-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Divergências, cartório e tribunal, assento português, custos e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "erro-no-assento-pt",
+        "pergunta": "E quando o erro está no assento português?",
+        "origem": "csv",
+        "secao_concorrente": "E quando o erro está no assento português?",
+        "comparacao": "Ambas direcionam à conservatória. A nossa liga ao Código vigente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Correção no registo português",
+        "resposta": "O Código do Registo Civil prevê retificação administrativa",
+        "passo": "Peça que identifiquem o procedimento e a rubrica correspondente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58563877",
+          "referencia": "Código do Registo Civil, retificação"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Vincula o procedimento português à sua própria fonte e ao enquadramento do custo.",
+        "diferencial": "Peça que identifiquem o procedimento e a rubrica correspondente"
+      },
+      {
+        "id": "avaliar-grafias",
+        "pergunta": "Todo erro em certidão precisa ser retificado para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Todo erro em certidão precisa ser retificado para pedir a cidadania portuguesa?",
+        "comparacao": "Ambas evitam um automatismo. A nossa articula identidade, filiação e contexto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Toda divergência na grafia exige retificação?",
+        "resposta": "Se a grafia for apenas uma variante documentada",
+        "passo": "compare o assento e as certidões que ligam a família",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assinar-via-admin",
+        "pergunta": "Preciso de advogado para a retificação administrativa no cartório?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de advogado para a retificação administrativa no cartório?",
+        "comparacao": "A resposta decorre da legitimidade do interessado no art. 110.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Preciso de advogado para a via administrativa brasileira?",
+        "resposta": "permite ao próprio interessado assinar o requerimento",
+        "passo": "confirme os requisitos de representação aplicáveis",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "duracao-retificacao",
+        "pergunta": "Quanto tempo leva a retificação de certidão para cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva a retificação de certidão para cidadania portuguesa?",
+        "comparacao": "A nossa separa prazos processuais de uma estimativa concreta sem prometer duração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Custo, tempo e registo de um antepassado falecido",
+        "resposta": "esses prazos processuais não equivalem a uma duração total previsível",
+        "passo": "Peça ao cartório uma estimativa com as rubricas aplicáveis no estado",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "custo-retificacao",
+        "pergunta": "Quanto custa retificar uma certidão?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa retificar uma certidão?",
+        "comparacao": "Mostra taxas oficiais portuguesas e remete ao orçamento estadual brasileiro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Taxas oficiais nos registos portugueses",
+        "resposta": "Retificação por simples despacho de irregularidades",
+        "passo": "Os registos brasileiros seguem os emolumentos e as regras de cada estado e cartório",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Custos-dos-servicos",
+          "referencia": "IRN, custos dos serviços de registo"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "corrigir-falecido",
+        "pergunta": "Posso retificar a certidão de um avô ou bisavô já falecido?",
+        "origem": "csv",
+        "secao_concorrente": "Posso retificar a certidão de um avô ou bisavô já falecido?",
+        "comparacao": "A resposta indica a prova e a confirmação de legitimidade, sem estender a qualquer caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Custo, tempo e registo de um antepassado falecido",
+        "resposta": "Se o erro está no assento de um antepassado falecido",
+        "passo": "peça à serventia que confirme quem tem legitimidade",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "apostila-nova",
+        "pergunta": "Depois da retificação preciso tirar nova certidão e apostilar de novo?",
+        "origem": "csv",
+        "secao_concorrente": "Depois da retificação preciso tirar nova certidão e apostilar de novo?",
+        "comparacao": "A resposta distingue o documento substituído e a exigência para o novo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "A certidão corrigida precisa de nova apostila?",
+        "resposta": "A apostila anterior identifica o documento substituído",
+        "passo": "se a nova certidão brasileira precisar de apostila no pedido",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "origem-assento-portugues",
+        "pergunta": "E se o erro estiver no assento de nascimento do português?",
+        "origem": "csv",
+        "secao_concorrente": "E se o erro estiver no assento de nascimento do português?",
+        "comparacao": "As duas perguntas do concorrente convergem no mesmo procedimento português.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Correção no registo português",
+        "resposta": "O Código do Registo Civil prevê retificação administrativa",
+        "passo": "Apresente à conservatória a referência do assento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58563877",
+          "referencia": "Código do Registo Civil, retificação"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "origem-do-lapso",
+        "pergunta": "Como saber se o erro está só no papel?",
+        "origem": "corpo",
+        "secao_concorrente": "A ordem certa: retificar, emitir, apostilar e só então protocolar",
+        "comparacao": "O concorrente cobre grafias; o exemplo obriga a verificar a fonte do lapso antes de alterar o assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
+        "secao": "Exemplo fictício: do erro à certidão a entregar",
+        "resposta": "Se a divergência veio da emissão",
+        "passo": "A família pede a comparação com o livro do cartório",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Separação prática de erro na emissão e erro no livro.",
+        "diferencial": "A família pede a comparação com o livro do cartório"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Retificação de certidão brasileira ou portuguesa para nacionalidade",
+      "url_alternativa": "https://www.tjsp.jus.br/UtilidadePublica/UtilidadePublica/RetificacaoRegistroCivil",
+      "comparacao_final": "O TJSP explica a via judicial brasileira. A nossa trata igualmente emissão, art. 110, art. 109 e Código português, com rubricas do RERN e sequência por documento.",
+      "ganhos": [
+        "origem-do-lapso",
+        "erro-no-assento-pt"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/arvore-genealogica-como-fazer",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Modelo por geração, documentos, comparação de grafias e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "ficha-geracao",
+        "pergunta": "O que anotar em cada pessoa da sua árvore genealógica?",
+        "origem": "csv",
+        "secao_concorrente": "O que anotar em cada pessoa da sua árvore genealógica?",
+        "comparacao": "Ambas oferecem um modelo. A nossa guarda fonte, estado e próxima ação para cada elo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Monte a árvore a partir da pessoa que pretende pedir",
+        "resposta": "Nome de nascimento e nomes encontrados noutros atos",
+        "passo": "Replique a linha para cada geração",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Cada linha identifica a fonte e a próxima ação observável.",
+        "diferencial": "Replique a linha para cada geração"
+      },
+      {
+        "id": "limite-de-geracoes",
+        "pergunta": "Até quantas gerações você precisa mapear na árvore genealógica?",
+        "origem": "csv",
+        "secao_concorrente": "Até quantas gerações você precisa mapear na árvore genealógica?",
+        "comparacao": "As gerações dependem de quem pede e da via que pode provar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Quais gerações mapear",
+        "resposta": "Se alguém no meio da cadeia já tem nacionalidade portuguesa",
+        "passo": "confira se isso altera a via a analisar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º e 14.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "onde-buscar-elos",
+        "pergunta": "Onde buscar os documentos de cada geração?",
+        "origem": "csv",
+        "secao_concorrente": "Onde buscar os documentos de cada geração?",
+        "comparacao": "Ambas encaminham a busca por país e documento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Onde buscar a prova de cada elo",
+        "resposta": "comece pela referência da serventia ou por certidões que a família já tenha",
+        "passo": "orienta o formato a confirmar antes de pedir a emissão e a apostila",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "da-prova-ao-pedido",
+        "pergunta": "Da árvore genealógica ao pedido de cidadania: qual o próximo passo?",
+        "origem": "csv",
+        "secao_concorrente": "Da árvore genealógica ao pedido de cidadania: qual o próximo passo?",
+        "comparacao": "A nossa transforma o resultado da árvore em avaliação de via e orçamento por ato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Da árvore pronta à decisão sobre o pedido",
+        "resposta": "Marque os elos comprovados, os registos que ainda precisam de emissão",
+        "passo": "Faça um orçamento por ato a partir da lista de documentos",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "arvore-necessaria",
+        "pergunta": "Preciso de árvore genealógica para pedir cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de árvore genealógica para pedir cidadania portuguesa?",
+        "comparacao": "A resposta diferencia a organização da lista de documentos da via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Tenho de entregar a árvore genealógica?",
+        "resposta": "A árvore serve para organizar os elos",
+        "passo": "Use-a para localizar as provas antes de pedir a emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "familysearch-como-pista",
+        "pergunta": "O FamilySearch substitui a certidão oficial para o processo de cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "O FamilySearch substitui a certidão oficial para o processo de cidadania?",
+        "comparacao": "O catálogo orienta a pesquisa. A prova advém do documento admissível para a via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Onde buscar a prova de cada elo",
+        "resposta": "Uma árvore publicada ou uma imagem encontrada no FamilySearch ajuda a localizar candidatos",
+        "passo": "Anote de onde veio a imagem e qual entidade guarda o original",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "formato-de-netos",
+        "pergunta": "Qual formato de certidão de nascimento é aceito para cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Qual formato de certidão de nascimento é aceito para cidadania portuguesa?",
+        "comparacao": "A resposta é específica à via de netos e preserva o texto condicional do Portal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Qual formato de certidão devo conferir para cada elo?",
+        "resposta": "cópia integral por fotocópia para o nascimento do requerente e do progenitor",
+        "passo": "Veja a lista da sua via antes de pagar por documentos",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "bisnetos-via-existente",
+        "pergunta": "Bisneto de português tem direito à cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Bisneto de português tem direito à cidadania portuguesa?",
+        "comparacao": "A nossa indica a via específica, sem confundir bisneto com neto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "5. Bisnetos: via diferente",
+        "resposta": "descendentes em 3.º grau na linha reta de portugueses originários",
+        "passo": "Confira as condições da via de bisnetos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º e 14.º"
+        },
+        "resultado": "equivale",
+        "condicao": "tenham residência legal em território nacional há pelo menos cinco anos"
+      },
+      {
+        "id": "variantes-na-arvore",
+        "pergunta": "E se o nome do meu avô estiver diferente em certidões distintas?",
+        "origem": "csv",
+        "secao_concorrente": "E se o nome do meu avô estiver diferente em certidões distintas?",
+        "comparacao": "Ambas tratam diferenças de nome; a nossa mostra quando o ato posterior esclarece a sequência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Três situações que parecem iguais na árvore",
+        "resposta": "Ligue o nome anterior ao posterior com o documento do casamento",
+        "passo": "mantenha as duas formas e a fonte de cada uma",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Explica como documentar nomes de solteira e de casada numa mesma ficha.",
+        "diferencial": "mantenha as duas formas e a fonte de cada uma"
+      },
+      {
+        "id": "fila-fora-da-arvore",
+        "pergunta": "Quanto tempo demora a análise do pedido de cidadania após o protocolo?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a análise do pedido de cidadania após o protocolo?",
+        "comparacao": "Encaminha à fonte central de prazos, sem números duplicados neste artigo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Da árvore pronta à decisão sobre o pedido",
+        "resposta": "Os valores da fila e a maneira de interpretar os quadros estão em prazos e acompanhamento",
+        "passo": "depois de escolher a modalidade e localizar a fila aplicável",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "conferir-par",
+        "pergunta": "Como conferir a continuidade do nome e da filiação entre duas gerações?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos para cada geração",
+        "comparacao": "A referência lista documentos. A nossa mostra como confrontar dois assentos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
+        "secao": "Como comparar duas certidões da mesma família",
+        "resposta": "Compare os nomes dos avós na primeira certidão com os pais indicados na segunda",
+        "passo": "identificar o registo do próprio avô ou avó",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Permite encontrar a quebra de prova sem encomendar certidões em vários ramos.",
+        "diferencial": "identificar o registo do próprio avô ou avó"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Árvore familiar para provar a cidadania portuguesa por descendência",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "A Justiça enumera a documentação dos netos. A nossa página preserva a regra e oferece um modelo executável, uma conferência entre assentos e tratamento de homónimos e mudanças de nome.",
+      "ganhos": [
+        "ficha-geracao",
+        "conferir-par"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nao-encontro-certidao-do-antepassado-portugues",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Pesquisa negativa, arquivos, certidões substitutivas, justificação e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "diagnostico-registo-perdido",
+        "pergunta": "Por que não encontro a certidão do antepassado português?",
+        "origem": "csv",
+        "secao_concorrente": "Por que não encontro a certidão do antepassado português?",
+        "comparacao": "O concorrente identifica falhas de pesquisa. A nossa inicia pela classificação da resposta negativa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Descubra o que desapareceu antes de pagar por uma busca",
+        "resposta": "A primeira resposta negativa de uma serventia delimita uma busca",
+        "passo": "Guarde o nome do cartório, a data, os intervalos consultados",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/files/compilado141702202611096af1d5de1646f.pdf#page=99",
+          "referencia": "CNJ, Código Nacional de Normas, arts. 205-A a 205-L"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Separa documento perdido, busca sem resultado, folha danificada e omissão.",
+        "diferencial": "Guarde o nome do cartório, a data, os intervalos consultados"
+      },
+      {
+        "id": "omissao-em-portugal",
+        "pergunta": "O que acontece se o registro do antepassado realmente não existir?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece se o registro do antepassado realmente não existir?",
+        "comparacao": "O concorrente enumera vias possíveis; a nossa distingue a hipótese do art. 83.º.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Se os documentos eram de Portugal",
+        "resposta": "Se for confirmada uma omissão de registo",
+        "passo": "Peça à conservatória que esclareça qual hipótese corresponde aos factos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58498084",
+          "referencia": "Código do Registo Civil, art. 83.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Mostra quando a omissão pode exigir justificação administrativa, separada do suporte destruído.",
+        "diferencial": "Peça à conservatória que esclareça qual hipótese corresponde aos factos"
+      },
+      {
+        "id": "custo-busca",
+        "pergunta": "Quanto tempo leva e quanto custa a busca de documentos?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva e quanto custa a busca de documentos?",
+        "comparacao": "A nossa separa rubricas e aponta como pedir o prazo. Evita estimativas comerciais como regra geral.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Organize o custo da recuperação",
+        "resposta": "Separe busca, restauração ou suprimento, emissão e apostila",
+        "passo": "pergunte ao arquivo que prazo e taxa se aplicam",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "recuperar-avo-falecido",
+        "pergunta": "Como conseguir a certidão de nascimento do meu avô falecido que nasceu em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Como conseguir a certidão de nascimento do meu avô falecido que nasceu em Portugal?",
+        "comparacao": "Ambas usam documentos auxiliares para localizar o assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Quando parar de encomendar buscas e pedir um diagnóstico",
+        "resposta": "o casamento, o óbito e os documentos de emigração podem conter referências ou a localidade",
+        "passo": "peça verificação do livro à entidade detentora",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "dispensa-certidao-avo",
+        "pergunta": "Posso fazer cidadania portuguesa sem a certidão de nascimento do antepassado?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer cidadania portuguesa sem a certidão de nascimento do antepassado?",
+        "comparacao": "A dispensa depende da identificação do assento e da via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Assento localizado e certidão em falta",
+        "resposta": "Portal da Justiça admite a dispensa de certas certidões portuguesas",
+        "passo": "confirme se a via admite a referência da conservatória, ano e número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assento-versus-certidao",
+        "pergunta": "Qual a diferença entre assento de nascimento e certidão de nascimento em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Qual a diferença entre assento de nascimento e certidão de nascimento em Portugal?",
+        "comparacao": "Ambas distinguem o registo e a certidão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Assento localizado e certidão em falta",
+        "resposta": "A certidão é a prova documental emitida a partir dele",
+        "passo": "confirme se a via admite a referência da conservatória",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, certidões no pedido de netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "custodia-batismo",
+        "pergunta": "O antepassado português nasceu antes de 1911. Como localizar o registro de batismo paroquial?",
+        "origem": "csv",
+        "secao_concorrente": "O antepassado português nasceu antes de 1911. Como localizar o registro de batismo paroquial?",
+        "comparacao": "Este assunto pertence ao guia de busca, ligado a partir dos documentos perdidos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Assento de batismo do português: onde procurar e como pedir",
+        "resposta": "procure também nos livros paroquiais",
+        "passo": "confirme que livros existem para a freguesia e o período",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando parar de encomendar buscas e pedir um diagnóstico"
+      },
+      {
+        "id": "prazo-arquivo",
+        "pergunta": "Quanto tempo demora para receber uma certidão solicitada ao Arquivo Distrital de Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora para receber uma certidão solicitada ao Arquivo Distrital de Portugal?",
+        "comparacao": "A confirmação depende de haver referência a um registo, ou necessidade de pesquisar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Organize o custo da recuperação",
+        "resposta": "O orçamento do serviço de pesquisa é distinto dos emolumentos da emissão",
+        "passo": "pergunte ao arquivo que prazo e taxa se aplicam",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "avaliar-busca",
+        "pergunta": "Vale a pena contratar assessoria jurídica para busca de documentos em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar assessoria jurídica para busca de documentos em Portugal?",
+        "comparacao": "A nossa especifica o que levar à avaliação em caso de buscas contraditórias.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Caso prático: o cartório não achou o nascimento do pai",
+        "resposta": "se a nacionalidade depende de um único registo que não consegue recuperar",
+        "passo": "indicar quais buscas já foram feitas",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/files/compilado141702202611096af1d5de1646f.pdf#page=99",
+          "referencia": "CNJ, Código Nacional de Normas, arts. 205-A a 205-L"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "sobrenome-diverge",
+        "pergunta": "O sobrenome do meu antepassado está diferente no Brasil e em Portugal. Isso impede a cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "O sobrenome do meu antepassado está diferente no Brasil e em Portugal. Isso impede a cidadania?",
+        "comparacao": "O processo depende da confirmação da identidade e do erro, com link ao guia próprio.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Se existe só um batismo antigo ou uma imagem incompleta",
+        "resposta": "Se o registo português e o documento brasileiro apresentam nomes diferentes",
+        "passo": "compare filiação, localidade e cronologia",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei de Registros Públicos, arts. 109 e 110"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "restauracao-brasileira",
+        "pergunta": "Como recuperar o nascimento brasileiro do progenitor quando a folha se perdeu?",
+        "origem": "corpo",
+        "secao_concorrente": "O que acontece se o registro do antepassado realmente não existir?",
+        "comparacao": "A página do concorrente se concentra no ascendente português. O caso brasileiro aparece com fonte própria.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-documentos-perdidos",
+        "secao": "Restauração do que existia",
+        "resposta": "quando o extravio ou dano da folha impede a leitura e a emissão",
+        "passo": "explique o que aconteceu e mostre quais documentos permitem reconstruir os dados",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/files/compilado141702202611096af1d5de1646f.pdf#page=99",
+          "referencia": "CNJ, Código Nacional de Normas, arts. 205-A a 205-L"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Documenta a prova e as alternativas quando o elo perdido foi registado no Brasil.",
+        "diferencial": "explique o que aconteceu e mostre quais documentos permitem reconstruir os dados"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Recuperar uma certidão perdida ou um registo danificado para provar nacionalidade",
+      "url_alternativa": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+      "comparacao_final": "O gov.pt explica a emissão quando o nascimento está registado. A nossa indica o próximo passo quando a pesquisa é negativa, o suporte foi destruído no Brasil ou em Portugal, ou a via permite usar a referência.",
+      "ganhos": [
+        "diagnostico-registo-perdido",
+        "omissao-em-portugal",
+        "restauracao-brasileira"
+      ]
+    }
+  }
+]
