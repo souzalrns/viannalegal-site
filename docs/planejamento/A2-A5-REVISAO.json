@@ -1,0 +1,914 @@
+[
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-para-netos",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, cenários e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "netos-e-origem",
+        "pergunta": "Neto de português pode tirar cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Neto de português pode tirar cidadania portuguesa em 2026?",
+        "comparacao": "O concorrente descreve o direito e os requisitos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "A via dos netos é de atribuição de nacionalidade originária",
+        "condicao": "nacionalidade portuguesa originária que não a tenha perdido",
+        "passo": "Comece por identificar o avô ou a avó e comprovar a cadeia até você",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.os 1 e 3"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "presuncao-lingua-neto",
+        "pergunta": "O brasileiro neto de português precisa fazer prova de português?",
+        "origem": "csv",
+        "secao_concorrente": "O brasileiro neto de português precisa fazer prova de português?",
+        "comparacao": "A referência explica a presunção; a nossa resposta relaciona a distinção às compras que devem esperar prova oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "O que mudou para brasileiros em 2026",
+        "resposta": "A língua portuguesa é presumida para brasileiros",
+        "condicao": "salvo falta manifesta de domínio",
+        "passo": "Antes de contratar curso, teste ou emitir certificado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 10"
+        },
+        "resultado": "supera",
+        "ganho": "Separa a prova da língua das restantes e indica quando parar antes de pagar por teste.",
+        "diferencial": "A presunção não abrange cultura, história, símbolos nacionais"
+      },
+      {
+        "id": "avo-falecido",
+        "pergunta": "O avô ou a avó português precisa estar vivo?",
+        "origem": "csv",
+        "secao_concorrente": "O avô ou a avó português precisa estar vivo?",
+        "comparacao": "Ambos respondem que o falecimento não exclui a via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "O falecimento não exclui a via",
+        "condicao": "verifique se a nacionalidade originária foi mantida",
+        "passo": "Procure o assento português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. d)"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "pendencia-netos",
+        "pergunta": "Quem pediu antes da nova lei segue qual regra?",
+        "origem": "csv",
+        "secao_concorrente": "Quem pediu antes da nova lei segue qual regra?",
+        "comparacao": "O concorrente indica a data; a nossa página permite distinguir os pedidos de cada membro da família.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Qual redação vale para quem já tinha pedido?",
+        "resposta": "Os procedimentos administrativos pendentes em 19 de maio de 2026 seguem a redação anterior",
+        "condicao": "sem definir neste artigo que elementos a demonstram",
+        "passo": "Guarde o comprovativo de apresentação, o número do processo e as comunicações do serviço",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "certidoes-netos-por-geracao",
+        "pergunta": "Quais documentos preciso para cidadania portuguesa para netos?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para cidadania portuguesa para netos?",
+        "comparacao": "O concorrente lista documentos. O exemplo identifica por que ordem resolver a lacuna da cadeia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Quais documentos comprovam cada geração?",
+        "resposta": "Comece pelas três certidões de nascimento",
+        "condicao": "Se os serviços puderem localizar o assento, a certidão portuguesa pode ser dispensada",
+        "passo": "procure primeiro a certidão dela",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718696",
+          "referencia": "Regulamento, art. 10.º-A, n.º 3, Portal da Justiça e instruções do Modelo 1D"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra que documento procurar para unir os dois que o leitor já tem.",
+        "diferencial": "É a peça que liga as duas certidões que você já tem"
+      },
+      {
+        "id": "espera-netos",
+        "pergunta": "Quanto tempo leva a cidadania portuguesa para netos?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva a cidadania portuguesa para netos?",
+        "comparacao": "A página concorrente menciona dados de fila; os valores do portal mantêm-se centralizados e contextualizados.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Quanto custa e quanto tempo demora?",
+        "resposta": "A tabela indicativa do portal regista",
+        "condicao": "o quadro original não está disponível para consulta pública",
+        "passo": "primeiro confira o estado e eventuais notificações",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — acompanhamento individual. Referências indicativas da compilação de outubro."
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "canal-netos",
+        "pergunta": "Preciso ir a Portugal para pedir a nacionalidade como neto?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir a Portugal para pedir a nacionalidade como neto?",
+        "comparacao": "Ambas explicam que a viagem não é indispensável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Preciso ir a Portugal para apresentar o pedido?",
+        "resposta": "É possível apresentar o pedido a partir do Brasil",
+        "condicao": "por um canal que aceite esta modalidade",
+        "passo": "Antes de enviar originais, confirme o serviço que recebe o seu tipo de pedido",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Portal da Justiça — pedido por correio; Lei da Nacionalidade, art. 17.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "netos-sem-nacionalidade-intermedia",
+        "pergunta": "Meu pai ou minha mãe precisa ter a nacionalidade primeiro?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "O tema da família está disperso. O quadro reúne os quatro cenários familiares mais úteis.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "A via de netos não exige que o progenitor se torne português primeiro",
+        "condicao": "O seu pai ou a sua mãe não é português",
+        "passo": "Comprove o parentesco com o ascendente português pelas certidões",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. d)"
+        },
+        "resultado": "supera",
+        "ganho": "Orienta a partir da situação da geração intermédia.",
+        "diferencial": "Comprove o parentesco com o ascendente português pelas certidões"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa para netos de portugueses em 2026 brasileiros lei 2026",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "O Portal da Justiça é a base documental. O guia da Cidadania e Visto é amplo; o nosso separa presunção de língua e outras provas, demonstra qual certidão completa a cadeia e explica o que a pendência muda.",
+      "ganhos": [
+        "presuncao-lingua-neto",
+        "certidoes-netos-por-geracao",
+        "netos-sem-nacionalidade-intermedia"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-descendencia-quem-tem-direito",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, cenários e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "limite-de-grau",
+        "pergunta": "Até que grau de parentesco dá para tirar a cidadania portuguesa por descendência?",
+        "origem": "csv",
+        "secao_concorrente": "Até que grau de parentesco dá para tirar a cidadania portuguesa por descendência?",
+        "comparacao": "A referência abrange mais graus; a nossa página conecta as hipóteses aos destinos do portal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa",
+        "secao": "Até onde vai a descendência?",
+        "resposta": "As vias de atribuição por filiação e por descendência em segundo grau correspondem a filho e neto",
+        "condicao": "com critérios diferentes",
+        "passo": "verifique o grau e o tempo de residência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º e 6.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "via-bisnetos",
+        "pergunta": "A nova lei de 2026 deu cidadania aos bisnetos de portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "A nova lei de 2026 deu cidadania aos bisnetos de portugueses?",
+        "comparacao": "O concorrente distingue naturalização de atribuição direta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa",
+        "secao": "Até onde vai a descendência?",
+        "resposta": "a lei prevê uma hipótese de naturalização",
+        "condicao": "se residir legalmente em Portugal há pelo menos cinco anos",
+        "passo": "Antes de optar, verifique o grau e o tempo de residência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 8"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "avo-naturalizado",
+        "pergunta": "Meu avô se naturalizou português. Eu tenho direito como neto?",
+        "origem": "csv",
+        "secao_concorrente": "Compare duas possibilidades com três datas",
+        "comparacao": "A condição está no artigo especializado de netos, ligado na secção indicada.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "A alínea d) exige nacionalidade originária",
+        "condicao": "O avô ou a avó adquiriu a nacionalidade por naturalização",
+        "passo": "A data de emissão de um documento português, sozinha, não distingue atribuição e aquisição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. d)"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Compare duas possibilidades com três datas"
+      },
+      {
+        "id": "presuncao-lingua-neto",
+        "pergunta": "O neto brasileiro precisa fazer prova de língua portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Compare duas possibilidades com três datas",
+        "comparacao": "A regra fica no artigo de netos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "O que mudou para brasileiros em 2026",
+        "resposta": "A língua portuguesa é presumida para brasileiros",
+        "condicao": "salvo falta manifesta de domínio",
+        "passo": "Antes de contratar curso, teste ou emitir certificado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 10"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Compare duas possibilidades com três datas"
+      },
+      {
+        "id": "avo-falecido",
+        "pergunta": "Meu avô português já faleceu. Ainda posso pedir como neto?",
+        "origem": "csv",
+        "secao_concorrente": "Compare duas possibilidades com três datas",
+        "comparacao": "A situação deve ser aprofundada no artigo sobre netos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "O falecimento não exclui a via",
+        "condicao": "verifique se a nacionalidade originária foi mantida",
+        "passo": "Procure o assento português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. d)"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Compare duas possibilidades com três datas"
+      },
+      {
+        "id": "efeitos-para-filhos",
+        "pergunta": "Se eu conseguir a cidadania, meus filhos também têm direito?",
+        "origem": "csv",
+        "secao_concorrente": "Se eu conseguir a cidadania, meus filhos também têm direito?",
+        "comparacao": "O concorrente trata transmissão. O nosso explicita o caso de aquisição com filho já adulto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa",
+        "secao": "Se eu me tornar português, qual é a via dos meus filhos?",
+        "resposta": "A atribuição de origem produz efeitos desde o nascimento",
+        "condicao": "Se adquiriu quando o seu filho já era nascido",
+        "passo": "confirme o enquadramento antes de presumir transmissão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 2.º, 11.º e 12.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue juridicamente duas situações familiares com o mesmo resultado aparente.",
+        "diferencial": "Se o filho já é adulto, confirme o enquadramento antes de presumir transmissão"
+      },
+      {
+        "id": "tres-datas-da-descendencia",
+        "pergunta": "Que datas comparar se uma geração intermédia ainda está a tratar da nacionalidade?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "O concorrente apresenta as gerações. O nosso exemplo mostra como rever a via quando o progenitor obtiver atribuição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa",
+        "secao": "Compare duas possibilidades com três datas",
+        "resposta": "Anote a data do seu nascimento, a data em que a filiação foi juridicamente estabelecida",
+        "condicao": "Se o nascimento do progenitor só foi registado em Portugal quando você já era adulto",
+        "passo": "peça o fundamento do registo para saber se houve atribuição ou aquisição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 11.º, 12.º e 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Organiza a escolha por cronologia e pela prova em falta.",
+        "diferencial": "Se a mãe obtiver atribuição de origem, confirme os seus efeitos e reveja a possibilidade da via de filha"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa por descendência: filho, neto ou bisneto? brasileiros lei 2026",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-filho-ou-neto-de-um-portugues",
+      "comparacao_final": "O Portal da Justiça separa perfis. A Cidadania e Visto abrange mais graus; o nosso articula os efeitos da atribuição e da aquisição com um exemplo de duas vias e indica quais datas recolher.",
+      "ganhos": [
+        "efeitos-para-filhos",
+        "tres-datas-da-descendencia"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, cenários e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "demora-comparada-casamento",
+        "pergunta": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "comparacao": "O concorrente comenta possíveis causas; o nosso indica o que a referência permite verificar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quanto custa e quanto demora?",
+        "resposta": "A diferença entre filas não demonstra a causa de uma demora individual",
+        "condicao": "Os números dependem da modalidade e do serviço",
+        "passo": "Separe a preparação ou o reconhecimento da união da espera",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — consulta individual; referências da compilação identificadas na secção"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "mais-de-tres-anos",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "comparacao": "Ambos distinguem casamento de união e exigem decisão para a união.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando posso pedir por casamento ou união estável?",
+        "resposta": "mais de três anos de casamento ou união de facto com uma pessoa portuguesa",
+        "condicao": "apresente a declaração enquanto o casamento subsiste",
+        "passo": "Comece por confirmar a data da relação e o documento que a prova",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 3.º, n.os 1 e 3"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "residencia-casamento",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "comparacao": "Ambas as páginas indicam que Portugal não é residência obrigatória.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando posso pedir por casamento ou união estável?",
+        "resposta": "Não precisa morar em Portugal para pedir nesta via",
+        "condicao": "Se mora no Brasil, identifique o canal que recebe o seu pedido",
+        "passo": "procure primeiro a certidão portuguesa de casamento ou a decisão judicial aplicável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 3.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "prazo-da-aquisicao",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "comparacao": "A referência distingue etapas. A página do portal mantém valores únicos e separados por categoria.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quanto custa e quanto demora?",
+        "resposta": "A tabela indicativa do portal regista",
+        "condicao": "É uma compilação de outubro de 2026",
+        "passo": "Separe a preparação ou o reconhecimento da união da espera",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — acompanhamento individual; espera com referências centrais"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "transcricao-casamento-brasileiro",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "comparacao": "A referência explica o registo prévio; o nosso exemplo mostra as duas datas que o leitor deve recolher.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Transcrever casamento e reconhecer união são etapas diferentes",
+        "resposta": "trate da transcrição antes de pedir a nacionalidade",
+        "condicao": "Se o casamento foi celebrado no Brasil e ainda não consta do registo português",
+        "passo": "separe a data da celebração da data da transcrição",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — documentos para a via"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a prova do casamento da formalidade posterior.",
+        "diferencial": "A transcrição regista o casamento celebrado no Brasil"
+      },
+      {
+        "id": "lingua-na-oposicao",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "comparacao": "A referência distingue condições de entrada e de oposição; a nossa secção liga diretamente aos dispositivos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Brasileiro precisa fazer prova de português?",
+        "resposta": "A língua não é uma condição autónoma do pedido no art. 3.º",
+        "condicao": "quando esse fundamento de oposição é aplicável",
+        "passo": "Confira primeiro se incide a regra do art. 9.º, n.º 2",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º, 6.º e 9.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "mudancas-casamento",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "comparacao": "A referência descreve as alterações e a nossa explica a passagem de regimes.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "O que a lei de 2026 mudou",
+        "resposta": "O patamar de mais de três anos manteve-se",
+        "condicao": "procedimento pendente em 19 de maio de 2026",
+        "passo": "Guarde a prova da data de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 2.º e 7.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "quando-consultar-apoio-casamento",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "comparacao": "O concorrente descreve contratação. A nossa página identifica a dúvida e a documentação que permite resolvê-la.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando vale a pena pedir ajuda?",
+        "resposta": "Uma consulta faz sentido quando a elegibilidade muda conforme a data da união",
+        "condicao": "falta confirmar uma sentença brasileira",
+        "passo": "leve a certidão ou sentença e as datas relevantes",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "oposicao-e-prazo-de-entrada",
+        "pergunta": "O prazo de seis anos é o prazo para apresentar?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "O concorrente aborda as duas marcas. O nosso texto fornece a sequência de verificações com base no assento dos filhos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Três anos de relação e seis anos para a oposição",
+        "resposta": "Mais de três anos é o patamar de entrada da via",
+        "condicao": "Mais de seis anos de relação ou filhos comuns com nacionalidade portuguesa",
+        "passo": "anote a data da celebração ou do início da união reconhecida",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º e 9.º"
+        },
+        "resultado": "supera",
+        "ganho": "O leitor pode aplicar as duas condições antes de reunir provas de vínculo.",
+        "diferencial": "confirme se já existe nacionalidade portuguesa atribuída ou adquirida aos filhos comuns"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa por casamento ou união estável em 2026 brasileiros lei 2026",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-por-casamento-ou-uniao-de-facto",
+      "comparacao_final": "O Exame Nacionalidade explica canais consulares. A Cidadania e Visto tem lista documental extensa. O nosso quadro indica o próximo passo conforme exista casamento, escritura ou decisão judicial, e distingue o requisito de entrada do regime de oposição.",
+      "ganhos": [
+        "transcricao-casamento-brasileiro",
+        "oposicao-e-prazo-de-entrada"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-naturalizacao-requisitos",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, cenários e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "excecoes-residencia",
+        "pergunta": "Existe exceção ao prazo de 7 anos?",
+        "origem": "csv",
+        "secao_concorrente": "Existe exceção ao prazo de 7 anos?",
+        "comparacao": "A referência lista exceções. O nosso artigo identifica a hipótese de três gerações e a respetiva condição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Existem vias com prazo diferente?",
+        "resposta": "Existem modalidades próprias",
+        "condicao": "se tiverem cinco anos de residência legal em Portugal",
+        "passo": "Identifique o número do art. 6.º que fundamenta o seu caso",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "condenacao-cumprida",
+        "pergunta": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "origem": "csv",
+        "secao_concorrente": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "comparacao": "A referência explica condições penais. O nosso bloco orienta a recolha de documentos e indica a apreciação do efeito impeditivo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Uma condenação antiga ou cumprida impede a naturalização?",
+        "resposta": "A existência de antecedentes, por si só, não resolve a análise",
+        "condicao": "pena de prisão efetiva superior a três anos pelos crimes identificados na lei",
+        "passo": "Reúna a decisão, o comprovativo do trânsito e os dados sobre o cumprimento da pena",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, al. f) e n.os 14 a 16"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "condenacao-antiga",
+        "pergunta": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "comparacao": "A referência explica condições penais. O nosso bloco orienta a recolha de documentos e indica a apreciação do efeito impeditivo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Uma condenação antiga ou cumprida impede a naturalização?",
+        "resposta": "A existência de antecedentes, por si só, não resolve a análise",
+        "condicao": "pena de prisão efetiva superior a três anos pelos crimes identificados na lei",
+        "passo": "Reúna a decisão, o comprovativo do trânsito e os dados sobre o cumprimento da pena",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, al. f) e n.os 14 a 16"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "escolher-residencia-ou-origem",
+        "pergunta": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "origem": "csv",
+        "secao_concorrente": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "comparacao": "A comparação do concorrente indica diferenças úteis. O nosso artigo distingue efeitos e aponta a próxima prova.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Naturalização ou atribuição por descendência?",
+        "resposta": "A naturalização é aquisição, com efeitos a partir do registo",
+        "condicao": "se já pode comprovar filiação ou descendência de português",
+        "passo": "Só depois compare a documentação a preparar com a cronologia da residência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 11.º e 12.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "diferenca-residencia-ou-origem",
+        "pergunta": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "origem": "csv",
+        "secao_concorrente": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "comparacao": "A comparação do concorrente indica diferenças úteis. O nosso artigo distingue efeitos e aponta a próxima prova.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Naturalização ou atribuição por descendência?",
+        "resposta": "A naturalização é aquisição, com efeitos a partir do registo",
+        "condicao": "se já pode comprovar filiação ou descendência de português",
+        "passo": "Só depois compare a documentação a preparar com a cronologia da residência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 11.º e 12.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "sete-anos-brasileiros",
+        "pergunta": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "comparacao": "A regra geral é coberta pelas duas páginas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Quantos anos de residência legal são necessários?",
+        "resposta": "sete anos para brasileiros",
+        "condicao": "o candidato deve ainda reunir os demais requisitos do art. 6.º",
+        "passo": "confirme quais períodos qualificam como residência legal",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 6.º e 15.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "presuncao-lingua-residencia",
+        "pergunta": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "comparacao": "Ambas afirmam a presunção. O leitor identifica no nosso artigo os demais conhecimentos que continuam distintos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Brasileiro precisa fazer prova de português?",
+        "resposta": "O conhecimento da língua é presumido para nacionais de países de língua oficial portuguesa",
+        "condicao": "salvo falta manifesta de domínio",
+        "passo": "Confira a regulamentação atual antes de pagar por teste ou certificado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 10"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "espera-residencia",
+        "pergunta": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "comparacao": "As estimativas dependem do serviço. A compilação permanece centralizada no portal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Quanto tempo demora depois da entrega?",
+        "resposta": "Este recorte trata da espera da análise",
+        "condicao": "Os anos exigidos de residência integram os requisitos anteriores ao pedido",
+        "passo": "confirme o estado e eventuais notificações",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — consulta de estado e compilação indicativa identificada"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "transicao-residencia",
+        "pergunta": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "comparacao": "A referência distingue o regime. O nosso artigo também separa protocolo de residência e apresentação da nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Quem já tinha pedido segue qual lei?",
+        "resposta": "Para procedimentos administrativos pendentes em 19 de maio de 2026 aplica-se a redação anterior",
+        "condicao": "a data de apresentação do pedido de nacionalidade dizem respeito a procedimentos diferentes",
+        "passo": "reúna a data de apresentação, o comprovativo e as comunicações de receção",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 5.º, 7.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "Evita confundir dois procedimentos na escolha da lei aplicável.",
+        "diferencial": "A lei de 2026 revogou o n.º 4 do art. 15.º"
+      },
+      {
+        "id": "residir-na-uniao-europeia",
+        "pergunta": "A cidadania portuguesa por naturalização garante direito de morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "secao_concorrente": "Depois do registo da nacionalidade",
+        "comparacao": "A explicação completa fica no guia ViannaLegal para evitar duplicar a intenção.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso morar noutro país da União Europeia?",
+        "resposta": "a nacionalidade portuguesa dá acesso às regras de livre circulação dos cidadãos da União Europeia",
+        "condicao": "Para estadas superiores a três meses, as condições e os registos variam segundo o país e a situação da pessoa",
+        "passo": "verifique as regras para o seu perfil",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe — direito de residência"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Depois do registo da nacionalidade"
+      },
+      {
+        "id": "residencia-sem-continuidade",
+        "pergunta": "Como contar sete anos com uma interrupção?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "A referência explica a regra da contagem. O nosso quadro e exemplo orientam como classificar a prova e o intervalo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige",
+        "secao": "Como somar períodos de residência com interrupções?",
+        "resposta": "A lei permite somar períodos de residência legal seguidos ou interpolados",
+        "condicao": "esses períodos precisam caber num intervalo máximo de nove anos",
+        "passo": "Organize as datas de início e fim e o documento que sustenta cada período",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 15.º, n.os 1 e 3"
+        },
+        "resultado": "supera",
+        "ganho": "A conta demonstra com dados hipotéticos a diferença entre anos no calendário e residência legal.",
+        "diferencial": "somam sete anos dentro de uma janela de oito"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa por tempo de residência em 2026 brasileiros lei 2026",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/tempo-de-residencia-7-ou-10-anos",
+      "comparacao_final": "O Exame Nacionalidade é útil para a contagem; a Cidadania e Visto cobre os requisitos. O nosso exemplo permite fazer a soma sem contar um intervalo não regularizado e separa a pendência da nacionalidade do protocolo de residência. Também indica que dados reunir quando uma condenação pode importar.",
+      "ganhos": [
+        "transicao-residencia",
+        "residencia-sem-continuidade"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/filhos-nascidos-em-portugal-nova-lei-2026.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, cenários e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "nascimento-sem-automatismo",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "secao_concorrente": "Filho nascido em Portugal é automaticamente português?",
+        "comparacao": "A FAQ do concorrente enfatiza a alínea f). O nosso quadro distingue as três situações.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Nascer em Portugal dá direito à nacionalidade?",
+        "resposta": "O nascimento em Portugal, sozinho, não torna automaticamente português o filho de pais estrangeiros",
+        "condicao": "um dos pais tinha pelo menos cinco anos de residência legal no nascimento do filho",
+        "passo": "Identifique primeiro qual linha corresponde à situação da família",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, als. e), f) e g)"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica na mesma leitura as alíneas e) e g), que mudam a resposta.",
+        "diferencial": "A alínea e) considera essa residência independentemente de título"
+      },
+      {
+        "id": "transicao-nascimento",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "secao_concorrente": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "comparacao": "Ambas as páginas indicam a data; a nossa relaciona os dois marcos ao documento que demonstra a apresentação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Qual redação vale para pedidos já pendentes?",
+        "resposta": "A redação anterior aplica-se a procedimentos administrativos pendentes em 19 de maio de 2026",
+        "condicao": "A data de nascimento e a data de apresentação cumprem funções distintas",
+        "passo": "Guarde o comprovativo de apresentação, a referência do procedimento e as comunicações recebidas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "filho-portugues-nascido-no-estrangeiro",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Nascer em Portugal dá direito à nacionalidade?",
+        "comparacao": "A explicação completa fica no artigo de filiação, ligado na secção indicada.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Quem pode pedir como filho de português?",
+        "resposta": "A via de filho nascido no estrangeiro é de nacionalidade portuguesa originária",
+        "condicao": "que o nascimento esteja inscrito no registo civil português ou que exista declaração de querer ser português",
+        "passo": "Comece por conferir quando a filiação foi estabelecida",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, als. b) e c)"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Nascer em Portugal dá direito à nacionalidade?"
+      },
+      {
+        "id": "espera-nascido-em-portugal",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "comparacao": "O concorrente oferece estimativas. O nosso texto evita transpor uma fila de outro tipo ou atribuir números sem fonte comparável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Quanto tempo demora a análise?",
+        "resposta": "A duração depende da modalidade e do serviço",
+        "condicao": "As referências de filhos de portugueses não devem ser transportadas automaticamente",
+        "passo": "consulte o próprio estado e verifique se recebeu uma notificação",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — acompanhamento individual"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "nacionalidade-dos-pais",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "comparacao": "Ambos explicam que não há transmissão automática. O nosso texto distingue a revogação e o regime de pendência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "A nacionalidade do filho passa automaticamente aos pais?",
+        "resposta": "A nacionalidade portuguesa da criança não atribui automaticamente nacionalidade ao pai ou à mãe",
+        "condicao": "A via específica prevista para ascendentes no antigo art. 6.º",
+        "passo": "identifique o fundamento próprio de cada progenitor e verifique se já havia um procedimento pendente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 5.º e 7.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "data-residencia-para-menor",
+        "pergunta": "Se os cinco anos só se completaram depois do nascimento, o que faço?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "O concorrente distingue as vias; o exemplo mostra como aplicar a distinção à data de cada família.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Cinco anos completados depois do nascimento: o que verificar?",
+        "resposta": "O art. 6.º, n.º 2, exige os cinco anos de residência legal de um progenitor no momento do pedido",
+        "condicao": "Exige também inscrição e frequência regular da escolaridade obrigatória quando aplicável",
+        "passo": "compare a data do nascimento com a data em que a residência legal atingiu cinco anos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. f), e art. 6.º, n.º 2"
+        },
+        "resultado": "supera",
+        "ganho": "Um exemplo situa o mesmo período de residência nos dois marcos que podem mudar a via.",
+        "diferencial": "Dos dois marcos de data, só o posterior poderia mostrar os cinco anos"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa cidadania para filhos de estrangeiros nascidos em portugal em 2026 brasileiros lei 2026",
+      "url_alternativa": "https://justica.gov.pt/Noticias/Lei-da-Nacionalidade-novas-regras-entram-em-vigor-a-19-de-maio",
+      "comparacao_final": "A Justiça confirma os marcos e a Cidadania e Visto cobre as perguntas principais. A nossa página distingue as três alíneas de origem, põe lado a lado o nascimento e o pedido e evita aplicar à criança uma fila de outra via. Também liga a pergunta sobre os pais à revogação e ao regime transitório.",
+      "ganhos": [
+        "nascimento-sem-automatismo",
+        "data-residencia-para-menor"
+      ]
+    }
+  }
+]
