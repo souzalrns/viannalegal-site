@@ -1,0 +1,679 @@
+[
+  {
+    "artigo": "next-app/content/blog/documento-de-identificacao-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-para-cidadania-portuguesa-quais-tirar-e-como-conseguir",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Identificação, lista documental por via e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "lista-por-via",
+        "pergunta": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "comparacao": "Remete às peças de cada modalidade na página própria.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Que documentos são sempre necessários?",
+        "resposta": "O resto depende da via",
+        "passo": "A tabela «Lista de partida por via» resume isso",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "traducao-docs-pt",
+        "pergunta": "Os documentos brasileiros precisam de tradução?",
+        "origem": "csv",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "A tradução é tratada no destino pelo idioma.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa",
+        "secao": "Documentos brasileiros escritos em português precisam de tradução juramentada?",
+        "resposta": "Dispensam tradução por razão da língua",
+        "passo": "Verifique a necessidade de legalização",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "certidao-civil-recente",
+        "pergunta": "A certidão de nascimento precisa ser recente?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento precisa ser recente?",
+        "comparacao": "Preserva referência de cautela e regra aplicável à prova.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
+        "secao": "A certidão brasileira de nascimento precisa ser recente?",
+        "resposta": "considere a emissão nos últimos 12 meses para certidões brasileiras de nascimento, casamento e óbito",
+        "passo": "confirme primeiro se reflete o registo atual",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "identificar-assento-pt",
+        "pergunta": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "comparacao": "Aponta às condições publicadas de dispensa.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Posso indicar o número do assento em vez de pedir outra certidão portuguesa?",
+        "resposta": "a certidão pode ser dispensada quando é possível identificar o registo português",
+        "passo": "Confirme a conservatória, o ano e o número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "criminal-filho",
+        "pergunta": "Filho de português precisa de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa de antecedentes criminais?",
+        "comparacao": "A resposta depende da via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "a lista pública de documentos da Justiça não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça, documentos para filhos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "impacto-reforma",
+        "pergunta": "A nova Lei da Nacionalidade mudou os documentos?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade mudou os documentos?",
+        "comparacao": "A dimensão geral fica na página pilar.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "O que muda com a Lei Orgânica 1/2026?",
+        "resposta": "A lei acrescentou requisitos materiais para algumas vias",
+        "passo": "consulte a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Diário da República, Lei Orgânica n.º 1/2026"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde conferir as demais provas da via"
+      },
+      {
+        "id": "validade-cin",
+        "pergunta": "Como conferir a validade da CIN ao preparar a identificação?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos que entram em qualquer pedido",
+        "comparacao": "O concorrente lista identificação, mas a validade brasileira e a conferência da forma portuguesa precisam de esclarecimento próprio.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documento-de-identificacao-para-cidadania-portuguesa",
+        "secao": "Qual é a validade da CIN?",
+        "resposta": "a validade é determinada pela idade na emissão",
+        "passo": "Confira no documento a data da emissão e a indicação de validade",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10977.htm",
+          "referencia": "Decreto brasileiro n.º 10.977/2022, art. 15"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Permite distinguir os prazos da CIN e a forma de apresentação do documento.",
+        "diferencial": "Confira no documento a data da emissão e a indicação de validade"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "RG, CIN e passaporte para a nacionalidade",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+      "comparacao_final": "A lista da Justiça indica a identificação. O artigo aplica a indicação ao documento brasileiro, à forma de apresentação e à mudança de nome.",
+      "ganhos": [
+        "validade-cin"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/casamento-dos-pais-na-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/transcricao-casamento-portugal-documentos-passo-a-passo",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Decisão sobre transcrever o casamento, documentos, custos, prazos e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "casamento-registravel",
+        "pergunta": "Sou português com dupla cidadania e casei no Brasil há 10 anos. Ainda preciso fazer a transcrição?",
+        "origem": "csv",
+        "secao_concorrente": "Sou português com dupla cidadania e casei no Brasil há 10 anos. Ainda preciso fazer a transcrição?",
+        "comparacao": "A idade do casamento não é usada como critério de dispensa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Quando conferir a transcrição em Portugal",
+        "resposta": "o registo português pode ser lavrado por transcrição do documento comprovativo",
+        "passo": "Consulte o posto ou a entidade competente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58498084",
+          "referencia": "Código do Registo Civil, art. 184.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "casamento-conjuge",
+        "pergunta": "A transcrição de casamento é obrigatória para pedir cidadania portuguesa para meu cônjuge?",
+        "origem": "csv",
+        "secao_concorrente": "A transcrição de casamento é obrigatória para pedir cidadania portuguesa para meu cônjuge?",
+        "comparacao": "Distingue casamento dos pais da via do próprio cônjuge.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Casamento dos pais e pedido do próprio cônjuge",
+        "resposta": "confira a prova do casamento em Portugal na lista dessa modalidade",
+        "passo": "consulte nacionalidade por casamento ou união de facto",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Justiça, documentos para casamento e união"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Evita transferir a lista do cônjuge automaticamente para o filho.",
+        "diferencial": "consulte nacionalidade por casamento ou união de facto"
+      },
+      {
+        "id": "emolumento-casamento",
+        "pergunta": "Quanto custa a transcrição de casamento em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa a transcrição de casamento em Portugal?",
+        "comparacao": "O valor regular é identificado pela rubrica, com possível outro ato identificado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Onde confirmar custo, documentos e canal",
+        "resposta": "o registo de casamento custa 120 €",
+        "passo": "Confirme se existe outro ato associado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775",
+          "referencia": "RERN, arts. 10.º e 18.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "canal-transcricao",
+        "pergunta": "Posso fazer a transcrição sem ir pessoalmente ao consulado ou à conservatória?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a transcrição sem ir pessoalmente ao consulado ou à conservatória?",
+        "comparacao": "Orienta a confirmação do canal sem prometer atendimento remoto para todo caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Onde confirmar custo, documentos e canal",
+        "resposta": "Se mora no Brasil, veja se o posto recebe o ato",
+        "passo": "Confirme com a entidade escolhida os documentos, a forma de apresentação",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+          "referencia": "gov.pt, registar casamento no estrangeiro"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "pai-falecido",
+        "pergunta": "Preciso transcrever o casamento do meu pai português (já falecido) para pedir cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso transcrever o casamento do meu pai português (já falecido) para pedir cidadania?",
+        "comparacao": "A possibilidade de pedir e a exigência para a via são tratadas separadamente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "O casamento é antigo ou um dos pais faleceu",
+        "resposta": "O art. 184.º prevê que um interessado possa requerer a transcrição a todo o tempo",
+        "passo": "organize os dados dos cônjuges e certidões que demonstram a ligação e a finalidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58498084",
+          "referencia": "Código do Registo Civil, art. 184.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "prazo-casamento",
+        "pergunta": "Qual o prazo para concluir a transcrição de casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Qual o prazo para concluir a transcrição de casamento?",
+        "comparacao": "A previsão deve ser confirmada no canal competente, sem publicar estimativa paralela.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Onde confirmar custo, documentos e canal",
+        "resposta": "separe o tempo da transcrição do tempo de decisão",
+        "passo": "Confirme com a entidade escolhida os documentos, a forma de apresentação",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+          "referencia": "gov.pt, registar casamento no estrangeiro"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "idioma-do-casamento",
+        "pergunta": "A certidão de casamento brasileira precisa de tradução juramentada para Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de casamento brasileira precisa de tradução juramentada para Portugal?",
+        "comparacao": "Separa requisitos por idioma e finalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Uma certidão brasileira de casamento deve ser traduzida para português?",
+        "resposta": "a tradução é dispensável por razão da língua",
+        "passo": "Confira separadamente a legalização e a eventual necessidade de transcrição",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Traducao-de-documentos",
+          "referencia": "IRN, regras de tradução"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "prova-nomes-casamento",
+        "pergunta": "Como o casamento dos pais ajuda a provar a identidade do progenitor?",
+        "origem": "corpo",
+        "secao_concorrente": "Análise prévia dos documentos",
+        "comparacao": "O exemplo identifica quando o casamento explica a diferença de nome entre certidões.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-dos-pais-na-cidadania-portuguesa",
+        "secao": "Exemplo: o sobrenome mudou entre dois nascimentos",
+        "resposta": "O nascimento do filho mostra o sobrenome posterior",
+        "passo": "Compare o casamento com os nascimentos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Mostra que documento ajuda a provar a continuidade entre atos.",
+        "diferencial": "Compare o casamento com os nascimentos"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Certidão de casamento dos pais como prova na atribuição",
+      "url_alternativa": "https://www.gov.pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+      "comparacao_final": "O serviço público explica o ato de transcrição. O artigo distingue essa tarefa da prova do nome, nascimento e filiação para filhos e netos.",
+      "ganhos": [
+        "casamento-conjuge",
+        "prova-nomes-casamento"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/documentos-estrangeiros-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/apostila-haia-cidadania-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "País emissor, autoridades, formalidades, prazos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "prazo-apostila",
+        "pergunta": "A apostila de Haia tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A apostila de Haia tem prazo de validade?",
+        "comparacao": "Utiliza a resposta própria sobre o ato e a validade.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "A apostila de Haia tem prazo de validade próprio?",
+        "resposta": "a apostila não prolonga a validade do documento base",
+        "passo": "confirme o apostilamento da nova emissão",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "apostila-pais-emissor",
+        "pergunta": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "comparacao": "Quando a emissão é brasileira, remete ao guia próprio.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso apostilar em Portugal uma certidão brasileira?",
+        "resposta": "A autoridade competente é a do país de origem do documento público",
+        "passo": "procure uma serventia autorizada no Brasil",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "apostila-por-documento",
+        "pergunta": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "comparacao": "A necessidade é decidida pela via e peça.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Todo documento brasileiro tem de ser apostilado para a nacionalidade?",
+        "resposta": "A certidão de nascimento estrangeira exigida pelo Portal da Justiça é apresentada legalizada",
+        "passo": "Verifique a lista da via e a natureza do documento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "assinatura-ato-publico",
+        "pergunta": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "origem": "csv",
+        "secao_concorrente": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "comparacao": "Remete ao guia de formalidades da assinatura.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Apostila, autenticação de cópia e reconhecimento de assinatura",
+        "resposta": "o certificado público correspondente é que serve de base à apostila",
+        "passo": "identifique primeiro quem assina, perante quem deve assinar e que forma de reconhecimento se aplica",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "custo-por-ato",
+        "pergunta": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "comparacao": "O texto especializado mantém a rubrica brasileira.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Quanto custa e como planear a despesa",
+        "resposta": "o art. 18 remete para a rubrica da procuração sem valor declarado",
+        "passo": "Peça o total vigente com os encargos aplicáveis",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "Resolução CNJ n.º 228/2016, art. 18"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "apostila-outro-estado",
+        "pergunta": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "comparacao": "Remete ao guia com a decisão de serventia no Brasil.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso escolher cartório em outro estado?",
+        "resposta": "independentemente do local de expedição",
+        "passo": "Confirme antes de se deslocar se o cartório consegue verificar a assinatura",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "exigencia-apos-entrega",
+        "pergunta": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "comparacao": "A resposta sobre falta de legalização está no guia especializado.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "O que fazer se o pedido já foi entregue",
+        "resposta": "identifique o documento, o prazo e o canal de resposta",
+        "passo": "confirme se o serviço quer uma certidão nova",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Quando se aplica a Convenção da Apostila"
+      },
+      {
+        "id": "dispensa-ue",
+        "pergunta": "Quando a certidão pública da UE dispensa apostila?",
+        "origem": "corpo",
+        "secao_concorrente": "Como funciona o apostilamento em Portugal",
+        "comparacao": "O texto acrescenta o âmbito específico da dispensa europeia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-estrangeiros-para-cidadania-portuguesa",
+        "secao": "Documentos públicos da União Europeia",
+        "resposta": "dispensa legalização e apostila para certos documentos públicos",
+        "passo": "Confirme se o seu documento e o facto a provar entram no âmbito",
+        "fonte": {
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/1191/oj",
+          "referencia": "Regulamento (UE) 2016/1191, arts. 2.º e 4.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Permite testar a dispensa antes de procurar autoridade apostilante.",
+        "diferencial": "Confirme se o seu documento e o facto a provar entram no âmbito"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Legalizar em Portugal documento emitido fora do Brasil",
+      "url_alternativa": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+      "comparacao_final": "O IRN publica as formalidades. O artigo oferece uma sequência pela origem, incluindo país ou território, dispensa europeia, legalização consular e tradução.",
+      "ganhos": [
+        "dispensa-ue"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/busca-de-documentos-em-arquivos-portugueses.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/torre-do-tombo-pesquisa-online",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Pesquisa DigitArq, fundos, pedidos CRAV, prazo e prova na nacionalidade"
+    },
+    "pontos": [
+      {
+        "id": "catalogo-e-custo",
+        "pergunta": "A pesquisa no DigitArq é realmente gratuita?",
+        "origem": "csv",
+        "secao_concorrente": "A pesquisa no DigitArq é realmente gratuita?",
+        "comparacao": "Distingue consulta do catálogo dos serviços que podem ser cobrados.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Custo e prazo dependem da tarefa",
+        "resposta": "Pesquise no catálogo público para reunir referências",
+        "passo": "Confirme o prazo para o pedido identificado",
+        "fonte": {
+          "url": "https://adstb.dglab.gov.pt/servicos/certidoes/",
+          "referencia": "Arquivo Distrital de Setúbal, certidões"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "certidao-ou-reproducao",
+        "pergunta": "Qual a diferença entre “pedido de certidão” e “pedido de reprodução” no CRAV?",
+        "origem": "csv",
+        "secao_concorrente": "Qual a diferença entre “pedido de certidão” e “pedido de reprodução” no CRAV?",
+        "comparacao": "Distingue pesquisa prévia, reprodução e emissão certificada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "CRAV: pesquisa, reprodução ou certidão?",
+        "resposta": "A reprodução fornece uma cópia segundo as condições do arquivo",
+        "passo": "confirme o tipo de pedido que a instituição aceita",
+        "fonte": {
+          "url": "https://adlra.dglab.gov.pt/servicos/certidoes/",
+          "referencia": "Arquivo Distrital de Leiria, certidões e pesquisa"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Mostra qual serviço corresponde a cada necessidade.",
+        "diferencial": "confirme o tipo de pedido que a instituição aceita"
+      },
+      {
+        "id": "batismo-anterior-1911",
+        "pergunta": "Meu avô nasceu antes de 1911 — o assento de batismo vale como certidão de nascimento?",
+        "origem": "csv",
+        "secao_concorrente": "Meu avô nasceu antes de 1911 — o assento de batismo vale como certidão de nascimento?",
+        "comparacao": "Evita presumir aceitação universal para qualquer imagem paroquial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Quando passar do arquivo para a prova da nacionalidade",
+        "resposta": "Para documentos de batismo, confirme o formato aplicável",
+        "passo": "confirme se precisa de certidão emitida pelo detentor",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "prazo-crav",
+        "pergunta": "Quanto tempo demora para receber a certidão depois do pedido no CRAV?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora para receber a certidão depois do pedido no CRAV?",
+        "comparacao": "O prazo e preço dependem da entidade e da peça.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Custo e prazo dependem da tarefa",
+        "resposta": "As entidades podem cobrar pesquisa, reprodução e emissão conforme a atividade e tabela em vigor",
+        "passo": "Confirme o prazo para o pedido identificado",
+        "fonte": {
+          "url": "https://adstb.dglab.gov.pt/servicos/certidoes/",
+          "referencia": "Arquivo Distrital de Setúbal, certidões"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assento-fora-catalogo",
+        "pergunta": "O que fazer se o assento do meu antepassado não aparecer no DigitArq?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer se o assento do meu antepassado não aparecer no DigitArq?",
+        "comparacao": "Mostra o que fazer quando há descrição sem imagem.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Se só aparece a descrição do livro",
+        "resposta": "Pergunte ao arquivo se existe imagem disponível fora do catálogo público",
+        "passo": "Se sabe a folha, indique-a",
+        "fonte": {
+          "url": "https://adlra.dglab.gov.pt/servicos/certidoes/",
+          "referencia": "Arquivo Distrital de Leiria, certidões e pesquisa"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "usar-certidao",
+        "pergunta": "Posso usar a certidão da Torre do Tombo diretamente no processo de cidadania sem contratar assessoria?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a certidão da Torre do Tombo diretamente no processo de cidadania sem contratar assessoria?",
+        "comparacao": "A escolha da prova depende da via e do assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Posso entregar ao IRN uma imagem que descarreguei do arquivo?",
+        "resposta": "Use a imagem para identificar o assento",
+        "passo": "Confira, na sua via, a prova formal aceite",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "referencia-e-folio",
+        "pergunta": "O que anotar se o índice remete para um fólio?",
+        "origem": "corpo",
+        "secao_concorrente": "Como encontrar o assento no DigitArq",
+        "comparacao": "O artigo detalha a referência do livro e da folha interna.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/busca-de-documentos-em-arquivos-portugueses",
+        "secao": "Índice, assento e folha são elementos distintos",
+        "resposta": "Um índice pode indicar o nome, o número do ato ou a referência da folha",
+        "passo": "anote também o ano e a série",
+        "fonte": {
+          "url": "https://adlra.dglab.gov.pt/servicos/certidoes/",
+          "referencia": "Arquivo Distrital de Leiria, certidões e pesquisa"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Facilita novo acesso e um pedido de certidão que identifique a peça.",
+        "diferencial": "anote também o ano e a série"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Pesquisa por fundo português e certidão pelo CRAV",
+      "url_alternativa": "https://digitarq.arquivos.pt/help",
+      "comparacao_final": "A ajuda do DigitArq ensina a procurar. O artigo acrescenta a identificação do detentor, a preparação da referência e a escolha do serviço de arquivo.",
+      "ganhos": [
+        "certidao-ou-reproducao",
+        "referencia-e-folio"
+      ]
+    }
+  }
+]

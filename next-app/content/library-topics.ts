@@ -7,6 +7,10 @@ export const libraryTopics = [
     "regulamentacao-da-lei-da-nacionalidade-1-2026",
   ] },
   { id: "documentos", label: "Documentos e genealogia", slugs: [
+    "busca-de-documentos-em-arquivos-portugueses",
+    "casamento-dos-pais-na-cidadania-portuguesa",
+    "documento-de-identificacao-para-cidadania-portuguesa",
+    "documentos-estrangeiros-para-cidadania-portuguesa",
     "apostila-de-haia-para-cidadania-portuguesa",
     "cidadania-portuguesa-para-quem-tem-documentos-perdidos",
     "como-buscar-certidoes-portuguesas-portugal",
