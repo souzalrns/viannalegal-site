@@ -1,0 +1,379 @@
+[
+  {
+    "artigo": "next-app/content/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, roteiro, checklist, prazos, direitos, família e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "direitos-e-formalidades",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "comparacao": "A referência enumera benefícios. A nossa página articula residência, finalidade e formalidades, com ligação para o guia próprio.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Direitos, residência e situação fiscal",
+        "resposta": "Pode exercer direitos de circulação, residência, trabalho ou estudo nos Estados-Membros",
+        "condicao": "sujeitos às condições do país de destino e da situação concreta",
+        "passo": "confirme se deve registar a residência e quais documentos comprovam o seu estatuto",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe, direito de residência"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "perda-portuguesa",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "comparacao": "O concorrente destaca a renúncia. Nossa versão distingue declaração de perda, nulidade e validade do documento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Posso perder a nacionalidade brasileira ou a portuguesa?",
+        "resposta": "Morar fora de Portugal ou deixar vencer o passaporte não faz perder, por si só, a nacionalidade portuguesa",
+        "condicao": "a perda por declaração de quem tenha outra nacionalidade",
+        "passo": "Uma notificação que questione a validade do ato de nacionalidade exige ler o seu fundamento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 8.º e 12.º-A"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "assento-antes-cartao",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "comparacao": "A referência apresenta o assento. A nossa versão explica a prova do estado concluído segundo a comunicação e ajuda a localizar o registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Como confirmar o assento de nascimento português",
+        "resposta": "O primeiro documento a obter ou consultar é o assento de nascimento português",
+        "condicao": "Se a comunicação não permitir localizar o registo",
+        "passo": "peça a referência ao serviço responsável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 19.º, 21.º e 22.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a disponibilidade do registo da notícia de aprovação.",
+        "diferencial": "A decisão favorável e o registo são etapas distintas"
+      },
+      {
+        "id": "estado-civil",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "comparacao": "O concorrente recomenda uma sequência geral. A página revista explica como decidir pela situação do assento, do ato e do posto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Casamento, divórcio ou nome precisam ser atualizados?",
+        "resposta": "A ordem depende do que já consta do registo português",
+        "condicao": "Se houve divórcio, verifique em que sequência deve atualizar o casamento e o divórcio",
+        "passo": "confirme com o posto se a transcrição deve preceder o pedido do cartão no seu caso",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Servicos/Cidadao/Casamento/Organizar-o-casamento",
+          "referencia": "IRN, registar casamento em Portugal; CPC e CRC na secção"
+        },
+        "resultado": "supera",
+        "ganho": "Separa casamento já registado, reconhecimento do divórcio e correção do registo.",
+        "diferencial": "A atualização do registo e o reconhecimento de uma sentença são operações distintas"
+      },
+      {
+        "id": "identificacao-passaporte",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "comparacao": "A exigência de identidade coincide. A nossa página distingue a alternativa prevista do percurso normal de quem acabou de obter a nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Quando posso pedir o passaporte e quanto tempo leva?",
+        "resposta": "O serviço aceita Cartão de Cidadão válido ou Bilhete de Identidade válido",
+        "condicao": "Depois de ter documento português de identificação válido",
+        "passo": "pode pedir o Passaporte Eletrónico Português no posto consular competente",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Identificacao/Passaporte-eletronico",
+          "referencia": "Justiça, quem pode pedir passaporte"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "recenseamento",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "comparacao": "As duas páginas explicam o voto a partir do Brasil. A versão revista distingue inscrição provisória e idade de votar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Voto e morada para quem continua no Brasil",
+        "resposta": "Brasileiro com nacionalidade portuguesa pode votar",
+        "condicao": "se completar 18 anos até ao dia da eleição",
+        "passo": "Consulte a inscrição e a circunscrição onde consta a sua morada",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385",
+          "referencia": "Lei n.º 13/99, arts. 3.º, 4.º e 35.º"
+        },
+        "resultado": "supera",
+        "ganho": "Acrescenta a verificação de elegibilidade aos eleitores provisórios de 17 anos.",
+        "diferencial": "a título provisório nessa idade"
+      },
+      {
+        "id": "nacionalidade-brasileira",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "comparacao": "A regra atual coincide. O artigo indica a verificação para quem já sofreu perda formal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Posso perder a nacionalidade brasileira ou a portuguesa?",
+        "resposta": "A simples aquisição de outra nacionalidade deixou de ser motivo de perda da nacionalidade brasileira",
+        "condicao": "Se já teve uma decisão formal de perda antes da alteração",
+        "passo": "confira a sua situação junto do Ministério da Justiça brasileiro",
+        "fonte": {
+          "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "referencia": "EC 131/2023, art. 1.º e orientação do Ministério da Justiça na secção"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "direitos-sem-mudanca",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "comparacao": "A nossa página distingue manter residência no Brasil de cumprir formalidades se exercer um direito noutro Estado-Membro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Direitos, residência e situação fiscal",
+        "resposta": "Pode continuar a morar no Brasil depois de obter a nacionalidade portuguesa",
+        "condicao": "Se pretende ficar mais de três meses noutro Estado-Membro",
+        "passo": "confirme se deve registar a residência",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe, exercício do direito de residência"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "espera-documentos",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "comparacao": "A referência dá exemplos de prazos de posto. A nossa versão explica como somar marcos e onde confirmar cada um sem extrapolar um serviço.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Quando posso pedir o passaporte e quanto tempo leva?",
+        "resposta": "O prazo oficial de produção ou de envio de um documento começa numa etapa diferente da espera por atendimento",
+        "condicao": "Se tem data de viagem",
+        "passo": "confirme quando poderá receber os documentos antes de comprar uma passagem",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Identificacao/Passaporte-eletronico",
+          "referencia": "Justiça, pedido, emissão e envio do PEP"
+        },
+        "resultado": "supera",
+        "ganho": "O orçamento de tempo inclui duas vagas e duas entregas.",
+        "diferencial": "disponibilidade de vaga para o cartão, emissão e entrega do cartão, vaga para o passaporte e entrega ou levantamento"
+      },
+      {
+        "id": "filhos-por-data",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "comparacao": "O concorrente menciona atribuição e naturalização. A página revista compara dois casos pelo momento do nascimento e o efeito do registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Posso pedir a cidadania portuguesa dos meus filhos?",
+        "resposta": "Pode haver uma via para os filhos",
+        "condicao": "conforme o fundamento da sua nacionalidade e a data de nascimento de cada filho",
+        "passo": "Confira a idade, a prova da filiação, o fundamento e a data do seu registo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 2.º, 11.º e 12.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a possibilidade de nascimento depois da aquisição e a regra do art. 2.º.",
+        "diferencial": "Se o filho nasceu depois de o progenitor já ser português"
+      },
+      {
+        "id": "codigo-nao-assento",
+        "pergunta": "O assento vence quando o código da certidão expira?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Passo 1: obter o assento de nascimento português",
+        "comparacao": "A página do concorrente recomenda obter o assento. A nossa distingue permanência do registo e validade da prova eletrónica.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Assento, certidão e código de acesso",
+        "resposta": "O assento é o registo",
+        "condicao": "Quando o código vence",
+        "passo": "pode ser necessário pedir outra certidão para partilhar a prova",
+        "fonte": {
+          "url": "https://justica.gov.pt/servicos/pedir-certidao-de-nascimento",
+          "referencia": "Justiça, certidão e código de seis meses"
+        },
+        "resultado": "supera",
+        "ganho": "Evita comprar nova emissão só por confundir o fim do código com o fim do registo.",
+        "diferencial": "O registo continua a existir"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa aprovada que fazer depois assento cartão cidadão e passaporte morando no Brasil",
+      "url_alternativa": "https://www.studiocidadania.com/blog/cidadania-portuguesa-aprovada-primeiros-30-dias-passo-a-passo",
+      "comparacao_final": "A alternativa e a Cidadania e Visto explicam a ordem dos documentos. A versão revista ajuda a decidir com dados do assento, diferenças entre atos civis e a identidade exigida em cada etapa. Tem fontes oficiais no ponto da resposta e separa a janela de agendamento das fases de emissão. É a referência que recomendaria para quem vai tratar os atos a partir do Brasil.",
+      "ganhos": [
+        "assento-antes-cartao",
+        "codigo-nao-assento",
+        "estado-civil",
+        "espera-documentos",
+        "viagem-dois-documentos"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-aprovada-primeiros-passos",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo, roteiro, checklist, prazos, direitos, família e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "espera-documentos",
+        "pergunta": "Quanto tempo após a aprovação da cidadania posso emitir o passaporte português?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo após a aprovação da cidadania posso emitir o passaporte português?",
+        "comparacao": "A referência dá exemplos de prazos de posto. A nossa versão explica como somar marcos e onde confirmar cada um sem extrapolar um serviço.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Quando posso pedir o passaporte e quanto tempo leva?",
+        "resposta": "O prazo oficial de produção ou de envio de um documento começa numa etapa diferente da espera por atendimento",
+        "condicao": "Se tem data de viagem",
+        "passo": "confirme quando poderá receber os documentos antes de comprar uma passagem",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Identificacao/Passaporte-eletronico",
+          "referencia": "Justiça, pedido, emissão e envio do PEP"
+        },
+        "resultado": "supera",
+        "ganho": "O orçamento de tempo inclui duas vagas e duas entregas.",
+        "diferencial": "disponibilidade de vaga para o cartão, emissão e entrega do cartão, vaga para o passaporte e entrega ou levantamento"
+      },
+      {
+        "id": "atendimento-no-brasil",
+        "pergunta": "Preciso ir a Portugal para tirar o Cartão de Cidadão e o passaporte?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir a Portugal para tirar o Cartão de Cidadão e o passaporte?",
+        "comparacao": "Ambas tratam dos dois documentos no Brasil. A página revista leva o leitor a verificar circunscrição e regras específicas de atendimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Como pedir o primeiro Cartão de Cidadão no Brasil",
+        "resposta": "Pode pedir o primeiro Cartão de Cidadão em Portugal ou por posto consular no Brasil",
+        "condicao": "Na via consular, procure o posto pela circunscrição do seu endereço",
+        "passo": "confira se exige inscrição consular ou marcação prévia",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-o-cartao-de-cidadao",
+          "referencia": "Gov.pt, primeiro Cartão de Cidadão; emissão do passaporte tratada em secção própria"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "recenseamento",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "comparacao": "As duas páginas explicam o voto a partir do Brasil. A versão revista distingue inscrição provisória e idade de votar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Voto e morada para quem continua no Brasil",
+        "resposta": "Brasileiro com nacionalidade portuguesa pode votar",
+        "condicao": "se completar 18 anos até ao dia da eleição",
+        "passo": "Consulte a inscrição e a circunscrição onde consta a sua morada",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385",
+          "referencia": "Lei n.º 13/99, arts. 3.º, 4.º e 35.º"
+        },
+        "resultado": "supera",
+        "ganho": "Acrescenta a verificação de elegibilidade aos eleitores provisórios de 17 anos.",
+        "diferencial": "a título provisório nessa idade"
+      },
+      {
+        "id": "nacionalidade-brasileira",
+        "pergunta": "O que acontece com minha cidadania brasileira após conquistar a portuguesa? Perco alguma?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece com minha cidadania brasileira após conquistar a portuguesa? Perco alguma?",
+        "comparacao": "A regra atual coincide. O artigo indica a verificação para quem já sofreu perda formal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Posso perder a nacionalidade brasileira ou a portuguesa?",
+        "resposta": "A simples aquisição de outra nacionalidade deixou de ser motivo de perda da nacionalidade brasileira",
+        "condicao": "Se já teve uma decisão formal de perda antes da alteração",
+        "passo": "confira a sua situação junto do Ministério da Justiça brasileiro",
+        "fonte": {
+          "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+          "referencia": "EC 131/2023, art. 1.º e orientação do Ministério da Justiça na secção"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "estado-civil",
+        "pergunta": "Preciso transcrever o casamento antes de tirar o Cartão de Cidadão?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso transcrever o casamento antes de tirar o Cartão de Cidadão?",
+        "comparacao": "O concorrente recomenda uma sequência geral. A página revista explica como decidir pela situação do assento, do ato e do posto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Casamento, divórcio ou nome precisam ser atualizados?",
+        "resposta": "A ordem depende do que já consta do registo português",
+        "condicao": "Se houve divórcio, verifique em que sequência deve atualizar o casamento e o divórcio",
+        "passo": "confirme com o posto se a transcrição deve preceder o pedido do cartão no seu caso",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Servicos/Cidadao/Casamento/Organizar-o-casamento",
+          "referencia": "IRN, registar casamento em Portugal; CPC e CRC na secção"
+        },
+        "resultado": "supera",
+        "ganho": "Separa casamento já registado, reconhecimento do divórcio e correção do registo.",
+        "diferencial": "A atualização do registo e o reconhecimento de uma sentença são operações distintas"
+      },
+      {
+        "id": "viagem-dois-documentos",
+        "pergunta": "Posso usar o passaporte português para sair ou voltar ao Brasil?",
+        "origem": "oportunidade",
+        "secao_concorrente": "E Depois dos 30 Dias? Planejamento Migratório Para Quem Vai Morar em Portugal",
+        "comparacao": "A leitura do roteiro passa da emissão à mudança sem detalhar a regra brasileira de identificação. A nossa acrescenta a instrução primária.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa",
+        "secao": "Tenho dois passaportes. Qual levo na viagem?",
+        "resposta": "um brasileiro com dupla nacionalidade pode sair e retornar ao Brasil com o passaporte da outra nacionalidade",
+        "condicao": "observadas as condições da autoridade",
+        "passo": "Confira as regras do Brasil, do destino e das escalas",
+        "fonte": {
+          "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/inicio/inicio-brasileiro-com-dupla-nacionalidade-pode",
+          "referencia": "Polícia Federal, viagem com dupla nacionalidade"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a prova da condição de brasileiro para a viagem com outro passaporte.",
+        "diferencial": "a apresentação de identidade brasileira que permita identificá-lo como brasileiro"
+      }
+    ]
+  }
+]
