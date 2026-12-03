@@ -177,3 +177,8 @@ Conferido e fechado (não repetir): entrada em vigor da LO 1/2026 a 19/05/2026 (
 | 100 | Página gov.pt «atribuição a residente no estrangeiro» e páginas do Portal da Justiça citadas em «Quem mora no Brasil»: não abertas na auditoria | ABERTA | Claude |
 | 101 | Tabela de jurisdição consular por estado (cruza com 64): pendente porque o PDF oficial não abriu. Páginas A9 e A10 abaixo da meta de extensão (registado no Projeto Executivo). Citações por IA: medir após a publicação | ABERTA | Claude, após o corte |
 
+
+## Ronda 8 — fontes do bloco A11 (03/12/2026)
+
+- **42 e 50 · Confirmadas no texto oficial.** O [PDF do IRN de 20/05/2026](https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade#page=2) foi lido na versão indexada do documento. O ponto 2, al. g), admite a idade igual ou superior a 75 anos como fundamento. Os pontos 3 a 7 tratam da legitimidade, prova, decisão e prioridade dos menores nas condições indicadas. O ponto 8 revoga a deliberação de 2022/2023. A regra e a revogação estão verificadas e aplicadas. O download direto do binário devolveu 503, pelo que a cópia para o arquivo de fontes continua pendente.
+- **94 · Art. 41.º conferido no consolidado.** A fase de suprimento e a pronúncia têm os seus prazos nos n.os 1 e 3. O prazo do n.º 2 começa com a instrução concluída. Os n.os 7 a 9 tratam da notificação postal e do enquadramento subsidiário. A redação em A11 também distingue o art. 27.º. A incorporação do Regulamento integral no arquivo continua em 90.
