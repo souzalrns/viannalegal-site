@@ -1,0 +1,227 @@
+[
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-para-filhos-o-guia-completo-para-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Requisitos, maiores e menores, documentos, canais, prazos, erros e FAQ"
+    },
+    "pontos": [
+      {
+        "id": "apoio-em-caso-de-filiacao",
+        "pergunta": "Vale a Pena Contratar uma Assessoria para Cidadania Portuguesa para Filhos?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar assessoria?",
+        "comparacao": "Descreve benefícios de contratar apoio; é possível ir mais longe e apontar os casos em que muda a escolha da via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Quando vale a pena pedir ajuda?",
+        "resposta": "Uma consulta é útil quando existe uma dúvida jurídica ou documental que pode mudar a via",
+        "condicao": "Se os registos coincidem e a via está identificada",
+        "passo": "indique a data de nascimento, quando a filiação foi estabelecida e o que já sabe sobre o assento português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º (quem pode declarar)"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue quando uma consulta ajuda de quando basta verificar a lista e o canal.",
+        "diferencial": "o reconhecimento na maioridade, a aquisição da nacionalidade do progenitor após o seu nascimento"
+      },
+      {
+        "id": "filho-adulto-e-menoridade-da-filiacao",
+        "pergunta": "Filho adulto tem direito à cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Maiores de 18 anos e FAQ",
+        "comparacao": "Responde sim, dá a taxa e alerta para filiação tardia, sem explicar na página a exceção judicial nem o prazo do art. 14.º.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Quem pode pedir como filho de português?",
+        "resposta": "O filho adulto pode pedir por esta via",
+        "condicao": "a idade na data em que a filiação foi juridicamente estabelecida",
+        "passo": "Comece por conferir quando a filiação foi estabelecida",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, n.º 1, al. c), e 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa idade de apresentação de data da filiação, decisivo para a elegibilidade.",
+        "diferencial": "fazer o pedido aos 30, 50 ou 70 anos não é o mesmo que ter sido reconhecido só depois de adulto"
+      },
+      {
+        "id": "prazos-filhos-por-categoria",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filhos em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Prazos para filhos e FAQ",
+        "comparacao": "Usa datas por serviço e faixa etária. O guia mantém as referências do portal e identifica a limitação dos dados.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Maiores e menores: quanto custa e quanto demora",
+        "resposta": "A espera depende da idade, da categoria do pedido e do serviço",
+        "condicao": "O quadro original não está disponível para consulta pública",
+        "passo": "comece pelo comprovativo e pelo estado do processo no Portal da Justiça",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — consulta individual; os números são da compilação indicativa"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "lei-2026-filhos-e-netos",
+        "pergunta": "A nova lei da nacionalidade portuguesa de 2026 afeta filhos de portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "Impacto da lei nova e FAQ",
+        "comparacao": "Conserva a distinção geral entre filhos e netos; a nossa resposta remete ao dispositivo preciso e orienta qual vínculo provar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "A nova lei de 2026 tirou o direito de quem é filho de português?",
+        "resposta": "A Lei Orgânica n.º 1/2026 manteve a alínea c) do art. 1.º, n.º 1",
+        "condicao": "Os requisitos de integração introduzidos no art. 1.º, n.º 3, referem-se à via de netos",
+        "passo": "comece por identificar o progenitor português no registo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "documentos-filho-nascido-no-brasil",
+        "pergunta": "Quais documentos são necessários para a cidadania portuguesa para filhos?",
+        "origem": "csv",
+        "secao_concorrente": "Documentos do requerente e do progenitor",
+        "comparacao": "Lista os documentos com notas de emissão e cuidados; a nossa tabela distingue a prova e quando a referência do assento basta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Documentos: o que procurar antes de pagar por certidões",
+        "resposta": "Comece pela sua certidão de nascimento brasileira e pelos dados do assento português do pai ou da mãe",
+        "condicao": "Os serviços podem dispensar a apresentação da certidão portuguesa quando identificam o registo",
+        "passo": "Anote conservatória, ano e número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Portal da Justiça — instruções para filhos nascidos no estrangeiro"
+        },
+        "resultado": "supera",
+        "ganho": "Diz qual compra pode ser evitada e o que cada documento comprova.",
+        "diferencial": "Se já tem a referência completa do assento do progenitor, comece por verificar se ela basta"
+      },
+      {
+        "id": "canais-do-brasil-para-filhos",
+        "pergunta": "Preciso viajar para Portugal para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre viajar",
+        "comparacao": "Diz que se pode pedir sem viajar. A nossa versão explica também a regra e a exceção de presença consular.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Como apresentar o pedido a partir do Brasil",
+        "resposta": "Não é preciso viajar a Portugal só para apresentar o pedido",
+        "condicao": "Se optar pela declaração perante agente diplomático ou consular português, a regra é a presença física do requerente",
+        "passo": "Confirme o canal que aceita o seu pedido antes de expedir originais",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Portal da Justiça — apresentação por correio; Lei da Nacionalidade, art. 17.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "apresentar-pedido-por-conta-propria",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre pedido por conta própria",
+        "comparacao": "A resposta existe no guia principal, com extrato útil na página de filiação.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso pedir a cidadania portuguesa por conta própria?",
+        "resposta": "pode apresentar o pedido sem contratar advogado, pelo canal disponível para a sua via",
+        "condicao": "a presença física do requerente é a regra",
+        "passo": "Confira se o canal aceita o seu pedido antes de expedir originais",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Como apresentar o pedido a partir do Brasil"
+      },
+      {
+        "id": "residir-na-uniao-europeia",
+        "pergunta": "A cidadania portuguesa permite morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "secao_concorrente": "FAQ sobre residência na União Europeia",
+        "comparacao": "Aborda direitos europeus. A explicação das condições e perfis fica no guia principal.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso morar noutro país da União Europeia?",
+        "resposta": "a nacionalidade portuguesa dá acesso às regras de livre circulação dos cidadãos da União Europeia",
+        "condicao": "Para estadas superiores a três meses, as condições e os registos variam segundo o país e a situação da pessoa",
+        "passo": "verifique as regras para o seu perfil",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe — direito de residência"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Depois da aprovação"
+      },
+      {
+        "id": "reconhecimento-tardio-e-transito",
+        "pergunta": "Qual é a exceção quando a filiação só foi estabelecida depois dos 18 anos?",
+        "origem": "corpo",
+        "secao_concorrente": "Maiores de 18 anos",
+        "comparacao": "Encaminha a maioridade para análise externa à página; o caso justifica uma orientação básica aqui.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Quando a filiação foi reconhecida na vida adulta",
+        "resposta": "O art. 14.º admite efeitos para nacionalidade originária em situações de filiação estabelecida ou reconhecida judicialmente na maioridade",
+        "condicao": "nos três anos seguintes ao trânsito em julgado",
+        "passo": "reúna a certidão completa, o ato de reconhecimento e, se existir decisão judicial, o comprovativo do trânsito em julgado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Explica a exceção, quando consultar a decisão estrangeira e o marco do prazo.",
+        "diferencial": "A data de emissão da certidão, sozinha, não diz quando a filiação foi estabelecida"
+      },
+      {
+        "id": "efeitos-da-nacionalidade-do-progenitor",
+        "pergunta": "O pai tornou-se português depois de eu nascer. O que verificar?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Quem tem direito e passo a passo",
+        "comparacao": "O artigo concorrente trata a via de filho. A sequência dos registos pode mudar a análise.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige",
+        "secao": "Quando o progenitor se tornou português depois do nascimento",
+        "resposta": "A atribuição de origem produz efeitos desde o nascimento",
+        "condicao": "a aquisição produz efeitos a partir do registo",
+        "passo": "Peça a referência do registo de nacionalidade do progenitor e identifique o fundamento usado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 2.º, 11.º e 12.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa efeitos jurídicos da data de emissão de documento e indica a prova a localizar.",
+        "diferencial": "A data do passaporte ou do Cartão de Cidadão pode ser posterior à data juridicamente relevante"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadania portuguesa para filhos de portugueses nascidos no Brasil maior menor filiação documentos",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+      "comparacao_final": "Para escolher como iniciar e o que confirmar no caso brasileiro, há vantagem sobre os guias consultados. O Portal da Justiça é a referência de procedimento e o Exame Nacionalidade detalha documentos no Brasil. A Cidadania e Visto é abrangente; a ViannaLegal identifica na mesma leitura o marco da filiação, a exceção judicial e o prazo, os efeitos da aquisição ou atribuição do progenitor, e a certidão que se pode dispensar.",
+      "ganhos": [
+        "filho-adulto-e-menoridade-da-filiacao",
+        "reconhecimento-tardio-e-transito",
+        "efeitos-da-nacionalidade-do-progenitor",
+        "documentos-filho-nascido-no-brasil"
+      ]
+    }
+  }
+]
