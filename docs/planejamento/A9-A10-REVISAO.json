@@ -185,6 +185,69 @@
         "ganho": "Identifica os dois diplomas para evitar citar o art. 7.º errado.",
         "diferencial": "veja o art. 7.º da Lei Orgânica n.º 1/2026",
         "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "prova-conforme-modalidade",
+        "pergunta": "O que prova a nacionalidade, assento ou averbamento?",
+        "origem": "oportunidade",
+        "secao_concorrente": "O que não muda: filhos e netos continuam com direito",
+        "comparacao": "A notícia explica as vias. A anotação distingue a prova de origem da prova de aquisição e o certificado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais",
+        "secao": "Arts. 18.º a 24.º: registo e prova da nacionalidade",
+        "resposta": "Para a aquisição e a perda, o art. 22.º aponta para os registos ou averbamentos",
+        "condicao": "A prova de nacionalidade originária depende da hipótese que está a invocar",
+        "passo": "Confirme se o ato consta do registo português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 18.º a 24.º"
+        },
+        "resultado": "supera",
+        "ganho": "Permite identificar o registo a conferir e a prova que a autoridade pede.",
+        "diferencial": "esclareça se espera a certidão de um assento, a referência do averbamento ou um certificado"
+      },
+      {
+        "id": "consolidacao-boa-fe",
+        "pergunta": "Quando se consolida a nacionalidade obtida de boa-fé?",
+        "origem": "oportunidade",
+        "secao_concorrente": "O que muda com a nova lei da nacionalidade portuguesa 2026",
+        "comparacao": "A anotação acrescenta o marco inicial e a regra de fraude aplicável à consolidação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais",
+        "secao": "Arts. 12.º-A e 12.º-B: nulidade e consolidação",
+        "resposta": "consolidação da nacionalidade por titularidade de boa-fé de pelo menos dez anos",
+        "condicao": "O início do prazo depende do registo de nascimento, do registo da nacionalidade ou da primeira identificação",
+        "passo": "preserve o documento de identificação mais antigo de que dispõe",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 12.º-B"
+        },
+        "resultado": "supera",
+        "ganho": "Permite identificar datas e a distinção para terceiros de boa-fé.",
+        "diferencial": "O n.º 3 exclui a consolidação da titularidade obtida por fraude e ressalva a nacionalidade obtida por terceiros de boa-fé"
+      },
+      {
+        "id": "oposicao-casamento",
+        "pergunta": "A oposição conta do casamento ou do registo da aquisição?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "comparacao": "A anotação distingue a idade do vínculo da contagem de prazo para o Ministério Público.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais",
+        "secao": "O que cada fundamento de oposição pede para verificar",
+        "resposta": "prazo próprio de dois anos a partir do registo da aquisição",
+        "condicao": "A oposição do Ministério Público tem prazo próprio",
+        "passo": "identifique se é pedido de elementos, pronúncia, decisão administrativa ou citação num processo judicial",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 9.º, 10.º e 26.º"
+        },
+        "resultado": "supera",
+        "ganho": "Evita usar a data de casamento ou apresentação no lugar da data de registo.",
+        "diferencial": "A data de apresentação da declaração e o início do casamento têm outras funções"
       }
     ],
     "decisao_final": {
@@ -197,7 +260,10 @@
         "prova-de-pendencia",
         "neto-sem-residencia",
         "nascimento-duas-datas",
-        "dois-artigos-sete"
+        "dois-artigos-sete",
+        "prova-conforme-modalidade",
+        "consolidacao-boa-fe",
+        "oposicao-casamento"
       ]
     }
   },
@@ -375,6 +441,69 @@
         "resultado": "supera",
         "ganho": "Identifica quando a representação muda o canal e qual documento comprova a submissão.",
         "diferencial": "o comprovativo, que indica data e hora de Portugal continental"
+      },
+      {
+        "id": "entrega-postal-entrada-irn",
+        "pergunta": "A entrega do correio prova que o pedido foi inserido no sistema?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Serviços dos consulados portugueses no Brasil para quem busca cidadania portuguesa",
+        "comparacao": "O roteiro concorrente faz triagem consular. Aqui se confirma a sequência quando a pessoa entrega por correio.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil",
+        "secao": "Se pensa enviar por correio",
+        "resposta": "A indicação de entrega da transportadora e a entrada no sistema do IRN são dois marcos diferentes",
+        "condicao": "Se recebeu uma resposta do IRN",
+        "passo": "arquive-a separadamente do rastreio postal",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Portal da Justiça, entrada e consulta do pedido enviado por correio"
+        },
+        "resultado": "supera",
+        "ganho": "Separa prova de expedição, entrega e entrada em sistema.",
+        "diferencial": "Quando o operador indicar a entrega, registe também essa data"
+      },
+      {
+        "id": "mandatario-prova-eletronica",
+        "pergunta": "Que comprovativos devo receber do mandatário depois da submissão?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Como agendar atendimento nos consulados portugueses no Brasil",
+        "comparacao": "A versão revista acrescenta os documentos com que o requerente pode reconstruir a sequência da operação eletrónica.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil",
+        "secao": "O que pedir ao mandatário depois do envio eletrónico",
+        "resposta": "O comprovativo eletrónico confirma a submissão",
+        "condicao": "quando aplicável à atribuição",
+        "passo": "Peça a referência do procedimento, o comprovativo eletrónico de submissão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria 344/2023, art. 3.º, n.os 4 e 5"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o momento comprovado e a diferença para a remessa de originais.",
+        "diferencial": "é emitido com data e hora de Portugal continental"
+      },
+      {
+        "id": "consulta-inscricao-nascimento",
+        "pergunta": "Se fiz inscrição de nascimento no consulado, como acompanho sem senha?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Atos de registro civil e nacionalidade",
+        "comparacao": "A explicação dos atos consulares ganha um próximo passo quando esse ato não pode ser acompanhado no portal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil",
+        "secao": "Acompanhamento sem senha e depois da decisão",
+        "resposta": "a Justiça indica que a consulta online não está disponível",
+        "condicao": "Na atribuição por inscrição de nascimento no registo civil português",
+        "passo": "use os dados do atendimento e contacte o serviço que recebeu o ato",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça, exceção à consulta online"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue os casos com código dos atos de inscrição que exigem contacto com o serviço.",
+        "diferencial": "Em procedimento apresentado por mandatário, confirme se o código foi enviado a essa pessoa"
       }
     ],
     "decisao_final": {
@@ -386,7 +515,10 @@
       "ganhos": [
         "inscricao-nascimento",
         "presenca-consular",
-        "mandato-e-comprovativo"
+        "mandato-e-comprovativo",
+        "entrega-postal-entrada-irn",
+        "mandatario-prova-eletronica",
+        "consulta-inscricao-nascimento"
       ]
     }
   }
