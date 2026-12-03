@@ -1,0 +1,393 @@
+[
+  {
+    "artigo": "next-app/content/blog/lei-da-nacionalidade-anotada-artigos-principais.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo sobre pendência e cenários familiares, quadro de residência e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "prova-de-pendencia",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "comparacao": "O concorrente afirma a preservação de pedidos em andamento. A anotação delimita o critério e indica a prova.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Art. 7.º da Lei Orgânica n.º 1/2026: pedidos pendentes",
+        "resposta": "Os procedimentos administrativos pendentes em 19 de maio de 2026 seguem a redação anterior",
+        "condicao": "pendência na data da entrada em vigor",
+        "passo": "Reúna o comprovativo, a referência do processo e as comunicações de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa o estado atual do facto que determina a regra aplicável.",
+        "diferencial": "O estado atual no portal e o mês do quadro de prazos não bastam",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "pedidos-em-andamento",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "comparacao": "A FAQ concorrente e a anotação distinguem os pedidos pendentes dos novos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Art. 7.º da Lei Orgânica n.º 1/2026: pedidos pendentes",
+        "resposta": "seguem a redação anterior",
+        "condicao": "pendentes em 19 de maio de 2026",
+        "passo": "Reúna o comprovativo, a referência do processo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º, n.º 2"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "neto-sem-residencia",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "comparacao": "O concorrente responde sim. A anotação permite conferir a remissão e ver qual requisito ficou fora.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Artigo 1.º: nacionalidade originária",
+        "resposta": "A via de netos foi mantida",
+        "condicao": "um avô ou avó de nacionalidade originária que não a tenha perdido",
+        "passo": "localizar as certidões que unem as três gerações",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.os 1 e 3"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a base da resposta para netos residentes no Brasil.",
+        "diferencial": "A remissão não abrange o requisito de residência",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "residencia-brasileiros",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "comparacao": "A FAQ concorrente explica a subida do prazo. A anotação liga o prazo à forma de contar os períodos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Residência e prova para brasileiros",
+        "resposta": "pelo menos sete anos de residência legal",
+        "condicao": "A lei exige também os restantes requisitos do n.º 1",
+        "passo": "Organize os comprovativos mês a mês",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 6.º e 15.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "bisneto-artigo-seis",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "comparacao": "O concorrente apresenta a via criada. A anotação identifica a natureza do pedido e distingue a geração intermédia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Bisnetos e outras hipóteses específicas",
+        "resposta": "O Governo pode conceder a nacionalidade ao descendente em terceiro grau de português originário",
+        "condicao": "se tiver pelo menos cinco anos de residência legal em Portugal",
+        "passo": "Confira o grau e o tempo de residência antes de usar esta hipótese",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 8"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "sefarditas-regime-revogado",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "comparacao": "Ambas registam a revogação. A anotação separa os casos anteriores mediante a regra transitória.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Regime anterior para descendentes de judeus sefarditas",
+        "resposta": "revogou o n.º 7 do art. 6.º",
+        "condicao": "se estava pendente em 19 de maio de 2026",
+        "passo": "Guarde o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 5.º e 7.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "casamento-mais-de-tres",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "comparacao": "A FAQ concorrente identifica o período. O texto distingue requisito da via, decisão de união e regra de oposição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Artigo 3.º: casamento e união de facto",
+        "resposta": "mais de três anos de casamento ou união de facto",
+        "condicao": "confirme se a relação subsiste à data da declaração",
+        "passo": "localize a decisão judicial de reconhecimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º e 9.º"
+        },
+        "resultado": "equivale",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "nascimento-duas-datas",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "comparacao": "O concorrente relata o novo requisito. A anotação compara os dois momentos com efeitos diferentes.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Artigo 1.º: nacionalidade originária",
+        "resposta": "Nascer em Portugal, sozinho, não torna automaticamente português o filho de pais estrangeiros",
+        "condicao": "os cinco anos de residência legal de um progenitor são aferidos no nascimento da criança",
+        "passo": "Anote a data de nascimento e a data em que o progenitor completou o período",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, e art. 6.º, n.º 2"
+        },
+        "resultado": "supera",
+        "ganho": "Diferencia duas vias e os marcos temporais de cada uma.",
+        "diferencial": "Na naturalização de menor do art. 6.º, n.º 2, são aferidos no pedido",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      },
+      {
+        "id": "dois-artigos-sete",
+        "pergunta": "Qual art. 7.º trata da naturalização e qual trata dos pedidos pendentes?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Pedidos em andamento antes da nova lei",
+        "comparacao": "Na leitura da explicação sobre pedidos em andamento não há comparação expressa dos dois arts. 7.º.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Artigo 7.º: processo de naturalização",
+        "resposta": "Este artigo indica quem decide o pedido de naturalização",
+        "condicao": "Para os pedidos pendentes na data da alteração",
+        "passo": "veja o art. 7.º da Lei Orgânica n.º 1/2026",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei n.º 37/81 e Lei Orgânica n.º 1/2026, art. 7.º de cada diploma"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica os dois diplomas para evitar citar o art. 7.º errado.",
+        "diferencial": "veja o art. 7.º da Lei Orgânica n.º 1/2026",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nova Lei da Nacionalidade portuguesa 2026 artigos explicados netos pedidos pendentes",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nova-lei-da-nacionalidade-2026",
+      "comparacao_final": "Entre os guias consultados para leitura anotada, escolheria esta página pelo acesso de cada interpretação ao texto oficial, pelo contraste dos dois arts. 7.º e pelas datas que diferenciam as duas vias de filhos nascidos em Portugal. A alternativa é mais breve como notícia da alteração.",
+      "ganhos": [
+        "prova-de-pendencia",
+        "neto-sem-residencia",
+        "nascimento-duas-datas",
+        "dois-artigos-sete"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/quem-mora-no-brasil.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/consulados-portugueses-no-brasil",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Reforma, rede por regiões, serviços consulares, agendamento e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "mudancas-na-rede",
+        "pergunta": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "origem": "csv",
+        "secao_concorrente": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "comparacao": "Ambas explicam a reforma. A nossa página orienta a verificação do serviço antes de agendar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como descobrir o consulado que atende o meu endereço?",
+        "resposta": "O Recife passou a ter Consulado-Geral",
+        "condicao": "em substituição dos anteriores vice-consulados dessas cidades",
+        "passo": "confirme a denominação e os serviços no diretório atual antes de marcar",
+        "fonte": {
+          "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-conclui-reforma-da-rede-consular-portuguesa-no-brasil",
+          "referencia": "Governo de Portugal, reforma de outubro de 2025"
+        },
+        "resultado": "equivale",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "circunscricao-endereco",
+        "pergunta": "Como saber qual consulado de Portugal atende meu estado?",
+        "origem": "csv",
+        "secao_concorrente": "Como saber qual consulado de Portugal atende meu estado?",
+        "comparacao": "A listagem do concorrente ajuda a encontrar postos. Aqui o endereço e o ato são as primeiras verificações.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como descobrir o consulado que atende o meu endereço?",
+        "resposta": "verifique no site do posto a área de jurisdição",
+        "condicao": "Se não encontrar um posto na sua cidade ou estado",
+        "passo": "confirme qual circunscrição atende o seu endereço",
+        "fonte": {
+          "url": "https://portaldascomunidades.mne.gov.pt/pt/rede-consular/america/brasil",
+          "referencia": "MNE, rede consular no Brasil"
+        },
+        "resultado": "equivale",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "vistos-fora-da-intencao",
+        "pergunta": "Posso pedir visto para Portugal diretamente no consulado?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir visto para Portugal diretamente no consulado?",
+        "comparacao": "A página concorrente cobre vistos e nacionalidade. O guia ViannaLegal é uma página de nacionalidade.",
+        "estado": "excluido",
+        "motivo": "Vistos têm outra intenção e procedimento. O tema não pertence ao fluxo de nacionalidade deste artigo."
+      },
+      {
+        "id": "inscricao-nascimento",
+        "pergunta": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "comparacao": "O concorrente indica a inscrição consular. O quadro compara os canais e distingue o serviço a pedir.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Onde apresentar o pedido: consulado, correio ou via eletrónica?",
+        "resposta": "É possível fazer a inscrição do nascimento de filho de português",
+        "condicao": "através do posto consular que instrui o ato",
+        "passo": "Veja se o serviço recebe pedido de inscrição do nascimento ou declaração de nacionalidade",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-a-atribuicao-de-nacionalidade-portuguesa-para-cidadao-residente-no-estrangeiro",
+          "referencia": "Gov.pt, atribuição a residente no estrangeiro"
+        },
+        "resultado": "supera",
+        "ganho": "Ajuda a separar preparação no Brasil da escolha da forma de entrega.",
+        "diferencial": "a necessidade de comparecer a um posto e a possibilidade de apresentar por correio são questões distintas",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "chave-movel-digital",
+        "pergunta": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "origem": "csv",
+        "secao_concorrente": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "comparacao": "As duas páginas explicam a CMD. A formulação distingue o serviço digital da regra de cada agendamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Consulado honorário e agendamento",
+        "resposta": "A Chave Móvel Digital é um meio de autenticação em serviços digitais",
+        "condicao": "A regra depende do serviço de agendamento",
+        "passo": "Confirme no sistema do posto se o agendamento desse serviço usa Chave Móvel Digital",
+        "fonte": {
+          "url": "https://www.autenticacao.gov.pt/a-chave-movel-digital",
+          "referencia": "Autenticação.gov, Chave Móvel Digital"
+        },
+        "resultado": "equivale",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "estados-sem-posto",
+        "pergunta": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "origem": "csv",
+        "secao_concorrente": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "comparacao": "O concorrente exemplifica estados e postos. O nosso texto indica como obter a resposta atual para qualquer endereço, via diretório oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Como descobrir o consulado que atende o meu endereço?",
+        "resposta": "Nem todo estado tem posto próprio",
+        "condicao": "Se não encontrar um posto na sua cidade ou estado",
+        "passo": "confirme qual circunscrição atende o seu endereço",
+        "fonte": {
+          "url": "https://portaldascomunidades.mne.gov.pt/pt/rede-consular/america/brasil",
+          "referencia": "MNE, rede consular no Brasil"
+        },
+        "resultado": "equivale",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "posto-honorario",
+        "pergunta": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "origem": "csv",
+        "secao_concorrente": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "comparacao": "Ambas distinguem os serviços. A nossa explica quando encaminhar para outro posto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Consulado honorário e agendamento",
+        "resposta": "As funções do posto honorário podem ser diferentes das de um consulado de carreira",
+        "condicao": "Se apenas prestar orientação",
+        "passo": "procure o posto competente para o seu endereço",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/51-2021-165129790",
+          "referencia": "Regulamento Consular, Decreto-Lei n.º 51/2021"
+        },
+        "resultado": "equivale",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "presenca-consular",
+        "pergunta": "Posso usar procuração para não comparecer ao consulado?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Inscrição de cidadania portuguesa para filho de português no consulado",
+        "comparacao": "A explicação sobre atribuição consular não detalha a cumulação das duas condições legais.",
+        "estado": "validado",
+        "tipo": "direta",
+        "secao": "Quem tem de comparecer no consulado?",
+        "resposta": "a presença física do requerente é a regra",
+        "condicao": "se a impossibilidade física prolongada ou permanente estiver comprovada e se o agente não puder deslocar-se para recolher a declaração",
+        "passo": "confirme quem deve comparecer e qual ato o posto vai realizar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 17.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa a dispensa na declaração consular da forma da procuração.",
+        "diferencial": "Essa regra sobre a forma da procuração não substitui as condições da declaração consular",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil"
+      },
+      {
+        "id": "mandato-e-comprovativo",
+        "pergunta": "Preciso contratar advogado para apresentar o pedido do Brasil?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Serviços consulares e o que pode dar errado nos consulados",
+        "comparacao": "O concorrente recomenda orientação. A nossa página responde quando o mandato é opcional e qual meio exige certificado profissional.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/cidadania-portuguesa/quem-mora-no-brasil",
+        "secao": "Quando preciso de advogado para apresentar o pedido?",
+        "resposta": "Contratar advogado não é uma condição geral para pedir nacionalidade",
+        "condicao": "o acesso exige certificado profissional de advogado ou solicitador",
+        "passo": "combine antes quem guarda os originais, quem recebe as notificações",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, arts. 1.º a 3.º"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica quando a representação muda o canal e qual documento comprova a submissão.",
+        "diferencial": "o comprovativo, que indica data e hora de Portugal continental"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como pedir cidadania portuguesa morando no Brasil consulado correio documentos",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/como-pedir-a-nacionalidade-portuguesa",
+      "comparacao_final": "Entre as páginas lidas, escolheria o guia ViannaLegal para decidir a partir do Brasil. O concorrente tem um diretório mais detalhado e a alternativa tem enquadramento geral. O guia reúne a decisão por via, circunscrição, canais e condições de presença com referências ao lado das respostas.",
+      "ganhos": [
+        "inscricao-nascimento",
+        "presenca-consular",
+        "mandato-e-comprovativo"
+      ]
+    }
+  }
+]
