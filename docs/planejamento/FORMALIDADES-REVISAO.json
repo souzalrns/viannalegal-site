@@ -1,0 +1,779 @@
+[
+  {
+    "artigo": "next-app/content/blog/apostila-de-haia-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/apostila-haia-cidadania-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Cartórios, documentos, apostila eletrónica, preço, erros e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "prazo-apostila",
+        "pergunta": "A apostila de Haia tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A apostila de Haia tem prazo de validade?",
+        "comparacao": "Ambos distinguem a validade do documento da origem autenticada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "A apostila de Haia tem prazo de validade próprio?",
+        "resposta": "a apostila não prolonga a validade do documento base",
+        "passo": "confirme o apostilamento da nova emissão",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "apostila-pais-emissor",
+        "pergunta": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "comparacao": "Ambos definem a competência pelo país emissor.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso apostilar em Portugal uma certidão brasileira?",
+        "resposta": "A autoridade competente é a do país de origem do documento público",
+        "passo": "procure uma serventia autorizada no Brasil",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "apostila-por-documento",
+        "pergunta": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "comparacao": "Na nossa resposta, a exigência é formulada pela certidão e pela via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Todo documento brasileiro tem de ser apostilado para a nacionalidade?",
+        "resposta": "A certidão de nascimento estrangeira exigida pelo Portal da Justiça é apresentada legalizada",
+        "passo": "Verifique a lista da via e a natureza do documento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assinatura-ato-publico",
+        "pergunta": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "origem": "csv",
+        "secao_concorrente": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "comparacao": "Distingue declaração, reconhecimento e a base pública da apostila.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Apostila, autenticação de cópia e reconhecimento de assinatura",
+        "resposta": "o certificado público correspondente é que serve de base à apostila",
+        "passo": "identifique primeiro quem assina, perante quem deve assinar e que forma de reconhecimento se aplica",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica o ato público que pode ser autenticado sem presumir uma solução universal.",
+        "diferencial": "identifique primeiro quem assina, perante quem deve assinar e que forma de reconhecimento se aplica"
+      },
+      {
+        "id": "custo-por-ato",
+        "pergunta": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "comparacao": "A referência tem maior cobertura de preços. A nossa aplica a rubrica e a tabela da serventia com simulação por orçamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Quanto custa e como planear a despesa",
+        "resposta": "o art. 18 remete para a rubrica da procuração sem valor declarado",
+        "passo": "Peça o total vigente com os encargos aplicáveis",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "Resolução CNJ n.º 228/2016, art. 18"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "apostila-outro-estado",
+        "pergunta": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "comparacao": "Distingue a habilitação do cartório da possibilidade de validar a origem.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso escolher cartório em outro estado?",
+        "resposta": "independentemente do local de expedição",
+        "passo": "Confirme antes de se deslocar se o cartório consegue verificar a assinatura",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "exigencia-apos-entrega",
+        "pergunta": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "comparacao": "Orienta a leitura da notificação e evita afirmar rejeição automática.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "O que fazer se o pedido já foi entregue",
+        "resposta": "identifique o documento, o prazo e o canal de resposta",
+        "passo": "confirme se o serviço quer uma certidão nova",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "erro-da-apostila",
+        "pergunta": "Como corrigir erro que veio na própria apostila?",
+        "origem": "corpo",
+        "secao_concorrente": "Erros mais comuns na apostila de Haia",
+        "comparacao": "O guia concorrente enumera falhas. A nossa identifica a substituição da apostila já emitida.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Como conferir a apostila recebida",
+        "resposta": "A correção é sem custo quando o erro decorreu do serviço da autoridade apostilante",
+        "passo": "contacte a serventia que a emitiu e apresente o documento e o número do ato",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/5243",
+          "referencia": "CNJ, Código Nacional de Normas, arts. 13 e 14"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Distingue erro do ato e nova emissão por retificação do assento.",
+        "diferencial": "contacte a serventia que a emitiu e apresente o documento e o número do ato"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Apostila de documento brasileiro para nacionalidade portuguesa",
+      "url_alternativa": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+      "comparacao_final": "O CNJ responde pelo ato brasileiro. A nossa página acrescenta a decisão documental portuguesa, distingue falhas na própria apostila e orienta o uso da tabela da serventia. A seleção por intenção considera a cobertura de preços mais ampla da concorrência.",
+      "ganhos": [
+        "erro-da-apostila",
+        "assinatura-ato-publico"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-para-cidadania-portuguesa-quais-tirar-e-como-conseguir",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Idioma, legalização, certidões estrangeiras e FAQ, cotejo por destinos distintos"
+    },
+    "pontos": [
+      {
+        "id": "lista-por-via",
+        "pergunta": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "comparacao": "A opção completa continua no guia de documentos por via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Que documentos são sempre necessários?",
+        "resposta": "O resto depende da via",
+        "passo": "A tabela «Lista de partida por via» resume isso",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Que documentos entram no pedido"
+      },
+      {
+        "id": "traducao-docs-pt",
+        "pergunta": "Os documentos brasileiros precisam de tradução?",
+        "origem": "csv",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "Responde por idioma e confere a legalização em separado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa",
+        "secao": "Documentos brasileiros escritos em português precisam de tradução juramentada?",
+        "resposta": "Dispensam tradução por razão da língua",
+        "passo": "Verifique a necessidade de legalização",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "certidao-civil-recente",
+        "pergunta": "A certidão de nascimento precisa ser recente?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento precisa ser recente?",
+        "comparacao": "A distinção normativa preserva a referência de cautela para decidir se é necessário renovar.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
+        "secao": "A certidão brasileira de nascimento precisa ser recente?",
+        "resposta": "considere a emissão nos últimos 12 meses para certidões brasileiras de nascimento, casamento e óbito",
+        "passo": "confirme primeiro se reflete o registo atual",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Que documentos entram no pedido"
+      },
+      {
+        "id": "identificar-assento-pt",
+        "pergunta": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "comparacao": "O artigo pilar mostra a dispensa aplicável.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Posso indicar o número do assento em vez de pedir outra certidão portuguesa?",
+        "resposta": "a certidão pode ser dispensada quando é possível identificar o registo português",
+        "passo": "Confirme a conservatória, o ano e o número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Que documentos entram no pedido"
+      },
+      {
+        "id": "criminal-filho",
+        "pergunta": "Filho de português precisa de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa de antecedentes criminais?",
+        "comparacao": "A resposta depende da via escolhida.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "a lista pública de documentos da Justiça não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça, documentos para filhos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Que documentos entram no pedido"
+      },
+      {
+        "id": "impacto-reforma",
+        "pergunta": "A nova Lei da Nacionalidade mudou os documentos?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade mudou os documentos?",
+        "comparacao": "A visão legal geral está no pilar, com ligação ao acompanhamento.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "O que muda com a Lei Orgânica 1/2026?",
+        "resposta": "A lei acrescentou requisitos materiais para algumas vias",
+        "passo": "consulte a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Diário da República, Lei Orgânica n.º 1/2026"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Que documentos entram no pedido"
+      },
+      {
+        "id": "quem-certifica",
+        "pergunta": "Quem pode certificar uma tradução para a nacionalidade portuguesa?",
+        "origem": "corpo",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "A página geral cobre português e documentos estrangeiros. O guia acrescenta a verificação de quem certifica.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa",
+        "secao": "Quem pode traduzir ou certificar",
+        "resposta": "Um tradutor idóneo pode traduzir e a tradução ser certificada",
+        "passo": "Pergunte à entidade como recebe a tradução e quais atos comprova antes de contratar",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Enquadra a possibilidade de tradução e certificação por entidades distintas.",
+        "diferencial": "Pergunte à entidade como recebe a tradução e quais atos comprova antes de contratar"
+      },
+      {
+        "id": "formulario-multilingue",
+        "pergunta": "Quando a certidão da União Europeia pode dispensar tradução?",
+        "origem": "corpo",
+        "secao_concorrente": "Onde tirar cada documento",
+        "comparacao": "A lista geral não demonstra como conferir a dispensa transfronteiriça.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa",
+        "secao": "Certidão de outro Estado-Membro e formulário multilingue",
+        "resposta": "um formulário multilingue",
+        "passo": "Peça o formulário à autoridade competente e confirme se ele cobre a informação",
+        "fonte": {
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/1191/oj",
+          "referencia": "Regulamento (UE) 2016/1191, arts. 2.º, 6.º e 7.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Explica como confirmar suficiência do formulário.",
+        "diferencial": "Peça o formulário à autoridade competente e confirme se ele cobre a informação"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Tradução certificada para nacionalidade e atos portugueses",
+      "url_alternativa": "https://irn.justica.gov.pt/Traducao-de-documentos",
+      "comparacao_final": "O IRN enumera as entidades e as dispensas. O artigo aplica esses pontos à documentação do requerente, separa legalização e certificação e orienta a ordem dos atos.",
+      "ganhos": [
+        "quem-certifica",
+        "formulario-multilingue"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/antecedentes-criminais-nacionalidade-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Vias, PF versus estadual, emissão, validade, consulta portuguesa e efeito da condenação"
+    },
+    "pontos": [
+      {
+        "id": "vias-criminal",
+        "pergunta": "Quem Deve Apresentar Antecedentes Criminais para a Nacionalidade Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quem Deve Apresentar Antecedentes Criminais para a Nacionalidade Portuguesa?",
+        "comparacao": "A via é demonstrada pela disposição concreta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Em que vias se aplica",
+        "resposta": "o art. 6.º, n.º 1, alínea f), é um dos requisitos",
+        "passo": "o art. 1.º, n.º 3, exige o preenchimento das alíneas c) a h)",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "criminal-emissor-br",
+        "pergunta": "Certidão de Antecedentes Criminais para Nacionalidade Portuguesa: Federal, Estadual ou Ambas?",
+        "origem": "csv",
+        "secao_concorrente": "Certidão de Antecedentes Criminais para Nacionalidade Portuguesa: Federal, Estadual ou Ambas?",
+        "comparacao": "A concorrente assume uma sequência de emissores. A nossa distingue a lei portuguesa da emissão brasileira.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Federal ou estadual: como decidir no Brasil",
+        "resposta": "O n.º 11 não nomeia a Polícia Federal nem os emissores estaduais do Brasil",
+        "passo": "confira por escrito qual entidade e qual abrangência são esperadas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Encaminha a confirmação do emissor e da abrangência em vez de inferir regra geral.",
+        "diferencial": "confira por escrito qual entidade e qual abrangência são esperadas"
+      },
+      {
+        "id": "criminal-pt",
+        "pergunta": "E o registo criminal português?",
+        "origem": "csv",
+        "secao_concorrente": "E o registo criminal português?",
+        "comparacao": "Identifica a obtenção oficiosa da modalidade sem pressupor consulta de certificados estrangeiros.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como tratar o registo criminal português",
+        "resposta": "permite indicar que pretende a obtenção oficiosa",
+        "passo": "Confira o que consta da sua modalidade",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "validade-apostila-criminal",
+        "pergunta": "A apostila tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A apostila tem prazo de validade?",
+        "comparacao": "Distingue data de legalização e prazo do documento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "A apostila renova a certidão criminal?",
+        "resposta": "A apostila não prolonga a validade do certificado",
+        "passo": "confirme a necessidade de reemitir e de apostilar o novo documento",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "avaliacao-condenacao",
+        "pergunta": "O que Acontece se Houver Antecedentes Criminais no Registo para a Nacionalidade Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que Acontece se Houver Antecedentes Criminais no Registo para a Nacionalidade Portuguesa?",
+        "comparacao": "O regime distingue a prova e a apreciação do efeito impeditivo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como se aprecia a condenação na Lei da Nacionalidade",
+        "resposta": "esse requisito é uma presunção ilidível",
+        "passo": "permite ao interessado intentar ação judicial para o afastar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Explica a ação de afastamento quando o Ministério Público decide aplicar o efeito.",
+        "diferencial": "permite ao interessado intentar ação judicial para o afastar"
+      },
+      {
+        "id": "criminal-filho",
+        "pergunta": "Filho de português precisa apresentar certidão de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa apresentar certidão de antecedentes criminais?",
+        "comparacao": "Delimita a opção de filho nascido no estrangeiro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "a lista pública de documentos da Justiça não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça, documentos para filhos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "pf-90-dias",
+        "pergunta": "Qual é a validade da certidão de antecedentes criminais da Polícia Federal para Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é a validade da certidão de antecedentes criminais da Polícia Federal para Portugal?",
+        "comparacao": "O prazo publicado é atribuído ao emissor e separado da orientação aplicada ao pedido.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Planeie a emissão para a data de apresentação",
+        "resposta": "O gov.br indica validade de 90 dias para a certidão da Polícia Federal",
+        "passo": "Confira o que consta do certificado",
+        "fonte": {
+          "url": "https://www.gov.br/pt-br/noticias/justica-e-seguranca/2021/04/como-emitir-certidao-de-antecedentes-criminais",
+          "referencia": "gov.br, emissão e validade da certidão da Polícia Federal"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "criminal-paises",
+        "pergunta": "Preciso de certidão de antecedentes de todos os países onde morei?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de certidão de antecedentes de todos os países onde morei?",
+        "comparacao": "A comparação separa residência, idade e nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Faça uma lista dos países antes de pedir certificados",
+        "resposta": "país de nascimento, países de nacionalidade e países onde residiu",
+        "passo": "reúna as datas e confirme o enquadramento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "criminal-criterios",
+        "pergunta": "Ter antecedentes criminais impede automaticamente a nacionalidade portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Ter antecedentes criminais impede automaticamente a nacionalidade portuguesa?",
+        "comparacao": "O requisito é analisado nos termos legais e depende dos critérios cumulativos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Qualquer condenação impede a nacionalidade?",
+        "resposta": "A alínea f) refere condenação transitada em julgado",
+        "passo": "O Ministério Público aprecia o caso",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "criminal-obtencao",
+        "pergunta": "Preciso pedir o registo criminal português para incluir no dossiê?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso pedir o registo criminal português para incluir no dossiê?",
+        "comparacao": "Cobre a alternativa de consulta do registo português.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como tratar o registo criminal português",
+        "resposta": "permite indicar que pretende a obtenção oficiosa",
+        "passo": "Confira o que consta da sua modalidade",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "criminal-emissor-estadual",
+        "pergunta": "A certidão estadual (SSP) substitui a certidão da Polícia Federal para a nacionalidade portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão estadual (SSP) substitui a certidão da Polícia Federal para a nacionalidade portuguesa?",
+        "comparacao": "Evita usar a certidão de outro emissor como substituição automática.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Federal ou estadual: como decidir no Brasil",
+        "resposta": "uma certidão estadual não satisfaz essa indicação",
+        "passo": "envie ao serviço a pergunta sobre abrangência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "falha-emissao-pf",
+        "pergunta": "O que fazer quando a PF não emite online?",
+        "origem": "corpo",
+        "secao_concorrente": "Como emitir e apostilar a certidão da Polícia Federal",
+        "comparacao": "O roteiro acrescenta o tratamento de homónimos e problemas da base.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como emitir e validar a certidão da Polícia Federal",
+        "resposta": "a emissão pode falhar se os dados não coincidirem com a base da Receita Federal",
+        "passo": "Use o protocolo e siga as instruções da Polícia Federal",
+        "fonte": {
+          "url": "https://www.gov.br/pt-br/noticias/justica-e-seguranca/2021/04/como-emitir-certidao-de-antecedentes-criminais",
+          "referencia": "gov.br, emissão e validade da certidão da Polícia Federal"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Explica como continuar quando não se consegue emitir online.",
+        "diferencial": "Use o protocolo e siga as instruções da Polícia Federal"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Antecedentes criminais para nacionalidade portuguesa a partir do Brasil",
+      "url_alternativa": "https://www.gov.br/pt-br/noticias/justica-e-seguranca/2021/04/como-emitir-certidao-de-antecedentes-criminais",
+      "comparacao_final": "O gov.br explica emissão e validade. O nosso texto acrescenta os países, a distinção de emissores, a consulta portuguesa, o prazo da apostila e o efeito nos termos da lei aplicável.",
+      "ganhos": [
+        "criminal-emissor-br",
+        "falha-emissao-pf"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-para-cidadania-portuguesa-quais-tirar-e-como-conseguir",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "FAQ sobre validade, emissão e certidões, cotejo por destinos distintos"
+    },
+    "pontos": [
+      {
+        "id": "lista-por-via",
+        "pergunta": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "comparacao": "A opção completa continua no guia de documentos por via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Que documentos são sempre necessários?",
+        "resposta": "O resto depende da via",
+        "passo": "A tabela «Lista de partida por via» resume isso",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Confirme o conjunto na lista da sua via"
+      },
+      {
+        "id": "traducao-docs-pt",
+        "pergunta": "Os documentos brasileiros precisam de tradução?",
+        "origem": "csv",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "Responde por idioma e confere a legalização em separado.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/traducao-juramentada-de-documentos-para-cidadania-portuguesa",
+        "secao": "Documentos brasileiros escritos em português precisam de tradução juramentada?",
+        "resposta": "Dispensam tradução por razão da língua",
+        "passo": "Verifique a necessidade de legalização",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Confirme o conjunto na lista da sua via"
+      },
+      {
+        "id": "certidao-civil-recente",
+        "pergunta": "A certidão de nascimento precisa ser recente?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento precisa ser recente?",
+        "comparacao": "A distinção normativa preserva a referência de cautela para decidir se é necessário renovar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
+        "secao": "A certidão brasileira de nascimento precisa ser recente?",
+        "resposta": "considere a emissão nos últimos 12 meses para certidões brasileiras de nascimento, casamento e óbito",
+        "passo": "confirme primeiro se reflete o registo atual",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Relaciona idade, conteúdo e atualização antes de pedir nova emissão.",
+        "diferencial": "confirme primeiro se reflete o registo atual"
+      },
+      {
+        "id": "identificar-assento-pt",
+        "pergunta": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "comparacao": "O artigo pilar mostra a dispensa aplicável.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Posso indicar o número do assento em vez de pedir outra certidão portuguesa?",
+        "resposta": "a certidão pode ser dispensada quando é possível identificar o registo português",
+        "passo": "Confirme a conservatória, o ano e o número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Confirme o conjunto na lista da sua via"
+      },
+      {
+        "id": "criminal-filho",
+        "pergunta": "Filho de português precisa de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa de antecedentes criminais?",
+        "comparacao": "A resposta depende da via escolhida.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "a lista pública de documentos da Justiça não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça, documentos para filhos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Confirme o conjunto na lista da sua via"
+      },
+      {
+        "id": "impacto-reforma",
+        "pergunta": "A nova Lei da Nacionalidade mudou os documentos?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade mudou os documentos?",
+        "comparacao": "A visão legal geral está no pilar, com ligação ao acompanhamento.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "O que muda com a Lei Orgânica 1/2026?",
+        "resposta": "A lei acrescentou requisitos materiais para algumas vias",
+        "passo": "consulte a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Diário da República, Lei Orgânica n.º 1/2026"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Confirme o conjunto na lista da sua via"
+      },
+      {
+        "id": "prova-da-data",
+        "pergunta": "O agendamento ou a apostila contam como apresentação?",
+        "origem": "corpo",
+        "secao_concorrente": "Onde entregar o pedido",
+        "comparacao": "A página comparada trata os 90 dias e recomenda emissão perto da entrega. A nossa separa datas e comprovativos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
+        "secao": "Três datas para controlar na preparação do pedido",
+        "resposta": "A data de apostilamento e a data de agendamento também podem ser úteis para a logística",
+        "passo": "Identifique-as junto do certificado, sem confundi-las com o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, art. 3.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica o papel das datas de emissão, apresentação e exigência.",
+        "diferencial": "Identifique-as junto do certificado, sem confundi-las com o comprovativo de apresentação"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Validade da certidão brasileira e do código português na nacionalidade",
+      "url_alternativa": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+      "comparacao_final": "O gov.pt explica o prazo do código português. A nossa página distingue o prazo publicado pelo emissor, a cautela de 12 meses e o documento que precisa de ser atualizado.",
+      "ganhos": [
+        "certidao-civil-recente",
+        "prova-da-data"
+      ]
+    }
+  }
+]

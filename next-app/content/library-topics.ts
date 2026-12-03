@@ -7,6 +7,7 @@ export const libraryTopics = [
     "regulamentacao-da-lei-da-nacionalidade-1-2026",
   ] },
   { id: "documentos", label: "Documentos e genealogia", slugs: [
+    "apostila-de-haia-para-cidadania-portuguesa",
     "cidadania-portuguesa-para-quem-tem-documentos-perdidos",
     "como-buscar-certidoes-portuguesas-portugal",
     "como-corrigir-erros-em-certidoes-para-cidadania-portuguesa",
@@ -15,6 +16,7 @@ export const libraryTopics = [
     "documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa",
     "erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa",
     "inscricao-e-transcricao-de-nascimento-filhos-de-portugueses",
+    "prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
     "traducao-juramentada-de-documentos-para-cidadania-portuguesa",
   ] },
   { id: "processo", label: "Processo e prazos", slugs: [

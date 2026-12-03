@@ -95,11 +95,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | G14 | Ausências de Portugal durante o prazo de residência | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H1 | Certidão de nascimento brasileira para a cidadania: inteiro teor e apostila | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H2 | Cópia reprográfica da certidão: o que é e quando é necessária | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H3 | Apostila de Haia no Brasil: o que é, onde fazer e como confirmar | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H4 | Tradução certificada: quando é preciso e quem pode fazer | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H5 | Antecedentes criminais do Brasil para Portugal: passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H3 | Apostila de Haia no Brasil: o que é, onde fazer e como confirmar | 2200 | P0 | 1 · Brasil, triagem inicial | Novo artigo dedicado a apostilar, verificar e corrigir a apostila brasileira. |
+| H4 | Tradução certificada: quando é preciso e quem pode fazer | 2000 | P0 | 1 · Brasil, triagem inicial | Artigo existente revisto com a fonte de tradução do IRN e as dispensas. |
+| H5 | Antecedentes criminais do Brasil para Portugal: passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Artigo existente ampliado para emissão, validação, países e validade. |
 | H6 | Antecedentes criminais de outros países de residência | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H7 | Prazo de validade dos documentos: o que se pratica e o que a lei diz | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H7 | Prazo de validade dos documentos: o que se pratica e o que a lei diz | 2200 | P0 | 1 · Brasil, triagem inicial | Artigo existente revisto com prazos por emissor e referência de cautela. |
 | H8 | Como pedir certidões portuguesas (nascimento, casamento, óbito) | 2500 | P0 | 1 · Brasil, triagem inicial | Certidões portuguesas, emissão e busca em arquivo. PR de prova documental, mesmo URL. |
 | H9 | Certidão permanente online de Portugal: como funciona | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H10 | Corrigir erros em certidões brasileiras | 2000 | P1 | 1 · Brasil, triagem inicial | Retificação brasileira e cotejo da prova. PR de prova documental, mesmo URL. |
