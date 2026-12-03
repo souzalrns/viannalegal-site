@@ -154,3 +154,15 @@ Conferido contra docs/fontes e fechado (não repetir): arts. 1.º n.º 1 (als. c
 
 
 **A1-IRN-01 · Conferência de proveniência em 03/12/2026.** A referência da Cidadania e Visto usada no cotejo apresenta a atualização em novembro e cita um quadro de outubro para o Porto e outro de setembro para Lisboa. A publicação secundária não confirma um quadro de novembro nem um único mês primário para os dois serviços. Os números validados e a tabela única foram preservados. O pilar distingue publicação, mês de cada quadro, data em análise e estado individual.
+
+## Ronda 6 — auditoria do PR #119 (03/12/2026)
+
+Conferido e fechado (não repetir): art. 7.º n.º 2 da LO 1/2026; tabela de prazos sem números alterados (só comentário e retirada da linha de transcrição de casamento, que é texto); chaves `{{prazo:...}}` existentes; pilar de custos sem valores de apostila ou honorários.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 94 | Regulamento da Nacionalidade, art. 41.º (etapas e prazos da tramitação), citado em prazos-e-acompanhamento: texto não está em docs/fontes (cruza com 90) | ABERTA | Claude, com o Regulamento em docs/fontes |
+| 95 | Resolução CNJ n.º 228/2016 e página do CNJ sobre emolumentos de apostilamento, citadas em quanto-custa: não abertas na auditoria | ABERTA | Claude |
+| 96 | «A Polícia Federal indica 90 dias» para o antecedente que emite (documentos): não conferido na página gov.br. Cruza com 57 e com a orientação do IRN de 3 meses confirmada pela Kathia | ABERTA | Claude |
+| 97 | Orientação do IRN sobre pedido de restituição da taxa após indeferimento (quanto-custa): não aberta a página «Informações relevantes para os processos de nacionalidade». Não prometer devolução enquanto não houver fonte | ABERTA | Claude |
+
