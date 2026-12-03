@@ -140,3 +140,15 @@ Já conferido e fechado (não repetir): arts. 7.º n.º 2 e 17.º da LO 1/2026; 
 **84–85 · Conferência documental em 03/12/2026.** A edição do Modelo 1D para maiores está identificada no [PDF oficial do IRN, p. 3, Quadros 2 e 3](https://irn.justica.gov.pt/Portals/33/Impressos%20e%20Modelos/Modelo_1D_maior_052026.pdf?ver=qGw_vSITSHNEZd153eRA_Q%3D%3D#page=3), consultado no índice público. O ponto 1 do Quadro 3 identifica a certidão do interessado; o ponto 3 trata da certidão do progenitor nascido no estrangeiro. A [página da Justiça para netos](https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues) distingue as três certidões. A descarga direta respondeu 503. O original foi localizado e lido, e a cópia binária em `docs/fontes` continua pendente. Este registo documenta a fonte sem atribuir nova validação à Kathia.
 
 **87 · Conferência no HTML em 03/12/2026.** Após o build de desenvolvimento com 74 páginas, Playwright confirmou em computador e telemóvel a resolução dos marcadores de prazo, as 10 perguntas do guia principal e as 5 do artigo de filhos, com correspondência exata ao FAQPage em ambos. A verificação restringe-se ao build de desenvolvimento.
+
+## Ronda 5 — conferência artigo a artigo do PR #117 (03/12/2026)
+
+Conferido contra docs/fontes e fechado (não repetir): arts. 1.º n.º 1 (als. c, d, e, f, g), n.os 3 e 4; art. 2.º; art. 3.º n.os 1, 3 e 4; art. 6.º (n.os 1, 2, 3, 6, 8, 9, 10, 11, 12, 14 a 16); art. 9.º n.º 2; arts. 11.º, 12.º, 14.º e 15.º (n.os 1, 3 e 4 revogado); RERN 2.1.1 (€175) e 2.2.1 (€250). Os 5 artigos revistos não têm erro de lei nesses pontos.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 90 | Regulamento da Nacionalidade (DL 237-A/2006): o texto não está em docs/fontes. Citados nos artigos: arts. 8.º, 10.º-A e 31.º. Só o 10.º-A n.º 3 (web) e o 31.º (Luiz abriu o link) foram conferidos. Pôr o Regulamento consolidado em docs/fontes e conferir o art. 8.º e as remissões | ABERTA | Luiz (PDF) e Claude |
+| 91 | Links do DR nos 5 artigos do PR #117: o Luiz abriu os 3 do guia principal; os dos outros cinco artigos usam o mesmo padrão mas não foram abertos um a um | ABERTA | Luiz (amostra) |
+| 92 | Modelo 1D (Quadro 3): conferido pelo GPT no PDF oficial do IRN, mas a cópia em docs/fontes falhou (erro 503). Repetir o download e conferir por script as frases «certidão do progenitor nascido no estrangeiro» e «cópia integral, em princípio fotocópia» (cruza com 84) | ABERTA | Claude |
+| 93 | Verificação visual (tabelas, FAQs, prazos) do PR #117 e do #115: feita só pelo GPT, em build de desenvolvimento, não repetida por mim. Repetir sobre o build de produção antes do corte do domínio (cruza com 87 e 20) | ABERTA | Claude |
+
