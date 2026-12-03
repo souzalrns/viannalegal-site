@@ -122,4 +122,17 @@ Aplicação das respostas do formulário (30/11/2026): 2 a 5, 7, 9, 10, 12 e 14 
 
 **Dúvida 46 · Conferência no DR (02/12/2026).** O DL n.º 218/2026 trata de estatísticas oficiais e não é a adaptação do Regulamento da Nacionalidade. A busca pelo diploma de adaptação do art. 4.º da Lei Orgânica n.º 1/2026 não encontrou publicação até esta conferência. [Diário da República de 26/11/2026](https://diariodarepublica.pt/dr/detalhe/diario-republica/230-2026-1200665671).
 
-**Dúvida 47 · Guia «Como tirar a cidadania portuguesa»: pedir sem advogado (03/12/2026).** O guia responde «Sim, em regra pode pedir sem advogado», com base no art. 31.º do Regulamento da Nacionalidade (declaração prestada pela própria pessoa, por procurador ou por representante legal). O Luiz conferiu os links do Diário da República e batem. Falta a Kathia validar a afirmação: a via eletrónica é exclusiva de advogados e solicitadores (Portaria n.º 344/2023); o pedido pessoal só existe pelo correio ou balcão. Até validar, o texto fica com «em regra» e sem promessa de resultado.
+**Dúvida 83 · Guia «Como tirar a cidadania portuguesa»: pedir sem advogado (03/12/2026; antes registada como «47», número já usado acima).** O guia responde «Sim, em regra pode pedir sem advogado», com base no art. 31.º do Regulamento da Nacionalidade (declaração prestada pela própria pessoa, por procurador ou por representante legal). Os links do art. 31.º, do art. 10.º-A e da Lei republicada foram abertos pelo Luiz em 03/12/2026 e batem (fechado, não reconferir); a Portaria n.º 344/2023 foi confirmada na web (apresentação eletrónica por advogados e solicitadores). Falta a Kathia validar a afirmação: a via eletrónica é exclusiva de advogados e solicitadores (Portaria n.º 344/2023); o pedido pessoal só existe pelo correio ou balcão. Até validar, o texto fica com «em regra» e sem promessa de resultado.
+
+## Ronda 4 — auditoria dos PRs #113 e #115 (03/12/2026)
+
+Já conferido e fechado (não repetir): arts. 7.º n.º 2 e 17.º da LO 1/2026; RERN 2.1.1 (€175) e 2.2.1 (€250); art. 14.º n.os 1 a 3 (três anos após o trânsito em julgado); art. 10.º-A n.º 3 als. a) e b); EC 131/2023; Portaria 344/2023; links DR 1 a 3 do guia; PDF do checklist coerente com o guia (sem «RG com menos de 10 anos»).
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 84 | Netos maiores: «Modelo 1D, edição de maio de 2026» (instruções do IRN) citado no guia. Não localizada a fonte oficial na auditoria. Obter o PDF do modelo e pô-lo em docs/fontes | ABERTA | Luiz (PDF) |
+| 85 | Art. 10.º-A n.º 3 al. a): diz «certidão do registo de nascimento» sem dizer de quem. O quadro das três certidões do guia assume que é a do requerente. Confirmar a leitura | ABERTA | Kathia |
+| 86 | Arts. 1.º, 2.º, 11.º e 12.º (guia de filhos, PR #115) e a página do Portal da Justiça «Nasceu no estrangeiro e é filho de um português»: não conferidos contra docs/fontes nem abertos. Conferir por script e abrir a página | ABERTA | Claude |
+| 87 | Resolução dos `{{prazo:...}}` e FAQ visível = FAQPage (10 no guia, 5 em filhos): só se verifica com `--pagina` no HTML renderizado. Rodar após o build do Next | ABERTA | Claude |
+| 88 | Comparação com a Cidadania e Visto em consultas reais: exige Search Console do site novo (`--gsc`). Só depois do corte do domínio (ver 20) | ABERTA | Claude, após o corte |
+| 89 | GitHub aponta 7 vulnerabilidades de dependências na main (1 crítica, 3 altas, 3 moderadas). Tratar antes do pentest e do corte (ver 19 e 20) | ABERTA | Claude |
