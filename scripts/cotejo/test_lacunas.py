@@ -76,6 +76,22 @@ class PortaEditorial(unittest.TestCase):
         return subprocess.run([sys.executable, str(SCRIPT), "--csv", "estrutura.csv", "--maximo", "0",
                                *opcoes, *argumentos], cwd=self.raiz, capture_output=True, text=True)
 
+    def test_pilar_e_artigo_resolvem_ligacoes_considerando_a_mesma_raiz(self):
+        from lacunas import higiene
+
+        next_app = self.raiz / "next-app"
+        blog = next_app / "content" / "blog"
+        blog.mkdir(parents=True)
+        (blog / "destino.mdx").touch()
+        (next_app / "app" / "prazos").mkdir(parents=True)
+        texto = "[Destino](/blog/destino) · [Prazos](/prazos) · [Ausente](/blog/ausente)"
+
+        for pagina in (blog / "origem.mdx", next_app / "content" / "custos.mdx"):
+            with self.subTest(pagina=pagina):
+                relatorio, falhas = higiene(pagina, "", texto)
+                self.assertEqual(falhas, 1)
+                self.assertIn("links internos sem destino: 1 (/blog/ausente)", "\n".join(relatorio))
+
     def test_passagem_com_html_e_destino(self):
         r = self.correr("--artigo", self.artigo, "--url", URL)
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)

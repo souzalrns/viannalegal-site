@@ -1,0 +1,559 @@
+[
+  {
+    "artigo": "next-app/content/blog/documentos-cidadania-portuguesa-lista-completa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-para-cidadania-portuguesa-quais-tirar-e-como-conseguir",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo do artigo, tabelas, exemplos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "documentos-chave-por-via",
+        "pergunta": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "comparacao": "A referência explica as listas; a nossa sequência ajuda a decidir o que encomendar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Checklist antes de encomendar ou apostilar",
+        "resposta": "Anote a via, a data relevante e o documento que demonstra o vínculo",
+        "condicao": "Na via de netos, confira separadamente o documento de cada geração",
+        "passo": "Marque o que já tem, o que os serviços podem localizar por referência e o que ainda precisa de emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça — lista documental por modalidade"
+        },
+        "resultado": "supera",
+        "ganho": "Ordena os atos e identifica quando o assento pode ser referenciado.",
+        "diferencial": "Antes de encomendar a certidão do português, veja se indicar conservatória, ano e número basta"
+      },
+      {
+        "id": "traducao-de-documento-brasileiro",
+        "pergunta": "Os documentos brasileiros precisam de tradução?",
+        "origem": "csv",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "Ambas respondem sobre a língua. A nossa versão diferencia apostila, tradução e exceções.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Apostila e tradução: faça duas verificações distintas",
+        "resposta": "Os documentos já emitidos em português normalmente não precisam de tradução",
+        "condicao": "Se vierem em outro idioma, confira as dispensas",
+        "passo": "Verifique a necessidade de apostila separadamente",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN — documentação estrangeira"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "validade-de-certidao-de-nascimento",
+        "pergunta": "A certidão de nascimento precisa ser recente?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento precisa ser recente?",
+        "comparacao": "A referência distingue certidão de nascimento e antecedentes; a nossa explica a validade do código em separado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Como conferir validade, averbamentos e emissão",
+        "resposta": "As listas oficiais consultadas para filhos e netos não indicam um prazo geral de validade",
+        "condicao": "isso é prazo de acesso à consulta",
+        "passo": "Confira o que o destinatário exige antes de pedir nova emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-certidao-de-nascimento",
+          "referencia": "Justiça — validade do código da certidão online; listas de filhos e netos na mesma secção"
+        },
+        "resultado": "supera",
+        "ganho": "Evita aplicar a validade do código de consulta a outro documento.",
+        "diferencial": "o código da certidão portuguesa de nascimento online vale seis meses"
+      },
+      {
+        "id": "dispensa-certidao-por-referencia",
+        "pergunta": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "comparacao": "A referência identifica a dispensa; a nossa coloca a verificação antes da encomenda.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Checklist antes de encomendar ou apostilar",
+        "resposta": "o que os serviços podem localizar por referência",
+        "condicao": "Antes de encomendar a certidão do português",
+        "passo": "veja se indicar conservatória, ano e número basta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça — dispensa mediante identificação do registo"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "certificado-criminal-filhos",
+        "pergunta": "Filho de português precisa de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa de antecedentes criminais?",
+        "comparacao": "A referência responde corretamente; a mesma distinção ficou no quadro e no texto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Filhos de portugueses",
+        "resposta": "A lista oficial da via de filho não inclui certidão de antecedentes criminais",
+        "condicao": "Se estiver a preparar a via de netos ou outra modalidade",
+        "passo": "use a lista dessa modalidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça — instruções para a via de filho"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "documentacao-lei-nova",
+        "pergunta": "A nova Lei da Nacionalidade mudou os documentos?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade mudou os documentos?",
+        "comparacao": "A referência explica os requisitos novos. A nossa secção separa o que comprova a cadeia do que se exige por lei.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Documentos e Lei Orgânica 1/2026",
+        "resposta": "A alteração mudou os requisitos para algumas vias",
+        "condicao": "Se já tinha procedimento pendente em 19 de maio",
+        "passo": "confira primeiro o regime aplicável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica 1/2026, arts. 1.º, 6.º e 7.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "checklist-antes-apostila",
+        "pergunta": "O que conferir antes de apostilar uma segunda via?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "A referência lista erros frequentes; a sequência evita apostilar antes de confirmar formato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-cidadania-portuguesa-lista-completa",
+        "secao": "Checklist antes de encomendar ou apostilar",
+        "resposta": "Confira se a versão que quer entregar exige legalização e se precisa de tradução",
+        "condicao": "Se a cópia do livro não é legível",
+        "passo": "Compare nomes, filiação e averbamentos",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça — formato e legalização da certidão"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra quando faz sentido obter a versão digitada e separar a emissão da apostila.",
+        "diferencial": "verifique se deve juntar também a versão digitada"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "documentos cidadania portuguesa por via certidão apostila Brasil",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+      "comparacao_final": "A referência oficial de filhos é clara e o concorrente faz boa triagem. A nossa lista cobre quatro vias, diferencia formato, validade do código e prazo da certidão criminal e organiza a ordem de compra.",
+      "ganhos": [
+        "documentos-chave-por-via",
+        "validade-de-certidao-de-nascimento",
+        "checklist-antes-apostila"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/quanto-custa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/quanto-custa-cidadania-portuguesa-valores",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo do artigo, tabelas, exemplos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "taxa-de-cidadania-por-via",
+        "pergunta": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "comparacao": "A referência enumera taxas; a tabela do portal identifica a rubrica por ato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Taxas oficiais por procedimento",
+        "resposta": "Inscrição de nascimento no estrangeiro ou atribuição referente a maior, como filho ou neto",
+        "condicao": "Naturalização referente a maior, na rubrica geral",
+        "passo": "Identifique a rubrica correspondente à sua modalidade e à idade do requerente antes de pagar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN, arts. 10.º e 18.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "apresentar-pedido-por-conta-propria",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "secao_concorrente": "Monte a sua planilha antes de pagar",
+        "comparacao": "A explicação geral fica no guia de referência.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-tirar-cidadania-portuguesa",
+        "secao": "Posso pedir a cidadania portuguesa por conta própria?",
+        "resposta": "pode apresentar o pedido sem contratar advogado, pelo canal disponível para a sua via",
+        "condicao": "a presença física do requerente é a regra",
+        "passo": "Confira se o canal aceita o seu pedido antes de expedir originais",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "equivale",
+        "secao_origem": "Monte a sua planilha antes de pagar"
+      },
+      {
+        "id": "preco-apostila-por-documento",
+        "pergunta": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "comparacao": "O concorrente oferece estimativas e uma calculadora estadual. O nosso texto separa emissão e apostila e mostra onde obter o valor final.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Apostila: quem fixa o valor",
+        "resposta": "cada estado fixa os emolumentos por lei estadual",
+        "condicao": "O total pode variar entre municípios do mesmo estado conforme os encargos aplicáveis",
+        "passo": "Peça o preço final por documento e confirme o que está incluído",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ — emolumentos de apostilamento"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "impacto-da-lei-nos-custos",
+        "pergunta": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "origem": "csv",
+        "secao_concorrente": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "comparacao": "O nosso texto separa novos requisitos e alteração de taxa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "A lei de 2026 mudou o meu orçamento?",
+        "resposta": "A lei de 2026 mudou requisitos de algumas vias",
+        "condicao": "Se tinha procedimento pendente em 19 de maio de 2026",
+        "passo": "Use o regulamento emolumentar para verificar a taxa do procedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica 1/2026, arts. 1.º, 6.º e 7.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "restituicao-apos-indeferimento",
+        "pergunta": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "origem": "csv",
+        "secao_concorrente": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "comparacao": "O concorrente dá uma resposta geral de não devolução. A nossa resposta evita confundir indeferimento e pagamento indevido.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Se o pedido for negado, recebo a taxa de volta?",
+        "resposta": "Não conte com devolução automática",
+        "condicao": "separe o emolumento pago pelas diligências do procedimento de qualquer pagamento que considere indevido",
+        "passo": "anote o motivo e confirme com o serviço se existe fundamento para pedir restituição",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN — tratamento de indeferimento liminar e defeitos de declaração"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a situação eventual de cobrança indevida antes de prometer devolução.",
+        "diferencial": "por exemplo, um pagamento em duplicado"
+      },
+      {
+        "id": "espera-e-custo",
+        "pergunta": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "comparacao": "O tema é respondido em breve e encaminha para a página especializada, sem duplicar referências numéricas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Tempo de análise e custo são contas distintas",
+        "resposta": "Depois de apresentado, o pedido tem uma fila que depende da modalidade e do serviço",
+        "condicao": "quando a modalidade a admite",
+        "passo": "identifique o serviço e a linha correspondente",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — consulta individual"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "orcamento-real-por-moeda",
+        "pergunta": "Como saber qual o custo real do meu caso específico?",
+        "origem": "csv",
+        "secao_concorrente": "Como saber qual o custo real do meu caso específico?",
+        "comparacao": "A referência oferece faixas por perfil. O nosso passo a passo permite calcular com os valores que se aplicam a um caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Monte a sua planilha antes de pagar",
+        "resposta": "O custo real é a soma da taxa com as despesas que o seu caso exige",
+        "condicao": "se o serviço puder obter o assento pelo número",
+        "passo": "Identifique primeiro o procedimento e mantenha despesas em euros e em reais em colunas separadas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN, art. 18.º; Justiça — instruções para filhos"
+        },
+        "resultado": "supera",
+        "ganho": "Torna explícito quando não incluir nova emissão no total.",
+        "diferencial": "Não conte uma certidão como despesa confirmada"
+      },
+      {
+        "id": "orcamento-por-pessoa",
+        "pergunta": "Como montar o orçamento de vários familiares?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "O concorrente orça perfis; a nossa secção separa atos próprios e despesas comuns.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Monte a sua planilha antes de pagar",
+        "resposta": "Uma lista por pessoa é especialmente útil quando há vários familiares",
+        "condicao": "Se ainda estiver entre duas vias, prepare duas colunas provisórias",
+        "passo": "Some cada moeda separadamente e atualize a estimativa quando receber os valores em falta",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN — emolumento por procedimento"
+        },
+        "resultado": "supera",
+        "ganho": "Torna visível que custo é por requerente e que item de pesquisa pode ser comum.",
+        "diferencial": "Permite distinguir despesas comuns de pesquisa, documentos próprios de cada requerente e taxas"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quanto custa cidadania portuguesa por via apostila Brasil",
+      "url_alternativa": "https://irn.justica.gov.pt/Custos-dos-servicos",
+      "comparacao_final": "O IRN publica as taxas e o concorrente tem uma ferramenta estadual melhor para lookup. A ViannaLegal é uma referência mais útil para montar um orçamento verificável por ato, requerente e moeda, distinguir rubricas e tratar eventual cobrança indevida.",
+      "ganhos": [
+        "restituicao-apos-indeferimento",
+        "orcamento-real-por-moeda",
+        "orcamento-por-pessoa"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/prazos-e-acompanhamento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/prazos-da-nacionalidade-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Corpo do artigo, tabelas, exemplos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "comparar-mes-dos-quadros",
+        "pergunta": "O que mudou nos prazos do IRN em relação ao mês anterior?",
+        "origem": "csv",
+        "secao_concorrente": "O que mudou nos prazos do IRN em relação ao mês anterior?",
+        "comparacao": "O concorrente publica comparações de períodos. O portal não certifica variação sem os originais.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "O que mudou de um mês para o outro?",
+        "resposta": "compare dois quadros do mesmo serviço, da mesma via e da mesma fase",
+        "condicao": "Sem os quadros originais",
+        "passo": "Para essa pergunta use a consulta oficial",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — consulta da fase individual; o texto identifica a limitação dos quadros"
+        },
+        "resultado": "supera",
+        "ganho": "Demonstra com exemplo por que a data pode avançar sem diminuir o intervalo.",
+        "diferencial": "a data analisada avançou, mas o intervalo em meses pode permanecer semelhante"
+      },
+      {
+        "id": "comparar-porto-e-lisboa",
+        "pergunta": "Porto ou Lisboa: qual conservatória tem o menor prazo em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Porto ou Lisboa: qual conservatória tem o menor prazo em 2026?",
+        "comparacao": "O concorrente destaca diferenças por serviço. A nossa explicação diz quando a comparação é válida.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Porto ou Lisboa: o local da entrega resolve a espera?",
+        "resposta": "Não há uma conservatória sempre mais rápida para todas as vias",
+        "condicao": "use a mesma modalidade, o mesmo mês e a mesma etapa",
+        "passo": "confirme se o canal e o serviço recebem esse tipo de pedido",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Justiça — apresentação postal"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "quando-pedir-ajuda-na-fila",
+        "pergunta": "Por que escolher uma assessoria especializada?",
+        "origem": "csv",
+        "secao_concorrente": "Por que escolher uma assessoria especializada?",
+        "comparacao": "O concorrente descreve benefícios de apoio; a nossa página distingue quando conferir a fase e quando discutir uma questão jurídica.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "O que fazer se o processo está em Submetido há meses?",
+        "resposta": "Uma avaliação pode ajudar se existir uma notificação que não consegue interpretar",
+        "condicao": "ou uma questão jurídica concreta sobre o atraso",
+        "passo": "descreva o ponto em pedir uma avaliação do caso",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — consulta e comunicação"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "data-em-analise-filhos-novembro",
+        "pergunta": "Em que data o IRN está analisando pedidos de filho maior de português em novembro de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Em que data o IRN está analisando pedidos de filho maior de português em novembro de 2026?",
+        "comparacao": "O concorrente dá datas de quadros de meses distintos sob título de novembro. A resposta esclarece a limitação e indica o recorte disponível.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Filho maior: o que sabemos sobre as referências de novembro?",
+        "resposta": "Não temos um quadro primário de novembro confirmado para indicar a data exata em análise",
+        "condicao": "A transcrição de nascimento tem linha própria",
+        "passo": "Veja o mês do quadro de cada serviço antes de comparar com outra publicação",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — serviço de consulta individual; o recorte temporal é explicitado na página"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "prazo-netos-referencia",
+        "pergunta": "Qual é o prazo atual para neto de português no IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo atual para neto de português no IRN?",
+        "comparacao": "A referência usa quadros com meses diferentes. A tabela do portal apresenta os valores já validados e o seu âmbito.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Tempos de espera por via e por serviço",
+        "resposta": "Para netos, a referência é de",
+        "condicao": "A espera depende da via e do serviço",
+        "passo": "identifique a modalidade que consta do seu pedido e qual serviço o analisa",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — consulta individual; valores da compilação identificados"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "submetido-por-meses",
+        "pergunta": "Meu processo está na fase \"Submetido\" há meses. É normal?",
+        "origem": "csv",
+        "secao_concorrente": "Meu processo está na fase \"Submetido\" há meses. É normal?",
+        "comparacao": "O concorrente indica a comparação com a fila. A nossa orientação começa por distinguir a fase e procurar comunicação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "O que fazer se o processo está em Submetido há meses?",
+        "resposta": "Submetido abrange a receção e o registo do pedido",
+        "condicao": "A etiqueta, por si só, não mostra se existe um atraso anormal",
+        "passo": "confirme se há notificação e guarde a data e o estado que vê",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — significado de Submetido"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "regime-do-processo-pendente",
+        "pergunta": "A nova Lei da Nacionalidade de 2026 afeta quem já tem processo no IRN?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade de 2026 afeta quem já tem processo no IRN?",
+        "comparacao": "Ambas respondem sobre a transição; o nosso texto distingue fase informativa e prova de apresentação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "A regra de 2026 muda um pedido já pendente?",
+        "resposta": "Aos procedimentos administrativos pendentes em 19 de maio de 2026 aplica-se a redação anterior",
+        "condicao": "A fase que aparece no portal e o mês dos quadros não determinam, por si, se o procedimento estava pendente",
+        "passo": "Guarde o comprovativo de apresentação e as comunicações de receção",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "local-de-entrega-e-fila",
+        "pergunta": "Vale a pena protocolar no Porto em vez de Lisboa para reduzir o prazo?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena protocolar no Porto em vez de Lisboa para reduzir o prazo?",
+        "comparacao": "A referência compara filas. O nosso artigo evita inferir o serviço responsável do canal de entrega.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Porto ou Lisboa: o local da entrega resolve a espera?",
+        "resposta": "O local de entrega não confirma onde o processo será analisado",
+        "condicao": "Se o pedido já existe",
+        "passo": "identifique o serviço responsável pela referência e pela correspondência do processo",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Justiça — canais de entrega; contactos do IRN na secção"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "proveniencia-dos-quadros",
+        "pergunta": "Onde encontrar o quadro atualizado dos prazos do IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Onde encontrar o quadro atualizado dos prazos do IRN?",
+        "comparacao": "A página do concorrente remete genericamente para o IRN. A nossa página identifica a compilação, a falta do original e a consulta de processo verificável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Tempos de espera por via e por serviço",
+        "resposta": "Não localizámos os quadros originais para conferência pública",
+        "condicao": "A atualização de uma página em novembro não transforma as datas da compilação num quadro oficial de novembro",
+        "passo": "confira o mês de referência de cada serviço e onde o dado foi publicado",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Justiça — consulta do processo; fonte da compilação e limite de acesso indicados no texto"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "transcricao-fora-da-fila-crc",
+        "pergunta": "A transcrição de casamento entra na fila da CRC?",
+        "origem": "corpo",
+        "secao_concorrente": "Corpo do artigo",
+        "comparacao": "As tabelas do concorrente tratam filas de nacionalidade; o portal tinha transcrição junto à coluna de Lisboa e foi corrigido.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Separe a preparação, a fila e os atos depois da decisão",
+        "resposta": "Ela fica separada das colunas de nacionalidade",
+        "condicao": "Se precisa de transcrever um casamento",
+        "passo": "Conte o tempo de localizar assentos, emitir certidões, corrigir divergências e cumprir atos prévios",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719294",
+          "referencia": "Regulamento — tramitação de nacionalidade; transcrição é etapa distinta"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a estimativa separada da fila de nacionalidade e da decisão.",
+        "diferencial": "Se precisa de transcrever um casamento, a referência do portal para esse ato de registo civil é"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "prazos cidadania portuguesa por serviço quadro e consulta IRN",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+      "comparacao_final": "A Justiça é a referência primária da fase individual. O concorrente oferece séries úteis. Para interpretar a tabela e decidir a próxima ação, o nosso pilar distingue o recorte mensal, origem, local de entrega, atos prévios e notificações, com limites explícitos.",
+      "ganhos": [
+        "comparar-mes-dos-quadros",
+        "transcricao-fora-da-fila-crc"
+      ]
+    }
+  }
+]

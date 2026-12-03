@@ -152,3 +152,5 @@ Conferido contra docs/fontes e fechado (não repetir): arts. 1.º n.º 1 (als. c
 | 92 | Modelo 1D (Quadro 3): conferido pelo GPT no PDF oficial do IRN, mas a cópia em docs/fontes falhou (erro 503). Repetir o download e conferir por script as frases «certidão do progenitor nascido no estrangeiro» e «cópia integral, em princípio fotocópia» (cruza com 84) | ABERTA | Claude |
 | 93 | Verificação visual (tabelas, FAQs, prazos) do PR #117 e do #115: feita só pelo GPT, em build de desenvolvimento, não repetida por mim. Repetir sobre o build de produção antes do corte do domínio (cruza com 87 e 20) | ABERTA | Claude |
 
+
+**A1-IRN-01 · Conferência de proveniência em 03/12/2026.** A referência da Cidadania e Visto usada no cotejo apresenta a atualização em novembro e cita um quadro de outubro para o Porto e outro de setembro para Lisboa. A publicação secundária não confirma um quadro de novembro nem um único mês primário para os dois serviços. Os números validados e a tabela única foram preservados. O pilar distingue publicação, mês de cada quadro, data em análise e estado individual.

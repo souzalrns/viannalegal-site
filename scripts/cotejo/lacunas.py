@@ -227,7 +227,8 @@ def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
         md.append("- AVISO sem HTML, FAQ visível e FAQPage por conferir")
 
     # 3. links internos que não existem
-    raiz = artigo.parent.parent.parent
+    conteudo = next((p for p in artigo.parents if p.name == "content"), None)
+    raiz = conteudo.parent if conteudo else artigo.parent.parent.parent
     app, pub = raiz / "app", raiz / "public"
     slugs_dinamicos = set()
     for f in (raiz / "content").glob("*.ts"):
@@ -238,7 +239,7 @@ def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
             return True
         partes = alvo.strip("/").split("/")
         if alvo.startswith("/blog/"):
-            return (artigo.parent / f"{partes[1]}.mdx").is_file()
+            return ((conteudo / "blog" if conteudo else artigo.parent) / f"{partes[1]}.mdx").is_file()
         if alvo.lower().endswith((".pdf", ".png", ".jpg", ".svg", ".webp", ".txt")):
             return (pub / alvo.strip("/")).is_file()
         if (app / "/".join(partes)).is_dir():

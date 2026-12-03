@@ -1,6 +1,6 @@
 // ViannaLegal — FONTE ÚNICA dos prazos do IRN.
-// Quadros de outubro de 2026 (Arquivo Central do Porto e Conservatória dos Registos Centrais),
-// compilados em cidadaniaevisto.com.br (atualizado em 19/11/2026).
+// Compilação de referência do portal, a partir de quadros atribuídos ao IRN e reunidos em cidadaniaevisto.com.br.
+// Consultar o pilar de prazos para o recorte temporal e as limitações da fonte.
 // Para mudar um prazo, altere SÓ aqui: a tabela, os textos (.mdx), as páginas das vias e o quiz leem daqui.
 //
 // Nos textos usa-se o marcador {{prazo:chave}}, ex.: {{prazo:netos}} -> "36 a 56 meses".
@@ -65,11 +65,10 @@ export function prazo(key: string, vezes = 1): string {
 }
 
 export function tabelaMarkdown(): string {
-  const cel = (n: number | null, texto?: string) => (texto ? "—" : n == null ? "—" : `${n} meses`);
-  const linhas = PRAZOS.map((r) => {
-    const crc = r.texto ? `${r.texto}*` : cel(r.crc);
-    return `| ${r.label} | ${cel(r.acp, r.texto)} | ${crc} |`;
-  });
+  const cel = (n: number | null) => n == null ? "—" : `${n} meses`;
+  const linhas = PRAZOS.filter((r) => !r.texto).map((r) =>
+    `| ${r.label} | ${cel(r.acp)} | ${cel(r.crc)} |`
+  );
   linhas.push("| Bisnetos (Art. 6.º n.º 8, naturalização) | Sem prazo divulgado | Sem prazo divulgado |");
   return ["| Via | ACP (Porto) | CRC (Lisboa) |", "|---|---|---|", ...linhas].join("\n");
 }
