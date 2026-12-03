@@ -117,3 +117,7 @@ Aplicação das respostas do formulário (30/11/2026): 2 a 5, 7, 9, 10, 12 e 14 
 | G5 | Presunção da língua (art. 6.º, n.º 10) | Sim, uma frase com o art. 6.º, n.º 10 | Guia, caps. Netos e Naturalização |
 | G6 | FAQ «morando no Brasil» | Correta | Mantida |
 | — | Prazos do IRN (cruza com 2 e 13) | Resolvida antes: informação oficial enviada mensalmente aos advogados, não pública. Citar os prazos com a data da informação | Sem alteração (já cita «outubro de 2026») |
+
+**A1-IRN-01 · Pendência documental (02/12/2026).** Obter e conferir os quadros originais do IRN de outubro de 2026 para o Arquivo Central do Porto e a Conservatória dos Registos Centrais, com a legenda das colunas. O envio institucional já foi confirmado pela Kathia na ronda 3. A decisão de apresentar a tabela validada como referência indicativa datada mantém-se. O [rascunho A1](planejamento/auditoria-a1/runner-lacunas/03-copy.md) não introduz novos números enquanto a conferência documental estiver pendente.
+
+**Dúvida 46 · Conferência no DR (02/12/2026).** O DL n.º 218/2026 trata de estatísticas oficiais e não é a adaptação do Regulamento da Nacionalidade. A busca pelo diploma de adaptação do art. 4.º da Lei Orgânica n.º 1/2026 não encontrou publicação até esta conferência. [Diário da República de 26/11/2026](https://diariodarepublica.pt/dr/detalhe/diario-republica/230-2026-1200665671).

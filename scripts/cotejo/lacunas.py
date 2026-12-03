@@ -11,19 +11,9 @@ Verificações (cada uma nasceu de uma falha real das comparações de 02/12/202
   5. Fontes oficiais            -> citadas por ele e não por nós
   6. Extensão e frescura        -> palavras e data de atualização
   7. Pesquisas reais (--gsc)    -> pesquisas nossas sem título que as trate
-Porta de qualidade: com --maximo N, termina com código 1 se as falhas passarem de N, e com código 2
-se alguma URL faltar no CSV ou nada for comparado (um zero sem comparação não vale).
-Perguntas: com --respostas, cada pergunta do concorrente tem de ter linha (onde está a resposta, se é
-direta ou via link, e a fonte); parcial, ausente ou sem fonte contam como falha aberta.
-
-Uso:
-  python lacunas.py --csv estrutura.csv --mapa mapa-artigos.csv --saida relatorio.md
-  python lacunas.py --csv estrutura.csv --artigo X.mdx --url https://... [--url ...] \
-      --termos "a;b" --elementos "checklist;calculadora" --gsc pesquisas.csv --maximo 0
-
-Limite assumido: compara vocabulário, não o sentido. "Tratado" só diz que o tema está num título
-nosso, não que a resposta é boa. Leitura da resposta e fonte primária são passos humanos
-(ver METODO-COTEJO-LACUNAS.md). Nunca copiar texto do concorrente.
+Sem --maximo, a execução é triagem. A porta de qualidade usa --maximo 0 com
+--revisao e HTML do build. O CSV legado de respostas não substitui evidência.
+Veja METODO-COTEJO-LACUNAS.md para a estrutura do registo e a execução em lote.
 """
 import argparse
 import csv
@@ -199,33 +189,42 @@ def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
     else:
         md.append(f"- AVISO {len(toks)} marcadores {{{{...}}}} no MDX; sem --pagina não se sabe se resolvem")
 
-    # 2. FAQ visível vs FAQPage em JSON-LD
-    m = re.search(r"^#{2,3} .*perguntas frequentes.*$", bruto, re.I | re.M)
-    visiveis = 0
-    if m:
-        resto = bruto[m.end():]
-        fim = re.search(r"^## ", resto, re.M)
-        bloco = resto[: fim.start()] if fim else resto
-        visiveis = len(re.findall(r"^(?:#{3,4} .*\?|\*\*.*\?\*\*)\s*$", bloco, re.M))
-    fm_vazio = bool(re.search(r"^faq:\s*\[\s*\]\s*$", bruto, re.M))
+    # 2. Compara os nomes e a ordem da FAQ renderizada com o JSON-LD.
     if html:
-        ld = 0
-        for blob in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S):
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(html, "html.parser")
+        faq_visivel, faq_ld = [], []
+        for h2 in soup.select("main h2"):
+            if norm(h2.get_text(" ", strip=True)) != "perguntas frequentes":
+                continue
+            for item in h2.find_next_siblings():
+                if item.name in {"h1", "h2"}:
+                    break
+                if item.name in {"h3", "h4"}:
+                    faq_visivel.append(item.get_text(" ", strip=True))
+                elif item.name == "p":
+                    pergunta = item.find("strong", recursive=False)
+                    if pergunta and pergunta.get_text(" ", strip=True).endswith("?"):
+                        faq_visivel.append(pergunta.get_text(" ", strip=True))
+                elif item.name == "div":
+                    pergunta = item.find("h3")
+                    if pergunta:
+                        faq_visivel.append(pergunta.get_text(" ", strip=True))
+        for script in soup.select('script[type="application/ld+json"]'):
             try:
-                dados = json.loads(blob)
+                dados = json.loads(script.string or "")
             except ValueError:
                 continue
-            for d in (dados if isinstance(dados, list) else dados.get("@graph", [dados])):
-                if isinstance(d, dict) and d.get("@type") == "FAQPage":
-                    ld += len(d.get("mainEntity", []))
-        ok = visiveis == ld
-        md.append(f"- {'OK   ' if ok else 'FALHA'} FAQ visível: {visiveis} perguntas; FAQPage no JSON-LD: {ld}"
-                  + (" (frontmatter faq: [] vazio)" if fm_vazio else ""))
-        falhas += 0 if ok else 1
+            itens_ld = dados if isinstance(dados, list) else dados.get("@graph", [dados]) if isinstance(dados, dict) else []
+            for item in itens_ld:
+                if isinstance(item, dict) and item.get("@type") == "FAQPage":
+                    faq_ld.extend(q.get("name", "") for q in item.get("mainEntity", []) if isinstance(q, dict))
+        ok = [" ".join(q.split()) for q in faq_visivel] == [" ".join(q.split()) for q in faq_ld]
+        md.append(f"- {'OK   ' if ok else 'FALHA'} FAQ visível: {len(faq_visivel)} perguntas; "
+                  f"FAQPage no JSON-LD: {len(faq_ld)} (texto e ordem)")
+        falhas += not ok
     else:
-        md.append(f"- AVISO FAQ visível: {visiveis} perguntas"
-                  + ("; frontmatter faq: [] vazio, confirmar que o FAQPage sai da secção" if fm_vazio else "")
-                  + "; sem --pagina o JSON-LD não foi conferido")
+        md.append("- AVISO sem HTML, FAQ visível e FAQPage por conferir")
 
     # 3. links internos que não existem
     raiz = artigo.parent.parent.parent
@@ -254,8 +253,16 @@ def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
 
     # 4. promessas e claims de posicionamento sem suporte
     achados = []
-    for i, linha in enumerate(bruto.splitlines(), 1):
-        if linha.lstrip().startswith(("---", "<")):
+    corpo = bruto
+    primeira_linha = 1
+    if bruto.startswith("---\n"):
+        fim = bruto.find("\n---\n", 4)
+        if fim != -1:
+            corpo = bruto[fim + 5:]
+            primeira_linha = bruto[:fim + 5].count("\n") + 1
+    # unique_promise e outros campos internos não são texto publicado.
+    for i, linha in enumerate(corpo.splitlines(), primeira_linha):
+        if linha.lstrip().startswith("<"):
             continue
         for mm in PROMESSAS.finditer(linha):
             achados.append(f"l.{i}: «{mm.group(0)}»")
@@ -268,7 +275,7 @@ def higiene(artigo: Path, html: str, bruto: str) -> tuple[list[str], int]:
 
 def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos: list[str],
               gsc: list[tuple[str, int, float]], renderizado: str = "", respostas: list[dict] | None = None,
-              renderizado_html: str = "") -> tuple[str, int]:
+              renderizado_html: str = "", *, revisao_estrita: bool = False) -> tuple[str, int]:
     nosso = ler_mdx(artigo)
     md, falhas = [f"## {artigo.name}", ""], 0
     n = norm(nosso["texto"] + " " + renderizado)
@@ -300,15 +307,18 @@ def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos
         md += lista("Só citados (rever se a resposta existe):", cit)
         falta_l = links_em_falta(l, nosso["texto"])
         md += lista("Fontes oficiais que ele cita e nós não:", falta_l)
-        falhas += len(lac_c) + (len(lac_p) if respostas is None else 0) + len(falta_l)
+        if not revisao_estrita:
+            falhas += len(lac_c) + (len(lac_p) if respostas is None else 0) + len(falta_l)
     if termos_obr:
         md += ["**Termos obrigatórios (lidos por uma pessoa no corpo do concorrente):**", ""]
         res = [(t, presente(t, n)) for t in termos_obr]
         md += [f"- {'OK   ' if ok else 'FALTA'} {t}" for t, ok in res] + [""]
-        falhas += sum(not ok for _, ok in res)
+        if not revisao_estrita:
+            falhas += sum(not ok for _, ok in res)
     if elementos:
         md += ["**Elementos que ele tem (checklist, calculadora, teste, sumário...):**", ""]
-        res = [(e, presente(e, n)) for e in elementos]
+        texto_elementos = norm(renderizado) if revisao_estrita else n
+        res = [(e, presente(e, texto_elementos)) for e in elementos]
         md += [f"- {'OK   ' if ok else 'FALTA'} {e}" for e, ok in res] + [""]
         falhas += sum(not ok for _, ok in res)
     if gsc:
@@ -319,6 +329,9 @@ def relatorio(artigo: Path, linhas: list[dict], termos_obr: list[str], elementos
     h_md, h_f = higiene(artigo, renderizado_html, artigo.read_text(encoding="utf-8"))
     md += h_md
     falhas += h_f
+    if revisao_estrita:
+        md += ["As coincidências lexicais e os links do concorrente acima servem de triagem.", ""]
+        return "\n".join(md), falhas
     md += ["**Passos humanos obrigatórios (não automatizáveis):**", "",
            "- [ ] Cada lacuna aceite tem fonte primária (lei, RERN, portal oficial) antes de entrar.",
            "- [ ] Nada copiado do concorrente; só a pergunta, nunca a resposta.",
@@ -339,11 +352,24 @@ def main() -> int:
     ap.add_argument("--elementos", help="elementos obrigatórios separados por ';' (ex.: checklist;calculadora;teste)")
     ap.add_argument("--gsc", help="CSV do Search Console: pesquisa,impressões,posição")
     ap.add_argument("--pagina", help="HTML renderizado do nosso artigo (out/ do next build) para conferir elementos")
+    ap.add_argument("--revisao", help="JSON de evidências editoriais por artigo e URL do concorrente")
+    ap.add_argument("--html-dir", help="raiz do HTML do build, para lotes e destinos internos")
     ap.add_argument("--respostas", help="CSV artigo,pergunta,resposta_em,tipo,fonte: tipo=direta|via_link|parcial|ausente|nao_aplicavel")
     ap.add_argument("--permitir-ausentes", action="store_true", help="não falhar se uma URL faltar no CSV")
     ap.add_argument("--maximo", type=int, help="falhas toleráveis; acima disto o código de saída é 1")
     ap.add_argument("--saida", default="-")
     a = ap.parse_args()
+    estrita = a.maximo is not None
+    if estrita and (a.maximo != 0 or not a.revisao or not a.html_dir or a.permitir_ausentes or a.respostas):
+        ap.error("a revisão exige --maximo 0, --revisao e --html-dir; não aceita o CSV legado nem URLs ausentes")
+    if a.revisao and not estrita:
+        ap.error("--revisao exige --maximo 0")
+    if estrita:
+        from evidencias import Pagina, avaliar, caminho_html, decisao_final, ler_revisoes, rota_mdx, url_concorrente
+        try:
+            revisoes = ler_revisoes(a.revisao)
+        except (OSError, ValueError) as exc:
+            ap.error(str(exc))
 
     est = {r["url"].rstrip("/"): r for r in csv.DictReader(open(a.csv, encoding="utf-8")) if r.get("estado") == "ok"}
     pares: dict[str, list[str]] = {}
@@ -356,19 +382,67 @@ def main() -> int:
     lista_e = [t.strip() for t in (a.elementos or "").split(";") if t.strip()]
     gsc = ler_gsc(a.gsc) if a.gsc else []
     partes, total, ausentes = [], 0, 0
-    renderizado = texto_renderizado(a.pagina) if a.pagina else ""
+    if a.pagina and len(pares) != 1:
+        ap.error("--pagina só pode ser usada para um artigo; em lote use --html-dir")
+    if estrita and not all(url_concorrente(u) for urls in pares.values() for u in urls):
+        ap.error("a referência da revisão é a página HTTPS do blog da Cidadania e Visto")
+    if estrita:
+        from functools import lru_cache
+
+        @lru_cache(maxsize=12)
+        def carregar(rota):
+            caminho = html_explicito.get(rota) or caminho_html(a.html_dir, rota)
+            return Pagina(caminho, rota)
+
+        html_explicito = {}
+
     respostas = ler_respostas(a.respostas) if a.respostas else None
     for artigo, urls in pares.items():
+        urls = list(dict.fromkeys(urls))
         linhas = [est[u] for u in urls if u in est]
         for u in urls:
             if u not in est:
                 ausentes += 1
                 print(f"ERRO: {u} não está no CSV (ou a extração não está 'ok'): nada foi comparado", file=sys.stderr)
-        if linhas:
-            texto, f = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc, renderizado, respostas, html_bruto(a.pagina))
-            partes.append(texto)
-            total += f
-    saida = "# Relatório de lacunas\n\n" + "\n".join(partes)
+        if not linhas:
+            continue
+        try:
+            if estrita:
+                rota = rota_mdx(Path(artigo))
+                if a.pagina:
+                    html_explicito[rota] = a.pagina
+                pagina = carregar(rota)
+                renderizado, html = pagina.texto, pagina.html
+            else:
+                renderizado = texto_renderizado(a.pagina) if a.pagina else ""
+                html = html_bruto(a.pagina)
+            texto, falhas = relatorio(Path(artigo), linhas, lista_t, lista_e, gsc, renderizado, respostas, html,
+                                      revisao_estrita=estrita)
+        except (OSError, ValueError) as exc:
+            ap.error(str(exc))
+        partes.append(texto)
+        falhas_artigo = falhas
+        if estrita:
+            ganhos, decisoes = set(), []
+            for linha in linhas:
+                url = linha["url"].rstrip("/")
+                revisao = revisoes.get((artigo, url))
+                if revisao is None:
+                    partes.append(f"- ABERTA · Sem revisão documentada de {artigo} contra {url}\n")
+                    falhas_artigo += 1
+                    continue
+                if "decisao_final" in revisao:
+                    decisoes.append(revisao["decisao_final"])
+                resultado, falhas, ganhos_parciais = avaliar(revisao, itens(linha, "perguntas"), rota, carregar)
+                partes.append("\n".join(resultado))
+                falhas_artigo += falhas
+                ganhos.update(ganhos_parciais)
+            resultado, falhas = decisao_final(decisoes, ganhos, falhas_artigo or len(linhas) != len(urls))
+            partes.append("\n".join(resultado))
+            falhas_artigo += falhas
+        total += falhas_artigo
+    modo = f"Revisão por evidências · {total} ocorrência(s)" if estrita else "Triagem · não aprova a revisão editorial"
+    saida = f"# Relatório de lacunas\n\n{modo}\n\n" + "\n".join(partes)
     if a.saida == "-":
         print(saida)
     else:
