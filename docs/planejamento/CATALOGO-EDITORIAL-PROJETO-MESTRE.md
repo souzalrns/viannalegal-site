@@ -47,7 +47,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | C12 | Neto menor de idade: o pedido muda? | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C13 | Pai já é cidadão português: o filho pede como filho ou como neto? | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C14 | Filho versus neto: diferenças no processo | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| C15 | Árvore genealógica para a cidadania: como montar e erros comuns | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| C15 | Árvore genealógica para a cidadania: como montar e erros comuns | 2200 | P1 | 1 · Brasil, triagem inicial | Árvore por geração, modelo e conferência dos elos. PR de prova documental, mesmo URL. |
 | C16 | Neto precisa de ir a Portugal? | 1200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D1 | Bisneto de português: o que a lei prevê em 2026 | 3000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D2 | Bisneto: residência legal de 5 anos em Portugal, o que significa | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -100,12 +100,12 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | H5 | Antecedentes criminais do Brasil para Portugal: passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H6 | Antecedentes criminais de outros países de residência | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H7 | Prazo de validade dos documentos: o que se pratica e o que a lei diz | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H8 | Como pedir certidões portuguesas (nascimento, casamento, óbito) | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H8 | Como pedir certidões portuguesas (nascimento, casamento, óbito) | 2500 | P0 | 1 · Brasil, triagem inicial | Certidões portuguesas, emissão e busca em arquivo. PR de prova documental, mesmo URL. |
 | H9 | Certidão permanente online de Portugal: como funciona | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H10 | Corrigir erros em certidões brasileiras | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H10 | Corrigir erros em certidões brasileiras | 2000 | P1 | 1 · Brasil, triagem inicial | Retificação brasileira e cotejo da prova. PR de prova documental, mesmo URL. |
 | H11 | Corrigir erros em certidões portuguesas | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H12 | Divergências de nome entre documentos: como explicar no pedido | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H13 | Documentos perdidos ou destruídos: como reconstituir | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H13 | Documentos perdidos ou destruídos: como reconstituir | 2000 | P1 | 1 · Brasil, triagem inicial | Certidão perdida, restauração e suprimento. PR de prova documental, mesmo URL. |
 | H14 | Registos antigos escritos à mão: como ler (paleografia) | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H15 | Documentos digitais ou físicos: o que o IRN aceita | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H16 | Procuração para o pedido de nacionalidade: modelo do IRN e reconhecimento | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
