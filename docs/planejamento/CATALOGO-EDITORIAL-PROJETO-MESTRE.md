@@ -93,8 +93,8 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | G12 | Cidadãos da CPLP: presunção de língua e prazos | 1600 | P1 | 2 · internacional ou misto | Conciliação individual pendente. |
 | G13 | Cidadania portuguesa para quem mora em Portugal | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G14 | Ausências de Portugal durante o prazo de residência | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H1 | Certidão de nascimento brasileira para a cidadania: inteiro teor e apostila | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H2 | Cópia reprográfica da certidão: o que é e quando é necessária | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H1 | Certidão de nascimento brasileira para a cidadania: inteiro teor e apostila | 2500 | P0 | 1 · Brasil, triagem inicial | Novo artigo para selecionar, pedir e conferir a certidão brasileira em inteiro teor. |
+| H2 | Cópia reprográfica da certidão: o que é e quando é necessária | 1500 | P1 | 1 · Brasil, triagem inicial | Novo artigo para reprodução do assento, legibilidade e alternativas de emissão. |
 | H3 | Apostila de Haia no Brasil: o que é, onde fazer e como confirmar | 2200 | P0 | 1 · Brasil, triagem inicial | Novo artigo dedicado a apostilar, verificar e corrigir a apostila brasileira. |
 | H4 | Tradução certificada: quando é preciso e quem pode fazer | 2000 | P0 | 1 · Brasil, triagem inicial | Artigo existente revisto com a fonte de tradução do IRN e as dispensas. |
 | H5 | Antecedentes criminais do Brasil para Portugal: passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Artigo existente ampliado para emissão, validação, países e validade. |
@@ -107,8 +107,8 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | H12 | Divergências de nome entre documentos: como explicar no pedido | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H13 | Documentos perdidos ou destruídos: como reconstituir | 2000 | P1 | 1 · Brasil, triagem inicial | Certidão perdida, restauração e suprimento. PR de prova documental, mesmo URL. |
 | H14 | Registos antigos escritos à mão: como ler (paleografia) | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H15 | Documentos digitais ou físicos: o que o IRN aceita | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H16 | Procuração para o pedido de nacionalidade: modelo do IRN e reconhecimento | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H15 | Documentos digitais ou físicos: o que o IRN aceita | 1500 | P1 | 1 · Brasil, triagem inicial | Artigo existente ampliado para originais eletrónicos, apostila e entrega por canal. |
+| H16 | Procuração para o pedido de nacionalidade: modelo do IRN e reconhecimento | 2200 | P0 | 1 · Brasil, triagem inicial | Novo artigo sobre poderes especiais, forma, apostila e presença consular. |
 | H17 | Documento de identificação do requerente: RG, passaporte e prazos | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H18 | Certidão de óbito para a cidadania: quando é necessária | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H19 | Certidão de casamento dos pais: transcrição quando aplicável | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

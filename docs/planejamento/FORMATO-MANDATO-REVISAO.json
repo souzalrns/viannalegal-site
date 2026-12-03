@@ -1,0 +1,1055 @@
+[
+  {
+    "artigo": "next-app/content/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/certidao-de-inteiro-teor-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Inteiro teor, preferência por fotocópia, pedido no cartório, validade e preço"
+    },
+    "pontos": [
+      {
+        "id": "inteiro-teor",
+        "pergunta": "O Que É a Certidão de Inteiro Teor?",
+        "origem": "csv",
+        "secao_concorrente": "O Que É a Certidão de Inteiro Teor?",
+        "comparacao": "A definição segue a classificação da lei e separa o meio da abrangência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "O que é a certidão de inteiro teor",
+        "resposta": "A versão em inteiro teor apresenta o conteúdo do assento",
+        "passo": "Pergunte ao cartório qual formato o serviço disponibiliza",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "breve-relato",
+        "pergunta": "Inteiro Teor vs. Breve Relato: Qual a Diferença para a Cidadania Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Inteiro Teor vs. Breve Relato: Qual a Diferença para a Cidadania Portuguesa?",
+        "comparacao": "Compara resumo, inteiro teor e segunda via como categorias distintas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Inteiro teor, breve relato e outra via",
+        "resposta": "Emissão que reúne dados selecionados do registo",
+        "passo": "Se a via pede a cópia integral, indique esse formato",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "fotocopia-preferencial",
+        "pergunta": "Certidão de Inteiro Teor Reprográfica ou Digitada: Qual o IRN Exige?",
+        "origem": "csv",
+        "secao_concorrente": "Certidão de Inteiro Teor Reprográfica ou Digitada: Qual o IRN Exige?",
+        "comparacao": "Usa a formulação condicional da lista pública em vez de uma regra automática.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Quando a Justiça portuguesa indica fotocópia",
+        "resposta": "cópia integral emitida por fotocópia, se possível",
+        "passo": "Identifique a pessoa e a certidão que a lista menciona",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "funcao-fotocopia",
+        "pergunta": "Por Que Portugal Exige a Certidão de Inteiro Teor no Formato Reprográfico?",
+        "origem": "csv",
+        "secao_concorrente": "Por Que Portugal Exige a Certidão de Inteiro Teor no Formato Reprográfico?",
+        "comparacao": "Demonstra a utilidade probatória da imagem sem universalizar o formato.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Por que a imagem do livro pode ajudar",
+        "resposta": "A imagem permite examinar campos, termos manuscritos",
+        "passo": "confirme se as margens e os averbamentos relevantes aparecem na emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "digitada-alternativa",
+        "pergunta": "Quando a Versão Digitada da Certidão de Inteiro Teor Pode Ser Aceita?",
+        "origem": "csv",
+        "secao_concorrente": "Quando a Versão Digitada da Certidão de Inteiro Teor Pode Ser Aceita?",
+        "comparacao": "Indica como comprovar a impossibilidade quando se confirma o formato alternativo.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "A certidão digitada pode servir?",
+        "resposta": "O Portal da Justiça usa a expressão «se possível»",
+        "passo": "Leve a informação do cartório sobre a impossibilidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "emissao-online",
+        "pergunta": "Posso Pedir a Certidão de Inteiro Teor Online?",
+        "origem": "csv",
+        "secao_concorrente": "Posso Pedir a Certidão de Inteiro Teor Online?",
+        "comparacao": "Distingue o canal em que encomenda do suporte que deve entregar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Como pedir a certidão no cartório brasileiro",
+        "resposta": "O art. 19 prevê fornecimento eletrónico nos termos legais e regulamentares",
+        "passo": "confirme disponibilidade, meios de identificar o assento e formato de entrega",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "indisponivel-fotocopia",
+        "pergunta": "E Se o Cartório Não Tiver Capacidade de Emitir a Certidão de Inteiro Teor Reprográfica?",
+        "origem": "csv",
+        "secao_concorrente": "E Se o Cartório Não Tiver Capacidade de Emitir a Certidão de Inteiro Teor Reprográfica?",
+        "comparacao": "Mostra o que recolher da serventia antes da decisão portuguesa.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Se a fotocópia não puder ser emitida",
+        "resposta": "pergunte qual versão certificada o cartório pode fornecer",
+        "passo": "Peça uma descrição do obstáculo",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "aceitar-digitada",
+        "pergunta": "A certidão de inteiro teor digitada é aceita para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de inteiro teor digitada é aceita para o processo de cidadania portuguesa?",
+        "comparacao": "Evita assegurar aceitação da digitada sem confirmação do caso.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "A certidão digitada pode servir?",
+        "resposta": "confirme com o serviço português se a versão certificada disponível serve",
+        "passo": "esclareça a situação antes de pagar por outra emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "validade-inteiro-teor",
+        "pergunta": "Qual é o prazo de validade da certidão de inteiro teor para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo de validade da certidão de inteiro teor para o processo de cidadania portuguesa?",
+        "comparacao": "Separa referência prática e requisito da lista oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Validade da certidão antiga e necessidade de nova emissão",
+        "resposta": "A referência prática de preparação é 12 meses para certidões civis brasileiras",
+        "passo": "verifique o formato, os averbamentos e a exigência concreta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "cartorio-sem-imagem",
+        "pergunta": "O que fazer se o cartório não consegue emitir a certidão reprográfica?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer se o cartório não consegue emitir a certidão reprográfica?",
+        "comparacao": "A resposta pede prova da indisponibilidade, com ligação ao guia de documentos perdidos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Se a fotocópia não puder ser emitida",
+        "resposta": "Se faltam páginas ou o assento não foi localizado",
+        "passo": "guarde os dados da pesquisa",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "O que é a certidão de inteiro teor"
+      },
+      {
+        "id": "emissao-guardada",
+        "pergunta": "Posso usar a certidão de inteiro teor que já tenho em casa, guardada há anos?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a certidão de inteiro teor que já tenho em casa, guardada há anos?",
+        "comparacao": "Acrescenta a conferência de alterações depois da emissão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Validade da certidão antiga e necessidade de nova emissão",
+        "resposta": "Para uma certidão guardada há anos",
+        "passo": "verifique o formato, os averbamentos e a exigência concreta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "reunir-sem-advogado",
+        "pergunta": "É necessário contratar advogado para reunir as certidões de inteiro teor?",
+        "origem": "csv",
+        "secao_concorrente": "É necessário contratar advogado para reunir as certidões de inteiro teor?",
+        "comparacao": "A emissão da certidão e a representação no pedido são atos distintos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Preciso contratar alguém para pedir a certidão?",
+        "resposta": "qualquer pessoa pode requerer certidão",
+        "passo": "comece pela regra de acesso e pelo canal da serventia",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assento-avo",
+        "pergunta": "A certidão de nascimento do avô português precisa ser reprográfica também?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento do avô português precisa ser reprográfica também?",
+        "comparacao": "Distingue o assento português da certidão brasileira e indica a identificação do detentor.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Se o nascimento português é antigo",
+        "resposta": "O pedido pode depender da conservatória, do arquivo e do tipo de certidão que podem emitir",
+        "passo": "confirme quem guarda o assento ou o livro paroquial",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "orcamento-inteiro-teor",
+        "pergunta": "Qual é o custo aproximado de uma certidão de inteiro teor apostilada?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o custo aproximado de uma certidão de inteiro teor apostilada?",
+        "comparacao": "Em lugar de estimativa nacional, usa orçamento por ato e calculadora.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Preço, apostila e entrega",
+        "resposta": "Use a calculadora de certidões e apostilas para simular o custo",
+        "passo": "Peça ao cartório o preço vigente da emissão em inteiro teor",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "Resolução CNJ n.º 228/2016, art. 18"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "encomenda-por-elo",
+        "pergunta": "Como encomendar as certidões por elo de parentesco?",
+        "origem": "corpo",
+        "secao_concorrente": "Passo a passo para pedir a certidão de inteiro teor",
+        "comparacao": "Aplica a diferença de formatos à prova de cada geração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Quando a via é neto de português",
+        "resposta": "a lista pública distingue três nascimentos",
+        "passo": "Faça uma linha para cada pessoa numa ficha familiar",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Permite identificar o documento que demonstra cada elo antes da compra.",
+        "diferencial": "Faça uma linha para cada pessoa numa ficha familiar"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Certidão brasileira integral para atribuição de nacionalidade",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+      "comparacao_final": "A Justiça enumera as certidões e a preferência pela fotocópia. A nossa aplica a lista de filhos e netos ao pedido brasileiro, ao preço individual e à prova por elo.",
+      "ganhos": [
+        "encomenda-por-elo"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/certidao-reprografica-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/certidao-de-inteiro-teor-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Comparação da digitada e reprográfica, letras ilegíveis e alternativa quando falta o livro"
+    },
+    "pontos": [
+      {
+        "id": "inteiro-teor",
+        "pergunta": "O Que É a Certidão de Inteiro Teor?",
+        "origem": "csv",
+        "secao_concorrente": "O Que É a Certidão de Inteiro Teor?",
+        "comparacao": "A definição segue a classificação da lei e separa o meio da abrangência.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "O que é a certidão de inteiro teor",
+        "resposta": "A versão em inteiro teor apresenta o conteúdo do assento",
+        "passo": "Pergunte ao cartório qual formato o serviço disponibiliza",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "breve-relato",
+        "pergunta": "Inteiro Teor vs. Breve Relato: Qual a Diferença para a Cidadania Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Inteiro Teor vs. Breve Relato: Qual a Diferença para a Cidadania Portuguesa?",
+        "comparacao": "Compara resumo, inteiro teor e segunda via como categorias distintas.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Inteiro teor, breve relato e outra via",
+        "resposta": "Emissão que reúne dados selecionados do registo",
+        "passo": "Se a via pede a cópia integral, indique esse formato",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "fotocopia-preferencial",
+        "pergunta": "Certidão de Inteiro Teor Reprográfica ou Digitada: Qual o IRN Exige?",
+        "origem": "csv",
+        "secao_concorrente": "Certidão de Inteiro Teor Reprográfica ou Digitada: Qual o IRN Exige?",
+        "comparacao": "Usa a formulação condicional da lista pública em vez de uma regra automática.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Quando a Justiça portuguesa indica fotocópia",
+        "resposta": "cópia integral emitida por fotocópia, se possível",
+        "passo": "Identifique a pessoa e a certidão que a lista menciona",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "funcao-fotocopia",
+        "pergunta": "Por Que Portugal Exige a Certidão de Inteiro Teor no Formato Reprográfico?",
+        "origem": "csv",
+        "secao_concorrente": "Por Que Portugal Exige a Certidão de Inteiro Teor no Formato Reprográfico?",
+        "comparacao": "Demonstra a utilidade probatória da imagem sem universalizar o formato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Por que a imagem do livro pode ajudar",
+        "resposta": "A imagem permite examinar campos, termos manuscritos",
+        "passo": "confirme se as margens e os averbamentos relevantes aparecem na emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "digitada-alternativa",
+        "pergunta": "Quando a Versão Digitada da Certidão de Inteiro Teor Pode Ser Aceita?",
+        "origem": "csv",
+        "secao_concorrente": "Quando a Versão Digitada da Certidão de Inteiro Teor Pode Ser Aceita?",
+        "comparacao": "Indica como comprovar a impossibilidade quando se confirma o formato alternativo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "A certidão digitada pode servir?",
+        "resposta": "O Portal da Justiça usa a expressão «se possível»",
+        "passo": "Leve a informação do cartório sobre a impossibilidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "emissao-online",
+        "pergunta": "Posso Pedir a Certidão de Inteiro Teor Online?",
+        "origem": "csv",
+        "secao_concorrente": "Posso Pedir a Certidão de Inteiro Teor Online?",
+        "comparacao": "Distingue o canal em que encomenda do suporte que deve entregar.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Como pedir a certidão no cartório brasileiro",
+        "resposta": "O art. 19 prevê fornecimento eletrónico nos termos legais e regulamentares",
+        "passo": "confirme disponibilidade, meios de identificar o assento e formato de entrega",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "indisponivel-fotocopia",
+        "pergunta": "E Se o Cartório Não Tiver Capacidade de Emitir a Certidão de Inteiro Teor Reprográfica?",
+        "origem": "csv",
+        "secao_concorrente": "E Se o Cartório Não Tiver Capacidade de Emitir a Certidão de Inteiro Teor Reprográfica?",
+        "comparacao": "Mostra o que recolher da serventia antes da decisão portuguesa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Se a fotocópia não puder ser emitida",
+        "resposta": "pergunte qual versão certificada o cartório pode fornecer",
+        "passo": "Peça uma descrição do obstáculo",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica se a falha é pesquisa, acesso ou reprodução.",
+        "diferencial": "Peça uma descrição do obstáculo"
+      },
+      {
+        "id": "aceitar-digitada",
+        "pergunta": "A certidão de inteiro teor digitada é aceita para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de inteiro teor digitada é aceita para o processo de cidadania portuguesa?",
+        "comparacao": "Evita assegurar aceitação da digitada sem confirmação do caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "A certidão digitada pode servir?",
+        "resposta": "confirme com o serviço português se a versão certificada disponível serve",
+        "passo": "esclareça a situação antes de pagar por outra emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "validade-inteiro-teor",
+        "pergunta": "Qual é o prazo de validade da certidão de inteiro teor para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo de validade da certidão de inteiro teor para o processo de cidadania portuguesa?",
+        "comparacao": "Separa referência prática e requisito da lista oficial.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Validade da certidão antiga e necessidade de nova emissão",
+        "resposta": "A referência prática de preparação é 12 meses para certidões civis brasileiras",
+        "passo": "verifique o formato, os averbamentos e a exigência concreta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "cartorio-sem-imagem",
+        "pergunta": "O que fazer se o cartório não consegue emitir a certidão reprográfica?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer se o cartório não consegue emitir a certidão reprográfica?",
+        "comparacao": "A resposta pede prova da indisponibilidade, com ligação ao guia de documentos perdidos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Se a fotocópia não puder ser emitida",
+        "resposta": "Se faltam páginas ou o assento não foi localizado",
+        "passo": "guarde os dados da pesquisa",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "emissao-guardada",
+        "pergunta": "Posso usar a certidão de inteiro teor que já tenho em casa, guardada há anos?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a certidão de inteiro teor que já tenho em casa, guardada há anos?",
+        "comparacao": "Acrescenta a conferência de alterações depois da emissão.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Validade da certidão antiga e necessidade de nova emissão",
+        "resposta": "Para uma certidão guardada há anos",
+        "passo": "verifique o formato, os averbamentos e a exigência concreta",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "reunir-sem-advogado",
+        "pergunta": "É necessário contratar advogado para reunir as certidões de inteiro teor?",
+        "origem": "csv",
+        "secao_concorrente": "É necessário contratar advogado para reunir as certidões de inteiro teor?",
+        "comparacao": "A emissão da certidão e a representação no pedido são atos distintos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Preciso contratar alguém para pedir a certidão?",
+        "resposta": "qualquer pessoa pode requerer certidão",
+        "passo": "comece pela regra de acesso e pelo canal da serventia",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+          "referencia": "Lei brasileira de Registros Públicos, art. 19"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "assento-avo",
+        "pergunta": "A certidão de nascimento do avô português precisa ser reprográfica também?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento do avô português precisa ser reprográfica também?",
+        "comparacao": "Distingue o assento português da certidão brasileira e indica a identificação do detentor.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Se o nascimento português é antigo",
+        "resposta": "O pedido pode depender da conservatória, do arquivo e do tipo de certidão que podem emitir",
+        "passo": "confirme quem guarda o assento ou o livro paroquial",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "orcamento-inteiro-teor",
+        "pergunta": "Qual é o custo aproximado de uma certidão de inteiro teor apostilada?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o custo aproximado de uma certidão de inteiro teor apostilada?",
+        "comparacao": "Em lugar de estimativa nacional, usa orçamento por ato e calculadora.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/certidao-de-inteiro-teor-para-cidadania-portuguesa",
+        "secao": "Preço, apostila e entrega",
+        "resposta": "Use a calculadora de certidões e apostilas para simular o custo",
+        "passo": "Peça ao cartório o preço vigente da emissão em inteiro teor",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "Resolução CNJ n.º 228/2016, art. 18"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir, pagar e conferir a certidão"
+      },
+      {
+        "id": "legibilidade",
+        "pergunta": "O que reunir quando só um averbamento está ilegível?",
+        "origem": "corpo",
+        "secao_concorrente": "Quando a versão digitada pode ser aceita",
+        "comparacao": "Distingue a preparação com as duas versões da linguagem condicional da lista pública.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-reprografica-para-cidadania-portuguesa",
+        "secao": "Quando a imagem existe, mas a letra é ilegível",
+        "resposta": "A prática confirmada pela Kathia é juntar uma versão digitada certificada",
+        "passo": "Confirme a necessidade com o destinatário quando a dificuldade atingir um dado relevante",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Demonstra como tratar a parte ilegível sem transformar prática em regra universal.",
+        "diferencial": "Confirme a necessidade com o destinatário quando a dificuldade atingir um dado relevante"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Certidão por fotocópia, letra ilegível e versão digitada",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "A lista portuguesa indica o formato se possível. A página especializada detalha como documentar um problema de imagem, procurar versão certificada e distinguir emissão de retificação.",
+      "ganhos": [
+        "indisponivel-fotocopia",
+        "legibilidade"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/apostila-haia-cidadania-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Apostilamento eletrónico, ficheiro e validação, preço e requisitos de legalização por país"
+    },
+    "pontos": [
+      {
+        "id": "prazo-apostila",
+        "pergunta": "A apostila de Haia tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A apostila de Haia tem prazo de validade?",
+        "comparacao": "A validade do apostilamento tem resposta no guia próprio.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "A apostila de Haia tem prazo de validade próprio?",
+        "resposta": "a apostila não prolonga a validade do documento base",
+        "passo": "confirme o apostilamento da nova emissão",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "apostila-pais-emissor",
+        "pergunta": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar meus documentos brasileiros em Portugal?",
+        "comparacao": "A origem do ato define a competência.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso apostilar em Portugal uma certidão brasileira?",
+        "resposta": "A autoridade competente é a do país de origem do documento público",
+        "passo": "procure uma serventia autorizada no Brasil",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "apostila-por-documento",
+        "pergunta": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Todo documento brasileiro precisa de apostila de Haia para a cidadania portuguesa?",
+        "comparacao": "A regra está no guia de apostila e nas listas da via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Todo documento brasileiro tem de ser apostilado para a nacionalidade?",
+        "resposta": "A certidão de nascimento estrangeira exigida pelo Portal da Justiça é apresentada legalizada",
+        "passo": "Verifique a lista da via e a natureza do documento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "assinatura-ato-publico",
+        "pergunta": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "origem": "csv",
+        "secao_concorrente": "O requerimento de cidadania (formulário do IRN) também precisa ser apostilado?",
+        "comparacao": "As formalidades da assinatura dependem do ato, sem equiparar declaração e certidão.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Apostila, autenticação de cópia e reconhecimento de assinatura",
+        "resposta": "o certificado público correspondente é que serve de base à apostila",
+        "passo": "identifique primeiro quem assina, perante quem deve assinar e que forma de reconhecimento se aplica",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "custo-por-ato",
+        "pergunta": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa apostilar documentos para cidadania portuguesa no Brasil?",
+        "comparacao": "O valor da apostila usa o orçamento da serventia.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Quanto custa e como planear a despesa",
+        "resposta": "o art. 18 remete para a rubrica da procuração sem valor declarado",
+        "passo": "Peça o total vigente com os encargos aplicáveis",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/2299",
+          "referencia": "Resolução CNJ n.º 228/2016, art. 18"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "apostila-outro-estado",
+        "pergunta": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso apostilar documentos de um estado em outro estado do Brasil?",
+        "comparacao": "O guia de apostila distingue credenciamento e validação.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "Posso escolher cartório em outro estado?",
+        "resposta": "independentemente do local de expedição",
+        "passo": "Confirme antes de se deslocar se o cartório consegue verificar a assinatura",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, perguntas sobre apostila"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "exigencia-apos-entrega",
+        "pergunta": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece se eu enviar documentos sem apostila de Haia para o processo de cidadania portuguesa?",
+        "comparacao": "Encaminha para o tratamento da exigência de legalização.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/apostila-de-haia-para-cidadania-portuguesa",
+        "secao": "O que fazer se o pedido já foi entregue",
+        "resposta": "identifique o documento, o prazo e o canal de resposta",
+        "passo": "confirme se o serviço quer uma certidão nova",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Informacoes-relevantes-para-os-processos-de-nacionalidade",
+          "referencia": "IRN, informações de nacionalidade"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Onde confirmar a legalização"
+      },
+      {
+        "id": "pdf-original",
+        "pergunta": "Como preservar a autenticidade do original digital?",
+        "origem": "corpo",
+        "secao_concorrente": "Opção online: apostilamento eletrônico",
+        "comparacao": "A página do concorrente trata apostilamento eletrónico. O artigo mostra o que preservar no original.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa",
+        "secao": "Como conferir um PDF antes de o enviar",
+        "resposta": "evite imprimir para PDF",
+        "passo": "Preserve o original e gere uma cópia de leitura se precisar comparar o conteúdo",
+        "fonte": {
+          "url": "https://atos.cnj.jus.br/atos/detalhar/5243",
+          "referencia": "CNJ, Código Nacional de Normas, art. 14"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Separa ficheiro oficiado, versão de leitura e suporte a entregar.",
+        "diferencial": "Preserve o original e gere uma cópia de leitura se precisar comparar o conteúdo"
+      },
+      {
+        "id": "originais-atribuicao",
+        "pergunta": "O que enviar depois da submissão profissional numa atribuição?",
+        "origem": "corpo",
+        "secao_concorrente": "Opção online: apostilamento eletrônico",
+        "comparacao": "O concorrente apresenta o formato da apostila. A página acrescenta a remessa de originais na atribuição pelo canal profissional.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-digitais-vs-fisicos-no-processo-de-cidadania-portuguesa",
+        "secao": "Submissão eletrónica por advogado ou solicitador",
+        "resposta": "os originais emitidos por autoridades estrangeiras sejam remetidos pelo correio no prazo de cinco dias",
+        "passo": "guarde o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, art. 3.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Separa comprovativo da submissão de comprovativo da remessa.",
+        "diferencial": "guarde o comprovativo de apresentação"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Original digital, cópia digitalizada e entrega para a nacionalidade",
+      "url_alternativa": "https://atos.cnj.jus.br/atos/detalhar/5243",
+      "comparacao_final": "O CNJ explica o formato que pode ser apostilado. O artigo aplica a regra à preparação e à entrega, mostra o que preservar e identifica a remessa prevista para pedidos de atribuição.",
+      "ganhos": [
+        "pdf-original",
+        "originais-atribuicao"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/procuracao-para-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/procuracao-nacionalidade-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Poderes, forma, apostila, presença consular, menores e dúvidas sobre validade"
+    },
+    "pontos": [
+      {
+        "id": "mandato-quando",
+        "pergunta": "Quando a procuração para nacionalidade portuguesa é obrigatória?",
+        "origem": "csv",
+        "secao_concorrente": "Quando a procuração para nacionalidade portuguesa é obrigatória?",
+        "comparacao": "A resposta usa a via e o ato para decidir se precisa de mandato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Quando é necessária uma procuração?",
+        "resposta": "a contratação de advogado e a procuração não são condições gerais",
+        "passo": "confira os poderes e a forma do mandato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento da Nacionalidade, art. 31.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Distingue apresentação própria por canal admitido de representação.",
+        "diferencial": "confira os poderes e a forma do mandato"
+      },
+      {
+        "id": "legalizar-mandato",
+        "pergunta": "A procuração para nacionalidade portuguesa precisa de apostila de Haia?",
+        "origem": "csv",
+        "secao_concorrente": "A procuração para nacionalidade portuguesa precisa de apostila de Haia?",
+        "comparacao": "A apostila recai sobre o ato público identificado, conforme o caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Quando a apostila entra no processo",
+        "resposta": "A apostila autentica a assinatura, qualidade do signatário ou selo",
+        "passo": "identifique qual elemento precisa de legalização",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Faz conferir o ato público específico antes de procurar a serventia.",
+        "diferencial": "identifique qual elemento precisa de legalização"
+      },
+      {
+        "id": "representantes-menor",
+        "pergunta": "O que muda na procuração para nacionalidade portuguesa de menores de idade?",
+        "origem": "csv",
+        "secao_concorrente": "O que muda na procuração para nacionalidade portuguesa de menores de idade?",
+        "comparacao": "Distingue representação pela lei e representação por procuração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Filhos menores e outros casos de representação",
+        "resposta": "a declaração é assinada pelos representantes legais",
+        "passo": "confirme quais documentos e assinaturas precisa apresentar",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Justiça, documentos para filhos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "forma-brasil",
+        "pergunta": "Posso fazer a procuração para nacionalidade portuguesa em qualquer cartório no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a procuração para nacionalidade portuguesa em qualquer cartório no Brasil?",
+        "comparacao": "Evita garantir que qualquer modalidade brasileira basta para o ato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Procuração passada a outro procurador",
+        "resposta": "instrumento público, documento autenticado ou documento assinado pelo representado com reconhecimento presencial",
+        "passo": "peça que descreva como é praticado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58543328",
+          "referencia": "Código do Registo Civil, art. 43.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "vigencia-procuracao",
+        "pergunta": "A procuração para a cidadania portuguesa tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A procuração para a cidadania portuguesa tem prazo de validade?",
+        "comparacao": "Considera prazo do instrumento, poderes e causas de extinção.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Data, validade e mudança de mandatário",
+        "resposta": "O Código Civil português distingue causas de extinção e regras de revogação",
+        "passo": "confirme como comunicar ao serviço a alteração",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-49783375",
+          "referencia": "Código Civil português, art. 265.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "oab-e-cedula",
+        "pergunta": "Se meu advogado for inscrito na OAB, ainda precisa de apostila na procuração?",
+        "origem": "csv",
+        "secao_concorrente": "Se meu advogado for inscrito na OAB, ainda precisa de apostila na procuração?",
+        "comparacao": "Distingue inscrição brasileira e habilitação relevante no canal português.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "A inscrição na OAB brasileira dispensa formalidades da procuração em Portugal?",
+        "resposta": "profissional habilitado para o ato em Portugal",
+        "passo": "Confira a cédula profissional e a forma aplicável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento da Nacionalidade, art. 31.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "pai-ausente",
+        "pergunta": "Para pedido de filho menor, o pai ausente precisa de procuração?",
+        "origem": "csv",
+        "secao_concorrente": "Para pedido de filho menor, o pai ausente precisa de procuração?",
+        "comparacao": "Identifica a hipótese própria do art. 31.º, n.º 3, sem extrapolar a todos os atos envolvendo menores.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Progenitores que vivem em países diferentes",
+        "resposta": "Identifique se o ato é inscrição de nascimento ou declaração de nacionalidade",
+        "passo": "indique essa circunstância ao serviço antes de escolher signatários",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento da Nacionalidade, art. 31.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "proc-consular",
+        "pergunta": "A procuração feita no consulado de Portugal precisa de apostila?",
+        "origem": "csv",
+        "secao_concorrente": "A procuração feita no consulado de Portugal precisa de apostila?",
+        "comparacao": "Distingue a origem diplomática ou consular da certificação notarial brasileira.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Quando a apostila entra no processo",
+        "resposta": "exclui atos emitidos por agentes diplomáticos ou consulares",
+        "passo": "confirme qual documento consular está em causa",
+        "fonte": {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8660.htm",
+          "referencia": "Convenção da Haia, arts. 1.º a 7.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "minuta-por-via",
+        "pergunta": "Posso usar um modelo de procuração genérico da internet?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar um modelo de procuração genérico da internet?",
+        "comparacao": "Demonstra onde a minuta genérica pode deixar de identificar poderes especiais.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Como usar o modelo do IRN",
+        "resposta": "Identifique o modelo correspondente à sua modalidade",
+        "passo": "confirme o texto com quem vai praticar o ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento da Nacionalidade, art. 31.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "limite-presenca",
+        "pergunta": "Pode a procuração substituir a declaração física no consulado?",
+        "origem": "corpo",
+        "secao_concorrente": "Quando a procuração é obrigatória",
+        "comparacao": "A referência associa ausência de comparecimento à procuração. O artigo esclarece o requisito legal específico do consulado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/procuracao-para-nacionalidade-portuguesa",
+        "secao": "Se vai apresentar a declaração no consulado",
+        "resposta": "presença física do requerente nas declarações perante agentes diplomáticos ou consulares portugueses",
+        "passo": "confirme com o posto o ato que será praticado",
+        "fonte": {
+          "url": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf#page=15",
+          "referencia": "Lei da Nacionalidade, art. 17.º",
+          "arquivo": "docs/fontes/lei-organica-1-2026.pdf"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica a exceção legal restrita sem oferecer a procuração como substituição geral.",
+        "diferencial": "confirme com o posto o ato que será praticado"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Procuração de nacionalidade assinada no Brasil, forma e presença consular",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+      "comparacao_final": "O Regulamento prevê a representação e a forma. O artigo cruza isso com a regra consular, a plataforma profissional e a diferença entre assinatura do cliente e confirmação da assinatura do procurador.",
+      "ganhos": [
+        "mandato-quando",
+        "limite-presenca",
+        "legalizar-mandato"
+      ]
+    }
+  }
+]
