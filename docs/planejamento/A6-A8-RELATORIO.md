@@ -26,3 +26,20 @@ TZ=Europe/Lisbon python scripts/cotejo/lacunas.py \
 ```
 
 Em Playwright, as três páginas devolveram HTTP 200 no computador e no telemóvel. Foram comparadas as 20 perguntas visíveis com o FAQPage, confirmada a resolução dos marcadores e verificados três destinos internos. Os quadros foram inspecionados depois de reduzir o número de colunas nas listas de documentos e despesas. A tabela de nacionalidade mantém as referências aprovadas e o texto apresenta separadamente o prazo de transcrição de casamento.
+
+## Expansão A7 · 03/12/2026
+
+Base `512b5a6` da `main`, com #125 integrado. A página de custos chegou a **3.629 palavras**, perante a meta de 3.500. A expansão mostra como orçar certidões de valores diferentes, separar emissões e apostilamentos por cartório e comparar pagamentos em euros pelo custo efetivo do câmbio.
+
+A calculadora de documentos está em `/quanto-custa`. Multiplica a quantidade de apostilas pelo preço unitário e soma o total das certidões informado pelo leitor. Para qualquer estado, aceita o valor confirmado pela serventia. Em 2026 também oferece referências de Minas Gerais e Rio de Janeiro. Se o leitor dispõe de preço final com encargos, pode usá-lo em vez da referência. O cálculo corre no browser e distingue o subtotal em reais da taxa portuguesa.
+
+| Predefinição | Valor de referência | Vigência e abrangência |
+|---|---:|---|
+| Minas Gerais | R$ 182,91 | Tabela 8, item 13, com vigência desde 01/01/2026. Emolumentos e taxa de fiscalização. Consultar ISS municipal. [TJMG](https://www8.tjmg.jus.br/institucional/at/pdf/cpo86642025.pdf) |
+| Rio de Janeiro | R$ 156,92 | Desde 09/03/2026. Estimativa com o emolumento de R$ 105,24, os acréscimos do art. 5.º e o selo. Confirmar o total no cartório e o ISS aplicável. [TJRJ](https://www.tjrj.jus.br/documents/d/cgj/portaria_n_516-26_cgj) |
+
+A ampliação automática a outras UFs depende de extrair as rubricas e vigências nas fontes primárias. O exemplo do Amazonas mantém o valor editorial anterior, sem o usar como predefinição. As duas predefinições de 2026 deixam de alimentar o cálculo na mudança de ano. O concorrente tem uma base automática mais ampla. A nova versão foi cotejada também com o [Teste Nacionalidade](https://testenacionalidade.com/guia/custo-total-da-cidadania-portuguesa-a-partir-do-brasil) e recebeu duas respostas adicionais com evidências no HTML.
+
+A dúvida 95 foi verificada no ato normativo e no FAQ do CNJ. A atualização sobre indeferimento liminar cita a regra específica do art. 18.º, item 2.4, do RERN. O texto preserva a distinção para pagamentos em duplicado ou alegadamente indevidos.
+
+O mesmo comando retornou **código 0**, agora com **27 pontos** no conjunto A6–A8. O build gerou **74/74 páginas**, com o aviso existente de ESLint ausente. Playwright conferiu em computador e telemóvel os cálculos de MG e RJ, substituição de preço estadual por orçamento, cálculo manual, validação decimal, quantidade zero, fontes, sete FAQs e ligação ao pilar de prazos. As capturas da calculadora foram revistas nos dois tamanhos.
