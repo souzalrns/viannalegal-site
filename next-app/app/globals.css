@@ -250,7 +250,8 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
   list-style: none;
 }
 .service-index a { display: flex; align-items: center; min-height: 44px; }
-.service-page h2[id] { scroll-margin-top: 6rem; }
+.service-page h2[id],
+.editorial-article article h2[id] { scroll-margin-top: 6rem; }
 .service-duration { padding: .85rem 1rem; background: var(--creme); }
 .service-duration strong { margin-right: .4rem; }
 .service-page th, .service-page td { vertical-align: top; }
