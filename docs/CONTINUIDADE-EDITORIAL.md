@@ -110,11 +110,15 @@ O [PR #145](https://github.com/souzalrns/viannalegal-site/pull/145) foi integrad
 
 ## I1–I5 · Canais e consulados
 
-Cinco rotas localmente validadas, das quais duas já existentes. Metas individuais e evidências no [relatório](planejamento/CANAIS-CONSULADOS-RELATORIO.md) e na [revisão](planejamento/CANAIS-CONSULADOS-REVISAO.json). O quadro nacional de jurisdições permanece em A10-JUR-01; o guia mantém a regra aprovada de confirmar o ato e o posto em fonte institucional.
+O [PR #146](https://github.com/souzalrns/viannalegal-site/pull/146) foi integrado na main no commit `4ec83f64a3938415f968090a2ebf3b50f60b6bfd`, com cinco rotas validadas. Metas individuais e evidências no [relatório](planejamento/CANAIS-CONSULADOS-RELATORIO.md) e na [revisão](planejamento/CANAIS-CONSULADOS-REVISAO.json). O quadro nacional de jurisdições permanece em A10-JUR-01; o guia mantém a regra aprovada de confirmar o ato e o posto em fonte institucional.
+
+## I6–I10 · Instrução e acompanhamento
+
+Cinco rotas localmente validadas, das quais duas já existentes. Metas individuais e evidências no [relatório](planejamento/INSTRUCAO-ACOMPANHAMENTO-RELATORIO.md) e na [revisão](planejamento/INSTRUCAO-ACOMPANHAMENTO-REVISAO.json). Foi corrigida a referência desatualizada a oito fases. A página oficial tem quatro estados e apresenta a correspondência com os sete antigos. O processo de como recolher biometria continua dependente da instrução aplicável, com revisão do estado do diploma anunciado em outubro.
 
 ## Próximo bloco exato
 
-Trabalhar **I6–I10** sobre biometria, entrevistas, pagamento, etapas e código/consulta. Confirmar no Diário da República a publicação do diploma anunciado em 29 de outubro. Distinguir a norma legal sobre recolha biométrica e a forma regulamentar, e documentar quando a entrevista é diligência e quais fontes o demonstram. Reutilizar o guia de entrevista existente, o pilar de prazos e as rotas do bloco I1–I5. Consultar a Portaria n.º 344/2023 para pagamento online e a ficha atual da Justiça para correio. Reconciliar a representação gráfica de estados no portal antes de expandir I9 e I10.
+Concluir **I11–I14**. I11 trata notificação para documentos adicionais, com distinção da audiência em proposta de indeferimento; I12 trata atualização de contacto, morada ou estado civil; I13 e I14 tratam urgência e prioridade por idade com as respetivas condições, sem presumir deferimento. Reutilizar o pilar de acompanhamento e os artigos de processos antigos. Verificar se a indicação sobre 75 anos continua nas fontes escritas e qual a distinção entre atendimento presencial e tramitação da nacionalidade. Registar questões de instrução sem resposta e avançar com as restantes.
 
 ### Fontes e pendências jurídicas
 
@@ -166,3 +170,5 @@ Para G6–G11, usar `NATURALIZACAO-VIAS-ESPECIAIS-ESTRUTURA.csv`, `NATURALIZACAO
 Para G12–G14, usar `CPLP-RESIDENTES-AUSENCIAS-ESTRUTURA.csv`, `CPLP-RESIDENTES-AUSENCIAS-MAPA-COTEJO.csv` e `CPLP-RESIDENTES-AUSENCIAS-REVISAO.json`. Build 124/124. No Playwright, indicar G12–G14 e G2. Capturas em `/workspace/shared/downloads/viannalegal-cplp`.
 
 Para I1–I5, usar `CANAIS-CONSULADOS-ESTRUTURA.csv`, `CANAIS-CONSULADOS-MAPA-COTEJO.csv` e `CANAIS-CONSULADOS-REVISAO.json`. Build 127/127. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-canais`.
+
+Para I6–I10, usar `INSTRUCAO-ACOMPANHAMENTO-ESTRUTURA.csv`, `INSTRUCAO-ACOMPANHAMENTO-MAPA-COTEJO.csv` e `INSTRUCAO-ACOMPANHAMENTO-REVISAO.json`. Build 130/130. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-instrucao`.
