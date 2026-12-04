@@ -268,3 +268,10 @@ Método: extração por script de todos os valores em euros, prazos, remissões 
 | 110 | Dois artigos fecham com «Consulte sempre um advogado», enquanto o guia e «Quem mora no Brasil» dizem que advogado não é condição geral (dúvidas 83 e 98). Não é erro, mas alinhar o tom depois da validação da Kathia | cidadania-portuguesa-e-heranca...mdx e cidadania-portuguesa-e-servico-militar-obrigatorio.mdx | ABERTA | Claude, após a dúvida 83 |
 | 111 | Passaporte (€75/105/110/120) e CC no estrangeiro (€23/45/48, Portaria 291/2017) vêm de tabelas do Portal da Justiça não abertas por mim; validade do passaporte comum «cinco anos» idem. Cruza com 105 | passaporte-portugues-como-solicitar-apos-aprovacao...mdx | ABERTA | Claude |
 
+
+## Naturalização especial · pontos para confirmação
+
+| ID | Questão para validação | Estado |
+|---|---|---|
+| G8-JUR-01 | Em G8, como está a ser certificada a residência ao abrigo de autorizações provisórias emitidas no procedimento de reconhecimento do estatuto de apátrida e anteriores à decisão final? A Lei n.º 47/2026 distingue a autorização provisória do título após reconhecimento. | A confirmar na instrução aplicável quando a contagem depende destes intervalos. |
+| G9-JUR-01 | Em G9, qual peça acompanha a promoção do Ministério Público quando a medida definitiva é administrativa? O art. 6.º, n.º 4, contempla decisão judicial ou administrativa e o art. 20.º-A do regulamento publicado menciona certidão da decisão judicial transitada. | A confirmar no serviço competente. |

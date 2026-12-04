@@ -1,0 +1,724 @@
+[
+  {
+    "artigo": "next-app/content/blog/condenacao-criminal-naturalizacao-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Requisitos materiais, registo criminal e transição."
+    },
+    "pontos": [
+      {
+        "id": "g6-1",
+        "pergunta": "Que valor usar quando um PDF menciona dois anos?",
+        "secao_concorrente": "Requisitos atuais para naturalização (em síntese)",
+        "origem": "corpo",
+        "comparacao": "Recupera a retificação oficial e ensina a conciliar as duas versões públicas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/condenacao-criminal-naturalizacao-portuguesa",
+        "secao": "Por que há versões que mencionam dois anos?",
+        "resposta": "A redação retificada da disposição sobre certificados usa pena de prisão efetiva superior a três anos",
+        "condicao": "se o PDF que tem é o da publicação inicial",
+        "passo": "Confira a versão consolidada ou consulte os dois atos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997",
+          "referencia": "Declaração de Retificação n.º 17/2026/1"
+        },
+        "resultado": "supera",
+        "ganho": "Recupera a retificação oficial e ensina a conciliar as duas versões públicas.",
+        "diferencial": "corrigiu o n.º 11 do art. 6.º"
+      },
+      {
+        "id": "g6-2",
+        "pergunta": "Como funciona a apreciação individual da condenação?",
+        "secao_concorrente": "Requisitos atuais para naturalização (em síntese)",
+        "origem": "corpo",
+        "comparacao": "Distingue apreciação, ação e momento da suspensão, com dados concretos para responder a uma notificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/condenacao-criminal-naturalizacao-portuguesa",
+        "secao": "O que significa presunção ilidível?",
+        "resposta": "Os serviços competentes podem pedir ao Ministério Público que aprecie o caso",
+        "condicao": "Se o Ministério Público aplicar o efeito impeditivo",
+        "passo": "conserve a data, o texto integral e a referência do procedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.os 14 a 16"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue apreciação, ação e momento da suspensão, com dados concretos para responder a uma notificação.",
+        "diferencial": "a instrução suspende-se desde o pedido de apreciação dos serviços"
+      },
+      {
+        "id": "g6-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g6-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g6-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g6-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g6-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g6-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g6-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g6-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "antecedentes condenação naturalização prisão efetiva superior três anos 2026",
+      "url_alternativa": "https://www.albuquerquedias.pt/reflexoes/regulamentacao-lei-da-nacionalidade",
+      "comparacao_final": "A Cidadania e Visto e Albuquerque & Dias mencionam condenação, prazo e críticas da reforma. O guia distingue o limiar, a tipologia, a execução, a apreciação e a retificação aplicável com referência primária por pergunta.",
+      "ganhos": [
+        "g6-1",
+        "g6-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Indicação do registo criminal, documentos e demais requisitos."
+    },
+    "pontos": [
+      {
+        "id": "g7-1",
+        "pergunta": "Quais países o Modelo 6.1 manda considerar?",
+        "secao_concorrente": "Requisitos atuais para naturalização (em síntese)",
+        "origem": "corpo",
+        "comparacao": "Distingue as diferentes origens e a obtenção oficiosa, com roteiro de análise de cada país.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa",
+        "secao": "Como ler a lista da naturalização por residência",
+        "resposta": "certificados dos países da naturalidade e da nacionalidade",
+        "condicao": "desde os 16 anos, inclusive",
+        "passo": "compare a lista de países com a que vai declarar no formulário",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Portals/33/Impressos/Nacionalidade/2026/Modelo_6.1_052026.pdf#page=3",
+          "referencia": "IRN, Modelo 6.1, página 3"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue as diferentes origens e a obtenção oficiosa, com roteiro de análise de cada país.",
+        "diferencial": "O registo português é obtido oficiosamente"
+      },
+      {
+        "id": "g7-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g7-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g7-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g7-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g7-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g7-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g7-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g7-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quais países certidão antecedentes naturalização residência 16 anos",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/documentos-para-pedir-a-nacionalidade",
+      "comparacao_final": "A Cidadania e Visto encaminha para a lista do IRN e o Exame Nacionalidade identifica o formulário. O guia acrescenta datas, autoridades, duplicações e verificação de documentos emitidos fora do Brasil.",
+      "ganhos": [
+        "g7-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/naturalizacao-apatridas-quatro-anos-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Prazos gerais e requisitos de naturalização, com lacuna sobre o reconhecimento do estatuto."
+    },
+    "pontos": [
+      {
+        "id": "g8-1",
+        "pergunta": "Que janela e que prazo se aplicam a um apátrida?",
+        "secao_concorrente": "Alternativas para quem não quer esperar 7 anos de residência para a naturalização",
+        "origem": "corpo",
+        "comparacao": "Relaciona quatro anos, janela de seis e emolumento por via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-apatridas-quatro-anos-portugal",
+        "secao": "Quem pode pedir por esta via?",
+        "resposta": "pelo menos quatro anos de residência legal em Portugal",
+        "condicao": "que cumpram cumulativamente as alíneas c) a h)",
+        "passo": "permite somar períodos seguidos ou interpolados",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, arts. 6.º e 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Relaciona quatro anos, janela de seis e emolumento por via.",
+        "diferencial": "O n.º 12 estabelece a gratuitidade deste procedimento de naturalização"
+      },
+      {
+        "id": "g8-2",
+        "pergunta": "O título provisório de requerente tem o mesmo efeito que o reconhecimento?",
+        "secao_concorrente": "Alternativas para quem não quer esperar 7 anos de residência para a naturalização",
+        "origem": "corpo",
+        "comparacao": "Associa a cada etapa o ato e a duração do documento, sem presumir o efeito no cálculo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-apatridas-quatro-anos-portugal",
+        "secao": "O que muda quando o reconhecimento ainda está em curso",
+        "resposta": "direito a uma autorização de residência provisória de seis meses",
+        "condicao": "até decisão final",
+        "passo": "Guarde em separado a prova de abertura",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/47-2026-1159105693",
+          "referencia": "Lei n.º 47/2026, arts. 9.º, 17.º e 21.º"
+        },
+        "resultado": "supera",
+        "ganho": "Associa a cada etapa o ato e a duração do documento, sem presumir o efeito no cálculo.",
+        "diferencial": "O reconhecimento confere direito a autorização de residência temporária de dois anos"
+      },
+      {
+        "id": "g8-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g8-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g8-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g8-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g8-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g8-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g8-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g8-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "apátridas naturalização quatro anos janela seis anos Portugal",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/tempo-de-residencia-7-ou-10-anos",
+      "comparacao_final": "A Cidadania e Visto explica os prazos gerais e o Exame Nacionalidade cobre quatro anos. O guia distingue prazo, janela, reconhecimento e autorizações provisórias ou temporárias, com exemplos de cronologia.",
+      "ganhos": [
+        "g8-1",
+        "g8-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/naturalizacao-menor-acolhido-instituicao-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Alternativas à naturalização de adulto. O guia não cobre a via da criança acolhida."
+    },
+    "pontos": [
+      {
+        "id": "g9-1",
+        "pergunta": "Quem promove a naturalização e qual medida é exigida?",
+        "secao_concorrente": "Alternativas para quem não quer esperar 7 anos de residência para a naturalização",
+        "origem": "corpo",
+        "comparacao": "Identifica critérios e peças iniciais, com distinção dos n.os 2 e 4.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-menor-acolhido-instituicao-portugal",
+        "secao": "Quando a via se aplica?",
+        "resposta": "Cabe ao Ministério Público promover o procedimento",
+        "condicao": "uma medida definitiva de promoção e proteção, judicial ou administrativa",
+        "passo": "Decisão judicial ou administrativa e identificação do seu caráter definitivo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 4"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica critérios e peças iniciais, com distinção dos n.os 2 e 4.",
+        "diferencial": "Identificação da instituição e, se necessário, confirmação do acordo de cooperação"
+      },
+      {
+        "id": "g9-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g9-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g9-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g9-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g9-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g9-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g9-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g9-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nacionalidade menor acolhido instituição Ministério Público medida definitiva",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/documentos-para-pedir-a-nacionalidade",
+      "comparacao_final": "O guia geral da Cidadania e Visto trata adultos e as outras vias frequentes. O Exame Nacionalidade distingue o caso do menor nascido em Portugal. Este guia cobre a via distinta de acolhimento, articula Lei e Regulamento e identifica o órgão que promove o pedido.",
+      "ganhos": [
+        "g9-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/naturalizacao-servicos-relevantes-estado-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Alternativas à naturalização por prazo de residência; o artigo geral não desenvolve serviços relevantes."
+    },
+    "pontos": [
+      {
+        "id": "g10-1",
+        "pergunta": "Qual é o documento desportivo exigido?",
+        "secao_concorrente": "Alternativas para quem não quer esperar 7 anos de residência para a naturalização",
+        "origem": "corpo",
+        "comparacao": "Dá o ato e órgão competente específicos, sem generalizar a prova desportiva às demais modalidades.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-servicos-relevantes-estado-portugues",
+        "secao": "Quando os serviços foram prestados numa modalidade desportiva",
+        "resposta": "assinado pelo Secretário de Estado do Desporto nas condições do despacho",
+        "condicao": "no âmbito de uma modalidade desportiva",
+        "passo": "Identifique se o pedido está neste âmbito antes de aplicar a instrução",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/despacho/8343-2026-1142817846",
+          "referencia": "Despacho n.º 8343/2026"
+        },
+        "resultado": "supera",
+        "ganho": "Dá o ato e órgão competente específicos, sem generalizar a prova desportiva às demais modalidades.",
+        "diferencial": "a demonstração faz-se com o documento previsto no art. 24.º, n.º 5, do Regulamento"
+      },
+      {
+        "id": "g10-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g10-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g10-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g10-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g10-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g10-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g10-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g10-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "serviços relevantes Estado português naturalização art 6 9 desporto",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Prestou-servicos-relevantes-ao-Estado-portugues-ou-a-comunidade-portuguesa",
+      "comparacao_final": "A Cidadania e Visto analisa alternativas comuns e a Justiça fornece instruções da via. O guia contrasta a redação material atual com a antiga indicação sobre comunidade nacional e especifica a instrução oficial publicada para desporto.",
+      "ganhos": [
+        "g10-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/readquirir-nacionalidade-portuguesa-perda.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nacionalidade-por-tempo-de-residencia",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Comparação das vias de nacionalidade; o guia geral não aborda recuperação de quem já foi português."
+    },
+    "pontos": [
+      {
+        "id": "g11-1",
+        "pergunta": "Quando é necessário declarar a recuperação histórica?",
+        "secao_concorrente": "Alternativas para quem não quer esperar 7 anos de residência para a naturalização",
+        "origem": "corpo",
+        "comparacao": "Explica por que o estado do registo muda o ato necessário e liga a verificação ao motivo histórico específico.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/readquirir-nacionalidade-portuguesa-perda",
+        "secao": "Como funciona a recuperação prevista nos arts. 30.º e 31.º?",
+        "resposta": "aquisição mediante declaração quando o registo definitivo foi lavrado",
+        "condicao": "Nos casos abrangidos, confira se existe registo definitivo da perda",
+        "passo": "Reúna as provas do casamento ou da aquisição voluntária estrangeira conforme o fundamento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-55082195",
+          "referencia": "Lei da Nacionalidade, arts. 30.º e 31.º"
+        },
+        "resultado": "supera",
+        "ganho": "Explica por que o estado do registo muda o ato necessário e liga a verificação ao motivo histórico específico.",
+        "diferencial": "aquisição na ausência desse registo, salvo declaração de que não se quer adquirir"
+      },
+      {
+        "id": "g11-q1",
+        "pergunta": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "secao_concorrente": "Como contar o prazo de residência para a naturalização: título, visto ou data de entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre entrada, visto e título pertence à cronologia de G2."
+      },
+      {
+        "id": "g11-q2",
+        "pergunta": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "secao_concorrente": "Quantos anos um brasileiro precisa morar em Portugal para pedir a naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A categoria do prazo e a elegibilidade geral pertencem ao pilar."
+      },
+      {
+        "id": "g11-q3",
+        "pergunta": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "secao_concorrente": "A contagem do prazo começa quando o visto é concedido ou quando o cartão de residência é emitido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A distinção entre atos, janelas e datas pertence à contagem documentada."
+      },
+      {
+        "id": "g11-q4",
+        "pergunta": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "secao_concorrente": "Períodos com título de residência vencido contam para o prazo de naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "O histórico da renovação pertence à contagem documentada."
+      },
+      {
+        "id": "g11-q5",
+        "pergunta": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem protocolou o pedido de naturalização antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A regra de transição é decidida no guia geral, com remissão para a documentação."
+      },
+      {
+        "id": "g11-q6",
+        "pergunta": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "secao_concorrente": "É preciso falar português para pedir naturalização sendo brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "A presunção de língua e os certificados pertencem ao guia de português."
+      },
+      {
+        "id": "g11-q7",
+        "pergunta": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "secao_concorrente": "Qual é a diferença entre naturalização por residência e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "A triagem de vias é analisada no pilar de naturalização e nos pilares de descendência."
+      },
+      {
+        "id": "g11-q8",
+        "pergunta": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva a análise do pedido de naturalização pelo IRN após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence ao pilar de prazo. G1 remete à tabela comum."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "readquirir nacionalidade portuguesa perda casamento naturalização estrangeira",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Ja-foi-portugues",
+      "comparacao_final": "A Cidadania e Visto distingue vias de entrada e a Justiça lista os perfis de quem já foi português. Este guia permite partir do registo, decidir qual artigo e formulário consultar e distinguir efeitos para o requerente e para a descendência.",
+      "ganhos": [
+        "g11-1"
+      ]
+    }
+  }
+]
