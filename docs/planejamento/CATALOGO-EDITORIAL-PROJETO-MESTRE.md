@@ -34,9 +34,9 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | B11 | Filho adotado por português: o que a lei diz | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | B12 | Filho de português que perdeu a nacionalidade | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C1 | Neto de português: quem tem direito e quais os requisitos | 3500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| C2 | Documentos para netos de portugueses: checklist completo | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| C2 | Documentos para netos de portugueses: checklist completo | 2500 | P0 | 1 · Brasil, triagem inicial | Guia novo de documentos para netos, 2.563 palavras e cotejo C04.06. |
 | C3 | Ligação efetiva à comunidade nacional: o que a lei diz e como se comprova | 2800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| C4 | Neto de português: passo a passo do pedido | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| C4 | Neto de português: passo a passo do pedido | 2500 | P1 | 1 · Brasil, triagem inicial | Guia novo de apresentação a partir do Brasil, 2.536 palavras. Integra C16. |
 | C5 | Avô português que perdeu a nacionalidade: o neto ainda tem direito? | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C6 | Avô português naturalizado brasileiro: o que muda | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C7 | Avô nascido em Macau, Goa ou nas antigas colónias | 2000 | P2 | 2 · internacional ou misto | Conciliação individual pendente. |
@@ -44,11 +44,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | C9 | Como encontrar a certidão de nascimento do avô em Portugal | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C10 | Não sei a freguesia do meu avô: como descobrir | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C11 | Erros de nome nos documentos do avô: como resolver | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| C12 | Neto menor de idade: o pedido muda? | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| C12 | Neto menor de idade: o pedido muda? | 1400 | P2 | 1 · Brasil, triagem inicial | Guia novo de neto menor, 1.541 palavras. Dúvida C12-01 em validação jurídica. |
 | C13 | Pai já é cidadão português: o filho pede como filho ou como neto? | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C14 | Filho versus neto: diferenças no processo | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C15 | Árvore genealógica para a cidadania: como montar e erros comuns | 2200 | P1 | 1 · Brasil, triagem inicial | Árvore por geração, modelo e conferência dos elos. PR de prova documental, mesmo URL. |
-| C16 | Neto precisa de ir a Portugal? | 1200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| C16 | Neto precisa de ir a Portugal? | 1200 | P1 | 1 · Brasil, triagem inicial | Integrado em C4, secção «Preciso viajar a Portugal?». Sem rota duplicada. |
 | D1 | Bisneto de português: o que a lei prevê em 2026 | 3000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D2 | Bisneto: residência legal de 5 anos em Portugal, o que significa | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D3 | Bisneto: documentos necessários | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
