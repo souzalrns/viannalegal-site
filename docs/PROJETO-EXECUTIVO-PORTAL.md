@@ -590,3 +590,5 @@ Build local 74/74 com aviso de ESLint ausente. Playwright em computador e telem�
 **C04.06 · E12–E14 e A3 · Fecho de casamento (04/12/2026).** Três guias novos, 4.358 palavras para 4.300 previstas. A3 cumpre 4.006/4.000. O quiz distingue até três anos de mais de três anos na triagem de cônjuges. Build 107/107, cotejo código 0 e Playwright em computador e iPhone 13. Retoma F1–F5. [Relatório](planejamento/CONCLUSAO-CASAMENTO-RELATORIO.md) · [Continuidade editorial](CONTINUIDADE-EDITORIAL.md).
 
 **C04.06 · F1–F5 e A5 · Nascimento em Portugal (04/12/2026).** Cinco rotas validadas, 10.212 palavras para 10.000 previstas. A5/F2 cumpre 3.076/3.000. Build 111/111, cotejo código 0 e Playwright em computador e iPhone 13. Próximo bloco F6–F8. [Relatório](planejamento/NASCIMENTO-PORTUGAL-RELATORIO.md) · [Continuidade](CONTINUIDADE-EDITORIAL.md).
+
+**C04.06 · F6–F8 · Fecho temático de nascimento em Portugal (04/12/2026).** Três guias, 3.823 palavras para 3.800 previstas. Build 114/114, cotejo código 0 e Playwright em computador e iPhone 13. Retoma G1–G5. [Relatório](planejamento/REGISTOS-NASCIMENTO-RELATORIO.md) · [Continuidade](CONTINUIDADE-EDITORIAL.md).
