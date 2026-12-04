@@ -63,11 +63,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | E4 | União estável do Brasil vale em Portugal? | 1800 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 1832 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
 | E5 | Transcrição do casamento em Portugal: o que é e como se faz | 2200 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2209 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
 | E6 | Documentos para o pedido por casamento | 2200 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2239 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
-| E7 | Oposição à aquisição por casamento: o que é e quando não existe | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E8 | Casamento com mais de seis anos ou com filhos comuns | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E9 | Separação ou divórcio durante o pedido | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E10 | Falecimento do cônjuge português durante o pedido | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E11 | Casamento anulado ou declarado nulo: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| E7 | Oposição à aquisição por casamento: o que é e quando não existe | 1800 | P1 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1818 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
+| E8 | Casamento com mais de seis anos ou com filhos comuns | 1500 | P2 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1540 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
+| E9 | Separação ou divórcio durante o pedido | 1600 | P1 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1616 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
+| E10 | Falecimento do cônjuge português durante o pedido | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1413 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
+| E11 | Casamento anulado ou declarado nulo: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1217 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
 | E12 | Casamento celebrado no estrangeiro: como pedir a transcrição | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | E13 | Prazo do pedido por casamento: quanto tempo leva | 1500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | E14 | Cônjuge precisa de saber português? | 1200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

@@ -24,7 +24,7 @@ O [guia A1](planejamento/auditoria-a1/GUIA-RELATORIO-FINAL.md), as [revisões A2
 
 ## E1–E6 · Casamento e união de facto
 
-O lote inclui seis rotas editoriais e a ligação da página de serviço de transcrição. A meta de cada intenção foi cumprida. O [relatório](planejamento/CASAMENTO-UNIAO-RELATORIO.md) e a [revisão por pergunta](planejamento/CASAMENTO-UNIAO-REVISAO.json) documentam 26 verificações, 28 exclusões justificadas e os dois «sim» de cada artigo.
+O [PR #136](https://github.com/souzalrns/viannalegal-site/pull/136) foi integrado na main no commit `7760535d4181f1c53190c53e494ec4c9de700d16`, após validações locais e verificações Vercel aprovadas. O lote inclui seis rotas editoriais e a ligação da página de serviço de transcrição. A meta de cada intenção foi cumprida. O [relatório](planejamento/CASAMENTO-UNIAO-RELATORIO.md) e a [revisão por pergunta](planejamento/CASAMENTO-UNIAO-REVISAO.json) documentam 26 verificações, 28 exclusões justificadas e os dois «sim» de cada artigo.
 
 | Código | Destino editorial | Palavras/meta |
 |---|---|---:|
@@ -37,9 +37,23 @@ O lote inclui seis rotas editoriais e a ligação da página de serviço de tran
 
 O E1 usa a rota já existente de A3. Manter a meta de 4.000 palavras como saldo da expansão do pilar, com roteiro geral e ligações para guias que respondem a intenções específicas. O E5 serve a preparação autónoma do registo. A rota de serviço permanece disponível para contacto. O H19 responde pela certidão de casamento dos pais na prova de filiação.
 
+## E7–E11 · Oposição e alterações do vínculo
+
+Validados na branch `editorial/lote-oposicao-alteracao-vinculo` com base no merge do #136. O [relatório](planejamento/OPOSICAO-VINCULO-RELATORIO.md) e a [revisão por pergunta](planejamento/OPOSICAO-VINCULO-REVISAO.json) identificam 10 verificações, 41 exclusões justificadas e os dois «sim» de cada artigo.
+
+| Código | Destino editorial | Palavras/meta |
+|---|---|---:|
+| E7 | [Fundamentos e ação de oposição](../next-app/content/blog/oposicao-nacionalidade-portuguesa-casamento.mdx) | 1.818/1.800 |
+| E8 | [Mais de seis anos e filhos comuns portugueses](../next-app/content/blog/nacionalidade-casamento-seis-anos-filhos-comuns.mdx) | 1.540/1.500 |
+| E9 | [Separação ou divórcio durante o pedido](../next-app/content/blog/divorcio-durante-pedido-nacionalidade-portuguesa.mdx) | 1.616/1.600 |
+| E10 | [Falecimento durante o procedimento](../next-app/content/blog/falecimento-conjuge-durante-nacionalidade-portuguesa.mdx) | 1.413/1.400 |
+| E11 | [Nulidade ou anulação do casamento](../next-app/content/blog/casamento-anulado-nacionalidade-portuguesa.mdx) | 1.217/1.200 |
+
+O E9 distingue o momento da declaração e o divórcio posterior pelo acórdão TCAS 13069/16. E10-JUR-01 e E11-JUR-01 permanecem no documento de dúvidas para estabelecer tratamento uniforme de casos individuais. O E10 distingue a opinião jurídica específica sobre falecimento da jurisprudência sobre divórcio. O E11 limita a proteção expressa à nacionalidade adquirida de boa-fé e separa a análise de pedidos em curso.
+
 ## Próximo bloco exato
 
-Trabalhar primeiro E7–E11 em conjunto. E7 e E8 aprofundam oposição, mais de seis anos e filhos comuns, com condições e fundamentos separados e ligações ao E1. E9–E11 esclarecem as alterações do vínculo antes e depois da declaração: separação ou divórcio, falecimento e nulidade ou anulação. Cruzar as datas com a transição da Lei Orgânica n.º 1/2026 e confirmar as fontes primárias por cenário. Registar dúvidas que dependam da Kathia e avançar com os itens independentes. Em seguida, conciliar E12 com o E5 existente e encaminhar E13 para a fonte única de prazos e E14 para a análise de língua e oposição.
+Trabalhar E12–E14 e o saldo editorial do pilar A3. E12 (1.600) deve começar por verificar a cobertura de E5 e distinguir eventuais cenários estrangeiros com documentos fora do Brasil e formalidades por canal. Registar uma revisão única de intenção quando houver consolidação. E13 (1.500) deve ligar a espera do pedido e o acompanhamento à fonte única de prazos, com separação da transcrição e do reconhecimento judicial. E14 (1.200) deve tratar da língua, presunção de nacionais lusófonos, ligação efetiva e diferença face aos outros parâmetros. Conferir a formulação do quiz «3 ou mais anos» perante E2. Depois, iniciar o bloco de nascidos em Portugal, começando por F1–F5.
 
 Consultar o [cotejo anterior](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) para M01–M10 e usar `src/data/blogContentPart1.ts` e `src/data/blogContentPart2.ts` como acervo antigo. Atualizar o [catálogo](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e a continuidade à medida que cada lote é validado.
 
@@ -77,3 +91,5 @@ npm --prefix next-app run start -- --hostname 127.0.0.1 --port 3100
 A extração deste lote usou o HTML público das três páginas de referência. Para novos lotes, reutilizar o [workflow de extração](../.github/workflows/cotejo-estrutura.yml), o artefato `estrutura-csv` ou o [extrator local](../scripts/cotejo/LEIA-ME.md) e o [método de evidências](../scripts/cotejo/METODO-COTEJO-LACUNAS.md).
 
 O build da base gerou 94/94 páginas e o do lote gerou 99/99. Os dez testes unitários passaram. A porta estrita retornou 0. Playwright conferiu sete rotas em computador e iPhone 13. Nesta sessão o cache do npm foi apontado para `/tmp` porque o cache padrão não estava gravável. Validar o próximo lote localmente antes do envio remoto e agrupar as alterações num PR.
+
+Para repetir a porta estrita de E7–E11, usar o mesmo comando com os arquivos `OPOSICAO-VINCULO-ESTRUTURA.csv`, `OPOSICAO-VINCULO-MAPA-COTEJO.csv` e `OPOSICAO-VINCULO-REVISAO.json`. Build 104/104. O Playwright aceita `--rota` repetido para as cinco rotas da tabela e a rota do E1.
