@@ -1,0 +1,584 @@
+[
+  {
+    "artigo": "next-app/content/blog/recolha-dados-biometricos-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Reforma procedimental, identificação e biometria."
+    },
+    "pontos": [
+      {
+        "id": "i6-1",
+        "pergunta": "Que entidades podem recolher a biometria?",
+        "secao_concorrente": "8. Outras mudanças de procedimento",
+        "origem": "corpo",
+        "comparacao": "Identifica as duas formas legais e separa capacidade institucional de agenda efetiva.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/recolha-dados-biometricos-nacionalidade-portuguesa",
+        "secao": "Onde a recolha pode ocorrer?",
+        "resposta": "pessoal qualificado credenciado pelo IRN ou pela Direção-Geral dos Assuntos Consulares",
+        "condicao": "se a recolha está disponível num local indicado para a modalidade",
+        "passo": "verifique se a recolha está disponível num local indicado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 12.º-C, n.º 2"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica as duas formas legais e separa capacidade institucional de agenda efetiva.",
+        "diferencial": "A enumeração legal indica as estruturas possíveis"
+      },
+      {
+        "id": "i6-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência e a data de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i6-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência é tratada no guia da transição e em conteúdos de prova da entrega."
+      },
+      {
+        "id": "i6-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I3.",
+        "motivo": "A residência e a origem da submissão são comparadas no guia Brasil/Portugal."
+      },
+      {
+        "id": "i6-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito temporal é tratado no pilar de naturalização."
+      },
+      {
+        "id": "i6-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a D1.",
+        "motivo": "A elegibilidade por bisneto é tratada no pilar de descendência."
+      },
+      {
+        "id": "i6-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A revisão de vias e as suas regras de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i6-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço e modalidade está no pilar de prazos."
+      },
+      {
+        "id": "i6-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F2.",
+        "motivo": "Os fundamentos de nacionalidade por nascimento ficam no pilar de nascimento."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "biometria nacionalidade portugal onde recolha impressões 2026",
+      "url_alternativa": "https://www.albuquerquedias.pt/reflexoes/regulamentacao-lei-da-nacionalidade",
+      "comparacao_final": "A Cidadania e Visto e Albuquerque & Dias mencionam a mudança e a regulamentação. O guia distingue o dado, o órgão possível, a convocação e as condições de conservação ou eliminação.",
+      "ganhos": [
+        "i6-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-preparar-a-entrevista-no-irn-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Mudanças procedimentais e novos conhecimentos exigidos."
+    },
+    "pontos": [
+      {
+        "id": "i7-1",
+        "pergunta": "Como interpretar uma convocação individual de instrução?",
+        "secao_concorrente": "8. Outras mudanças de procedimento",
+        "origem": "corpo",
+        "comparacao": "Distingue a convocação de um requisito universal e dá ação concreta ao receber notificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-preparar-a-entrevista-no-irn-para-cidadania-portuguesa",
+        "secao": "Que ato a sua convocação descreve?",
+        "resposta": "prevê diligências necessárias à decisão e mecanismos de notificação",
+        "condicao": "em procedimentos abrangidos pelo art. 41.º",
+        "passo": "confirme com o serviço o ato, que elementos deve disponibilizar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719294",
+          "referencia": "Regulamento da Nacionalidade, art. 41.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a convocação de um requisito universal e dá ação concreta ao receber notificação.",
+        "diferencial": "A existência de diligência individual é compatível"
+      },
+      {
+        "id": "i7-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência e a data de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i7-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência é tratada no guia da transição e em conteúdos de prova da entrega."
+      },
+      {
+        "id": "i7-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I3.",
+        "motivo": "A residência e a origem da submissão são comparadas no guia Brasil/Portugal."
+      },
+      {
+        "id": "i7-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito temporal é tratado no pilar de naturalização."
+      },
+      {
+        "id": "i7-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a D1.",
+        "motivo": "A elegibilidade por bisneto é tratada no pilar de descendência."
+      },
+      {
+        "id": "i7-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A revisão de vias e as suas regras de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i7-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço e modalidade está no pilar de prazos."
+      },
+      {
+        "id": "i7-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F2.",
+        "motivo": "Os fundamentos de nacionalidade por nascimento ficam no pilar de nascimento."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "há entrevista irn nacionalidade convocação para prova",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/quem-tem-de-fazer-o-teste",
+      "comparacao_final": "A Cidadania e Visto analisa requisitos e o Exame Nacionalidade explica as vias sujeitas a prova. O guia acrescenta distinção entre prova, ato de identificação, presença consular e diligência de instrução.",
+      "ganhos": [
+        "i7-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-pagar-taxa-pedido-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Custos e meios de tramitação na nova lei."
+    },
+    "pontos": [
+      {
+        "id": "i8-1",
+        "pergunta": "Como conferir a cobrança no canal profissional?",
+        "secao_concorrente": "Quanto custa e quanto tempo leva em 2026",
+        "origem": "corpo",
+        "comparacao": "Associa ao canal o prazo e o comprovativo, com a consequência oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pagar-taxa-pedido-nacionalidade-portuguesa",
+        "secao": "Qual é o prazo do canal online?",
+        "resposta": "prevê pagamento dos encargos devidos no prazo de cinco dias",
+        "condicao": "pelos meios indicados no sistema",
+        "passo": "O mandatário deve confirmar a referência e a prova associada",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, art. 4.º"
+        },
+        "resultado": "supera",
+        "ganho": "Associa ao canal o prazo e o comprovativo, com a consequência oficial.",
+        "diferencial": "A emissão do comprovativo de submissão, o pagamento e o código de consulta são etapas diferentes"
+      },
+      {
+        "id": "i8-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência e a data de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i8-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência é tratada no guia da transição e em conteúdos de prova da entrega."
+      },
+      {
+        "id": "i8-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I3.",
+        "motivo": "A residência e a origem da submissão são comparadas no guia Brasil/Portugal."
+      },
+      {
+        "id": "i8-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito temporal é tratado no pilar de naturalização."
+      },
+      {
+        "id": "i8-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a D1.",
+        "motivo": "A elegibilidade por bisneto é tratada no pilar de descendência."
+      },
+      {
+        "id": "i8-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A revisão de vias e as suas regras de transição ficam no guia de alteração legislativa."
+      },
+      {
+        "id": "i8-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço e modalidade está no pilar de prazos."
+      },
+      {
+        "id": "i8-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F2.",
+        "motivo": "Os fundamentos de nacionalidade por nascimento ficam no pilar de nascimento."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "pagar taxa nacionalidade IRN correio cartão online prazo pagamento",
+      "url_alternativa": "https://www.eurodicas.com.br/cidadania-portuguesa/",
+      "comparacao_final": "Cidadania e Visto e Eurodicas apresentam valores e categorias. O nosso texto separa rubrica e meio de pagamento, distingue submissão de pagamento e dá um roteiro de confirmação por canal.",
+      "ganhos": [
+        "i8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/etapas-processo-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/fases-processo-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Fases de preparação, protocolo, análise, decisão e registo."
+    },
+    "pontos": [
+      {
+        "id": "i9-1",
+        "pergunta": "Quantas fases tem o processo de cidadania portuguesa no IRN em 2026?",
+        "secao_concorrente": "Quantas fases tem o processo de cidadania portuguesa no IRN em 2026?",
+        "origem": "csv",
+        "comparacao": "Liga a tabela de estados aos documentos e aos atos que podem ser confirmados no processo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/etapas-processo-nacionalidade-portuguesa",
+        "secao": "As quatro fases da consulta atual",
+        "resposta": "A Justiça identifica quatro fases para a consulta individual",
+        "condicao": "nos casos aplicáveis, consulta entidades externas",
+        "passo": "use a correspondência divulgada pela Justiça",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — estados e correspondência"
+        },
+        "resultado": "supera",
+        "ganho": "Liga a tabela de estados aos documentos e aos atos que podem ser confirmados no processo.",
+        "diferencial": "Uma mudança na forma de agrupar os estados pode alterar a leitura do ecrã"
+      },
+      {
+        "id": "i9-2",
+        "pergunta": "Como consultar o efeito de uma notificação durante a análise?",
+        "secao_concorrente": "O que acontece se o IRN enviar uma exigência durante a análise do processo?",
+        "origem": "corpo",
+        "comparacao": "Distingue insuficiência documental, pedido de esclarecimento e comunicação de fundamentos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/etapas-processo-nacionalidade-portuguesa",
+        "secao": "Verificação da documentação e do fundamento",
+        "resposta": "A documentação pode ser conferida quanto a identificação",
+        "condicao": "Se o serviço indica deficiência",
+        "passo": "Guarde a notificação e relacione cada resposta com a referência do pedido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719294",
+          "referencia": "Regulamento da Nacionalidade, art. 41.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue insuficiência documental, pedido de esclarecimento e comunicação de fundamentos.",
+        "diferencial": "uma peça em falta, uma versão diferente ou esclarecimento sobre o que já entregou"
+      },
+      {
+        "id": "i9-q1",
+        "pergunta": "Vale a Pena Contratar uma Assessoria Jurídica para Conduzir o Processo?",
+        "secao_concorrente": "Vale a Pena Contratar uma Assessoria Jurídica para Conduzir o Processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I2.",
+        "motivo": "A presença do mandatário é tratada no guia do canal profissional."
+      },
+      {
+        "id": "i9-q3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço e modalidade está no pilar de prazos."
+      },
+      {
+        "id": "i9-q4",
+        "pergunta": "Posso fazer o processo de cidadania portuguesa sozinho, sem advogado?",
+        "secao_concorrente": "Posso fazer o processo de cidadania portuguesa sozinho, sem advogado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1/I2.",
+        "motivo": "Os canais e a obrigatoriedade de online para mandatários pertencem aos guias de entrega."
+      },
+      {
+        "id": "i9-q5",
+        "pergunta": "O processo de cidadania portuguesa para neto passou por mudanças em 2026?",
+        "secao_concorrente": "O processo de cidadania portuguesa para neto passou por mudanças em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade e a prova por via de netos têm guia próprio."
+      },
+      {
+        "id": "i9-q6",
+        "pergunta": "O que acontece se o IRN enviar uma exigência durante a análise do processo?",
+        "secao_concorrente": "O que acontece se o IRN enviar uma exigência durante a análise do processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "A resposta a pedido de elementos terá guia próprio; I9 distingue a fase."
+      },
+      {
+        "id": "i9-q7",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "Os efeitos da cidadania pertencem ao pilar posterior à aprovação."
+      },
+      {
+        "id": "i9-q8",
+        "pergunta": "Bisneto de português tem direito à cidadania portuguesa após a nova lei de 2026?",
+        "secao_concorrente": "Bisneto de português tem direito à cidadania portuguesa após a nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a D1.",
+        "motivo": "A elegibilidade por bisneto é tratada no pilar de descendência."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quatro fases 7 antigas etapas nacionalidade portuguesa decisão registo",
+      "url_alternativa": "https://simula.pt/noticias/nacionalidade-consultar-estado-processo-2026/",
+      "comparacao_final": "A Cidadania e Visto e o Simula indicam as fases atuais e a correspondência. O nosso texto acrescenta a cronologia por canal, a distinção do estado profissional, a leitura de notificações e a prova do assento.",
+      "ganhos": [
+        "i9-1",
+        "i9-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-acompanhar-processo-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-consultar-processo-cidadania-irn",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Consulta, recuperação do código e interpretação de estados."
+    },
+    "pontos": [
+      {
+        "id": "i10-1",
+        "pergunta": "Não recebi o código de consulta. O que faço?",
+        "secao_concorrente": "Não recebi o código de consulta. O que faço?",
+        "origem": "csv",
+        "comparacao": "Identifica o que preparar antes do contacto, distingue o rastreio e explica que pedir o código é gratuito.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-acompanhar-processo-cidadania-portuguesa",
+        "secao": "Como pedir ajuda quando não tem o código",
+        "resposta": "A Linha de Registos e um Balcão da Nacionalidade constam das alternativas indicadas",
+        "condicao": "Se o dossier vai por correio",
+        "passo": "organize o nome, a modalidade, o canal, o momento de entrega",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça — consulta"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o que preparar antes do contacto, distingue o rastreio e explica que pedir o código é gratuito.",
+        "diferencial": "o rastreio pode indicar entrega antes de o serviço criar o processo"
+      },
+      {
+        "id": "i10-2",
+        "pergunta": "O código da área reservada e o estado público têm a mesma função?",
+        "secao_concorrente": "Onde conseguir o código de consulta",
+        "origem": "corpo",
+        "comparacao": "Explica por que Finalizado pode significar criação do processo e como confrontar as referências.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-acompanhar-processo-cidadania-portuguesa",
+        "secao": "Se surgiram dois estados diferentes",
+        "resposta": "O sistema de submissão profissional pode mostrar o estado do pedido antes ou durante a sua validação",
+        "condicao": "Se o mandatário indica «Finalizado»",
+        "passo": "Compare os sistemas e as referências antes de equiparar as palavras",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Servicos/Cidadao/Nacionalidade/Nacionalidade-online-perguntas-e-respostas",
+          "referencia": "IRN — estados da submissão profissional"
+        },
+        "resultado": "supera",
+        "ganho": "Explica por que Finalizado pode significar criação do processo e como confrontar as referências.",
+        "diferencial": "«Concluído» refere-se ao fim do pedido, com deferimento e registo ou recusa e arquivo"
+      },
+      {
+        "id": "i10-q1",
+        "pergunta": "Qual é o site para consultar o processo de nacionalidade portuguesa?",
+        "secao_concorrente": "Qual é o site para consultar o processo de nacionalidade portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "O local de consulta e a senha são tratados no guia de consulta."
+      },
+      {
+        "id": "i10-q3",
+        "pergunta": "Por que meu pedido de filho de português não aparece na consulta online?",
+        "secao_concorrente": "Por que meu pedido de filho de português não aparece na consulta online?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "As exclusões e a confirmação do código são tratadas no guia de consulta."
+      },
+      {
+        "id": "i10-q4",
+        "pergunta": "O que significa a fase \"Para decisão\"?",
+        "secao_concorrente": "O que significa a fase \"Para decisão\"?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I9.",
+        "motivo": "A interpretação formal do estado é tratada em I9."
+      },
+      {
+        "id": "i10-q5",
+        "pergunta": "Quanto tempo o processo fica em cada fase?",
+        "secao_concorrente": "Quanto tempo o processo fica em cada fase?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço e modalidade está no pilar de prazos."
+      },
+      {
+        "id": "i10-q6",
+        "pergunta": "Posso consultar o processo de outra pessoa?",
+        "secao_concorrente": "Posso consultar o processo de outra pessoa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "A consulta de processos distintos e a conservação do código pertencem a I10."
+      },
+      {
+        "id": "i10-q7",
+        "pergunta": "O processo foi deferido. O que faço agora?",
+        "secao_concorrente": "O processo foi deferido. O que faço agora?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "O registo e a identificação posteriores ao deferimento ficam detalhados no pilar próprio."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "código consulta nacionalidade portuguesa estado senha não chegou",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/consultar-o-processo-de-nacionalidade",
+      "comparacao_final": "A Cidadania e Visto e o Exame Nacionalidade já indicam como consultar a fase. O guia distingue as referências e os sistemas, orienta a confirmação de contacto e trata os limites da consulta perante notificações.",
+      "ganhos": [
+        "i10-1",
+        "i10-2"
+      ]
+    }
+  }
+]

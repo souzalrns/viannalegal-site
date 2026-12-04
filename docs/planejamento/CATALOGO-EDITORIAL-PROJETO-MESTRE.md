@@ -120,11 +120,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | I3 | Pedir a partir do Brasil ou a partir de Portugal: comparação | 2200 | P0 | 1 · Brasil, triagem inicial | Artigo existente ampliado para a preparação e entrega nos dois países. |
 | I4 | Consulados de Portugal no Brasil: lista, funções e jurisdição | 2000 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado para rede, ato e confirmação de jurisdição no posto. |
 | I5 | Presença pessoal no consulado: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Novo guia de presença, dispensa e distinção entre atos consulares. |
-| I6 | Recolha de dados biométricos: o que é e onde se faz | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I7 | Entrevista no IRN: existe? | 1400 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I8 | Como pagar a taxa do pedido | 1400 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I9 | Etapas do processo, do pedido à decisão | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I10 | Código de acompanhamento e consulta online do pedido | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| I6 | Recolha de dados biométricos: o que é e onde se faz | 1600 | P1 | 1 · Brasil, triagem inicial | Novo guia de recolha legal, dados, diligência e conservação. |
+| I7 | Entrevista no IRN: existe? | 1400 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado para distinguir diligências e entrevista geral. |
+| I8 | Como pagar a taxa do pedido | 1400 | P1 | 1 · Brasil, triagem inicial | Novo guia de pagamento e comprovativos por canal. |
+| I9 | Etapas do processo, do pedido à decisão | 2500 | P0 | 1 · Brasil, triagem inicial | Novo guia dos quatro estados e da instrução até decisão e registo. |
+| I10 | Código de acompanhamento e consulta online do pedido | 1800 | P0 | 1 · Brasil, triagem inicial | Guia existente revisto com código, notificações e canais de consulta. |
 | I11 | O que fazer se o IRN pedir documentos adicionais | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | I12 | Atualizar dados no processo (morada, contacto, estado civil) | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | I13 | Pedido de urgência no IRN: quando é possível | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
