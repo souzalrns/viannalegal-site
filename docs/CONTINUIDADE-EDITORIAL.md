@@ -124,9 +124,13 @@ O [PR #148](https://github.com/souzalrns/viannalegal-site/pull/148) foi integrad
 
 Três guias de rubricas e um pilar revisto. J4 ocupa a rota A7 e cumpre a meta superior de 3.500 palavras. O [relatório](planejamento/EMOLUMENTOS-CUSTOS-RELATORIO.md) e a [revisão](planejamento/EMOLUMENTOS-CUSTOS-REVISAO.json) dão as metas, as evidências e os dois «sim». A conferência no TJRJ sustenta o valor de referência anterior, antes do ISS. Foram resolvidas as dúvidas 102, 107 e 108.
 
+## J5–J10 e A8 · Prazos, pendências e transição
+
+O lote validado está na branch `editorial/lote-prazos-transicao`, sobre o merge `b9d805c75f9fc5420f0317c44d46ffda9c21c6b9` do [PR #149](https://github.com/souzalrns/viannalegal-site/pull/149). O [relatório J5–J10](planejamento/PRAZOS-TRANSICAO-RELATORIO.md) e a [revisão](planejamento/PRAZOS-TRANSICAO-REVISAO.json) identificam os seis destinos, metas, evidências e decisões. A dúvida 109 foi corrigida nos dois artigos que a originaram. A aplicação a expedições postais limítrofes em maio de 2026 permanece para análise individual pela advogada.
+
 ## Próximo bloco exato
 
-Trabalhar **J5–J10**. Conciliar J5 com o pilar A8 e usar os quadros do IRN e a tabela única já aprovada. J6 verifica os números oficiais de processos pendentes, com a data e o âmbito. J7 e J8 tratam atuação legítima e diagnóstico de atraso, reutilizando o guia de processos parados e apontando I13/I14 para urgência. Em J9 e J10 reaproveitar os artigos de lei no tempo e prova de apresentação, corrigir a segunda ocorrência da dúvida 109 depois de cotejar a redação da lei e as instruções oficiais e distinguir pendência de protocolo de residência. Manter a justiça da data de referência e o cutover como etapa própria.
+Trabalhar **K1–K5**. Conciliar K1 e K2 com o guia existente que cobre fundamentos e reação a indeferimento, separando o diagnóstico da intenção de recorrer. K3 trata a reapresentação e os efeitos da data do novo pedido. K4 deve ligar a orientação geral sobre oposição ao guia específico de casamento E7. K5 deve verificar o art. 12.º-A e os efeitos por modalidade, distinguindo nulidade, oposição e indeferimento. Depois seguir com K6–K10 e os restantes códigos pendentes no catálogo.
 
 ### Fontes e pendências jurídicas
 
@@ -184,3 +188,5 @@ Para I6–I10, usar `INSTRUCAO-ACOMPANHAMENTO-ESTRUTURA.csv`, `INSTRUCAO-ACOMPAN
 Para I11–I14, usar `NOTIFICACOES-URGENCIA-ESTRUTURA.csv`, `NOTIFICACOES-URGENCIA-MAPA-COTEJO.csv` e `NOTIFICACOES-URGENCIA-REVISAO.json`. Build 134/134. No Playwright, indicar as quatro rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-urgencia`.
 
 Para J1–J4, usar `EMOLUMENTOS-CUSTOS-ESTRUTURA.csv`, `EMOLUMENTOS-CUSTOS-MAPA-COTEJO.csv` e `EMOLUMENTOS-CUSTOS-REVISAO.json`. Build 137/137. No Playwright, indicar o pilar, três guias e o artigo de perguntas finais. Capturas em `/workspace/shared/downloads/viannalegal-emolumentos`.
+
+Para J5–J10 e A8, usar `PRAZOS-TRANSICAO-ESTRUTURA.csv`, `PRAZOS-TRANSICAO-MAPA-COTEJO.csv` e `PRAZOS-TRANSICAO-REVISAO.json`. Build 139/139. No Playwright, indicar os seis destinos do relatório e a rota de atribuição e aquisição. Capturas em `/workspace/shared/downloads/viannalegal-transicao`.

@@ -45,7 +45,7 @@ with sync_playwright() as playwright:
             assert '{{prazo:' not in page.locator('main').inner_text()
             schemas = [json.loads(value) for value in page.locator('script[type="application/ld+json"]').all_text_contents()]
             expected_type = 'BlogPosting' if path.startswith('/blog/') else 'Service'
-            if path == '/quanto-custa':
+            if path in {'/quanto-custa', '/prazos-e-acompanhamento'}:
                 expected_type = 'FAQPage'
             assert any(value.get('@type') == expected_type for value in schemas), path
             faq = [item['name'] for value in schemas if value.get('@type') == 'FAQPage' for item in value['mainEntity']]

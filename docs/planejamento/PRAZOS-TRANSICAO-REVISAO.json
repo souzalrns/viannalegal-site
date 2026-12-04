@@ -1,0 +1,655 @@
+[
+  {
+    "artigo": "next-app/content/prazos-e-acompanhamento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/prazos-registos-centrais-setembro-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Tabelas por serviço, proveniência e acompanhamento."
+    },
+    "pontos": [
+      {
+        "id": "j5-1",
+        "pergunta": "O que os números do quadro medem?",
+        "secao_concorrente": "O quadro de setembro de 2026 dos Registos Centrais",
+        "origem": "corpo",
+        "comparacao": "Distingue meses de espera observados de previsão individual.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/prazos-e-acompanhamento",
+        "secao": "Tempos de espera por via e por serviço",
+        "resposta": "São a distância entre o mês do quadro e a data dos pedidos",
+        "condicao": "A data em análise não é a data da decisão",
+        "passo": "consulte o processo individual",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, fases do processo"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue meses de espera observados de previsão individual.",
+        "diferencial": "Um travessão significa que a compilação não apresenta valor para aquela combinação"
+      },
+      {
+        "id": "j5-q1",
+        "pergunta": "Ainda não deu entrada?",
+        "secao_concorrente": "Ainda não deu entrada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1.",
+        "motivo": "O subtítulo é uma chamada comercial para quem ainda não requereu. O canal de apresentação pertence ao I1."
+      },
+      {
+        "id": "j5-q2",
+        "pergunta": "De onde vem o quadro de prazos dos Registos Centrais?",
+        "secao_concorrente": "De onde vem o quadro de prazos dos Registos Centrais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "A página compara a atribuição de proveniência no texto e assinala a falta da fonte primária, sem validar o quadro de setembro."
+      },
+      {
+        "id": "j5-q3",
+        "pergunta": "Quanto tempo está demorando a cidadania para neto nos Registos Centrais?",
+        "secao_concorrente": "Quanto tempo está demorando a cidadania para neto nos Registos Centrais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O pilar inclui netos, mas não confirma a fotografia de setembro da fonte secundária como estimativa atual."
+      },
+      {
+        "id": "j5-q4",
+        "pergunta": "O que significam \"Revogado\" e \"LO 1/26\" no quadro?",
+        "secao_concorrente": "O que significam \"Revogado\" e \"LO 1/26\" no quadro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A identificação dos regimes legais corresponde à análise dedicada da lei no tempo."
+      },
+      {
+        "id": "j5-q5",
+        "pergunta": "O Porto está mais rápido que os Registos Centrais?",
+        "secao_concorrente": "O Porto está mais rápido que os Registos Centrais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "A pergunta pressupõe simultaneidade dos quadros. O pilar delimita a comparação ao mesmo mês e modalidade."
+      },
+      {
+        "id": "j5-q6",
+        "pergunta": "Com que frequência o quadro é atualizado?",
+        "secao_concorrente": "Com que frequência o quadro é atualizado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O quadro é reproduzido por fonte secundária e a periodicidade do original não foi verificada."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "prazo nacionalidade portuguesa por via e serviço como ler quadro",
+      "url_alternativa": "https://voceportugues.com.br/cidadania-portuguesa-em-numeros/",
+      "comparacao_final": "Cidadania e Visto e Você Português organizam números por via. O pilar distingue período do quadro, data de consulta, atualização editorial, fase, data de análise e desfecho individual, e explicita os limites da fonte secundária.",
+      "ganhos": [
+        "j5-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/quantos-pedidos-nacionalidade-pendentes-irn.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/irn-acumula-690-mil-pedidos-de-nacionalidade-atrasos-aumentam-38-e-brasileiros-e",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Contagem por data e metodologia de comparação."
+    },
+    "pontos": [
+      {
+        "id": "j6-1",
+        "pergunta": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "secao_concorrente": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "origem": "csv",
+        "comparacao": "Explica por que o balanço público de 2025 não reproduz 38%.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/quantos-pedidos-nacionalidade-pendentes-irn",
+        "secao": "O número divulgado pela imprensa para junho de 2026",
+        "resposta": "690.480 processos pendentes em 30 de junho de 2026",
+        "condicao": "com base em dados fornecidos pelo Ministério da Justiça",
+        "passo": "evitar uma série anual construída com números cuja comparabilidade ainda precisa de confirmação",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Noticias-do-IRN/Nacionalidade-IRN-recebeu-mais-de-1-5-milhoes-de-pedidos-em-5-anos",
+          "referencia": "Balanço do IRN de 2025, comparador para a auditoria do denominador; a cifra de 2026 é mediada pela imprensa"
+        },
+        "resultado": "supera",
+        "ganho": "Explica por que o balanço público de 2025 não reproduz 38%.",
+        "diferencial": "Dividir 690.480 pelos 515.334 do balanço publicado pelo IRN e subtrair um dá aproximadamente 34%"
+      },
+      {
+        "id": "j6-2",
+        "pergunta": "O que o balanço publicado pelo IRN mede?",
+        "secao_concorrente": "O que os números do IRN revelam sobre os atrasos na fila em 2026",
+        "origem": "corpo",
+        "comparacao": "Mantém explícita a distinção entre as contagens.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/quantos-pedidos-nacionalidade-pendentes-irn",
+        "secao": "O que o IRN contou no balanço oficial",
+        "resposta": "515.334 pedidos de nacionalidade em análise em 30 de junho de 2025",
+        "condicao": "O balanço agrega pedidos de atribuição e de aquisição",
+        "passo": "mantenha juntos o número, o dia de referência e o universo contado",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Noticias-do-IRN/Nacionalidade-IRN-recebeu-mais-de-1-5-milhoes-de-pedidos-em-5-anos",
+          "referencia": "IRN, balanço de pedidos recebidos e em análise"
+        },
+        "resultado": "supera",
+        "ganho": "Mantém explícita a distinção entre as contagens.",
+        "diferencial": "Trata-se de uma posição da carteira de processos numa data determinada"
+      },
+      {
+        "id": "j6-q2",
+        "pergunta": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "secao_concorrente": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A redação aplicável é tratada no guia da transição e a prova no guia J10."
+      },
+      {
+        "id": "j6-q3",
+        "pergunta": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "secao_concorrente": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8/J5.",
+        "motivo": "A comparação entre Porto e Lisboa pertence ao pilar de prazos."
+      },
+      {
+        "id": "j6-q4",
+        "pergunta": "A naturalização por residência mudou para brasileiros?",
+        "secao_concorrente": "A naturalização por residência mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1/J9.",
+        "motivo": "Os requisitos da naturalização e a transição têm guias próprios."
+      },
+      {
+        "id": "j6-q5",
+        "pergunta": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "secao_concorrente": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J7/J8.",
+        "motivo": "A atuação legítima e o diagnóstico individual têm guias distintos da dimensão da fila."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quantos processos de nacionalidade pendentes IRN origens das cifras",
+      "url_alternativa": "https://observador.pt/2026/10/21/pedidos-de-nacionalidade-pendentes-ultrapassam-os-690-mil-um-quarto-pertence-a-imigrantes-que-vivem-em-portugal/",
+      "comparacao_final": "A Cidadania e Visto e as notícias divulgam o número de 2026. A ViannaLegal preserva os dois recortes e a cadeia de custódia da cifra, demonstra o problema do denominador de 38% e explica os indicadores adequados a cada pergunta.",
+      "ganhos": [
+        "j6-1",
+        "j6-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-acelerar-processo-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/irn-acumula-690-mil-pedidos-de-nacionalidade-atrasos-aumentam-38-e-brasileiros-e",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Diligência proporcional, urgência e avaliação judicial."
+    },
+    "pontos": [
+      {
+        "id": "j7-1",
+        "pergunta": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "secao_concorrente": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "origem": "csv",
+        "comparacao": "Oferece uma decisão por problema, com comprovativos a guardar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-acelerar-processo-nacionalidade-portuguesa",
+        "secao": "Comece pelo que está a causar a demora",
+        "resposta": "Confirmar a receção resolve uma falha de informação",
+        "condicao": "A prioridade ou a urgência dependem das situações e critérios do IRN",
+        "passo": "Escolha a ação a partir do que consegue demonstrar",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade",
+          "referencia": "Deliberação IRN de 20 de maio"
+        },
+        "resultado": "supera",
+        "ganho": "Oferece uma decisão por problema, com comprovativos a guardar.",
+        "diferencial": "Responder a uma exigência cumpre uma diligência"
+      },
+      {
+        "id": "j7-2",
+        "pergunta": "Como confirmar se o serviço recebeu o pedido?",
+        "secao_concorrente": "O que muda na prática para quem tem processo em andamento",
+        "origem": "corpo",
+        "comparacao": "Converte um contacto genérico numa diligência verificável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-acelerar-processo-nacionalidade-portuguesa",
+        "secao": "Depois de entregar, responda a cada diligência com uma referência verificável",
+        "resposta": "identifique o número do processo e associe cada anexo ao ponto a que se refere",
+        "condicao": "verifique se a notificação foi dirigida ao mandatário",
+        "passo": "use a prova de envio para perguntar se foram juntos ao processo",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, fase e notificação do processo"
+        },
+        "resultado": "supera",
+        "ganho": "Converte um contacto genérico numa diligência verificável.",
+        "diferencial": "Anote a data da notificação, o prazo indicado e a forma de responder"
+      },
+      {
+        "id": "j7-q1",
+        "pergunta": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "secao_concorrente": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J6.",
+        "motivo": "A carteira total tem guia de estatísticas com datas e fontes."
+      },
+      {
+        "id": "j7-q2",
+        "pergunta": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "secao_concorrente": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A redação aplicável é tratada no guia da transição e a prova no guia J10."
+      },
+      {
+        "id": "j7-q3",
+        "pergunta": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "secao_concorrente": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8/J5.",
+        "motivo": "A comparação entre Porto e Lisboa pertence ao pilar de prazos."
+      },
+      {
+        "id": "j7-q4",
+        "pergunta": "A naturalização por residência mudou para brasileiros?",
+        "secao_concorrente": "A naturalização por residência mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1/J9.",
+        "motivo": "Os requisitos da naturalização e a transição têm guias próprios."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como acelerar legalmente nacionalidade portuguesa sem atalho",
+      "url_alternativa": "https://dnbrasil.dn.pt/processos-de-nacionalidade-atrasados-veja-em-que-casos-possvel-pedir-urgncia",
+      "comparacao_final": "A Cidadania e Visto e o DN Brasil identificam a urgência. O guia decide primeiro qual ação resolve a causa da espera e separa diligência, urgência e tutela judicial.",
+      "ganhos": [
+        "j7-1",
+        "j7-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/irn-acumula-690-mil-pedidos-de-nacionalidade-atrasos-aumentam-38-e-brasileiros-e",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Triagem da última diligência e da fase individual."
+    },
+    "pontos": [
+      {
+        "id": "j8-1",
+        "pergunta": "Como localizar a etapa em que o pedido está parado?",
+        "secao_concorrente": "O que muda na prática para quem tem processo em andamento",
+        "origem": "corpo",
+        "comparacao": "Usa os comprovativos para saber qual diligência ainda precisa ser esclarecida.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos",
+        "secao": "Lista de verificação para localizar o atraso",
+        "resposta": "Se o processo estiver representado, confirme primeiro com o mandatário",
+        "condicao": "a via admite consulta online e quem recebeu o código",
+        "passo": "Registe os resultados junto aos documentos que os sustentam",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, estados e exceções de consulta"
+        },
+        "resultado": "supera",
+        "ganho": "Usa os comprovativos para saber qual diligência ainda precisa ser esclarecida.",
+        "diferencial": "Use esses elementos ao pedir confirmação da junção"
+      },
+      {
+        "id": "j8-q1",
+        "pergunta": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "secao_concorrente": "Quantos pedidos de nacionalidade estão pendentes no IRN em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J6.",
+        "motivo": "A carteira total tem guia de estatísticas com datas e fontes."
+      },
+      {
+        "id": "j8-q2",
+        "pergunta": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "secao_concorrente": "Quem tem processo aberto antes de maio de 2026 é afetado pelas novas regras da Lei da Nacionalidade?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A redação aplicável é tratada no guia da transição e a prova no guia J10."
+      },
+      {
+        "id": "j8-q3",
+        "pergunta": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "secao_concorrente": "Qual a diferença de prazo entre protocolar no Porto e em Lisboa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8/J5.",
+        "motivo": "A comparação entre Porto e Lisboa pertence ao pilar de prazos."
+      },
+      {
+        "id": "j8-q4",
+        "pergunta": "A naturalização por residência mudou para brasileiros?",
+        "secao_concorrente": "A naturalização por residência mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1/J9.",
+        "motivo": "Os requisitos da naturalização e a transição têm guias próprios."
+      },
+      {
+        "id": "j8-q5",
+        "pergunta": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "secao_concorrente": "Existe alguma forma de acelerar a análise de um processo parado no IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J7/J8.",
+        "motivo": "A atuação legítima e o diagnóstico individual têm guias distintos da dimensão da fila."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "processo nacionalidade parado há anos lista de verificação",
+      "url_alternativa": "https://dnbrasil.dn.pt/processos-de-nacionalidade-atrasados-veja-em-que-casos-possvel-pedir-urgncia",
+      "comparacao_final": "A Cidadania e Visto liga a espera ao quadro e o DN Brasil explica urgência. O guia permite diagnosticar primeiro receção, acesso, exigência, junção e registo.",
+      "ganhos": [
+        "j8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Regime de transição por espécie de procedimento e ato."
+    },
+    "pontos": [
+      {
+        "id": "j9-1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "comparacao": "Indica como passar do dia de corte para a verificação concreta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica",
+        "secao": "Como se lê a regra",
+        "resposta": "Aplica-se a Lei n.º 37/81 na redação anterior",
+        "condicao": "para um procedimento pendente a 19 de maio de 2026",
+        "passo": "verifique a prova de apresentação e o estado do procedimento na data de corte",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º"
+        },
+        "resultado": "supera",
+        "ganho": "Indica como passar do dia de corte para a verificação concreta.",
+        "diferencial": "Um pedido novo apresentado já na vigência do diploma segue a nova redação"
+      },
+      {
+        "id": "j9-2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "comparacao": "Oferece uma leitura dos números com distinção entre a redação aplicável e os efeitos da mudança.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica",
+        "secao": "Como se lê a regra",
+        "resposta": "aplica-se a Lei n.º 37/81",
+        "condicao": "Procedimento pendente a 19 de maio de 2026",
+        "passo": "verifique a prova de apresentação e o estado do procedimento na data de corte",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º"
+        },
+        "resultado": "supera",
+        "ganho": "Oferece uma leitura dos números com distinção entre a redação aplicável e os efeitos da mudança.",
+        "diferencial": "aplica-se a Lei n.º 37/81 na redação anterior"
+      },
+      {
+        "id": "j9-3",
+        "pergunta": "O tempo de residência substitui a existência de processo pendente?",
+        "secao_concorrente": "1. Naturalização por residência: prazo sobe de 5 para 7 anos (brasileiros)",
+        "origem": "corpo",
+        "comparacao": "Distingue a verificação de elegibilidade da aplicação do regime transitório.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica",
+        "secao": "Tinha residência suficiente pela lei anterior e ainda preparava o pedido",
+        "resposta": "O artigo 7.º, n.º 2, refere-se a procedimentos administrativos pendentes de nacionalidade",
+        "condicao": "A data em que completou um período de residência ou pediu um título pertence ao histórico da residência",
+        "passo": "confira o fundamento legal, as datas dos títulos e a regra de contagem aplicável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 6.º e 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a verificação de elegibilidade da aplicação do regime transitório.",
+        "diferencial": "a regra de contagem aplicável"
+      },
+      {
+        "id": "j9-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade por descendência é tratada no guia de netos."
+      },
+      {
+        "id": "j9-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A forma de contar a residência pertence ao G2."
+      },
+      {
+        "id": "j9-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade por descendência é tratada no guia de netos."
+      },
+      {
+        "id": "j9-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G7.",
+        "motivo": "A via histórica e a revogação para pedidos novos são tratadas no G7."
+      },
+      {
+        "id": "j9-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "Os requisitos próprios de aquisição por casamento ficam no E1."
+      },
+      {
+        "id": "j9-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "A nacionalidade de filho nascido em Portugal é tratada no F1."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "que lei se aplica pedido pendente 19 maio 2026 nacionalidade",
+      "url_alternativa": "https://defesalegal.pt/servicos/nacionalidade-residencia/",
+      "comparacao_final": "Cidadania e Visto e DefesaLegal descrevem a salvaguarda do pedido pendente. O artigo distingue prova, tramitação, nova apresentação e residência suficiente da existência de procedimento.",
+      "ganhos": [
+        "j9-1",
+        "j9-2",
+        "j9-3"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Submissão, expedição, receção e referências por canal."
+    },
+    "pontos": [
+      {
+        "id": "j10-1",
+        "pergunta": "Que prova ajuda a identificar a data de submissão?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "corpo",
+        "comparacao": "Identifica o evento preciso a procurar nos documentos de entrada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026",
+        "secao": "O que o IRN informa para pedidos online",
+        "resposta": "será considerada a data de submissão do pedido na plataforma online",
+        "condicao": "para efeitos de aplicação das alterações à Lei da Nacionalidade",
+        "passo": "a data de submissão do pedido na plataforma online",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Noticias-do-IRN/Pedidos-de-Nacionalidade-submetidos-online",
+          "referencia": "IRN, aviso sobre a plataforma online"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o evento preciso a procurar nos documentos de entrada.",
+        "diferencial": "houve um aumento muito grande de pedidos submetidos online"
+      },
+      {
+        "id": "j10-2",
+        "pergunta": "Que prova guardar no correio de maio de 2026?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "corpo",
+        "comparacao": "Confirma o contexto da indicação postal, em vez de a transportar para a norma transitória de 2026.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-provar-o-protocolo-antes-de-19-de-maio-de-2026",
+        "secao": "Pedidos por correio: guarde a expedição e a receção",
+        "resposta": "reúna as duas datas e peça apreciação da pendência no caso concreto",
+        "condicao": "as medidas ali descritas foram noticiadas em agosto de 2022",
+        "passo": "Escreva separadamente as datas de expedição, entrega, abertura de processo e atribuição de número",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Noticias-do-IRN/IRN-reforca-atendimento-presencial-para-rececao-de-pedidos-de-nacionalidade",
+          "referencia": "IRN, anúncio histórico sobre a apresentação por correio"
+        },
+        "resultado": "supera",
+        "ganho": "Confirma o contexto da indicação postal, em vez de a transportar para a norma transitória de 2026.",
+        "diferencial": "Use o aviso como referência histórica sobre a entrega"
+      },
+      {
+        "id": "j10-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "O guia J9 responde pela regra de transição; J10 fica com a prova de apresentação por canal."
+      },
+      {
+        "id": "j10-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A regra da lei no tempo é tratada no J9 e o protocolo no J10."
+      },
+      {
+        "id": "j10-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade por descendência é tratada no guia de netos."
+      },
+      {
+        "id": "j10-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A forma de contar a residência pertence ao G2."
+      },
+      {
+        "id": "j10-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade por descendência é tratada no guia de netos."
+      },
+      {
+        "id": "j10-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G7.",
+        "motivo": "A via histórica e a revogação para pedidos novos são tratadas no G7."
+      },
+      {
+        "id": "j10-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "Os requisitos próprios de aquisição por casamento ficam no E1."
+      },
+      {
+        "id": "j10-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "A nacionalidade de filho nascido em Portugal é tratada no F1."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como provar protocolo pedido nacionalidade antes 19 maio 2026",
+      "url_alternativa": "https://defesalegal.pt/servicos/nacionalidade-residencia/",
+      "comparacao_final": "As referências cobrem a salvaguarda legal. O guia identifica os documentos que provam cada evento e data o aviso postal de 2022 através da publicação contemporânea.",
+      "ganhos": [
+        "j10-1",
+        "j10-2"
+      ]
+    }
+  }
+]
