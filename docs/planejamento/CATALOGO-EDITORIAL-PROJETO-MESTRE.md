@@ -139,11 +139,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | J8 | Processo parado há anos: lista de verificação | 2000 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado com lista de verificação. |
 | J9 | Pedidos feitos antes de 19 de maio de 2026: que lei se aplica | 2200 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado com cenários da transição e fonte oficial. |
 | J10 | Como provar a data do pedido (protocolo) | 1800 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado com prova de apresentação por canal. |
-| K1 | Por que a cidadania portuguesa é indeferida | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K2 | Como recorrer do indeferimento | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K3 | Posso pedir de novo depois de um indeferimento? | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K4 | Oposição à aquisição da nacionalidade (artigos 9.º e 10.º) | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K5 | Nulidade da nacionalidade: documentos falsos e falsas declarações | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| K1 | Por que a cidadania portuguesa é indeferida | 2200 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado para diagnóstico de formalidades, prova e requisitos. |
+| K2 | Como recorrer do indeferimento | 2200 | P1 | 1 · Brasil, triagem inicial | Novo guia de prazos, reação administrativa, ação judicial e notificação. |
+| K3 | Posso pedir de novo depois de um indeferimento? | 1400 | P2 | 1 · Brasil, triagem inicial | Novo guia de reapresentação, nova data, requisitos e comparação da prova. |
+| K4 | Oposição à aquisição da nacionalidade (artigos 9.º e 10.º) | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia geral de oposição e tramitação, ligado ao recorte de casamento E7. |
+| K5 | Nulidade da nacionalidade: documentos falsos e falsas declarações | 1600 | P1 | 1 · Brasil, triagem inicial | Novo guia do art. 12.º-A, apatridia, atos de registo e consolidação. |
 | K6 | Consolidação da nacionalidade ao fim de 10 anos | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | K7 | Perda da nacionalidade portuguesa: casos previstos | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | K8 | Renúncia à nacionalidade portuguesa | 1000 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

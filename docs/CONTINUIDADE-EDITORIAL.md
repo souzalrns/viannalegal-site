@@ -126,11 +126,15 @@ Três guias de rubricas e um pilar revisto. J4 ocupa a rota A7 e cumpre a meta s
 
 ## J5–J10 e A8 · Prazos, pendências e transição
 
-O lote validado está na branch `editorial/lote-prazos-transicao`, sobre o merge `b9d805c75f9fc5420f0317c44d46ffda9c21c6b9` do [PR #149](https://github.com/souzalrns/viannalegal-site/pull/149). O [relatório J5–J10](planejamento/PRAZOS-TRANSICAO-RELATORIO.md) e a [revisão](planejamento/PRAZOS-TRANSICAO-REVISAO.json) identificam os seis destinos, metas, evidências e decisões. A dúvida 109 foi corrigida nos dois artigos que a originaram. A aplicação a expedições postais limítrofes em maio de 2026 permanece para análise individual pela advogada.
+O [PR #150](https://github.com/souzalrns/viannalegal-site/pull/150) foi integrado na main no commit `5c0c2f8d1ae4c1009954cf1607b7582cc59e1bd0`, após build 139/139, dez testes, 11 verificações estritas, 33 exclusões justificadas, sete rotas em computador e iPhone e três checks do Vercel. O [relatório J5–J10](planejamento/PRAZOS-TRANSICAO-RELATORIO.md) e a [revisão](planejamento/PRAZOS-TRANSICAO-REVISAO.json) identificam os seis destinos, metas, evidências e decisões. A dúvida 109 foi corrigida nos dois artigos que a originaram. A aplicação a expedições postais limítrofes em maio de 2026 permanece para análise individual pela advogada.
+
+## K1–K5 · Indeferimento, reação, oposição e nulidade
+
+O lote validado está na branch `editorial/lote-indeferimentos`. Foram corrigidas a referência ao prazo judicial no guia existente e as relações entre notificação administrativa, citação, decisão e registo. O [relatório](planejamento/INDEFERIMENTOS-OPOSICAO-RELATORIO.md) e a [revisão](planejamento/INDEFERIMENTOS-OPOSICAO-REVISAO.json) registam as metas, evidências, cotejo estrito e testes.
 
 ## Próximo bloco exato
 
-Trabalhar **K1–K5**. Conciliar K1 e K2 com o guia existente que cobre fundamentos e reação a indeferimento, separando o diagnóstico da intenção de recorrer. K3 trata a reapresentação e os efeitos da data do novo pedido. K4 deve ligar a orientação geral sobre oposição ao guia específico de casamento E7. K5 deve verificar o art. 12.º-A e os efeitos por modalidade, distinguindo nulidade, oposição e indeferimento. Depois seguir com K6–K10 e os restantes códigos pendentes no catálogo.
+Trabalhar **K6–K10**. K6 verifica a boa-fé, o marco de contagem e a decisão de consolidação; ligar ao art. 12.º-A tratado no K5. K7 concilia perda com o guia de reaquisição já publicado, distinguindo declaração, nulidade e contextos históricos. K8 trata especificamente a declaração de renúncia e a prova de outra nacionalidade. K9 aprofunda os n.os 14–16 do art. 6.º e o papel do Ministério Público. K10 distingue as causas de suspensão, incluindo autenticidade e apreciação de antecedentes, com as redações aplicáveis e sem transportar automaticamente o regulamento anterior à lei de 2026.
 
 ### Fontes e pendências jurídicas
 
@@ -190,3 +194,5 @@ Para I11–I14, usar `NOTIFICACOES-URGENCIA-ESTRUTURA.csv`, `NOTIFICACOES-URGENC
 Para J1–J4, usar `EMOLUMENTOS-CUSTOS-ESTRUTURA.csv`, `EMOLUMENTOS-CUSTOS-MAPA-COTEJO.csv` e `EMOLUMENTOS-CUSTOS-REVISAO.json`. Build 137/137. No Playwright, indicar o pilar, três guias e o artigo de perguntas finais. Capturas em `/workspace/shared/downloads/viannalegal-emolumentos`.
 
 Para J5–J10 e A8, usar `PRAZOS-TRANSICAO-ESTRUTURA.csv`, `PRAZOS-TRANSICAO-MAPA-COTEJO.csv` e `PRAZOS-TRANSICAO-REVISAO.json`. Build 139/139. No Playwright, indicar os seis destinos do relatório e a rota de atribuição e aquisição. Capturas em `/workspace/shared/downloads/viannalegal-transicao`.
+
+Para K1–K5, usar `INDEFERIMENTOS-OPOSICAO-ESTRUTURA.csv`, `INDEFERIMENTOS-OPOSICAO-MAPA-COTEJO.csv` e `INDEFERIMENTOS-OPOSICAO-REVISAO.json`. Build 143/143. No Playwright, indicar os cinco destinos e E7. Capturas em `/workspace/shared/downloads/viannalegal-indeferimentos`.
