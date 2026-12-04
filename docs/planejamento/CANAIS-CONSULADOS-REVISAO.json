@@ -1,0 +1,637 @@
+[
+  {
+    "artigo": "next-app/content/blog/onde-pedir-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Entrega por modalidade e erros de encaminhamento."
+    },
+    "pontos": [
+      {
+        "id": "i1-1",
+        "pergunta": "Como confirmar o destino e os comprovativos do correio?",
+        "secao_concorrente": "4. Escolha equivocada do local de entrega",
+        "origem": "corpo",
+        "comparacao": "Distingue expedição, entrega, confirmação de entrada e consulta do procedimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/onde-pedir-nacionalidade-portuguesa",
+        "secao": "Como confirmar pagamento e receção no correio",
+        "resposta": "O serviço indica remessa por correio registado e envio de código de consulta",
+        "condicao": "Quando prevê pagamento por cartão",
+        "passo": "Compare a instrução com a minuta e guarde o comprovativo no dossier que vai remeter",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-nacionalidade-por-correio",
+          "referencia": "Portal da Justiça — pedido por correio"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue expedição, entrega, confirmação de entrada e consulta do procedimento.",
+        "diferencial": "Anote a data de expedição, a data de entrega e qualquer comunicação posterior"
+      },
+      {
+        "id": "i1-q1",
+        "pergunta": "Por que as filas estão tão longas?",
+        "secao_concorrente": "Por que as filas estão tão longas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence à tabela de prazos."
+      },
+      {
+        "id": "i1-q2",
+        "pergunta": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "secao_concorrente": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I2.",
+        "motivo": "A pergunta comercial tem por âmbito a decisão de contratar; I2 explica a apresentação profissional."
+      },
+      {
+        "id": "i1-q3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação é tratado na tabela de prazos."
+      },
+      {
+        "id": "i1-q4",
+        "pergunta": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "secao_concorrente": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C.",
+        "motivo": "O fundamento pertence à atribuição por descendência."
+      },
+      {
+        "id": "i1-q5",
+        "pergunta": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "secao_concorrente": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "As alterações de cada via são tratadas no guia geral da reforma."
+      },
+      {
+        "id": "i1-q6",
+        "pergunta": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "secao_concorrente": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I3.",
+        "motivo": "A comparação entre apresentar a partir do Brasil e em Portugal pertence a I3."
+      },
+      {
+        "id": "i1-q7",
+        "pergunta": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "secao_concorrente": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a H8.",
+        "motivo": "A obtenção de certidões é tratada no guia de registos."
+      },
+      {
+        "id": "i1-q8",
+        "pergunta": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "secao_concorrente": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A diferença geral entre atribuição e naturalização pertence à triagem por via."
+      },
+      {
+        "id": "i1-q9",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "Os efeitos depois do registo são tratados no pilar pós-aprovação."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "onde pedir nacionalidade balcão correio online consulado portugal",
+      "url_alternativa": "https://www.eurodicas.com.br/cidadania-portuguesa/",
+      "comparacao_final": "A Cidadania e Visto e Eurodicas apresentam os canais. O guia acrescenta a conferência da ficha de modalidade e separa assinatura, prova de pagamento, receção e consulta.",
+      "ganhos": [
+        "i1-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/pedido-online-nacionalidade-portuguesa-advogado.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Submissão eletrónica e mandato; leitura complementar da assessoria à distância."
+    },
+    "pontos": [
+      {
+        "id": "i2-1",
+        "pergunta": "O que confirma a data de apresentação pelo mandatário?",
+        "secao_concorrente": "Passo a passo: como funciona o processo de cidadania portuguesa na prática",
+        "origem": "corpo",
+        "comparacao": "Dá o critério da submissão válida e a prova que deve ser preservada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedido-online-nacionalidade-portuguesa-advogado",
+        "secao": "O que prova que o pedido foi submetido?",
+        "resposta": "a submissão válida à emissão de comprovativo eletrónico pelo sistema",
+        "condicao": "por referência à hora de Portugal continental",
+        "passo": "Guarde o ficheiro com a referência do pedido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, art. 3.º, n.º 4"
+        },
+        "resultado": "supera",
+        "ganho": "Dá o critério da submissão válida e a prova que deve ser preservada.",
+        "diferencial": "conserve também as comunicações de receção"
+      },
+      {
+        "id": "i2-2",
+        "pergunta": "Que originais ainda devem ser remetidos?",
+        "secao_concorrente": "Passo a passo: como funciona o processo de cidadania portuguesa na prática",
+        "origem": "corpo",
+        "comparacao": "Indica a modalidade, o destinatário e a separação da prova digital e postal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedido-online-nacionalidade-portuguesa-advogado",
+        "secao": "Quando se enviam originais por correio?",
+        "resposta": "remeter os originais de documentos emitidos por autoridades estrangeiras",
+        "condicao": "Nos pedidos de atribuição",
+        "passo": "Guarde o comprovativo da remessa junto do comprovativo digital",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/344-2023-224080873",
+          "referencia": "Portaria n.º 344/2023, art. 3.º, n.º 5"
+        },
+        "resultado": "supera",
+        "ganho": "Indica a modalidade, o destinatário e a separação da prova digital e postal.",
+        "diferencial": "ao serviço que tramita o processo no prazo de cinco dias"
+      },
+      {
+        "id": "i2-q1",
+        "pergunta": "Por que as filas estão tão longas?",
+        "secao_concorrente": "Por que as filas estão tão longas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence à tabela de prazos."
+      },
+      {
+        "id": "i2-q2",
+        "pergunta": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "secao_concorrente": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I2.",
+        "motivo": "A pergunta comercial tem por âmbito a decisão de contratar; I2 explica a apresentação profissional."
+      },
+      {
+        "id": "i2-q3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação é tratado na tabela de prazos."
+      },
+      {
+        "id": "i2-q4",
+        "pergunta": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "secao_concorrente": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C.",
+        "motivo": "O fundamento pertence à atribuição por descendência."
+      },
+      {
+        "id": "i2-q5",
+        "pergunta": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "secao_concorrente": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "As alterações de cada via são tratadas no guia geral da reforma."
+      },
+      {
+        "id": "i2-q6",
+        "pergunta": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "secao_concorrente": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I3.",
+        "motivo": "A comparação entre apresentar a partir do Brasil e em Portugal pertence a I3."
+      },
+      {
+        "id": "i2-q7",
+        "pergunta": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "secao_concorrente": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a H8.",
+        "motivo": "A obtenção de certidões é tratada no guia de registos."
+      },
+      {
+        "id": "i2-q8",
+        "pergunta": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "secao_concorrente": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A diferença geral entre atribuição e naturalização pertence à triagem por via."
+      },
+      {
+        "id": "i2-q9",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "Os efeitos depois do registo são tratados no pilar pós-aprovação."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nacionalidade online advogado originais comprovativo portugal",
+      "url_alternativa": "https://irn.justica.gov.pt/Servicos/Cidadao/Nacionalidade/Nacionalidade-online-perguntas-e-respostas",
+      "comparacao_final": "O guia concorrente explica a habilitação e o IRN o funcionamento. O nosso texto acrescenta, por etapa, quais comprovativos comprovam submissão, pagamento e remessa e especifica a exceção à dispensa de suporte em papel.",
+      "ganhos": [
+        "i2-1",
+        "i2-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Prática a partir do Brasil, travel e escolha de canal."
+    },
+    "pontos": [
+      {
+        "id": "i3-1",
+        "pergunta": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "secao_concorrente": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "origem": "csv",
+        "comparacao": "Compara a logística em ambos os países e mantém a mesma elegibilidade para o fundamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens",
+        "secao": "Como muda a preparação quando está em cada país?",
+        "resposta": "Uma pessoa pode estar no Brasil e enviar peças para Portugal quando o perfil aceita correio",
+        "condicao": "quando o perfil aceita correio",
+        "passo": "anote onde consegue obter e confirmar os documentos",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-portuguesa",
+          "referencia": "Portal da Justiça — nacionalidade portuguesa"
+        },
+        "resultado": "supera",
+        "ganho": "Compara a logística em ambos os países e mantém a mesma elegibilidade para o fundamento.",
+        "diferencial": "confirme referências ou acesso ao serviço que as disponibiliza"
+      },
+      {
+        "id": "i3-2",
+        "pergunta": "Como saber se preciso de autorização ou assinatura no meu canal?",
+        "secao_concorrente": "Passo a passo: como funciona o processo de cidadania portuguesa na prática",
+        "origem": "corpo",
+        "comparacao": "Separa presença, assinatura e envio de originais entre três canais.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedir-cidadania-no-brasil-ou-em-portugal-vantagens-e-desvantagens",
+        "secao": "Qual é a diferença entre presença para assinar e deslocação para iniciar?",
+        "resposta": "a declaração de nacionalidade perante o agente tem a regra específica do art. 17.º",
+        "condicao": "No correio, confirme se o formulário exige assinatura reconhecida",
+        "passo": "confirme como o pedido é apresentado online",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 17.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa presença, assinatura e envio de originais entre três canais.",
+        "diferencial": "A autenticação, o envio e a prática da declaração são etapas distintas"
+      },
+      {
+        "id": "i3-q1",
+        "pergunta": "Por que as filas estão tão longas?",
+        "secao_concorrente": "Por que as filas estão tão longas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação pertence à tabela de prazos."
+      },
+      {
+        "id": "i3-q2",
+        "pergunta": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "secao_concorrente": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I2.",
+        "motivo": "A pergunta comercial tem por âmbito a decisão de contratar; I2 explica a apresentação profissional."
+      },
+      {
+        "id": "i3-q3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de tramitação é tratado na tabela de prazos."
+      },
+      {
+        "id": "i3-q4",
+        "pergunta": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "secao_concorrente": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C.",
+        "motivo": "O fundamento pertence à atribuição por descendência."
+      },
+      {
+        "id": "i3-q5",
+        "pergunta": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "secao_concorrente": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "As alterações de cada via são tratadas no guia geral da reforma."
+      },
+      {
+        "id": "i3-q7",
+        "pergunta": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "secao_concorrente": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a H8.",
+        "motivo": "A obtenção de certidões é tratada no guia de registos."
+      },
+      {
+        "id": "i3-q8",
+        "pergunta": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "secao_concorrente": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A diferença geral entre atribuição e naturalização pertence à triagem por via."
+      },
+      {
+        "id": "i3-q9",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "Os efeitos depois do registo são tratados no pilar pós-aprovação."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "pedir nacionalidade Brasil ou Portugal precisa viajar onde documentos",
+      "url_alternativa": "https://www.eurodicas.com.br/cidadania-portuguesa/",
+      "comparacao_final": "A Cidadania e Visto explica os canais à distância, e Eurodicas orienta o primeiro pedido. O artigo compara obtenção, assinatura, deslocação e acompanhamento usando cenários de filiação, descendência e morada.",
+      "ganhos": [
+        "i3-1",
+        "i3-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/consulados-portugueses-no-brasil",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Lista, alteração da rede, serviços, honorários e agenda. Cotejo adicional com páginas de São Paulo e Salvador."
+    },
+    "pontos": [
+      {
+        "id": "i4-1",
+        "pergunta": "Como saber qual consulado de Portugal atende meu estado?",
+        "secao_concorrente": "Como saber qual consulado de Portugal atende meu estado?",
+        "origem": "csv",
+        "comparacao": "Orienta atualização depois da reforma e confirmação pelo ato e domicílio com a fonte oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve",
+        "secao": "Como confirmar o posto responsável pelo seu domicílio",
+        "resposta": "confirme a área de competência pelo domicílio declarado e pelo ato",
+        "condicao": "Se vive numa cidade distante da sede",
+        "passo": "Na página do posto, procure a indicação da área consular",
+        "fonte": {
+          "url": "https://portaldascomunidades.mne.gov.pt/pt/rede-consular/america/brasil",
+          "referencia": "Portal das Comunidades — rede consular no Brasil"
+        },
+        "resultado": "supera",
+        "ganho": "Orienta atualização depois da reforma e confirmação pelo ato e domicílio com a fonte oficial.",
+        "diferencial": "compare a designação e os contactos com o portal atual"
+      },
+      {
+        "id": "i4-2",
+        "pergunta": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "secao_concorrente": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "origem": "csv",
+        "comparacao": "Aponta o fundamento de autorização em vez de uma capacidade uniforme para honorários.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve",
+        "secao": "Consulado honorário e presença consular",
+        "resposta": "pode estar autorizado a exercer determinados atos nas condições do Regulamento Consular",
+        "condicao": "Para a presença física do art. 17.º",
+        "passo": "Verifique que serviço está anunciado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790",
+          "referencia": "Regulamento Consular"
+        },
+        "resultado": "supera",
+        "ganho": "Aponta o fundamento de autorização em vez de uma capacidade uniforme para honorários.",
+        "diferencial": "confirme a diligência com o órgão do canal que efetivamente receberá a declaração"
+      },
+      {
+        "id": "i4-3",
+        "pergunta": "Em que fonte se confirma a alteração da categoria de posto?",
+        "secao_concorrente": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "origem": "corpo",
+        "comparacao": "Liga a designação nova ao ato oficial e delimita o seu alcance territorial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/consulado-de-portugal-no-brasil-onde-fica-e-para-que-serve",
+        "secao": "Como confirmar o posto responsável pelo seu domicílio",
+        "resposta": "a extinção do Vice-Consulado de Belém do Pará e a sua elevação a Consulado",
+        "condicao": "Para saber qual posto recebe o seu ato",
+        "passo": "use também a orientação territorial publicada",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/despacho/1456-2026-1038982229",
+          "referencia": "Despacho n.º 1456/2026"
+        },
+        "resultado": "supera",
+        "ganho": "Liga a designação nova ao ato oficial e delimita o seu alcance territorial.",
+        "diferencial": "A informação sobre a mudança de categoria ajuda a confirmar a designação atual"
+      },
+      {
+        "id": "i4-q1",
+        "pergunta": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "secao_concorrente": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A reforma da rede e a designação dos postos constam do guia de consulados."
+      },
+      {
+        "id": "i4-q3",
+        "pergunta": "Posso pedir visto para Portugal diretamente no consulado?",
+        "secao_concorrente": "Posso pedir visto para Portugal diretamente no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "O pedido de visto tem finalidade e instrução diferentes da nacionalidade."
+      },
+      {
+        "id": "i4-q4",
+        "pergunta": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "secao_concorrente": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "O guia indica como verificar se o posto recebe a modalidade."
+      },
+      {
+        "id": "i4-q5",
+        "pergunta": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "secao_concorrente": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A identificação de um meio de marcação depende da instrução do posto e do ato."
+      },
+      {
+        "id": "i4-q6",
+        "pergunta": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "secao_concorrente": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A jurisdição individual deve ser confirmada no posto; a matriz nacional permanece em A10-JUR-01."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "consulados Portugal Brasil jurisdição por estado ato nacionalidade",
+      "url_alternativa": "https://portaldascomunidades.mne.gov.pt/pt/rede-consular/america/brasil",
+      "comparacao_final": "O concorrente publica uma tabela nacional e páginas regionais. O nosso artigo usa a rede e os atos oficiais confirmados, explica quando uma tabela comercial não resolve a competência do ato e dá instruções objetivas para confirmar a jurisdição.",
+      "ganhos": [
+        "i4-1",
+        "i4-2",
+        "i4-3"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/presenca-pessoal-consulado-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/consulados-portugueses-no-brasil",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Atos de nacionalidade e presença no consulado, com confronto do caso São Paulo."
+    },
+    "pontos": [
+      {
+        "id": "i5-1",
+        "pergunta": "O que precisa ser demonstrado para pedir a dispensa de presença?",
+        "secao_concorrente": "Atos de registro civil e nacionalidade",
+        "origem": "corpo",
+        "comparacao": "Dá as duas condições cumulativas e a pergunta concreta a enviar à autoridade competente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/presenca-pessoal-consulado-nacionalidade-portuguesa",
+        "secao": "Em que condições há dispensa?",
+        "resposta": "impossibilidade física prolongada ou permanente, devidamente comprovada",
+        "condicao": "que não seja possível a deslocação de agente diplomático ou consular",
+        "passo": "contacte o posto antes do agendamento para identificar como documentar o impedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 17.º, n.º 2"
+        },
+        "resultado": "supera",
+        "ganho": "Dá as duas condições cumulativas e a pergunta concreta a enviar à autoridade competente.",
+        "diferencial": "como será avaliada a possibilidade de recolha"
+      },
+      {
+        "id": "i5-q1",
+        "pergunta": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "secao_concorrente": "O que mudou na rede de consulados portugueses no Brasil em 2025–2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A reforma da rede e a designação dos postos constam do guia de consulados."
+      },
+      {
+        "id": "i5-q2",
+        "pergunta": "Como saber qual consulado de Portugal atende meu estado?",
+        "secao_concorrente": "Como saber qual consulado de Portugal atende meu estado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A área territorial e o ato disponível pertencem à verificação de posto."
+      },
+      {
+        "id": "i5-q3",
+        "pergunta": "Posso pedir visto para Portugal diretamente no consulado?",
+        "secao_concorrente": "Posso pedir visto para Portugal diretamente no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "O pedido de visto tem finalidade e instrução diferentes da nacionalidade."
+      },
+      {
+        "id": "i5-q4",
+        "pergunta": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "secao_concorrente": "Posso fazer a inscrição de cidadania portuguesa para filho de português no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "O guia indica como verificar se o posto recebe a modalidade."
+      },
+      {
+        "id": "i5-q5",
+        "pergunta": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "secao_concorrente": "O que é a Chave Móvel Digital e preciso dela para agendar no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A identificação de um meio de marcação depende da instrução do posto e do ato."
+      },
+      {
+        "id": "i5-q6",
+        "pergunta": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "secao_concorrente": "Quais estados do Brasil ficaram sem consulado português próprio?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A jurisdição individual deve ser confirmada no posto; a matriz nacional permanece em A10-JUR-01."
+      },
+      {
+        "id": "i5-q7",
+        "pergunta": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "secao_concorrente": "Consulados honorários oferecem os mesmos serviços que consulados-gerais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A distinção de competências consulares fica no guia de postos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "presença pessoal declaração nacionalidade consulado Portugal dispensa",
+      "url_alternativa": "https://www.eurodicas.com.br/cidadania-portuguesa/",
+      "comparacao_final": "Cidadania e Visto e Eurodicas descrevem o canal. O nosso guia dá o alcance do art. 17.º, os dois pressupostos de dispensa e os pontos a perguntar antes de agendar, conservando a distinção para representantes e menores.",
+      "ganhos": [
+        "i5-1"
+      ]
+    }
+  }
+]

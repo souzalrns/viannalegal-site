@@ -106,11 +106,15 @@ O [PR #144](https://github.com/souzalrns/viannalegal-site/pull/144) foi integrad
 
 ## G12–G14 · CPLP, residentes e ausências
 
-Validação local de três rotas, a partir do merge #144. G12 cumpriu 1.613/1.600, G13 2.205/2.200 e G14 1.404/1.400. O [relatório](planejamento/CPLP-RESIDENTES-AUSENCIAS-RELATORIO.md) e a [revisão por pergunta](planejamento/CPLP-RESIDENTES-AUSENCIAS-REVISAO.json) registam as fontes, a correção da transição no artigo CPLP e os dois «sim».
+O [PR #145](https://github.com/souzalrns/viannalegal-site/pull/145) foi integrado na main no commit `0015bbfdf43b194a79ed49e67f0757a86a73c825`, com build, cotejo, Playwright e checks Vercel aprovados. G12 cumpriu 1.613/1.600, G13 2.205/2.200 e G14 1.404/1.400. O [relatório](planejamento/CPLP-RESIDENTES-AUSENCIAS-RELATORIO.md) e a [revisão por pergunta](planejamento/CPLP-RESIDENTES-AUSENCIAS-REVISAO.json) registam as fontes, a correção da transição no artigo CPLP e os dois «sim».
+
+## I1–I5 · Canais e consulados
+
+Cinco rotas localmente validadas, das quais duas já existentes. Metas individuais e evidências no [relatório](planejamento/CANAIS-CONSULADOS-RELATORIO.md) e na [revisão](planejamento/CANAIS-CONSULADOS-REVISAO.json). O quadro nacional de jurisdições permanece em A10-JUR-01; o guia mantém a regra aprovada de confirmar o ato e o posto em fonte institucional.
 
 ## Próximo bloco exato
 
-Trabalhar **I1–I5**, sobre canal, pedido online, escolha Brasil/Portugal, funções e jurisdições dos consulados e presença pessoal. Conciliar com os pilares A1 e A10 e com as páginas de canais e de brasileiros já existentes. Retomar A10-JUR-01 sem declarar cobertura consular completa enquanto as jurisdições e competências não forem verificadas nas fontes institucionais. Conferir art. 17.º, os perfis de entrega da Justiça e as instruções dos consulados por jurisdição. As dúvidas 107–111 da auditoria devem ser tratadas quando incidirem na mesma intenção. A parte da dúvida 109 relativa ao artigo de atribuição e aquisição fica em aberto.
+Trabalhar **I6–I10** sobre biometria, entrevistas, pagamento, etapas e código/consulta. Confirmar no Diário da República a publicação do diploma anunciado em 29 de outubro. Distinguir a norma legal sobre recolha biométrica e a forma regulamentar, e documentar quando a entrevista é diligência e quais fontes o demonstram. Reutilizar o guia de entrevista existente, o pilar de prazos e as rotas do bloco I1–I5. Consultar a Portaria n.º 344/2023 para pagamento online e a ficha atual da Justiça para correio. Reconciliar a representação gráfica de estados no portal antes de expandir I9 e I10.
 
 ### Fontes e pendências jurídicas
 
@@ -160,3 +164,5 @@ Para G1–G5, usar `NATURALIZACAO-RESIDENCIA-ESTRUTURA.csv`, `NATURALIZACAO-RESI
 Para G6–G11, usar `NATURALIZACAO-VIAS-ESPECIAIS-ESTRUTURA.csv`, `NATURALIZACAO-VIAS-ESPECIAIS-MAPA-COTEJO.csv` e `NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json`. Build 123/123. No Playwright, indicar as seis rotas do relatório e A4 com `--rota`. Capturas em `/workspace/shared/downloads/viannalegal-vias-especiais`.
 
 Para G12–G14, usar `CPLP-RESIDENTES-AUSENCIAS-ESTRUTURA.csv`, `CPLP-RESIDENTES-AUSENCIAS-MAPA-COTEJO.csv` e `CPLP-RESIDENTES-AUSENCIAS-REVISAO.json`. Build 124/124. No Playwright, indicar G12–G14 e G2. Capturas em `/workspace/shared/downloads/viannalegal-cplp`.
+
+Para I1–I5, usar `CANAIS-CONSULADOS-ESTRUTURA.csv`, `CANAIS-CONSULADOS-MAPA-COTEJO.csv` e `CANAIS-CONSULADOS-REVISAO.json`. Build 127/127. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-canais`.
