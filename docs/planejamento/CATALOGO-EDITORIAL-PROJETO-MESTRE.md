@@ -90,9 +90,9 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | G9 | Menor acolhido em instituição: o que a lei prevê | 1200 | P3 | 1 · Brasil, triagem inicial | Novo guia de acolhimento, medida definitiva e intervenção do Ministério Público. |
 | G10 | Serviços relevantes ao Estado português | 1000 | P3 | 1 · Brasil, triagem inicial | Novo guia da modalidade de serviços relevantes e instrução desportiva. |
 | G11 | Reaquisição: quem perdeu a nacionalidade portuguesa | 1600 | P2 | 1 · Brasil, triagem inicial | Novo guia de recuperação pelo próprio, separado da triagem de descendentes. |
-| G12 | Cidadãos da CPLP: presunção de língua e prazos | 1600 | P1 | 2 · internacional ou misto | Conciliação individual pendente. |
-| G13 | Cidadania portuguesa para quem mora em Portugal | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G14 | Ausências de Portugal durante o prazo de residência | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| G12 | Cidadãos da CPLP: presunção de língua e prazos | 1600 | P1 | 2 · internacional ou misto | Rota CPLP revista para prazo, prova de título e presunção de língua. |
+| G13 | Cidadania portuguesa para quem mora em Portugal | 2200 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado para triagem pela prova, morada, canal e modalidades. |
+| G14 | Ausências de Portugal durante o prazo de residência | 1400 | P2 | 1 · Brasil, triagem inicial | Novo guia de ausências por regime de residência e efeito no cálculo da nacionalidade. |
 | H1 | Certidão de nascimento brasileira para a cidadania: inteiro teor e apostila | 2500 | P0 | 1 · Brasil, triagem inicial | Novo artigo para selecionar, pedir e conferir a certidão brasileira em inteiro teor. |
 | H2 | Cópia reprográfica da certidão: o que é e quando é necessária | 1500 | P1 | 1 · Brasil, triagem inicial | Novo artigo para reprodução do assento, legibilidade e alternativas de emissão. |
 | H3 | Apostila de Haia no Brasil: o que é, onde fazer e como confirmar | 2200 | P0 | 1 · Brasil, triagem inicial | Novo artigo dedicado a apostilar, verificar e corrigir a apostila brasileira. |

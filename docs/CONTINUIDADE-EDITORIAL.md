@@ -2,7 +2,7 @@
 
 ## Base confirmada em 4 de dezembro de 2026
 
-A referência inicial de `main` era `2d9daa2dc8b320bc8b52917a391e64710eecec1d`, merge do #135. O histórico confirma #129, #130, #131, #133, #134 e #135, além de #132. A referência depois da integração de F6–F8 é `96ae6fd62321ddc79f96a6f53a7026f11dafaf19`. O [PR #141](https://github.com/souzalrns/viannalegal-site/pull/141), commit `7aa317032746ae5074aa1614fe073d7ac35b6e44`, acrescentou as dúvidas 102 a 106. A dúvida 106 pede decisão sobre a revisão antes do merge. A preparação, a validação e a abertura dos próximos PRs podem avançar durante a revisão. Voltar a consultar a referência antes de enviar cada bloco.
+A referência inicial de `main` era `2d9daa2dc8b320bc8b52917a391e64710eecec1d`, merge do #135. O histórico confirma #129, #130, #131, #133, #134 e #135, além de #132. A referência depois da integração de F6–F8 é `96ae6fd62321ddc79f96a6f53a7026f11dafaf19`. O [PR #141](https://github.com/souzalrns/viannalegal-site/pull/141), commit `7aa317032746ae5074aa1614fe073d7ac35b6e44`, acrescentou as dúvidas 102 a 106. A dúvida 106 sobre a revisão foi esclarecida na sessão. Mantém-se o fluxo já aprovado de validação local e verificações GitHub antes do merge, com revisão adicional posterior. Voltar a consultar a referência antes de enviar cada bloco.
 
 O [STATUS](STATUS.md) documenta a base antiga do portal. Para o estado do Next e a ordem editorial, usar as entradas datadas do [Projeto Executivo](PROJETO-EXECUTIVO-PORTAL.md), o [catálogo dos 190 conteúdos](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e o [blueprint](planejamento/BLUEPRINT-SITE-ALTO-TRAFEGO.md). Cruzar cada código com os relatórios posteriores, pois o estado de conciliação no catálogo precede vários merges. O cutover de produção pertence à sua própria etapa de aprovação.
 
@@ -90,7 +90,7 @@ O [PR #140](https://github.com/souzalrns/viannalegal-site/pull/140) foi integrad
 
 ## G1–G5 e A4 · Naturalização por residência
 
-Cinco rotas validadas localmente e enviadas no [PR #143](https://github.com/souzalrns/viannalegal-site/pull/143), com os dois estados Vercel e a verificação de comentários aprovados. A decisão de revisão antes do merge continua na dúvida 106. O [PR #142](https://github.com/souzalrns/viannalegal-site/pull/142) acrescentou as dúvidas 107–111 à main. G1 ocupa a rota A4 e cumpre a meta superior de 4.000 palavras. O [relatório](planejamento/NATURALIZACAO-RESIDENCIA-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-RESIDENCIA-REVISAO.json) registam as fontes, metas, evidências e dois «sim» de cada artigo.
+Cinco rotas validadas localmente e enviadas no [PR #143](https://github.com/souzalrns/viannalegal-site/pull/143), com os dois estados Vercel e a verificação de comentários aprovados. O #143 foi integrado na main no commit `851b3574d02503f316eace3eb05f03e8ebe4f4f3`. O [PR #142](https://github.com/souzalrns/viannalegal-site/pull/142) acrescentou as dúvidas 107–111 à main. G1 ocupa a rota A4 e cumpre a meta superior de 4.000 palavras. O [relatório](planejamento/NATURALIZACAO-RESIDENCIA-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-RESIDENCIA-REVISAO.json) registam as fontes, metas, evidências e dois «sim» de cada artigo.
 
 | Código | Intenção | Palavras/meta |
 |---|---|---:|
@@ -102,11 +102,15 @@ Cinco rotas validadas localmente e enviadas no [PR #143](https://github.com/souz
 
 ## G6–G11 · Condenações e vias especiais
 
-Validação local concluída sobre o PR #143 e o merge do #142. G7 aproveita H6. G6 e G8–G11 são novos. As seis intenções somam 9.337 palavras para 9.200 previstas. Os [resultados por intenção](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json) fixam as metas, as evidências e os dois «sim». A Declaração de Retificação n.º 17/2026/1 corrige o n.º 11 do art. 6.º no mesmo Diário da República da publicação inicial. As questões G8-JUR-01 e G9-JUR-01 estão no [registo de dúvidas](DUVIDAS.md).
+O [PR #144](https://github.com/souzalrns/viannalegal-site/pull/144) foi integrado na main no commit `13a552fb966a36cab5099bd4969d58c5d451825d` depois das validações locais e dos checks do Vercel. G7 aproveita H6. G6 e G8–G11 são novos. As seis intenções somam 9.337 palavras para 9.200 previstas. Os [resultados por intenção](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json) fixam as metas, as evidências e os dois «sim». A Declaração de Retificação n.º 17/2026/1 corrige o n.º 11 do art. 6.º no mesmo Diário da República da publicação inicial. As questões G8-JUR-01 e G9-JUR-01 estão no [registo de dúvidas](DUVIDAS.md).
+
+## G12–G14 · CPLP, residentes e ausências
+
+Validação local de três rotas, a partir do merge #144. G12 cumpriu 1.613/1.600, G13 2.205/2.200 e G14 1.404/1.400. O [relatório](planejamento/CPLP-RESIDENTES-AUSENCIAS-RELATORIO.md) e a [revisão por pergunta](planejamento/CPLP-RESIDENTES-AUSENCIAS-REVISAO.json) registam as fontes, a correção da transição no artigo CPLP e os dois «sim».
 
 ## Próximo bloco exato
 
-Concluir **G12–G14**. Reutilizar o guia CPLP para G12, rever a aplicação no tempo apontada na dúvida 109 e confirmar a distinção entre nacionalidade do requerente, autorização CPLP, presunção de língua e janela de residência. G13 deve responder à escolha de via para residentes, usando A4 para a via geral e encaminhando para vias familiares. G14 trata ausências e efeitos sobre o estatuto que sustenta o tempo, com distinção da soma do art. 15.º e das regras de residência permanente ou temporária. Verificar sobreposição com G1/G2 e reutilizar os guias existentes quando possível. Atualizar a continuidade com os PRs e merges efetivamente observados.
+Trabalhar **I1–I5**, sobre canal, pedido online, escolha Brasil/Portugal, funções e jurisdições dos consulados e presença pessoal. Conciliar com os pilares A1 e A10 e com as páginas de canais e de brasileiros já existentes. Retomar A10-JUR-01 sem declarar cobertura consular completa enquanto as jurisdições e competências não forem verificadas nas fontes institucionais. Conferir art. 17.º, os perfis de entrega da Justiça e as instruções dos consulados por jurisdição. As dúvidas 107–111 da auditoria devem ser tratadas quando incidirem na mesma intenção. A parte da dúvida 109 relativa ao artigo de atribuição e aquisição fica em aberto.
 
 ### Fontes e pendências jurídicas
 
@@ -154,3 +158,5 @@ Para F6–F8, usar `REGISTOS-NASCIMENTO-ESTRUTURA.csv`, `REGISTOS-NASCIMENTO-MAP
 Para G1–G5, usar `NATURALIZACAO-RESIDENCIA-ESTRUTURA.csv`, `NATURALIZACAO-RESIDENCIA-MAPA-COTEJO.csv` e `NATURALIZACAO-RESIDENCIA-REVISAO.json`. Build 118/118. No Playwright, indicar as cinco rotas do relatório com `--rota`. Os resultados locais e capturas ficaram em `/workspace/shared/downloads/viannalegal-naturalizacao`. Reconfirmar o estado de publicação do diploma anunciado em 29 de outubro antes de incluir novas instruções; o Modelo 6.1 já identifica rubricas documentais sem uma especificação geral dos comprovativos de subsistência ou formato da avaliação dos novos conhecimentos.
 
 Para G6–G11, usar `NATURALIZACAO-VIAS-ESPECIAIS-ESTRUTURA.csv`, `NATURALIZACAO-VIAS-ESPECIAIS-MAPA-COTEJO.csv` e `NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json`. Build 123/123. No Playwright, indicar as seis rotas do relatório e A4 com `--rota`. Capturas em `/workspace/shared/downloads/viannalegal-vias-especiais`.
+
+Para G12–G14, usar `CPLP-RESIDENTES-AUSENCIAS-ESTRUTURA.csv`, `CPLP-RESIDENTES-AUSENCIAS-MAPA-COTEJO.csv` e `CPLP-RESIDENTES-AUSENCIAS-REVISAO.json`. Build 124/124. No Playwright, indicar G12–G14 e G2. Capturas em `/workspace/shared/downloads/viannalegal-cplp`.
