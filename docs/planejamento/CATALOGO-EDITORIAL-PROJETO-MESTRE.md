@@ -101,16 +101,16 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | H6 | Antecedentes criminais de outros países de residência | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H7 | Prazo de validade dos documentos: o que se pratica e o que a lei diz | 2200 | P0 | 1 · Brasil, triagem inicial | Artigo existente revisto com prazos por emissor e referência de cautela. |
 | H8 | Como pedir certidões portuguesas (nascimento, casamento, óbito) | 2500 | P0 | 1 · Brasil, triagem inicial | Certidões portuguesas, emissão e busca em arquivo. PR de prova documental, mesmo URL. |
-| H9 | Certidão permanente online de Portugal: como funciona | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H9 | Certidão permanente online de Portugal: como funciona | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia de código, prazo por ato e identificação do assento. |
 | H10 | Corrigir erros em certidões brasileiras | 2000 | P1 | 1 · Brasil, triagem inicial | Retificação brasileira e cotejo da prova. PR de prova documental, mesmo URL. |
-| H11 | Corrigir erros em certidões portuguesas | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H12 | Divergências de nome entre documentos: como explicar no pedido | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H11 | Corrigir erros em certidões portuguesas | 1800 | P1 | 1 · Brasil, triagem inicial | Novo guia de retificação portuguesa, prova do erro, via e emolumentos. |
+| H12 | Divergências de nome entre documentos: como explicar no pedido | 1800 | P1 | 1 · Brasil, triagem inicial | Novo guia para distinguir mudança de nome documentada e erro de registo. |
 | H13 | Documentos perdidos ou destruídos: como reconstituir | 2000 | P1 | 1 · Brasil, triagem inicial | Certidão perdida, restauração e suprimento. PR de prova documental, mesmo URL. |
 | H14 | Registos antigos escritos à mão: como ler (paleografia) | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H15 | Documentos digitais ou físicos: o que o IRN aceita | 1500 | P1 | 1 · Brasil, triagem inicial | Artigo existente ampliado para originais eletrónicos, apostila e entrega por canal. |
 | H16 | Procuração para o pedido de nacionalidade: modelo do IRN e reconhecimento | 2200 | P0 | 1 · Brasil, triagem inicial | Novo artigo sobre poderes especiais, forma, apostila e presença consular. |
 | H17 | Documento de identificação do requerente: RG, passaporte e prazos | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| H18 | Certidão de óbito para a cidadania: quando é necessária | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| H18 | Certidão de óbito para a cidadania: quando é necessária | 1400 | P2 | 1 · Brasil, triagem inicial | Novo guia sobre óbito, emissão e função na prova documental. |
 | H19 | Certidão de casamento dos pais: transcrição quando aplicável | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H20 | Documentos emitidos fora do Brasil: legalização e apostila | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H21 | Busca de documentos em arquivos portugueses: como funciona | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

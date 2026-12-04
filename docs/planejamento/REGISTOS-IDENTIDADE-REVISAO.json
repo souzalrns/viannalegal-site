@@ -1,0 +1,678 @@
+[
+  {
+    "artigo": "next-app/content/blog/certidao-online-de-registo-civil-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/pedir-certidao-em-portugal-online",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Passo a passo, códigos, prazos, certidões antigas e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "sem-cc",
+        "pergunta": "Posso pedir certidão de nascimento de um antepassado português pelo Civil Online sem ter documentos portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir certidão de nascimento de um antepassado português pelo Civil Online sem ter documentos portugueses?",
+        "comparacao": "O acesso sem autenticação não elimina os limites de disponibilização do registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Posso pedir certidão de nascimento sem Cartão de Cidadão?",
+        "resposta": "O Portal da Justiça admite pedido sem autenticação",
+        "passo": "Confira as regras de acesso se o assento tiver restrições",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-certidao-de-nascimento",
+          "referencia": "Justiça, consultar certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "codigo-apos-pagamento",
+        "pergunta": "Quanto tempo demora para receber o código da certidão após o pagamento?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora para receber o código da certidão após o pagamento?",
+        "comparacao": "Orienta a usar o comprovativo e a aguardar o código sem fixar tempo universal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Como pedir o código no Civil Online",
+        "resposta": "Terminar o pagamento e conseguir abrir a certidão são passos distintos",
+        "passo": "peça esclarecimento com o comprovativo antes de pagar de novo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122278460",
+          "referencia": "Portaria n.º 181/2017, arts. 1.º a 5.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "codigo-no-procedimento",
+        "pergunta": "A certidão digital com código do Civil Online é aceita em processos de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão digital com código do Civil Online é aceita em processos de cidadania portuguesa?",
+        "comparacao": "Explica a hipótese de dispensa pelo identificador em vez de presumir nova emissão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Quando indicar os dados do assento no pedido de nacionalidade",
+        "resposta": "O número do assento identifica o ato, enquanto o código permite consultar determinada certidão",
+        "passo": "Confirme se a possibilidade de indicar o assento se aplica",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica se a via permite usar o assento em vez de pedir um código.",
+        "diferencial": "Confirme se a possibilidade de indicar o assento se aplica"
+      },
+      {
+        "id": "assento-nao-localizado",
+        "pergunta": "O que fazer se o Civil Online não localizar o assento do meu antepassado?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer se o Civil Online não localizar o assento do meu antepassado?",
+        "comparacao": "A emissão online não substitui a identificação ou pesquisa do assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Como pedir o código no Civil Online",
+        "resposta": "Se o serviço não localizar o assento, volte à referência disponível",
+        "passo": "Compare nome à data do nascimento, filiação e localidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122278460",
+          "referencia": "Portaria n.º 181/2017, arts. 1.º a 5.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "assento-anterior-1911",
+        "pergunta": "Como pedir certidão de antepassado nascido antes de 1911 em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Como pedir certidão de antepassado nascido antes de 1911 em Portugal?",
+        "comparacao": "Remete o fundo antigo ao guia especializado em pesquisa e emissão.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Assento de batismo do português: onde procurar e como pedir",
+        "resposta": "procure também nos livros paroquiais",
+        "passo": "confirme que livros existem para a freguesia e o período",
+        "fonte": {
+          "url": "https://www.adporto.dglab.gov.pt/index.php/sliders/noticias-destaques/223-reabertura-2",
+          "referencia": "Arquivo Distrital do Porto, séries por paróquia"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Como pedir o código no Civil Online"
+      },
+      {
+        "id": "usar-no-brasil",
+        "pergunta": "Posso usar a certidão obtida pelo Civil Online para apostilar e enviar para o Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar a certidão obtida pelo Civil Online para apostilar e enviar para o Brasil?",
+        "comparacao": "Distingue equivalência portuguesa e forma que a autoridade estrangeira exige.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Entregar o código em Portugal e usar a certidão no Brasil",
+        "resposta": "A portaria portuguesa equipara a entrega do código à de uma certidão em papel",
+        "passo": "confirme com o destinatário brasileiro se aceita a consulta",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122278460",
+          "referencia": "Portaria n.º 181/2017, arts. 1.º a 5.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "emitir-ou-pesquisar",
+        "pergunta": "Qual a diferença entre pedir certidão pelo Civil Online e contratar uma assessoria para emissão de certidões?",
+        "origem": "csv",
+        "secao_concorrente": "Qual a diferença entre pedir certidão pelo Civil Online e contratar uma assessoria para emissão de certidões?",
+        "comparacao": "Aconselha a identificar o serviço necessário antes de contratar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Se não tem a referência ou precisa de ajuda na pesquisa",
+        "resposta": "Use a emissão online quando consegue identificar o ato que pretende",
+        "passo": "pergunte se o trabalho abrange localizar o assento, solicitar a emissão ou conferir uma diferença",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122278460",
+          "referencia": "Portaria n.º 181/2017, arts. 1.º a 5.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "depois-do-codigo",
+        "pergunta": "Próximo Passo: Certidão em Mãos, E Agora?",
+        "origem": "csv",
+        "secao_concorrente": "Próximo Passo: Certidão em Mãos, E Agora?",
+        "comparacao": "A emissão passa a servir uma prova específica no procedimento escolhido.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "O que fazer depois de receber a certidão",
+        "resposta": "Compare o nome, a data, a filiação ou o ato de estado civil com as restantes provas",
+        "passo": "Guarde separadamente a referência do registo, o código de consulta e o comprovativo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2017-122278460",
+          "referencia": "Portaria n.º 181/2017, arts. 1.º a 5.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "prazo-de-obito",
+        "pergunta": "A certidão online mostra dados atualizados e tem sempre seis meses?",
+        "origem": "corpo",
+        "secao_concorrente": "Custos, prazos e validade",
+        "comparacao": "O artigo cobre o acesso ao nascimento. O guia distingue o regime de óbito e o caso de código de nascimento expirado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-online-de-registo-civil-portugues",
+        "secao": "Quanto tempo funciona o código?",
+        "resposta": "A certidão online de óbito tem acesso sem limite de prazo",
+        "passo": "verifique se existe outra forma de identificação admitida ou se deve pedir uma nova subscrição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/265-2023-220076075",
+          "referencia": "Portaria n.º 265/2023, arts. 2.º e 3.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Indica o que fazer com um código de nascimento expirado sem estender esse limite ao óbito.",
+        "diferencial": "verifique se existe outra forma de identificação admitida ou se deve pedir uma nova subscrição"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Certidão permanente de registo civil hoje",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Consultar-certidao-de-nascimento",
+      "comparacao_final": "A Justiça explica como consultar o nascimento. O artigo distingue o regime revogado, o nascimento e casamento, o óbito, a data dos dados exibidos e a dispensa na nacionalidade.",
+      "ganhos": [
+        "codigo-no-procedimento",
+        "prazo-de-obito"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/retificar-registo-civil-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/retificacao-filiacao-certidao-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Despacho, justificação, legitimidade, documentos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "corrigir-ou-estabelecer",
+        "pergunta": "O que é retificação de filiação em certidão portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que é retificação de filiação em certidão portuguesa?",
+        "comparacao": "Separa o dado existente e a relação jurídica a estabelecer.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Corrigir filiação e estabelecer filiação são atos diferentes",
+        "resposta": "Se o assento identifica um progenitor mas uma letra do nome diverge do título",
+        "passo": "reúna a identificação e a prova do nome correto",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "judicial",
+        "pergunta": "Preciso ir ao tribunal para corrigir o nome da minha mãe no assento português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir ao tribunal para corrigir o nome da minha mãe no assento português?",
+        "comparacao": "Identifica o fundamento da justificação judicial em vez de pressupor tribunal para qualquer erro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Quando a questão é judicial",
+        "resposta": "prevê justificação judicial quando se suscitam dúvidas sobre a identidade",
+        "passo": "Identifique com a conservatória se a questão é identidade, erro material ou outro facto",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "rubricas",
+        "pergunta": "Quanto custa a retificação de filiação em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa a retificação de filiação em Portugal?",
+        "comparacao": "Mostra a distinção conforme imputação do erro e tipo de procedimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Quanto custa retificar o registo?",
+        "resposta": "40 € para retificação por simples despacho",
+        "passo": "Peça a indicação do procedimento e da rubrica antes de pagar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775",
+          "referencia": "RERN, arts. 10.º e 18.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "interesse-descendente",
+        "pergunta": "Posso pedir a retificação do assento do meu avô, que já faleceu?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir a retificação do assento do meu avô, que já faleceu?",
+        "comparacao": "Indica prova do interesse sem presumir legitimidade automática.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Se o assento é de um antepassado falecido",
+        "resposta": "Os processos de justificação podem ser instaurados por requerimento do interessado",
+        "passo": "Localize a referência e reúna as certidões que demonstram a relação e a finalidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "erro-titulo-estrangeiro",
+        "pergunta": "O erro veio da certidão brasileira. Por onde começo?",
+        "origem": "csv",
+        "secao_concorrente": "O erro veio da certidão brasileira. Por onde começo?",
+        "comparacao": "Distingue erro original no título e desconformidade da transcrição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Onde está o erro?",
+        "resposta": "quando este é corrigido pela entidade competente",
+        "passo": "Verifique como corrigir o título com a entidade brasileira competente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Identifica o país e documento de origem a corrigir primeiro.",
+        "diferencial": "Verifique como corrigir o título com a entidade brasileira competente"
+      },
+      {
+        "id": "filiacao-a-estabelecer",
+        "pergunta": "E se o nome do pai não consta no assento?",
+        "origem": "csv",
+        "secao_concorrente": "E se o nome do pai não consta no assento?",
+        "comparacao": "Relaciona a correção de dados existentes com o caso de filiação ainda por estabelecer.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Corrigir filiação e estabelecer filiação são atos diferentes",
+        "resposta": "se o nome do pai ou da mãe está ausente",
+        "passo": "procure saber qual ato de estabelecimento de filiação se aplica",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 14.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "retificar-antes-de-pedir",
+        "pergunta": "Posso pedir a cidadania antes de corrigir a filiação?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir a cidadania antes de corrigir a filiação?",
+        "comparacao": "Orienta pela prova da via e pela notificação se o pedido já foi apresentado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Se a nacionalidade já está a ser preparada ou foi pedida",
+        "resposta": "Se a filiação necessária está em causa, reúna a prova antes de definir a via",
+        "passo": "Confirme se precisa apresentar nova certidão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 14.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "emitir-apos-retificar",
+        "pergunta": "Qual documento confirmar depois da correção?",
+        "origem": "corpo",
+        "secao_concorrente": "Passo a passo para pedir retificação",
+        "comparacao": "A página explica corrigir o facto. O nosso texto verifica também o que fica visível na certidão e no código.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Depois da retificação, confira o documento que vai apresentar",
+        "resposta": "Veja se a nova certidão mostra a alteração",
+        "passo": "confirme a data da emissão e o conteúdo da consulta",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Evita apresentar certidão online anterior ao averbamento.",
+        "diferencial": "confirme a data da emissão e o conteúdo da consulta"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Retificar assento do registo civil português",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+      "comparacao_final": "O Código descreve as vias. O guia aplica essas vias ao erro de emissão, ao título estrangeiro e à peça que comprova a correção.",
+      "ganhos": [
+        "erro-titulo-estrangeiro",
+        "emitir-apos-retificar"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/divergencias-de-nome-na-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/erro-nome-certidao-portuguesa-retificacao-brasil",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Diagnóstico pela origem, correção, Brasil, custos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "nome-divergente",
+        "pergunta": "Toda divergência de nome entre certidões precisa ser retificada?",
+        "origem": "csv",
+        "secao_concorrente": "Toda divergência de nome entre certidões precisa ser retificada?",
+        "comparacao": "Distingue mudança legítima documentada e erro de registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/divergencias-de-nome-na-cidadania-portuguesa",
+        "secao": "Todo nome diferente precisa ser retificado?",
+        "resposta": "Procure primeiro o ato que explica a diferença",
+        "passo": "verifique a correção e a prova com o serviço competente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Orienta a conferir o ato que liga as duas grafias.",
+        "diferencial": "verifique a correção e a prova com o serviço competente"
+      },
+      {
+        "id": "duracao-retificacao",
+        "pergunta": "Quanto tempo leva a retificação administrativa de um assento de nascimento português?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva a retificação administrativa de um assento de nascimento português?",
+        "comparacao": "A previsão depende do procedimento e da prova.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Quanto tempo demora a retificação?",
+        "resposta": "As três vias têm instruções e etapas distintas",
+        "passo": "Confirme a previsão com a entidade responsável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Perguntas sobre o procedimento em Portugal"
+      },
+      {
+        "id": "canal-brasil",
+        "pergunta": "Posso fazer a retificação do Brasil, sem viajar a Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a retificação do Brasil, sem viajar a Portugal?",
+        "comparacao": "O destino de retificação portuguesa confirma como apresentar antes de enviar originais.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Como preparar o pedido, inclusive a partir do Brasil",
+        "resposta": "A possibilidade de preparar a documentação do Brasil é distinta do canal que a conservatória admite",
+        "passo": "confirme o canal que aceita o pedido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Perguntas sobre o procedimento em Portugal"
+      },
+      {
+        "id": "impacto-na-via",
+        "pergunta": "O erro de nome na certidão portuguesa pode causar indeferimento do pedido de cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "O erro de nome na certidão portuguesa pode causar indeferimento do pedido de cidadania?",
+        "comparacao": "Liga o impacto ao elo que deve ser provado e ao documento que demonstra a continuidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/divergencias-de-nome-na-cidadania-portuguesa",
+        "secao": "Uma divergência de nome leva ao indeferimento do pedido?",
+        "resposta": "O efeito depende do que a divergência impede demonstrar",
+        "passo": "veja qual documento esclarece a identidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "precisa-advogado",
+        "pergunta": "Preciso de advogado para corrigir um erro de nome em certidão portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de advogado para corrigir um erro de nome em certidão portuguesa?",
+        "comparacao": "A forma de iniciar e a necessidade de representação variam conforme o procedimento.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/retificar-registo-civil-portugues",
+        "secao": "Peça a indicação do que foi retificado",
+        "resposta": "Os processos podem iniciar-se por requerimento do interessado nas condições legais",
+        "passo": "Confirme se o caso requer representação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "secao_origem": "Perguntas sobre o procedimento em Portugal"
+      },
+      {
+        "id": "cronologia-nomes",
+        "pergunta": "Como provar que os diferentes nomes correspondem à mesma pessoa?",
+        "origem": "corpo",
+        "secao_concorrente": "Como saber se o erro exige retificação",
+        "comparacao": "A página concorrente agrupa erros. A nossa dá uma forma de documentar atos com nomes e datas diferentes.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/divergencias-de-nome-na-cidadania-portuguesa",
+        "secao": "Monte uma cronologia quando há três ou mais nomes",
+        "resposta": "Faça uma linha para cada ato, pela data em que ocorreu",
+        "passo": "Acrescente a data da emissão em campo separado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 92.º a 95.º, 104.º e 233.º a 242.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Distingue o nome usado na data do ato da data em que a certidão foi emitida.",
+        "diferencial": "Acrescente a data da emissão em campo separado"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Divergência de nome entre certidões brasileiras e portuguesas",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "A Justiça lista a prova documental por elo. O artigo orienta a comparação do nome, filiação e cronologia e indica em qual país resolver o erro.",
+      "ganhos": [
+        "nome-divergente",
+        "cronologia-nomes"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/certidao-de-obito-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/certidao-obito-portugal-onde-pedir",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Pedido online, preço, óbito no estrangeiro, arquivos e descendência"
+    },
+    "pontos": [
+      {
+        "id": "pedir-qualquer-pessoa",
+        "pergunta": "Qualquer pessoa pode pedir a certidão de óbito portuguesa, ou precisa ser familiar?",
+        "origem": "csv",
+        "secao_concorrente": "Qualquer pessoa pode pedir a certidão de óbito portuguesa, ou precisa ser familiar?",
+        "comparacao": "Distingue consultar uma certidão e registar o falecimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Tenho de ser familiar para pedir uma certidão de óbito portuguesa?",
+        "resposta": "qualquer pessoa pode pedir a certidão",
+        "passo": "consulte as condições do procedimento de registo",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedir-certidao-de-obito",
+          "referencia": "Justiça, pedir certidão de óbito"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "receber-apos-pagamento",
+        "pergunta": "Quanto tempo demora para receber a certidão de óbito pelo portal online do IRN?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora para receber a certidão de óbito pelo portal online do IRN?",
+        "comparacao": "Sustenta a condição do envio sem indicar prazo fixo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Como pedir uma certidão de óbito portuguesa",
+        "resposta": "Depois de confirmado o pagamento, o código de acesso é enviado por email",
+        "passo": "se o código não chegar, consulte o serviço antes de duplicar o pagamento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedir-certidao-de-obito",
+          "referencia": "Justiça, pedir certidão de óbito"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "codigo-indefinido",
+        "pergunta": "A certidão de óbito portuguesa tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de óbito portuguesa tem prazo de validade?",
+        "comparacao": "Distingue vigência atual, antiga subscrição e datas de transição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "O código da certidão de óbito tem prazo?",
+        "resposta": "O regime da certidão online de óbito disponibiliza a informação sem limite de prazo",
+        "passo": "Consulte o guia de certidões online para comparar óbito, nascimento e casamento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/portaria/265-2023-220076075",
+          "referencia": "Portaria n.º 265/2023, arts. 2.º e 3.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Confirma a situação pela portaria vigente em vez de atribuir seis meses a todos os atos.",
+        "diferencial": "Consulte o guia de certidões online para comparar óbito, nascimento e casamento"
+      },
+      {
+        "id": "registar-obito-brasil",
+        "pergunta": "Meu avô português faleceu no Brasil e o óbito nunca foi registrado em Portugal. O que preciso fazer?",
+        "origem": "csv",
+        "secao_concorrente": "Meu avô português faleceu no Brasil e o óbito nunca foi registrado em Portugal. O que preciso fazer?",
+        "comparacao": "Orienta a confirmar o ato, a legitimidade e as provas no destinatário.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Se o português faleceu no Brasil",
+        "resposta": "o falecimento de um cidadão português deve ser registado mesmo quando ocorre no estrangeiro",
+        "passo": "pergunte ao posto competente quais os documentos brasileiros que solicita",
+        "fonte": {
+          "url": "https://www2.gov.pt/pt/servicos/registar-obito-no-estrangeiro",
+          "referencia": "gov.pt, registar óbito no estrangeiro"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "arquivo-obito-antigo",
+        "pergunta": "Como conseguir a certidão de óbito de um antepassado português falecido antes de 1911?",
+        "origem": "csv",
+        "secao_concorrente": "Como conseguir a certidão de óbito de um antepassado português falecido antes de 1911?",
+        "comparacao": "A pesquisa parte do local da morte e do tipo de fundo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Óbito de antepassado em registo antigo",
+        "resposta": "procura um assento antigo, use o catálogo do arquivo",
+        "passo": "identificar série e livro antes de pedir uma certidão",
+        "fonte": {
+          "url": "https://www.adporto.dglab.gov.pt/index.php/sliders/noticias-destaques/223-reabertura-2",
+          "referencia": "Arquivo Distrital do Porto, séries por paróquia"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta."
+      },
+      {
+        "id": "obito-complementar",
+        "pergunta": "A certidão de óbito é sempre obrigatória no processo de cidadania portuguesa por descendência?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de óbito é sempre obrigatória no processo de cidadania portuguesa por descendência?",
+        "comparacao": "Distingue a prova da filiação de uma certidão de apoio.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Quando o óbito é útil na nacionalidade",
+        "resposta": "A certidão de óbito não consta dessas listas como documento obrigatório geral",
+        "passo": "use a certidão de óbito para localizar o nascimento",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Justiça, documentos para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Indica como aproveitar a informação para localizar o nascimento que demonstra o elo.",
+        "diferencial": "use a certidão de óbito para localizar o nascimento"
+      },
+      {
+        "id": "ato-e-certidao",
+        "pergunta": "A gratuidade do registo abrange certidões e papéis brasileiros?",
+        "origem": "corpo",
+        "secao_concorrente": "Certidão de óbito de português falecido no Brasil",
+        "comparacao": "Separa a gratuitidade do registo da emissão e legalização de certificados.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/certidao-de-obito-para-cidadania-portuguesa",
+        "secao": "Diferença entre certidão de óbito e registar o falecimento",
+        "resposta": "O RERN prevê a gratuitidade do assento de transcrição de óbito de nacional português",
+        "passo": "Peça ao posto a lista da documentação que deve reunir e confirme cada custo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775",
+          "referencia": "RERN, arts. 10.º e 18.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "A delimitação do ato ou do canal está expressa na própria resposta.",
+        "ganho": "Evita aplicar a taxa da certidão online ao próprio registo do falecimento.",
+        "diferencial": "Peça ao posto a lista da documentação que deve reunir e confirme cada custo"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Certidão de óbito para descendência e registo de falecimento no Brasil",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Pedir-certidao-de-obito",
+      "comparacao_final": "A Justiça orienta a emissão. O artigo distingue a prova de parentesco, a certidão complementar, o uso do código e o registo de falecimento ocorrido no estrangeiro.",
+      "ganhos": [
+        "codigo-indefinido",
+        "obito-complementar"
+      ]
+    }
+  }
+]
