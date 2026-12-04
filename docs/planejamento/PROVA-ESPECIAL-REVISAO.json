@@ -1,0 +1,589 @@
+[
+  {
+    "artigo": "next-app/content/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/antecedentes-criminais-nacionalidade-portuguesa",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Vias, registo em Portugal e no estrangeiro, validade, apostila e decisão sobre condenação"
+    },
+    "pontos": [
+      {
+        "id": "vias",
+        "pergunta": "Quem Deve Apresentar Antecedentes Criminais para a Nacionalidade Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quem Deve Apresentar Antecedentes Criminais para a Nacionalidade Portuguesa?",
+        "comparacao": "Modos de aquisição tratados na página principal, com separação da via de filho.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Em que vias se aplica",
+        "resposta": "exige o preenchimento das alíneas c) a h)",
+        "passo": "exige que não se verifique nenhuma das situações",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "federal",
+        "pergunta": "Certidão de Antecedentes Criminais para Nacionalidade Portuguesa: Federal, Estadual ou Ambas?",
+        "origem": "csv",
+        "secao_concorrente": "Certidão de Antecedentes Criminais para Nacionalidade Portuguesa: Federal, Estadual ou Ambas?",
+        "comparacao": "Distingue norma portuguesa e emissor brasileiro.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Federal ou estadual: como decidir no Brasil",
+        "resposta": "não nomeia a Polícia Federal nem os emissores estaduais do Brasil",
+        "passo": "confira por escrito qual entidade e qual abrangência são esperadas",
+        "fonte": {
+          "url": "https://www.gov.br/pf/pt-br/carta-de-servicos",
+          "referencia": "Polícia Federal, emissão federal para fins civis"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "portugal",
+        "pergunta": "E o registo criminal português?",
+        "origem": "csv",
+        "secao_concorrente": "E o registo criminal português?",
+        "comparacao": "Separa obtenção oficiosa e pedido separado.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como tratar o registo criminal português",
+        "resposta": "permite indicar que pretende a obtenção oficiosa do certificado português",
+        "passo": "Confira o que consta da sua modalidade",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-o-certificado-de-registo-criminal-de-pessoas-singulares",
+          "referencia": "gov.pt, registo criminal de pessoas"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "efeito",
+        "pergunta": "O que Acontece se Houver Antecedentes Criminais no Registo para a Nacionalidade Portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "O que Acontece se Houver Antecedentes Criminais no Registo para a Nacionalidade Portuguesa?",
+        "comparacao": "Apresenta a apreciação do efeito impeditivo e a ação judicial.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como se aprecia a condenação na Lei da Nacionalidade",
+        "resposta": "esse requisito é uma presunção ilidível",
+        "passo": "permite ao interessado intentar ação judicial para o afastar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "filhos",
+        "pergunta": "Filho de português precisa apresentar certidão de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa apresentar certidão de antecedentes criminais?",
+        "comparacao": "Delimita a atribuição ao filho nascido no estrangeiro.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Portal da Justiça, documentos de filho no estrangeiro"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "90-dias",
+        "pergunta": "Qual é a validade da certidão de antecedentes criminais da Polícia Federal para Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é a validade da certidão de antecedentes criminais da Polícia Federal para Portugal?",
+        "comparacao": "Separa validade do emissor e orientação portuguesa da via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Planeie a emissão para a data de apresentação",
+        "resposta": "indica validade de 90 dias para a certidão da Polícia Federal",
+        "passo": "Confira o que consta do certificado",
+        "fonte": {
+          "url": "https://www.gov.br/pt-br/noticias/justica-e-seguranca/2021/04/como-emitir-certidao-de-antecedentes-criminais",
+          "referencia": "gov.br, validade da certidão federal"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "condenacao",
+        "pergunta": "Ter antecedentes criminais impede automaticamente a nacionalidade portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Ter antecedentes criminais impede automaticamente a nacionalidade portuguesa?",
+        "comparacao": "Afasta a conclusão automática a partir da mera existência de registo.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como se aprecia a condenação na Lei da Nacionalidade",
+        "resposta": "esse requisito é uma presunção ilidível",
+        "passo": "permite ao interessado intentar ação judicial para o afastar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "pedido-pt",
+        "pergunta": "Preciso pedir o registo criminal português para incluir no dossiê?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso pedir o registo criminal português para incluir no dossiê?",
+        "comparacao": "Identifica o procedimento aplicável antes de pedir.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Como tratar o registo criminal português",
+        "resposta": "permite indicar que pretende a obtenção oficiosa do certificado português",
+        "passo": "Confira o que consta da sua modalidade",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-o-certificado-de-registo-criminal-de-pessoas-singulares",
+          "referencia": "gov.pt, registo criminal de pessoas"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "estadual",
+        "pergunta": "A certidão estadual (SSP) substitui a certidão da Polícia Federal para a nacionalidade portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão estadual (SSP) substitui a certidão da Polícia Federal para a nacionalidade portuguesa?",
+        "comparacao": "Mantém a exigência concreta do canal como critério.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Federal ou estadual: como decidir no Brasil",
+        "resposta": "uma certidão estadual não satisfaz essa indicação",
+        "passo": "envie ao serviço a pergunta sobre abrangência",
+        "fonte": {
+          "url": "https://www.gov.br/pf/pt-br/carta-de-servicos",
+          "referencia": "Polícia Federal, emissão federal para fins civis"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Confirme a via antes de emitir"
+      },
+      {
+        "id": "apostila",
+        "pergunta": "A apostila tem prazo de validade?",
+        "origem": "csv",
+        "secao_concorrente": "A apostila tem prazo de validade?",
+        "comparacao": "Trata a diferença entre legalizar e renovar o documento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa",
+        "secao": "Em que ordem tratar a emissão, legalização e tradução",
+        "resposta": "não renova a sua validade",
+        "passo": "Compare a indicação do emissor e a instrução portuguesa",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "referencia": "CNJ, apostilamento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "paises",
+        "pergunta": "Preciso de certidão de antecedentes de todos os países onde morei?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso de certidão de antecedentes de todos os países onde morei?",
+        "comparacao": "A regra de residência continua no mesmo lugar, com campos que permitem aplicá-la ao caso.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa",
+        "secao": "Quais países entram na lista de antecedentes?",
+        "resposta": "os países de residência após completar a idade de imputabilidade penal",
+        "passo": "anote todos os períodos na mesma ficha",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Distingue critérios, agrupa certificados duplicados e preserva períodos descontínuos sem criar um número de dias.",
+        "diferencial": "anote todos os períodos na mesma ficha"
+      },
+      {
+        "id": "emissor-sem-documento",
+        "pergunta": "O que fazer se a autoridade estrangeira não emite o documento esperado?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Vias, registo em Portugal e no estrangeiro, validade, apostila e decisão sobre condenação",
+        "comparacao": "Aprofunda a situação de permanência no exterior com uma sequência para comprovar a dificuldade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/antecedentes-criminais-de-outros-paises-para-cidadania-portuguesa",
+        "secao": "Se o país não emite o certificado ou a resposta demorar",
+        "resposta": "Uma declaração própria não substitui automaticamente o documento de uma autoridade",
+        "passo": "peça indicação oficial da alternativa disponível",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 3.º e 6.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "certificado criminal de outros países em processo português a partir do Brasil",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "A Justiça enumera os certificados. O concorrente distingue países e autoridades. Este roteiro acrescenta as etapas para confirmar emissão à distância, cobertura e validade sem duplicar o guia brasileiro.",
+      "ganhos": [
+        "paises"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-ler-registos-antigos-manuscritos-portugueses.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/familysearch-genealogia-portuguesa-como-usar",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Imagem digital, diferenças de grafia e limites do índice como prova"
+    },
+    "pontos": [
+      {
+        "id": "paroquial-civil",
+        "pergunta": "Registros Paroquiais e Registros Civis: Qual Pesquisar?",
+        "origem": "csv",
+        "secao_concorrente": "Registros Paroquiais e Registros Civis: Qual Pesquisar?",
+        "comparacao": "Distingue os atos a partir da página e da data efetivamente declarada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-ler-registos-antigos-manuscritos-portugueses",
+        "secao": "Como distinguir a data de nascimento da de batismo?",
+        "resposta": "distinguir a emissão de um registo de nascimento da procura de um livro paroquial antigo",
+        "passo": "Copie a frase que introduz cada data",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+          "referencia": "gov.pt, certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "indice-prova",
+        "pergunta": "Posso usar o registro encontrado no FamilySearch diretamente no processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Posso usar o registro encontrado no FamilySearch diretamente no processo de cidadania portuguesa?",
+        "comparacao": "Distingue índice, leitura, reprodução e prova para a via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-ler-registos-antigos-manuscritos-portugueses",
+        "secao": "Da leitura à certidão",
+        "resposta": "uma reprodução e um pedido de pesquisa respondem a necessidades diferentes",
+        "passo": "confira no Portal da Justiça a prova que a modalidade pede",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "colecao",
+        "pergunta": "Meu avô nasceu antes de 1911. Qual coleção devo procurar no FamilySearch?",
+        "origem": "csv",
+        "secao_concorrente": "Meu avô nasceu antes de 1911. Qual coleção devo procurar no FamilySearch?",
+        "comparacao": "A regra de pesquisa por série e custódia fica no guia de genealogia.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Arquivos, registos civis, paróquias e índices: onde cada pesquisa ajuda",
+        "resposta": "confirme a série disponível para a freguesia concreta",
+        "passo": "teste tanto a série civil como a paroquial",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+          "referencia": "gov.pt, certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Da leitura à certidão"
+      },
+      {
+        "id": "variantes",
+        "pergunta": "O que fazer quando o nome do antepassado no FamilySearch é diferente do nome na certidão brasileira?",
+        "origem": "csv",
+        "secao_concorrente": "O que fazer quando o nome do antepassado no FamilySearch é diferente do nome na certidão brasileira?",
+        "comparacao": "Preserva a leitura literal e encaminha a divergência para comparação documental.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-ler-registos-antigos-manuscritos-portugueses",
+        "secao": "Nome antigo, grafia variável e nome de uso",
+        "resposta": "Preserve a grafia do livro na transcrição",
+        "passo": "procure outro ato que ligue o nome completo à pessoa",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "imagem-duvida",
+        "pergunta": "Como manter uma leitura difícil verificável por outra pessoa?",
+        "origem": "corpo",
+        "secao_concorrente": "Imagem digital, diferenças de grafia e limites do índice como prova",
+        "comparacao": "O concorrente recomenda conferir o original. O guia acrescenta a comparação entre linhas, o registo da hipótese e a verificação independente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-ler-registos-antigos-manuscritos-portugueses",
+        "secao": "Registe o que falta confirmar",
+        "resposta": "inclua a linha do original e a entrada usada como comparação",
+        "passo": "indique quais palavras alguém pode conferir sem conhecer a sua hipótese",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Permite distinguir problema de leitura e problema de identidade com duas verificações separadas.",
+        "diferencial": "indique quais palavras alguém pode conferir sem conhecer a sua hipótese"
+      },
+      {
+        "id": "conta",
+        "pergunta": "O FamilySearch é realmente gratuito para pesquisar registros portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "O FamilySearch é realmente gratuito para pesquisar registros portugueses?",
+        "estado": "excluido",
+        "comparacao": "Assunto específico da plataforma, separado da leitura e da identificação da prova.",
+        "motivo": "O preço e os requisitos de conta de um índice privado ficam fora do guia de manuscritos."
+      },
+      {
+        "id": "acores",
+        "pergunta": "Os registros dos Açores estão disponíveis no FamilySearch?",
+        "origem": "csv",
+        "secao_concorrente": "Os registros dos Açores estão disponíveis no FamilySearch?",
+        "estado": "excluido",
+        "comparacao": "Assunto específico da plataforma, separado da leitura e da identificação da prova.",
+        "motivo": "A disponibilidade atual das coleções de um fornecedor para os Açores é uma consulta de catálogo, fora do método de leitura."
+      },
+      {
+        "id": "total",
+        "pergunta": "Quantos registros portugueses estão disponíveis no FamilySearch hoje?",
+        "origem": "csv",
+        "secao_concorrente": "Quantos registros portugueses estão disponíveis no FamilySearch hoje?",
+        "estado": "excluido",
+        "comparacao": "Assunto específico da plataforma, separado da leitura e da identificação da prova.",
+        "motivo": "O número de registos de uma plataforma varia e não determina a leitura ou a força da prova."
+      },
+      {
+        "id": "familia-br",
+        "pergunta": "O FamilySearch mostra registros de casamento de portugueses no Brasil?",
+        "origem": "csv",
+        "secao_concorrente": "O FamilySearch mostra registros de casamento de portugueses no Brasil?",
+        "estado": "excluido",
+        "comparacao": "Assunto específico da plataforma, separado da leitura e da identificação da prova.",
+        "motivo": "A cobertura de casamentos brasileiros em determinada plataforma depende do catálogo, fora da leitura de um manuscrito português."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como ler assentos portugueses antigos e resolver dúvidas de grafia",
+      "url_alternativa": "https://datarepositorium.uminho.pt/api/access/datafile/7522",
+      "comparacao_final": "A Universidade do Minho dá critérios de transcrição e o concorrente trata índices. Este guia é a melhor opção consultada para a leitura familiar de um assento e a confirmação da pessoa antes de pedir a certidão.",
+      "ganhos": [
+        "imagem-duvida"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/pesquisa-genealogica-em-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-descobrir-antepassados-portugueses",
+    "leitura": {
+      "data": "2026-12-03",
+      "secao": "Cadeia de documentos, bases de pesquisa, freguesia, divergências e decisões antes da apresentação"
+    },
+    "pontos": [
+      {
+        "id": "identidade",
+        "pergunta": "Como saber se meu avô ou bisavô era realmente português?",
+        "origem": "csv",
+        "secao_concorrente": "Como saber se meu avô ou bisavô era realmente português?",
+        "comparacao": "Separa naturalidade, identificação e prova para a via.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "O que fazer depois de localizar o assento",
+        "resposta": "Um assento pode confirmar a origem de uma pessoa",
+        "passo": "verifique o requisito de nacionalidade do ascendente e a cadeia entre gerações",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "bases",
+        "pergunta": "Quais são as principais bases de dados gratuitas para pesquisar antepassados portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "Quais são as principais bases de dados gratuitas para pesquisar antepassados portugueses?",
+        "comparacao": "Guia de escolha da fonte, com arquivo, registo civil, índice e acervo migratório.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Arquivos, registos civis, paróquias e índices: onde cada pesquisa ajuda",
+        "resposta": "O DigitArq permite procurar descrições e imagens",
+        "passo": "Comece pela coleção e confira quais atos ela cobre",
+        "fonte": {
+          "url": "https://www.gov.pt/servicos/pedir-uma-certidao-de-nascimento",
+          "referencia": "gov.pt, certidão de nascimento"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "prova",
+        "pergunta": "Encontrei o nome do antepassado no FamilySearch. Isso já serve para pedir cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "Encontrei o nome do antepassado no FamilySearch. Isso já serve para pedir cidadania?",
+        "comparacao": "Distingue pesquisa familiar da nacionalidade e indica uma via de prova oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "O que fazer depois de localizar o assento",
+        "resposta": "a referência e a imagem podem bastar",
+        "passo": "confira a forma de prova que os serviços aceitam",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "nome",
+        "pergunta": "O que acontece se o nome do antepassado estiver escrito de forma diferente nos documentos brasileiros e portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "O que acontece se o nome do antepassado estiver escrito de forma diferente nos documentos brasileiros e portugueses?",
+        "comparacao": "Pede a comparação dos documentos e identifica em que documento começa a divergência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Como confirmar que é o seu antepassado",
+        "resposta": "Se o nome for diferente e a diferença afetar a prova",
+        "passo": "verifique de que lado está a divergência",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "sem-local",
+        "pergunta": "Posso pedir cidadania portuguesa mesmo sem saber a cidade de origem do antepassado em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir cidadania portuguesa mesmo sem saber a cidade de origem do antepassado em Portugal?",
+        "comparacao": "Responde à falta de localidade sem pressupor que o registo já foi encontrado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Posso começar sem saber a freguesia do meu avô?",
+        "resposta": "a informação decisiva é conseguir identificar e provar o registo",
+        "passo": "confira se o Portal da Justiça admite indicar a referência",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, prova de nacionalidade para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "prazos",
+        "pergunta": "Qual é o prazo médio para conseguir a cidadania portuguesa após descobrir o antepassado?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo médio para conseguir a cidadania portuguesa após descobrir o antepassado?",
+        "comparacao": "Separa as duas durações e remete o prazo do processo à tabela do site.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Quanto tempo demora a pesquisa genealógica?",
+        "resposta": "Uma certidão de assento identificado e uma busca em vários livros são serviços distintos",
+        "passo": "consulte a página de prazos do IRN",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "sozinho",
+        "pergunta": "É necessário contratar um advogado para pesquisar antepassados portugueses ou pedir cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "É necessário contratar um advogado para pesquisar antepassados portugueses ou pedir cidadania?",
+        "comparacao": "Distingue pesquisa por conta própria, pedido de pesquisa e representação jurídica.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Preciso contratar alguém para fazer a pesquisa?",
+        "resposta": "Pode consultar catálogos, testar variantes e enviar dúvidas ao arquivo por conta própria",
+        "passo": "pode pedir pesquisa documental com um objetivo delimitado",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "sem-imagens",
+        "pergunta": "Como distinguir uma coleção sem imagens de uma busca sem resultado?",
+        "origem": "corpo",
+        "secao_concorrente": "Cadeia de documentos, bases de pesquisa, freguesia, divergências e decisões antes da apresentação",
+        "comparacao": "Aprofunda as diligências quando a pesquisa inicial falha.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pesquisa-genealogica-em-portugal",
+        "secao": "Quando há duas freguesias com o mesmo nome",
+        "resposta": "a outra continua candidata",
+        "passo": "Registe as coleções verificadas, as datas efetivamente lidas e o resultado",
+        "fonte": {
+          "url": "https://adfar.dglab.gov.pt/wp-content/uploads/sites/22/2022/08/Regulamento_Serv_DGLAB_Jun22.pdf",
+          "referencia": "DGLAB, regulamento de serviços dos arquivos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Identifica se falta disponibilidade, cobertura, leitura ou um dado sobre a família.",
+        "diferencial": "Registe as coleções verificadas, as datas efetivamente lidas e o resultado"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "pesquisa genealógica portuguesa a partir dos documentos do Brasil",
+      "url_alternativa": "https://www.remessas.cepese.pt/remessas/mod/itsdatabase/view.php?id=10",
+      "comparacao_final": "A página do CEPESE explica uma série de passaportes e o concorrente reúne índices. Este guia mostra como cruzar os documentos brasileiros com o acervo português, guardar resultados negativos úteis e evitar a troca de homónimos.",
+      "ganhos": [
+        "sem-imagens"
+      ]
+    }
+  }
+]
