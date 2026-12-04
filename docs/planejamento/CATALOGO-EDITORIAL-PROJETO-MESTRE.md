@@ -125,10 +125,10 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | I8 | Como pagar a taxa do pedido | 1400 | P1 | 1 · Brasil, triagem inicial | Novo guia de pagamento e comprovativos por canal. |
 | I9 | Etapas do processo, do pedido à decisão | 2500 | P0 | 1 · Brasil, triagem inicial | Novo guia dos quatro estados e da instrução até decisão e registo. |
 | I10 | Código de acompanhamento e consulta online do pedido | 1800 | P0 | 1 · Brasil, triagem inicial | Guia existente revisto com código, notificações e canais de consulta. |
-| I11 | O que fazer se o IRN pedir documentos adicionais | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I12 | Atualizar dados no processo (morada, contacto, estado civil) | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I13 | Pedido de urgência no IRN: quando é possível | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I14 | Quem tem 75 anos ou mais: pedido de prioridade | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| I11 | O que fazer se o IRN pedir documentos adicionais | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia de resposta a notificação e documentos adicionais. |
+| I12 | Atualizar dados no processo (morada, contacto, estado civil) | 1200 | P2 | 1 · Brasil, triagem inicial | Novo guia de atualização de contactos, representação e estado civil. |
+| I13 | Pedido de urgência no IRN: quando é possível | 2000 | P0 | 1 · Brasil, triagem inicial | Novo guia de urgência por fundamento, prova e legitimidade. |
+| I14 | Quem tem 75 anos ou mais: pedido de prioridade | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia da regra de idade na deliberação do IRN de maio de 2026. |
 | J1 | Taxa de atribuição: quanto se paga e quem está isento | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | J2 | Taxa de aquisição (casamento e naturalização): valores e isenções | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | J3 | Quando o pedido é gratuito: o artigo 10.º do RERN | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

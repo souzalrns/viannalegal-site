@@ -1,0 +1,431 @@
+[
+  {
+    "artigo": "next-app/content/blog/responder-pedido-documentos-irn-nacionalidade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/exigencia-irn-nacionalidade",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Prazo, certidões, resposta e distinção do indeferimento."
+    },
+    "pontos": [
+      {
+        "id": "i11-1",
+        "pergunta": "Que diferença há entre pedido de documentos e fundamentos de recusa?",
+        "secao_concorrente": "Exigência é diferente de indeferimento",
+        "origem": "corpo",
+        "comparacao": "Distingue dois atos anteriores à decisão final e oferece uma matriz por situação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/responder-pedido-documentos-irn-nacionalidade",
+        "secao": "Leia primeiro o ato que recebeu",
+        "resposta": "uma notificação de fundamentos quando se prevê indeferir a feitura do registo",
+        "condicao": "para os procedimentos abrangidos",
+        "passo": "Identifique a entidade, a referência do processo, o prazo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719294",
+          "referencia": "Regulamento, art. 41.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue dois atos anteriores à decisão final e oferece uma matriz por situação.",
+        "diferencial": "Texto integral, possibilidade de consultar o processo e prazo de pronúncia"
+      },
+      {
+        "id": "i11-q1",
+        "pergunta": "O que é uma exigência do IRN na nacionalidade portuguesa?",
+        "secao_concorrente": "O que é uma exigência do IRN na nacionalidade portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "A distinção de atos está incluída na abertura e no quadro de notificação."
+      },
+      {
+        "id": "i11-q2",
+        "pergunta": "Prazo para responder a exigência do IRN: quanto tempo você tem?",
+        "secao_concorrente": "Prazo para responder a exigência do IRN: quanto tempo você tem?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço não fornece prazo específico para todas as diligências."
+      },
+      {
+        "id": "i11-q3",
+        "pergunta": "O que acontece se você não responder no prazo?",
+        "secao_concorrente": "O que acontece se você não responder no prazo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "O efeito de falta de resposta deve ser lido na notificação concreta."
+      },
+      {
+        "id": "i11-q4",
+        "pergunta": "Quanto a exigência IRN atrasa o processo de nacionalidade portuguesa?",
+        "secao_concorrente": "Quanto a exigência IRN atrasa o processo de nacionalidade portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "Não há uma duração única para a diligência."
+      },
+      {
+        "id": "i11-q5",
+        "pergunta": "O que é uma exigência do IRN no processo de nacionalidade portuguesa?",
+        "secao_concorrente": "O que é uma exigência do IRN no processo de nacionalidade portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "A distinção de atos está incluída na abertura e no quadro de notificação."
+      },
+      {
+        "id": "i11-q6",
+        "pergunta": "Qual é o prazo para responder uma exigência do IRN?",
+        "secao_concorrente": "Qual é o prazo para responder uma exigência do IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "A contagem depende do ato e da regra da modalidade."
+      },
+      {
+        "id": "i11-q7",
+        "pergunta": "O processo de cidadania portuguesa caduca se não for respondida a exigência?",
+        "secao_concorrente": "O processo de cidadania portuguesa caduca se não for respondida a exigência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "O efeito de falta de resposta deve ser lido no ato e na norma da modalidade."
+      },
+      {
+        "id": "i11-q8",
+        "pergunta": "Como faço para saber se recebi uma exigência do IRN?",
+        "secao_concorrente": "Como faço para saber se recebi uma exigência do IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "A consulta e localização da notificação têm guia próprio."
+      },
+      {
+        "id": "i11-q9",
+        "pergunta": "Quais são os documentos mais pedidos pelo IRN em exigências?",
+        "secao_concorrente": "Quais são os documentos mais pedidos pelo IRN em exigências?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I11.",
+        "motivo": "O artigo organiza a resposta por documento e não publica incidências sem fonte."
+      },
+      {
+        "id": "i11-q10",
+        "pergunta": "Os pedidos protocolados antes de 19/05/2026 são afetados pela nova Lei da Nacionalidade?",
+        "secao_concorrente": "Os pedidos protocolados antes de 19/05/2026 são afetados pela nova Lei da Nacionalidade?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A pendência e a data de transição ficam no guia de alteração legislativa."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "exigência IRN nacionalidade documentos adicionais responder prazo",
+      "url_alternativa": "https://simula.pt/noticias/nacionalidade-consultar-estado-processo-2026/",
+      "comparacao_final": "A Cidadania e Visto resume prazos e lista exigências. O guia distingue o ato, a regra aplicável e os comprovativos, com resposta por ponto e exemplos de documento estrangeiro, audiência e certidão já entregue.",
+      "ganhos": [
+        "i11-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/atualizar-morada-contactos-processo-nacionalidade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/acompanhar-processo-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Consulta do pedido, notificações e situações de exigência não respondida."
+    },
+    "pontos": [
+      {
+        "id": "i12-1",
+        "pergunta": "O que deve atualizar quando mudou de morada depois de apresentar?",
+        "secao_concorrente": "Notificação de Exigência Não Respondida",
+        "origem": "corpo",
+        "comparacao": "Relaciona morada e correspondência ao requerimento e separa alteração de estado civil.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/atualizar-morada-contactos-processo-nacionalidade",
+        "secao": "Qual informação precisa atualizar?",
+        "resposta": "identifique os dados antigos e os novos",
+        "condicao": "Se mudou de morada ou contacto",
+        "passo": "confirme onde o serviço envia as notificações",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/Portals/33/Impressos/Nacionalidade/2026/Modelo_6.1_052026.pdf#page=4",
+          "referencia": "IRN, Modelo 6.1, página 4"
+        },
+        "resultado": "supera",
+        "ganho": "Relaciona morada e correspondência ao requerimento e separa alteração de estado civil.",
+        "diferencial": "Uma alteração de contacto trata do encaminhamento das comunicações"
+      },
+      {
+        "id": "i12-q1",
+        "pergunta": "Como acompanhar o processo de cidadania portuguesa pelo IRN?",
+        "secao_concorrente": "Como acompanhar o processo de cidadania portuguesa pelo IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "A utilização do código fica no guia de consulta."
+      },
+      {
+        "id": "i12-q2",
+        "pergunta": "O que significam as fases \"Submetido\", \"Em Análise\", \"Para Decisão\" e \"Concluído\"?",
+        "secao_concorrente": "O que significam as fases \"Submetido\", \"Em Análise\", \"Para Decisão\" e \"Concluído\"?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I9.",
+        "motivo": "A interpretação dos estados é tratada no guia de etapas."
+      },
+      {
+        "id": "i12-q3",
+        "pergunta": "O que fazer se o processo de cidadania portuguesa estiver parado há meses?",
+        "secao_concorrente": "O que fazer se o processo de cidadania portuguesa estiver parado há meses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O processo parado e os meios de atuação são tratados em guia próprio."
+      },
+      {
+        "id": "i12-q4",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço não fornece prazo específico para todas as diligências."
+      },
+      {
+        "id": "i12-q5",
+        "pergunta": "A nova lei de nacionalidade portuguesa de 2026 afeta processos já protocolados?",
+        "secao_concorrente": "A nova lei de nacionalidade portuguesa de 2026 afeta processos já protocolados?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A9.",
+        "motivo": "A transição é tratada no guia da redação no tempo."
+      },
+      {
+        "id": "i12-q6",
+        "pergunta": "Preciso de advogado para acompanhar o processo de cidadania portuguesa?",
+        "secao_concorrente": "Preciso de advogado para acompanhar o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I10.",
+        "motivo": "O código público tem regras distintas do canal de submissão profissional."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "mudar morada email contacto nacionalidade IRN processo em análise",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/consultar-o-processo-de-nacionalidade",
+      "comparacao_final": "A Cidadania e Visto explica acompanhar e reagir a notificações. O guia acrescenta instrução de atualização por serviço, comprovativos e estado civil, com a fonte primária do contacto para a notificação.",
+      "ganhos": [
+        "i12-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/pedido-urgencia-nacionalidade-portuguesa-irn.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/pedido-de-urgencia-cidadania-portuguesa-75-anos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Fundamentos, competência e apresentação do pedido."
+    },
+    "pontos": [
+      {
+        "id": "i13-1",
+        "pergunta": "Quais situações de menores têm prioridade própria?",
+        "secao_concorrente": "Outros Fundamentos de Urgência em Processos de Cidadania Portuguesa Além dos 75 Anos",
+        "origem": "corpo",
+        "comparacao": "Distingue a prioridade específica de atribuição de um pedido genérico de urgência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/pedido-urgencia-nacionalidade-portuguesa-irn",
+        "secao": "Como funciona a prioridade de certos menores",
+        "resposta": "O ponto 7 determina prioridade para atribuição a menores nascidos no estrangeiro",
+        "condicao": "que não adquiram outra nacionalidade e permaneçam indocumentados",
+        "passo": "Confira as condições conjuntas antes de o invocar",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade",
+          "referencia": "IRN, deliberação, ponto 7"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a prioridade específica de atribuição de um pedido genérico de urgência.",
+        "diferencial": "Quando há intervenção consular, o IRN indica privilegiar a atribuição por inscrição de nascimento"
+      },
+      {
+        "id": "i13-q1",
+        "pergunta": "O pedido de urgência é gratuito ou tem taxa?",
+        "secao_concorrente": "O pedido de urgência é gratuito ou tem taxa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J.",
+        "motivo": "As rubricas são tratadas no pilar de custos e fonte oficial."
+      },
+      {
+        "id": "i13-q2",
+        "pergunta": "Quanto tempo leva para o pedido de urgência ser decidido?",
+        "secao_concorrente": "Quanto tempo leva para o pedido de urgência ser decidido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço não fornece prazo específico para todas as diligências."
+      },
+      {
+        "id": "i13-q3",
+        "pergunta": "Já tenho 75 anos e meu processo está parado há 3 anos. Vale a pena pedir agora?",
+        "secao_concorrente": "Já tenho 75 anos e meu processo está parado há 3 anos. Vale a pena pedir agora?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I14.",
+        "motivo": "O fundamento de idade é aprofundado no guia específico."
+      },
+      {
+        "id": "i13-q4",
+        "pergunta": "E se eu tiver 70 anos? Posso pedir urgência na cidadania portuguesa?",
+        "secao_concorrente": "E se eu tiver 70 anos? Posso pedir urgência na cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I14.",
+        "motivo": "A idade e os outros fundamentos são tratados no guia de 75 anos."
+      },
+      {
+        "id": "i13-q5",
+        "pergunta": "O pedido de urgência pode ser feito por um filho ou neto no Brasil, em nome do idoso?",
+        "secao_concorrente": "O pedido de urgência pode ser feito por um filho ou neto no Brasil, em nome do idoso?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I14.",
+        "motivo": "A representação para requerer por idade fica no guia de 75 anos."
+      },
+      {
+        "id": "i13-q6",
+        "pergunta": "Posso requerer a urgência se o processo foi entregue no Consulado, e não em Portugal?",
+        "secao_concorrente": "Posso requerer a urgência se o processo foi entregue no Consulado, e não em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I13.",
+        "motivo": "O encaminhamento depende do serviço que tramita e recebe o requerimento."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "pedido urgência nacionalidade irn critérios 2026 como provar",
+      "url_alternativa": "https://diariodarepublica.pt/dr/detalhe/acordao/8605-2025-930415975",
+      "comparacao_final": "O guia da Cidadania e Visto cobre especialmente a urgência por idade. Este texto compara a prova por fundamento, distingue prioridade de menores e processo judicial e explicita a relação entre factos, datas e dano.",
+      "ganhos": [
+        "i13-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/urgencia-nacionalidade-portuguesa-75-anos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/pedido-de-urgencia-cidadania-portuguesa-75-anos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Idade como critério, prova e legitimidade."
+    },
+    "pontos": [
+      {
+        "id": "i14-1",
+        "pergunta": "O pedido de urgência pode ser feito por um filho ou neto no Brasil, em nome do idoso?",
+        "secao_concorrente": "O pedido de urgência pode ser feito por um filho ou neto no Brasil, em nome do idoso?",
+        "origem": "csv",
+        "comparacao": "Distingue auxílio familiar de representação e faz corresponder o ato aos poderes.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/urgencia-nacionalidade-portuguesa-75-anos",
+        "secao": "Posso pedir através de um familiar?",
+        "resposta": "o próprio requerente, representante legal ou procurador com poderes específicos",
+        "condicao": "Se o familiar atua como representante",
+        "passo": "identifique o fundamento da representação e junte a prova",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade",
+          "referencia": "IRN, deliberação, ponto 3"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue auxílio familiar de representação e faz corresponder o ato aos poderes.",
+        "diferencial": "verifique se abrange especificamente o pedido de urgência"
+      },
+      {
+        "id": "i14-2",
+        "pergunta": "O critério dos 75 anos faz deferir a urgência automaticamente?",
+        "secao_concorrente": "Urgência na Nacionalidade Portuguesa por Idade: como Funciona a Alínea dos 75 Anos",
+        "origem": "corpo",
+        "comparacao": "Relaciona o fundamento à situação atual do requerente, com prova de idade e risco concreto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/urgencia-nacionalidade-portuguesa-75-anos",
+        "secao": "O que significa o critério dos 75 anos?",
+        "resposta": "A idade igual ou superior a 75 anos é um fundamento atendível de urgência",
+        "condicao": "demonstrar risco grave, irreparável e iminente",
+        "passo": "Confirme a data de nascimento e organize os elementos concretos",
+        "fonte": {
+          "url": "https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade",
+          "referencia": "IRN, deliberação, pontos 1 e 2"
+        },
+        "resultado": "supera",
+        "ganho": "Relaciona o fundamento à situação atual do requerente, com prova de idade e risco concreto.",
+        "diferencial": "à possibilidade de exercer o direito ou a expectativa de nacionalidade em tempo útil"
+      },
+      {
+        "id": "i14-q1",
+        "pergunta": "O pedido de urgência é gratuito ou tem taxa?",
+        "secao_concorrente": "O pedido de urgência é gratuito ou tem taxa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J.",
+        "motivo": "As rubricas são tratadas no pilar de custos e fonte oficial."
+      },
+      {
+        "id": "i14-q2",
+        "pergunta": "Quanto tempo leva para o pedido de urgência ser decidido?",
+        "secao_concorrente": "Quanto tempo leva para o pedido de urgência ser decidido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O quadro por serviço não fornece prazo específico para todas as diligências."
+      },
+      {
+        "id": "i14-q3",
+        "pergunta": "Já tenho 75 anos e meu processo está parado há 3 anos. Vale a pena pedir agora?",
+        "secao_concorrente": "Já tenho 75 anos e meu processo está parado há 3 anos. Vale a pena pedir agora?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I14.",
+        "motivo": "O fundamento de idade é aprofundado no guia específico."
+      },
+      {
+        "id": "i14-q4",
+        "pergunta": "E se eu tiver 70 anos? Posso pedir urgência na cidadania portuguesa?",
+        "secao_concorrente": "E se eu tiver 70 anos? Posso pedir urgência na cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I14.",
+        "motivo": "A idade e os outros fundamentos são tratados no guia de 75 anos."
+      },
+      {
+        "id": "i14-q6",
+        "pergunta": "Posso requerer a urgência se o processo foi entregue no Consulado, e não em Portugal?",
+        "secao_concorrente": "Posso requerer a urgência se o processo foi entregue no Consulado, e não em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I13.",
+        "motivo": "O encaminhamento depende do serviço que tramita e recebe o requerimento."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "75 anos pedir urgência nacionalidade idoso conservador",
+      "url_alternativa": "https://diariodarepublica.pt/dr/detalhe/acordao/8605-2025-930415975",
+      "comparacao_final": "A Cidadania e Visto descreve com precisão a idade e o requerimento. O artigo distingue prova da idade, diferença face à prioridade de atendimento, momento de completar a idade e referência do pedido individual.",
+      "ganhos": [
+        "i14-1",
+        "i14-2"
+      ]
+    }
+  }
+]
