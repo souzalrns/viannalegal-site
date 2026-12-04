@@ -1,0 +1,683 @@
+[
+  {
+    "artigo": "next-app/content/blog/oposicao-nacionalidade-portuguesa-casamento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Ligação efetiva, nova lei, tempo de casamento e documentação."
+    },
+    "pontos": [
+      {
+        "id": "e7-prazo",
+        "pergunta": "A partir de que ato corre o prazo de oposição?",
+        "origem": "corpo",
+        "secao_concorrente": "Nova lei de 2026: o que mudou para cônjuges",
+        "comparacao": "Distingue o prazo da ação, a apresentação e a citação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/oposicao-nacionalidade-portuguesa-casamento",
+        "secao": "As datas da declaração, do registo e da citação",
+        "resposta": "dois anos a contar do registo da aquisição",
+        "condicao": "na redação de 2026",
+        "passo": "Mantenha essas datas separadas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 10.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue o prazo da ação, a apresentação e a citação.",
+        "diferencial": "O pedido pode ter outra data de apresentação"
+      },
+      {
+        "id": "e7-fundamento",
+        "pergunta": "Quais são os fundamentos de oposição da nova lei?",
+        "origem": "corpo",
+        "secao_concorrente": "O que é a \"ligação efetiva à comunidade portuguesa\" e como comprovar",
+        "comparacao": "Oferece uma rota de leitura e a prova específica conforme a matéria invocada.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/oposicao-nacionalidade-portuguesa-casamento",
+        "secao": "Quais fundamentos a lei prevê em 2026?",
+        "resposta": "indica a inexistência de laços de efetiva ligação à comunidade nacional",
+        "condicao": "o exercício de funções públicas sem caráter predominantemente técnico",
+        "passo": "leia o que a comunicação põe em causa",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-115625162",
+          "referencia": "Lei da Nacionalidade, art. 9.º"
+        },
+        "resultado": "supera",
+        "ganho": "Oferece uma rota de leitura e a prova específica conforme a matéria invocada.",
+        "diferencial": "reúna as datas, a entidade empregadora e a descrição efetiva das tarefas"
+      },
+      {
+        "id": "e7-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Justificação da fila administrativa.",
+        "motivo": "A interpretação da fila pertence ao pilar de prazos."
+      },
+      {
+        "id": "e7-fora-1",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Patamar de entrada para aquisição por casamento.",
+        "motivo": "A elegibilidade geral é de E1 e a contagem é de E2."
+      },
+      {
+        "id": "e7-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Requisito de residência na via de casamento.",
+        "motivo": "A questão geral de residência pertence à triagem E1."
+      },
+      {
+        "id": "e7-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tempo de tramitação da nacionalidade.",
+        "motivo": "A espera do procedimento pertence à tabela e ao pilar de prazos."
+      },
+      {
+        "id": "e7-fora-4",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Registo português de casamento estrangeiro.",
+        "motivo": "A transcrição é tratada no E5 e o checklist para a nacionalidade, no E6."
+      },
+      {
+        "id": "e7-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Questão da língua na aquisição por casamento.",
+        "motivo": "A língua e o seu papel na oposição são tratados no pilar E1 e na intenção E14."
+      },
+      {
+        "id": "e7-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Alterações gerais dos requisitos na lei de 2026.",
+        "motivo": "A revisão geral pertence a E1. Este artigo examina a alteração pertinente à própria intenção."
+      },
+      {
+        "id": "e7-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Escolha de assessoria para nacionalidade.",
+        "motivo": "O guia E1 distingue a análise pontual e a apresentação por representante."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Oposição judicial nacionalidade casamento 2026 prazo 2 anos registo ação do Ministério Público.",
+      "url_alternativa": "https://blog.atlanticbridge.com.br/acao-judicial-de-oposicao-a-nacionalidade-portuguesa",
+      "comparacao_final": "A Cidadania e Visto explica os fundamentos dentro do guia geral. A Atlantic Bridge explica a ação e o Ministério Público num texto mais antigo. O nosso texto acrescenta a redação de 2026, a transição e o marco do registo; oferece a fonte específica para citar o prazo e as condições.",
+      "ganhos": [
+        "e7-prazo",
+        "e7-fundamento"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/nacionalidade-casamento-seis-anos-filhos-comuns.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Tempo mínimo, marca dos seis anos e documentos de ligação."
+    },
+    "pontos": [
+      {
+        "id": "e8-marco",
+        "pergunta": "A lei diz mais de seis anos ou seis anos completos?",
+        "origem": "corpo",
+        "secao_concorrente": "Tempo mínimo de união: mais de três anos, e a marca dos seis anos",
+        "comparacao": "Mostra a mudança de redação e a necessidade de conferir o aniversário e a lei aplicável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nacionalidade-casamento-seis-anos-filhos-comuns",
+        "secao": "O que quer dizer «mais de seis anos»?",
+        "resposta": "A redação de 2026 usa «mais de seis anos»",
+        "condicao": "Na lei anterior, o art. 9.º, n.º 3, usava «pelo menos seis anos»",
+        "passo": "compare as datas à luz da redação que rege o seu procedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2024-854130977",
+          "referencia": "Lei Orgânica n.º 1/2024, art. 9.º"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra a mudança de redação e a necessidade de conferir o aniversário e a lei aplicável.",
+        "diferencial": "Se chegou exatamente ao sexto aniversário, confira a data da declaração"
+      },
+      {
+        "id": "e8-filhos",
+        "pergunta": "Como se demonstra que já existem filhos comuns portugueses?",
+        "origem": "corpo",
+        "secao_concorrente": "O que é a \"ligação efetiva à comunidade portuguesa\" e como comprovar",
+        "comparacao": "Distingue a prova de entrada de um pedido de filho do assento que prova a nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nacionalidade-casamento-seis-anos-filhos-comuns",
+        "secao": "O que mostrar quando há filho comum português?",
+        "resposta": "Comece pelo registo português do filho",
+        "condicao": "Se o pedido do filho ainda está em análise",
+        "passo": "Anote a referência e verifique em que fase está",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 21.º e 22.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a prova de entrada de um pedido de filho do assento que prova a nacionalidade.",
+        "diferencial": "o comprovativo mostra a apresentação"
+      },
+      {
+        "id": "e8-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Justificação da fila administrativa.",
+        "motivo": "A interpretação da fila pertence ao pilar de prazos."
+      },
+      {
+        "id": "e8-fora-1",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Patamar de entrada para aquisição por casamento.",
+        "motivo": "A elegibilidade geral é de E1 e a contagem é de E2."
+      },
+      {
+        "id": "e8-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Requisito de residência na via de casamento.",
+        "motivo": "A questão geral de residência pertence à triagem E1."
+      },
+      {
+        "id": "e8-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tempo de tramitação da nacionalidade.",
+        "motivo": "A espera do procedimento pertence à tabela e ao pilar de prazos."
+      },
+      {
+        "id": "e8-fora-4",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Registo português de casamento estrangeiro.",
+        "motivo": "A transcrição é tratada no E5 e o checklist para a nacionalidade, no E6."
+      },
+      {
+        "id": "e8-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Questão da língua na aquisição por casamento.",
+        "motivo": "A língua e o seu papel na oposição são tratados no pilar E1 e na intenção E14."
+      },
+      {
+        "id": "e8-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Alterações gerais dos requisitos na lei de 2026.",
+        "motivo": "A revisão geral pertence a E1. Este artigo examina a alteração pertinente à própria intenção."
+      },
+      {
+        "id": "e8-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Escolha de assessoria para nacionalidade.",
+        "motivo": "O guia E1 distingue a análise pontual e a apresentação por representante."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Cidadania portuguesa mais de seis anos casamento filhos comuns portugueses oposição regra 2026.",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-por-casamento-ou-uniao-de-facto",
+      "comparacao_final": "Os dois guias sustentam as condições gerais e a diferença para ligação. O artigo detalha a nova formulação mais de seis anos, distingue a prova do filho já português e exemplifica como verificar o registo. A condição e a ressalva estão ligadas à disposição específica.",
+      "ganhos": [
+        "e8-marco",
+        "e8-filhos"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/divorcio-durante-pedido-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/homologar-divorcio-estrangeiro-portugal-passo-a-passo",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Efeitos do divórcio estrangeiro, atos de registo, títulos de cartório e ligação à cidadania."
+    },
+    "pontos": [
+      {
+        "id": "e9-acordao",
+        "pergunta": "Qual é o efeito de divórcio posterior à declaração no caso julgado?",
+        "origem": "corpo",
+        "secao_concorrente": "Divórcio homologado e cidadania portuguesa",
+        "comparacao": "Acrescenta o fundamento do caso, as datas e o limite da extrapolação para regras de oposição em 2026.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/divorcio-durante-pedido-nacionalidade-portuguesa",
+        "secao": "O que decidiu o tribunal sobre divórcio posterior?",
+        "resposta": "o divórcio posterior, por si, não impedia a aquisição",
+        "condicao": "enquanto o casamento subsistia",
+        "passo": "compare a cronologia do seu caso com a do acórdão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/acordao/2016-91539975",
+          "referencia": "TCAS, proc. 13069/16"
+        },
+        "resultado": "supera",
+        "ganho": "Acrescenta o fundamento do caso, as datas e o limite da extrapolação para regras de oposição em 2026.",
+        "diferencial": "A parte sobre oposição foi decidida com a redação então aplicável"
+      },
+      {
+        "id": "e9-datas",
+        "pergunta": "Como distinguir separação de facto, início da ação e decisão de divórcio?",
+        "origem": "corpo",
+        "secao_concorrente": "Passo 7: decisão e averbamento na conservatória",
+        "comparacao": "Mostra o que cada data permite avaliar na declaração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/divorcio-durante-pedido-nacionalidade-portuguesa",
+        "secao": "Separação, entrada da ação e decisão de divórcio",
+        "resposta": "o art. 1789.º do Código Civil distingue o trânsito em julgado da sentença",
+        "condicao": "Se a decisão indica uma data anterior para partilha de bens",
+        "passo": "verifique a que efeito essa data se refere",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097",
+          "referencia": "Lei n.º 61/2008, art. 1789.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e9-fora-0",
+        "pergunta": "Divórcio em cartório no Brasil também precisa de homologação em Portugal?",
+        "secao_concorrente": "Divórcio em cartório no Brasil também precisa de homologação em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Revisão de divórcio extrajudicial.",
+        "motivo": "A eficácia do título extrajudicial em Portugal tem procedimentos próprios. E9 usa as datas do título para esclarecer a aquisição em curso."
+      },
+      {
+        "id": "e9-fora-1",
+        "pergunta": "Existe via administrativa na conservatória ou no consulado?",
+        "secao_concorrente": "Existe via administrativa na conservatória ou no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Competência administrativa para reconhecer atos estrangeiros.",
+        "motivo": "A pergunta pertence à revisão de decisões. E9 distingue esse ato do processo de nacionalidade."
+      },
+      {
+        "id": "e9-fora-2",
+        "pergunta": "Preciso ir pessoalmente a Portugal para homologar meu divórcio brasileiro?",
+        "secao_concorrente": "Preciso ir pessoalmente a Portugal para homologar meu divórcio brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Deslocação para a revisão",
+        "motivo": "A participação pessoal na revisão depende das diligências da ação e fica fora da dúvida sobre a declaração de nacionalidade."
+      },
+      {
+        "id": "e9-fora-3",
+        "pergunta": "Divórcio feito em cartório no Brasil também precisa ser homologado em Portugal?",
+        "secao_concorrente": "Divórcio feito em cartório no Brasil também precisa ser homologado em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Revisão de divórcio extrajudicial.",
+        "motivo": "A mesma questão do título de cartório pertence ao procedimento judicial de revisão. E9 identifica o título do divórcio."
+      },
+      {
+        "id": "e9-fora-4",
+        "pergunta": "Posso fazer a homologação do divórcio no consulado português no Brasil?",
+        "secao_concorrente": "Posso fazer a homologação do divórcio no consulado português no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pedido de revisão no consulado.",
+        "motivo": "A autoridade competente para reconhecer o divórcio pertence ao procedimento de revisão."
+      },
+      {
+        "id": "e9-fora-5",
+        "pergunta": "Qual tribunal é competente para a homologação do meu divórcio brasileiro?",
+        "secao_concorrente": "Qual tribunal é competente para a homologação do meu divórcio brasileiro?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tribunal competente para a revisão.",
+        "motivo": "A questão comparada em E9 é o efeito da mudança cronológica sobre a nacionalidade. A forma de dar efeitos ao divórcio é distinta."
+      },
+      {
+        "id": "e9-fora-6",
+        "pergunta": "Quanto custa homologar o divórcio estrangeiro em Portugal?",
+        "secao_concorrente": "Quanto custa homologar o divórcio estrangeiro em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Custos da revisão judicial de divórcio.",
+        "motivo": "A questão pertence ao procedimento de revisão e é independente do efeito sobre o pedido de nacionalidade."
+      },
+      {
+        "id": "e9-fora-7",
+        "pergunta": "Quanto tempo demora a homologação do divórcio estrangeiro em Portugal?",
+        "secao_concorrente": "Quanto tempo demora a homologação do divórcio estrangeiro em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tempo de homologação do divórcio.",
+        "motivo": "A espera por confirmação judicial tem percurso próprio. E9 explica que datas do divórcio conservar."
+      },
+      {
+        "id": "e9-fora-8",
+        "pergunta": "Preciso transcrever o casamento em Portugal antes de pedir a homologação do divórcio?",
+        "secao_concorrente": "Preciso transcrever o casamento em Portugal antes de pedir a homologação do divórcio?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Sequência da transcrição antes da revisão.",
+        "motivo": "O registo de casamento e os atos anteriores são tratados em E5. E9 verifica a alteração durante a declaração."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Divórcio ou separação antes ou durante o pedido de nacionalidade portuguesa por casamento, TCAS 13069/16.",
+      "url_alternativa": "https://www.jusbrasil.com.br/artigos/cidadania-portuguesa-pelo-casamento-e-se-o-casal-se-divorciar-durante-o-processo/920612466",
+      "comparacao_final": "A Cidadania e Visto explica a homologação e o registo do divórcio. O artigo do Jusbrasil cita o acórdão. O guia distingue interpretação de 2016, regra de 2026, efeitos patrimoniais e datas de declaração, sentença e trânsito, com a decisão primária e tarefa concreta aplicável à pergunta.",
+      "ganhos": [
+        "e9-acordao"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/falecimento-conjuge-durante-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Subsistência do casamento na declaração e orientação de triagem por vínculo."
+    },
+    "pontos": [
+      {
+        "id": "e10-prova",
+        "pergunta": "Que documento prova que o cônjuge faleceu depois da declaração?",
+        "origem": "corpo",
+        "secao_concorrente": "O que a lei diz: requisitos da cidadania portuguesa por casamento",
+        "comparacao": "Distingue as provas do pedido e do facto posterior com a fonte do momento relevante.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/falecimento-conjuge-durante-nacionalidade-portuguesa",
+        "secao": "Dois exemplos que ajudam a localizar a prova da data",
+        "resposta": "O comprovativo de apresentação ajuda a demonstrar quando a declaração foi feita",
+        "condicao": "quando ainda aguardavam a decisão",
+        "passo": "recuperar a prova da entrega e os dados do assento português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275",
+          "referencia": "Lei da Nacionalidade, art. 3.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue as provas do pedido e do facto posterior com a fonte do momento relevante.",
+        "diferencial": "A certidão de óbito permite demonstrar que o falecimento foi posterior"
+      },
+      {
+        "id": "e10-analogia",
+        "pergunta": "O acórdão sobre divórcio resolve diretamente o falecimento?",
+        "origem": "corpo",
+        "secao_concorrente": "O que a lei diz: requisitos da cidadania portuguesa por casamento",
+        "comparacao": "O guia introduz uma distinção entre precedente de divórcio e interpretação divulgada sobre óbito.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/falecimento-conjuge-durante-nacionalidade-portuguesa",
+        "secao": "Se o falecimento ocorreu depois da declaração",
+        "resposta": "A decisão ajuda a compreender o papel da data da declaração",
+        "condicao": "O caso julgado era de divórcio",
+        "passo": "preserve as duas provas e confirme de que informação precisa o serviço",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/acordao/2016-91539975",
+          "referencia": "TCAS, proc. 13069/16"
+        },
+        "resultado": "supera",
+        "ganho": "O guia introduz uma distinção entre precedente de divórcio e interpretação divulgada sobre óbito.",
+        "diferencial": "Trata-se de uma interpretação jurídica publicada, cuja aplicação exige confirmar a data"
+      },
+      {
+        "id": "e10-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Justificação da fila administrativa.",
+        "motivo": "A interpretação da fila pertence ao pilar de prazos."
+      },
+      {
+        "id": "e10-fora-1",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Patamar de entrada para aquisição por casamento.",
+        "motivo": "A elegibilidade geral é de E1 e a contagem é de E2."
+      },
+      {
+        "id": "e10-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Requisito de residência na via de casamento.",
+        "motivo": "A questão geral de residência pertence à triagem E1."
+      },
+      {
+        "id": "e10-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tempo de tramitação da nacionalidade.",
+        "motivo": "A espera do procedimento pertence à tabela e ao pilar de prazos."
+      },
+      {
+        "id": "e10-fora-4",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Registo português de casamento estrangeiro.",
+        "motivo": "A transcrição é tratada no E5 e o checklist para a nacionalidade, no E6."
+      },
+      {
+        "id": "e10-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Questão da língua na aquisição por casamento.",
+        "motivo": "A língua e o seu papel na oposição são tratados no pilar E1 e na intenção E14."
+      },
+      {
+        "id": "e10-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Alterações gerais dos requisitos na lei de 2026.",
+        "motivo": "A revisão geral pertence a E1. Este artigo examina a alteração pertinente à própria intenção."
+      },
+      {
+        "id": "e10-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Escolha de assessoria para nacionalidade.",
+        "motivo": "O guia E1 distingue a análise pontual e a apresentação por representante."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Falecimento do cônjuge português antes e depois de apresentar pedido de nacionalidade.",
+      "url_alternativa": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-meu-conjuge-portugus-faleceu-aps-eu-pedir-a-nacionalidade-posso-ter-o-processo-indeferido",
+      "comparacao_final": "O guia da Cidadania e Visto explica o requisito geral e o DN Brasil trata o óbito posterior. Este artigo demonstra como distinguir quatro fases, liga o art. 3.º à prova da data e assinala o limite da analogia com o divórcio, com informação citável sem generalizar a opinião jurídica.",
+      "ganhos": [
+        "e10-prova",
+        "e10-analogia"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/casamento-anulado-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Regra da subsistência, oposição e estado civil na declaração."
+    },
+    "pontos": [
+      {
+        "id": "e11-protecao",
+        "pergunta": "A nacionalidade adquirida de boa-fé mantém-se perante anulação?",
+        "origem": "corpo",
+        "secao_concorrente": "O que a lei diz: requisitos da cidadania portuguesa por casamento",
+        "comparacao": "Explica a condição e separa os documentos para demonstrá-la.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-anulado-nacionalidade-portuguesa",
+        "secao": "O que protege o artigo 3.º, n.º 2?",
+        "resposta": "protege a nacionalidade adquirida pelo cônjuge que contraiu casamento de boa-fé",
+        "condicao": "se o casamento for declarado nulo ou anulado",
+        "passo": "localize o ato que decidiu sobre o casamento e o assento ou averbamento da aquisição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º e 22.º"
+        },
+        "resultado": "supera",
+        "ganho": "Explica a condição e separa os documentos para demonstrá-la.",
+        "diferencial": "A prova da decisão de casamento e a prova de nacionalidade têm funções distintas"
+      },
+      {
+        "id": "e11-fe",
+        "pergunta": "Que momento interessa para a boa-fé no casamento?",
+        "origem": "corpo",
+        "secao_concorrente": "O que a lei diz: requisitos da cidadania portuguesa por casamento",
+        "comparacao": "Oferece a disposição precisa e indica o passo para conferir os factos julgados.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/casamento-anulado-nacionalidade-portuguesa",
+        "secao": "Em que momento é avaliada a boa-fé?",
+        "resposta": "descreve a boa-fé do cônjuge em relação ao momento da celebração",
+        "condicao": "Se o documento que tem é só uma certidão do assento",
+        "passo": "localize a decisão que lhe deu origem",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-49952375",
+          "referencia": "Código Civil, arts. 1647.º e 1648.º"
+        },
+        "resultado": "supera",
+        "ganho": "Oferece a disposição precisa e indica o passo para conferir os factos julgados.",
+        "diferencial": "A anulação de um casamento por determinado vício e a apreciação da boa-fé podem ser questões separadas"
+      },
+      {
+        "id": "e11-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Justificação da fila administrativa.",
+        "motivo": "A interpretação da fila pertence ao pilar de prazos."
+      },
+      {
+        "id": "e11-fora-1",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Patamar de entrada para aquisição por casamento.",
+        "motivo": "A elegibilidade geral é de E1 e a contagem é de E2."
+      },
+      {
+        "id": "e11-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Requisito de residência na via de casamento.",
+        "motivo": "A questão geral de residência pertence à triagem E1."
+      },
+      {
+        "id": "e11-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Tempo de tramitação da nacionalidade.",
+        "motivo": "A espera do procedimento pertence à tabela e ao pilar de prazos."
+      },
+      {
+        "id": "e11-fora-4",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Registo português de casamento estrangeiro.",
+        "motivo": "A transcrição é tratada no E5 e o checklist para a nacionalidade, no E6."
+      },
+      {
+        "id": "e11-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Questão da língua na aquisição por casamento.",
+        "motivo": "A língua e o seu papel na oposição são tratados no pilar E1 e na intenção E14."
+      },
+      {
+        "id": "e11-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Alterações gerais dos requisitos na lei de 2026.",
+        "motivo": "A revisão geral pertence a E1. Este artigo examina a alteração pertinente à própria intenção."
+      },
+      {
+        "id": "e11-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Escolha de assessoria para nacionalidade.",
+        "motivo": "O guia E1 distingue a análise pontual e a apresentação por representante."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Anulação casamento nacionalidade portuguesa adquirida, casamento putativo e boa-fé artigo 3.º.",
+      "url_alternativa": "https://www.fd.ulisboa.pt/wp-content/uploads/2022/02/Criterios-de-Correcao_DtoFamiliaTB_EC.pdf#page=2",
+      "comparacao_final": "A Cidadania e Visto cobre o casamento em vigor e a referência académica trata o casamento putativo. O artigo liga o regime civil à proteção específica de nacionalidade, distingue aquisição registada e procedimento pendente, e indica as fontes a citar separadamente.",
+      "ganhos": [
+        "e11-protecao",
+        "e11-fe"
+      ]
+    }
+  }
+]

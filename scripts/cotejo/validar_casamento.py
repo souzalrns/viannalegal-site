@@ -1,4 +1,4 @@
-"""Verifica as rotas do bloco E1–E6 num build servido localmente."""
+"""Verifica rotas editoriais num build servido localmente."""
 import argparse
 import json
 from pathlib import Path
@@ -9,10 +9,11 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--base", default="http://localhost:3000")
 parser.add_argument("--chromium", help="Executável Chromium do ambiente")
 parser.add_argument("--capturas", required=True, type=Path)
+parser.add_argument("--rota", action="append", help="Rota a testar. Por omissão, verifica E1–E6.")
 args = parser.parse_args()
 args.capturas.mkdir(parents=True, exist_ok=True)
 
-paths = [
+paths = args.rota or [
     "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
     "/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa",
     "/blog/reconhecimento-judicial-uniao-de-facto-nacionalidade",
