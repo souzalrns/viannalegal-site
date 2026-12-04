@@ -284,10 +284,10 @@ const NODES: Record<string, QuizNode> = {
     kind: 'question',
     category: 'Casamento / União de facto',
     text: 'Há quanto tempo dura este casamento ou união de facto?',
-    hint: 'A lei exige pelo menos 3 anos de relacionamento comprovado com cidadão(ã) português(a).',
+    hint: 'A lei exige mais de 3 anos de casamento ou união de facto com cidadão(ã) português(a).',
     options: [
-      { icon: '📅', label: 'Menos de 3 anos', next: 'result_conjuge_cedo' },
-      { icon: '✅', label: '3 anos ou mais',  next: 'result_conjuge_ok' },
+      { icon: '📅', label: 'Até 3 anos', next: 'result_conjuge_cedo' },
+      { icon: '✅', label: 'Mais de 3 anos',  next: 'result_conjuge_ok' },
     ],
   },
 
@@ -580,33 +580,34 @@ const NODES: Record<string, QuizNode> = {
 
   result_conjuge_ok: {
     kind: 'result',
-    type: 'green', icon: '💍', tag: 'Elegível',
-    title: 'Casamento com português(a) — você tem direito',
-    desc: 'Com 3 ou mais anos de casamento ou união de facto com cidadão(ã) português(a), você tem direito à nationalidade portuguesa. Prazo de referência: {{prazo:casamento}} para casamento e {{prazo:uniao-de-facto}} para união de facto. Se o casamento precisar de transcrição prévia, acrescente {{prazo:transcricao-casamento}}. Pode ser feito 100% do Brasil.',
+    type: 'green', icon: '💍', tag: 'Via possível',
+    title: 'Casamento ou união de facto com português(a)',
+    desc: 'A duração indicada cumpre o requisito de mais de três anos. A declaração deve ser feita enquanto o casamento subsiste ou a união de facto se mantém. Confirme a prova da relação e as restantes condições. A referência da fila é {{prazo:casamento}} para casamento e {{prazo:uniao-de-facto}} para união de facto.',
     docs: [
-      'Certidão de casamento (apostilada)',
-      'Certidão de nascimento do requerente (apostilada)',
-      'Prova de nationalidade portuguesa do cônjuge',
-      'Comprovantes da vida em comum (residência, finanças)',
-      'Certidão criminal federal + estadual (apostiladas)',
+      'Se casado(a): assento português de casamento ou dados do registo',
+      'Se em união de facto: decisão judicial de reconhecimento e declaração de manutenção',
+      'Certidão de nascimento do requerente, com legalização aplicável',
+      'Dados do assento de nascimento da pessoa portuguesa',
+      'Comprovativo de nacionalidade e registos criminais aplicáveis',
     ],
     relatedArticles: [
-      { slug: 'cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento', title: 'Cidadania por casamento: 3 ou 6 anos?' },
-      { slug: 'cidadania-portuguesa-para-casais-em-uniao-de-facto-uniao-estavel', title: 'Cidadania por união de facto' },
+      { slug: 'cidadania-portuguesa-por-casamento-ou-uniao-de-facto', title: 'Nacionalidade por casamento ou união de facto' },
+      { slug: 'documentos-nacionalidade-portuguesa-por-casamento', title: 'Documentos para a nacionalidade por casamento' },
     ],
   },
 
   result_conjuge_cedo: {
     kind: 'result',
     type: 'orange', icon: '⏳', tag: 'Ainda não elegível',
-    title: 'Casamento — aguardar completar 3 anos',
-    desc: 'A lei exige pelo menos 3 anos de casamento ou união de facto. Use o tempo para reunir documentos e criar um historial da vida em comum — cada comprovante vai fortalecer o pedido quando chegar a hora.',
+    title: 'Casamento ou união de facto — falta ultrapassar três anos',
+    desc: 'A lei exige mais de três anos à data da declaração. Confira a data da celebração ou o período da convivência e identifique o documento que prova a relação.',
     docs: [
-      'Certidão de casamento ou declaração de união de facto',
-      'Comprovantes progressivos de vida em comum (conta conjunta, endereço, viagens)',
+      'Casamento: confirme se já existe assento português',
+      'União de facto: confira como obter o reconhecimento judicial',
     ],
     relatedArticles: [
-      { slug: 'cidadania-portuguesa-para-conjuges-3-ou-6-anos-de-casamento', title: 'Cidadania por casamento: quando posso pedir?' },
+      { slug: 'como-contar-tres-anos-casamento-nacionalidade-portuguesa', title: 'Como contar e provar o tempo de casamento' },
+      { slug: 'reconhecimento-judicial-uniao-de-facto-nacionalidade', title: 'Como preparar o reconhecimento da união de facto' },
     ],
   },
 
