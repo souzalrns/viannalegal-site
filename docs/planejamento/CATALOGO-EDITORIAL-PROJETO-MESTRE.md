@@ -16,7 +16,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | A5 | Nascidos em Portugal, filhos de estrangeiros: como adquirir a nacionalidade | 3000 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 3.076 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | A6 | Documentos para a cidadania portuguesa: lista por via e como obter cada um | 4500 | P0 | 1 · Brasil, triagem inicial | Artigo documental Next: 445 palavras. |
 | A7 | Quanto custa a cidadania portuguesa: taxas oficiais, apostilas e outros custos | 3500 | P0 | 1 · Brasil, triagem inicial | Pilar de custos ampliado e validado com J4, 3.579 palavras. |
-| A8 | Prazos do IRN, fila de pedidos e como acompanhar o seu processo | 3500 | P0 | 1 · Brasil, triagem inicial | Prazos Next: 623 palavras. |
+| A8 | Prazos do IRN, fila de pedidos e como acompanhar o seu processo | 3500 | P0 | 1 · Brasil, triagem inicial | Pilar ampliado a 3.504 palavras. Abrange J5 com a fonte única dos quadros. |
 | A9 | Lei da Nacionalidade anotada, artigo a artigo (com a Lei Orgânica 1/2026) | 5000 | P0 | 1 · Brasil, triagem inicial | Lei anotada Next: 2.134 palavras. |
 | A10 | Cidadania portuguesa morando no Brasil: canais, consulados e procuração | 3500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | A11 | Pedido recusado ou parado: motivos, recurso e o que fazer | 3000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -133,12 +133,12 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | J2 | Taxa de aquisição (casamento e naturalização): valores e isenções | 1800 | P0 | 1 · Brasil, triagem inicial | Novo guia de aquisição, naturalização e atos anteriores de casamento. |
 | J3 | Quando o pedido é gratuito: o artigo 10.º do RERN | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia das gratuidades por ato e modalidade. |
 | J4 | Custos totais por via, com tabela por item (taxas, apostilas, traduções, certidões) | 2500 | P0 | 1 · Brasil, triagem inicial | Orçamento por via consolidado na rota canónica do pilar A7. |
-| J5 | Quanto tempo demora a nacionalidade por via (quadro do IRN) | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J6 | Quantos pedidos pendentes há no IRN | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J7 | Como acelerar o processo de forma legítima | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J8 | Processo parado há anos: lista de verificação | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J9 | Pedidos feitos antes de 19 de maio de 2026: que lei se aplica | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J10 | Como provar a data do pedido (protocolo) | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| J5 | Quanto tempo demora a nacionalidade por via (quadro do IRN) | 2200 | P0 | 1 · Brasil, triagem inicial | Consolidado no pilar A8 com proveniência dos quadros e consulta da fase individual. |
+| J6 | Quantos pedidos pendentes há no IRN | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia sobre os balanços de pendências, recortes e fontes. |
+| J7 | Como acelerar o processo de forma legítima | 1800 | P1 | 1 · Brasil, triagem inicial | Novo guia sobre diligências, urgência e avaliação judicial. |
+| J8 | Processo parado há anos: lista de verificação | 2000 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado com lista de verificação. |
+| J9 | Pedidos feitos antes de 19 de maio de 2026: que lei se aplica | 2200 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado com cenários da transição e fonte oficial. |
+| J10 | Como provar a data do pedido (protocolo) | 1800 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado com prova de apresentação por canal. |
 | K1 | Por que a cidadania portuguesa é indeferida | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | K2 | Como recorrer do indeferimento | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | K3 | Posso pedir de novo depois de um indeferimento? | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
