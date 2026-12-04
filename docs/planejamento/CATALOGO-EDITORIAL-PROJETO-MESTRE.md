@@ -12,7 +12,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | A1 | Cidadania portuguesa em 2026: todas as vias e como escolher a sua | 5000 | P0 | 1 · Brasil, triagem inicial | Guia Next: 4.999 palavras antes das fontes. |
 | A2 | Cidadania portuguesa por descendência: filhos, netos e bisnetos | 4500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | A3 | Cidadania portuguesa por casamento ou união de facto: guia completo | 4000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| A4 | Naturalização por residência: requisitos, prazos e passo a passo | 4000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| A4 | Naturalização por residência: requisitos, prazos e passo a passo | 4000 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado para os prazos, as provas e o pedido geral. Conciliação com G1, 4.010 palavras. |
 | A5 | Nascidos em Portugal, filhos de estrangeiros: como adquirir a nacionalidade | 3000 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 3.076 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | A6 | Documentos para a cidadania portuguesa: lista por via e como obter cada um | 4500 | P0 | 1 · Brasil, triagem inicial | Artigo documental Next: 445 palavras. |
 | A7 | Quanto custa a cidadania portuguesa: taxas oficiais, apostilas e outros custos | 3500 | P0 | 1 · Brasil, triagem inicial | Custos Next: 265 palavras. |
@@ -79,11 +79,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | F6 | Pedido de nacionalidade para filho nascido em Portugal: taxas e gratuitidade | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 1404 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
 | F7 | Recém-nascido exposto: presunção de nascimento em Portugal | 900 | P3 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 915 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
 | F8 | Filhos de estrangeiros nascidos em Portugal: perguntas frequentes | 1500 | P2 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 1504 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
-| G1 | Naturalização: 7 anos ou 10 anos de residência, quem tem cada prazo | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G2 | Como se conta o prazo de residência legal | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G3 | Teste ou certificado de português: o que a lei exige | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G4 | Conhecimento da cultura, da história e dos símbolos nacionais | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G5 | Capacidade para assegurar a subsistência: o que conta | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| G1 | Naturalização: 7 anos ou 10 anos de residência, quem tem cada prazo | 2500 | P1 | 1 · Brasil, triagem inicial | Intenção integrada no pilar A4, com tabela de categorias e próximo passo por cenário. |
+| G2 | Como se conta o prazo de residência legal | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia de contagem, sobreposição e histórico de residência. |
+| G3 | Teste ou certificado de português: o que a lei exige | 2200 | P1 | 1 · Brasil, triagem inicial | Novo guia de prova documental da língua, certificado e alcance da presunção. |
+| G4 | Conhecimento da cultura, da história e dos símbolos nacionais | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia de cultura, história, símbolos e prova regulamentar. |
+| G5 | Capacidade para assegurar a subsistência: o que conta | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia de subsistência, âmbito da condição e leitura do Modelo 6.1. |
 | G6 | Condenação criminal e naturalização: pena superior a 3 anos | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G7 | Registo criminal: quais países e quais certificados | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G8 | Apátridas: naturalização com 4 anos de residência | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

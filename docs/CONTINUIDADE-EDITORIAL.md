@@ -2,7 +2,7 @@
 
 ## Base confirmada em 4 de dezembro de 2026
 
-A referência remota `main` foi verificada por Git e pelo conector GitHub. O último commit era `2d9daa2dc8b320bc8b52917a391e64710eecec1d`, merge do #135. O histórico de primeira linha confirma #129, #130, #131, #133, #134 e #135. O #132 também consta antes de #129 na ordem de merges. Voltar a consultar a referência antes de enviar o próximo bloco. A branch local de trabalho é `editorial/lote-casamento-uniao-de-facto`.
+A referência inicial de `main` era `2d9daa2dc8b320bc8b52917a391e64710eecec1d`, merge do #135. O histórico confirma #129, #130, #131, #133, #134 e #135, além de #132. A referência depois da integração de F6–F8 é `96ae6fd62321ddc79f96a6f53a7026f11dafaf19`. O [PR #141](https://github.com/souzalrns/viannalegal-site/pull/141), commit `7aa317032746ae5074aa1614fe073d7ac35b6e44`, acrescentou as dúvidas 102 a 106. A dúvida 106 pede decisão sobre a revisão antes do merge. A preparação, a validação e a abertura dos próximos PRs podem avançar durante a revisão. Voltar a consultar a referência antes de enviar cada bloco.
 
 O [STATUS](STATUS.md) documenta a base antiga do portal. Para o estado do Next e a ordem editorial, usar as entradas datadas do [Projeto Executivo](PROJETO-EXECUTIVO-PORTAL.md), o [catálogo dos 190 conteúdos](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e o [blueprint](planejamento/BLUEPRINT-SITE-ALTO-TRAFEGO.md). Cruzar cada código com os relatórios posteriores, pois o estado de conciliação no catálogo precede vários merges. O cutover de produção pertence à sua própria etapa de aprovação.
 
@@ -20,7 +20,7 @@ As contagens e as metas por artigo constam dos relatórios. Quando duas intenç�
 | [#134](https://github.com/souzalrns/viannalegal-site/pull/134) | [C3, C5/C6 e C14/C13](planejamento/DESCENDENCIA-VINCULOS-RELATORIO.md) | 6.392/6.300 |
 | [#135](https://github.com/souzalrns/viannalegal-site/pull/135) | [C1, B7/C8, D1 e D2](planejamento/DESCENDENCIA-ELEGIBILIDADE-RELATORIO.md) | 10.357/10.300 |
 
-O [guia A1](planejamento/auditoria-a1/GUIA-RELATORIO-FINAL.md), as [revisões A2–A5](planejamento/A2-A5-RELATORIO.md), os [pilares A6–A8](planejamento/A6-A8-RELATORIO.md) e as entregas [A9–A10](planejamento/A9-A10-RELATORIO.md), [A11](planejamento/A11-RELATORIO.md) e [A12](planejamento/A12-RELATORIO.md) têm evidência anterior. Uma decisão positiva no cotejo antigo e o cumprimento da meta de expansão são verificações distintas. A3 ainda exige conciliação de extensão e intenção com E1. D4, D6, D7 e D8 foram tratados em D1 e D5 em D2. D3 aguarda instrução primária específica (dúvidas 30 e 31).
+O [guia A1](planejamento/auditoria-a1/GUIA-RELATORIO-FINAL.md), as [revisões A2–A5](planejamento/A2-A5-RELATORIO.md), os [pilares A6–A8](planejamento/A6-A8-RELATORIO.md) e as entregas [A9–A10](planejamento/A9-A10-RELATORIO.md), [A11](planejamento/A11-RELATORIO.md) e [A12](planejamento/A12-RELATORIO.md) têm evidência anterior. Uma decisão positiva no cotejo antigo e o cumprimento da meta de expansão são verificações distintas. A3 foi concluído com E12–E14, como indicado abaixo. D4, D6, D7 e D8 foram tratados em D1 e D5 em D2. D3 aguarda instrução primária específica (dúvidas 30 e 31).
 
 ## E1–E6 · Casamento e união de facto
 
@@ -80,7 +80,7 @@ F2 ocupa a rota A5 e cumpre a meta maior do pilar. F4 separa as listas da Justi�
 
 ## F6–F8 · Registo, taxas e perguntas frequentes
 
-Validação local concluída na branch `editorial/lote-registo-taxas-nascimento`, base `f829c22`. O [relatório](planejamento/REGISTOS-NASCIMENTO-RELATORIO.md) e a [revisão](planejamento/REGISTOS-NASCIMENTO-REVISAO.json) documentam seis verificações, 15 exclusões justificadas e os dois «sim».
+O [PR #140](https://github.com/souzalrns/viannalegal-site/pull/140) foi integrado na main no commit `96ae6fd62321ddc79f96a6f53a7026f11dafaf19`, após validações locais e verificações Vercel aprovadas. O [relatório](planejamento/REGISTOS-NASCIMENTO-RELATORIO.md) e a [revisão](planejamento/REGISTOS-NASCIMENTO-REVISAO.json) registam seis verificações, 15 exclusões e a evidência individual.
 
 | Código | Destino editorial | Palavras/meta |
 |---|---|---:|
@@ -88,9 +88,21 @@ Validação local concluída na branch `editorial/lote-registo-taxas-nascimento`
 | F7 | [Presunção de nascimento para recém-nascidos expostos](../next-app/content/blog/recem-nascido-exposto-presuncao-nascimento-portugal.mdx) | 915/900 |
 | F8 | [Perguntas de famílias brasileiras](../next-app/content/blog/perguntas-familias-brasileiras-filho-nascido-portugal.mdx) | 1.504/1.500 |
 
+## G1–G5 e A4 · Naturalização por residência
+
+Cinco rotas validadas localmente. G1 ocupa a rota A4 e cumpre a meta superior de 4.000 palavras. O [relatório](planejamento/NATURALIZACAO-RESIDENCIA-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-RESIDENCIA-REVISAO.json) registam as fontes, metas, evidências e dois «sim» de cada artigo.
+
+| Código | Intenção | Palavras/meta |
+|---|---|---:|
+| G1/A4 | Prazo geral de sete ou dez anos e preparação do pedido | 4.010/4.000 |
+| G2 | Cálculo de períodos, janelas, sobreposição e renovação | 2.021/2.000 |
+| G3 | Teste ou certificado de português e presunção | 2.250/2.200 |
+| G4 | Cultura, história e símbolos nacionais | 1.560/1.500 |
+| G5 | Capacidade para assegurar a subsistência | 1.527/1.500 |
+
 ## Próximo bloco exato
 
-Trabalhar **G1–G5** sobre naturalização por residência. Primeiro, conciliar G1 (sete ou dez anos) e G2 (contagem e janelas interpoladas) com o [pilar A4](../next-app/content/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige.mdx), preservando a rota e distinguindo elegibilidade geral de cálculo documentado. Depois, tratar G3 (língua, teste ou certificado), G4 (cultura, história e símbolos) e G5 (capacidade para assegurar a subsistência), com a Lei Orgânica n.º 1/2026 e as fontes de regulamentação atualizadas. Confirmar o que já existe, o que depende de regulamentação e o que exige validação da Kathia. Usar o [catálogo](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e os cotejos anteriores para evitar duplicar o pilar ou transportar regras de outras vias.
+Trabalhar **G6–G11**. Resolver em primeiro lugar o recorte de G6 (condenação criminal, art. 6.º, n.º 1, al. f), e n.os 14 a 16) e G7 (prova por certificados, origens e alcance do n.º 11), reutilizando as rotas já existentes de prova documental e verificando a discrepância textual entre a alínea f) e o n.º 11. Prosseguir com G8 (via de naturalização de apátridas e distinção do estatuto), G9 (menores acolhidos, intervenção do Ministério Público), G10 (serviços relevantes e regra de transição anual, quando aplicável) e G11 (perda e reaquisição). Reconfirmar o diploma de adaptação do Regulamento antes de fechar correspondências de prova.
 
 ### Fontes e pendências jurídicas
 
@@ -134,3 +146,5 @@ Para E12–E14 e A3, usar `CONCLUSAO-CASAMENTO-ESTRUTURA.csv`, `CONCLUSAO-CASAME
 Para F1–F5 e A5, usar `NASCIMENTO-PORTUGAL-ESTRUTURA.csv`, `NASCIMENTO-PORTUGAL-MAPA-COTEJO.csv` e `NASCIMENTO-PORTUGAL-REVISAO.json` com a porta de cotejo. Build 111/111. No Playwright, indicar as cinco rotas da tabela com `--rota`.
 
 Para F6–F8, usar `REGISTOS-NASCIMENTO-ESTRUTURA.csv`, `REGISTOS-NASCIMENTO-MAPA-COTEJO.csv` e `REGISTOS-NASCIMENTO-REVISAO.json`. Build 114/114. No Playwright, indicar F6–F8 e A5 com `--rota`.
+
+Para G1–G5, usar `NATURALIZACAO-RESIDENCIA-ESTRUTURA.csv`, `NATURALIZACAO-RESIDENCIA-MAPA-COTEJO.csv` e `NATURALIZACAO-RESIDENCIA-REVISAO.json`. Build 118/118. No Playwright, indicar as cinco rotas do relatório com `--rota`. Os resultados locais e capturas ficaram em `/workspace/shared/downloads/viannalegal-naturalizacao`. Reconfirmar o estado de publicação do diploma anunciado em 29 de outubro antes de incluir novas instruções; o Modelo 6.1 já identifica rubricas documentais sem uma especificação geral dos comprovativos de subsistência ou formato da avaliação dos novos conhecimentos.
