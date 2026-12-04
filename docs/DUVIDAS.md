@@ -241,3 +241,18 @@ Conferido e fechado (não repetir): entrada em vigor da LO 1/2026 a 19/05/2026 (
 | ID | Questão para validação | Estado |
 |---|---|---|
 | F4-JUR-01 | Que comprovativo de inscrição e frequência regular o IRN aceita nos pedidos de menor sujeitos à redação de 2026, especialmente quando houve transferência, e como instrui a prova de residência legal? A página de instrução ainda apresenta as alternativas da redação anterior, divergentes da nota atual da Justiça e do art. 6.º, n.º 2. | Aberta para confirmação da instrução. O artigo aplica a lei vigente e remete a forma da prova ao serviço. |
+
+## Ronda 8 — auditoria dos PRs #123 a #140 (04/12/2026)
+
+O GPT fez o merge sozinho de 18 PRs (#123 a #140: 40 ficheiros novos e 28 alterados em next-app/content, calculadora de documentos, quiz, validar_casamento.py). A auditoria abaixo foi feita depois do merge, sobre a main.
+
+Conferido e fechado (não repetir): testes do verificador (10); higiene em todos os 65 .mdx alterados (0 links internos sem destino, 0 promessas, sem «RG com menos de 10 anos»); todas as chaves `{{prazo:...}}` existem em prazos-data.ts; sem slugs duplicados; `tsc --noEmit` sem erros; preço de apostila de MG na calculadora (R$ 182,91 = R$ 139,17 + R$ 43,74, TJMG, Portaria 8.664/CGJ/2025, Tabela 8, item 13).
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 102 | Calculadora de documentos: preço de apostila do RJ (R$ 156,92; TJRJ, Portaria CGJ 516/2026, Tabela 01, item 4) não conferido, o site do TJRJ não abriu. Até conferir, tratar como não confirmado | ABERTA | Claude |
+| 103 | 68 ficheiros de conteúdo (40 novos e 28 revistos nos PRs #123 a #140) sem conferência artigo a artigo de lei por mim: só higiene automática e tsc. Conferir por amostra contra docs/fontes, começando por A11 (indeferimento), A12 (passaporte), casamento E1 a E14 e nascimento F1 a F8 | ABERTA | Claude |
+| 104 | `validar_casamento.py` e o quiz (triagem) são código novo: confirmar que os testes cobrem os cenários de casamento e que o quiz não afirma direito ao fim do percurso | ABERTA | Claude |
+| 105 | A12 «Depois da aprovação» corrige orientações do passaporte: conferir contra a página oficial do passaporte (Portal Consular / IRN) | ABERTA | Claude |
+| 106 | Processo: o GPT passou a fazer merge sem auditoria prévia. Combinar com o Luiz se mantém assim (auditoria posterior pelo Claude) ou se volta a abrir PR para o Claude auditar antes | ABERTA | Luiz |
+
