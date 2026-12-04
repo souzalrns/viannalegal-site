@@ -256,3 +256,15 @@ Conferido e fechado (não repetir): testes do verificador (10); higiene em todos
 | 105 | A12 «Depois da aprovação» corrige orientações do passaporte: conferir contra a página oficial do passaporte (Portal Consular / IRN) | ABERTA | Claude |
 | 106 | Processo: o GPT passou a fazer merge sem auditoria prévia. Combinar com o Luiz se mantém assim (auditoria posterior pelo Claude) ou se volta a abrir PR para o Claude auditar antes | ABERTA | Luiz |
 
+## Ronda 9 — leitura cruzada de inconsistências nos artigos (04/12/2026)
+
+Método: extração por script de todos os valores em euros, prazos, remissões a artigos e afirmações sobre advogado nos 99 .mdx da main, e comparação entre artigos e com docs/fontes. Conferido e coerente (não repetir): taxas €175 (2.1.1), €250 (2.2.1), €200 (2.2.2 incapaz), €120 (3.1, transcrição), €30 (4.2), €100 e €40 (5 e 5.1), €10/€20 (certidões), 19/05/2026 e art. 7.º n.º 2, presunção de língua só na 1.ª parte da al. c) (art. 6.º n.º 10), n.º 11 (antecedentes), afirmações sobre advogado.
+
+| # | Inconsistência | Onde | Estado | Quem fecha |
+|---|---|---|---|---|
+| 107 | Valores sem fonte e contra a regra «não publicar honorários nem apostila»: «apostilas R$300 a R$700», «honorários R$7.000 a R$15.000», «pesquisa genealógica +€300 a €1.500», «Cartão de Cidadão/passaporte €90 a €120». Contradiz o pilar de custos e o artigo do passaporte (passaporte €75 a €120; Cartão de Cidadão €23 a €48) | cidadania-portuguesa-perguntas-finais-antes-de-comecar.mdx (anterior aos PRs recentes) | ABERTA | Claude (remover e remeter ao pilar de custos), com ok do Luiz |
+| 108 | «Taxa IRN €175 a €250» para processo de neto: neto é atribuição (€175, item 2.1.1); €250 é naturalização. O intervalo mistura as duas | mesmo artigo | ABERTA | Claude |
+| 109 | Regime de transição dito como regra: «aguarda mais 1 ano» (CPLP com 6 anos) e «precisa esperar mais 2 anos» (quem tinha 5 anos). As contas batem, mas os artigos novos dizem que «pendente» não está definido no art. 7.º n.º 2; estes dois tratam como certo. Alinhar a redação e remeter ao «O que mudou» | cidadania-portuguesa-para-cidadaos-da-cplp.mdx (l. 42) e diferenca-entre-atribuicao-e-aquisicao...mdx (l. 56) | ABERTA | Claude, validar com a Kathia |
+| 110 | Dois artigos fecham com «Consulte sempre um advogado», enquanto o guia e «Quem mora no Brasil» dizem que advogado não é condição geral (dúvidas 83 e 98). Não é erro, mas alinhar o tom depois da validação da Kathia | cidadania-portuguesa-e-heranca...mdx e cidadania-portuguesa-e-servico-militar-obrigatorio.mdx | ABERTA | Claude, após a dúvida 83 |
+| 111 | Passaporte (€75/105/110/120) e CC no estrangeiro (€23/45/48, Portaria 291/2017) vêm de tabelas do Portal da Justiça não abertas por mim; validade do passaporte comum «cinco anos» idem. Cruza com 105 | passaporte-portugues-como-solicitar-apos-aprovacao...mdx | ABERTA | Claude |
+
