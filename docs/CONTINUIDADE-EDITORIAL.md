@@ -1,0 +1,79 @@
+# Continuidade editorial ViannaLegal
+
+## Base confirmada em 4 de dezembro de 2026
+
+A referência remota `main` foi verificada por Git e pelo conector GitHub. O último commit era `2d9daa2dc8b320bc8b52917a391e64710eecec1d`, merge do #135. O histórico de primeira linha confirma #129, #130, #131, #133, #134 e #135. O #132 também consta antes de #129 na ordem de merges. Voltar a consultar a referência antes de enviar o próximo bloco. A branch local de trabalho é `editorial/lote-casamento-uniao-de-facto`.
+
+O [STATUS](STATUS.md) documenta a base antiga do portal. Para o estado do Next e a ordem editorial, usar as entradas datadas do [Projeto Executivo](PROJETO-EXECUTIVO-PORTAL.md), o [catálogo dos 190 conteúdos](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e o [blueprint](planejamento/BLUEPRINT-SITE-ALTO-TRAFEGO.md). Cruzar cada código com os relatórios posteriores, pois o estado de conciliação no catálogo precede vários merges. O cutover de produção pertence à sua própria etapa de aprovação.
+
+## Entregas anteriores confirmadas
+
+As contagens e as metas por artigo constam dos relatórios. Quando duas intenções foram reunidas numa rota, consultar a decisão do relatório antes de criar outra página.
+
+| PR | Conteúdos com validação registada | Palavras/meta do lote |
+|---|---|---:|
+| [#129](https://github.com/souzalrns/viannalegal-site/pull/129) | [H1, H2, H15 e H16](planejamento/FORMATO-MANDATO-RELATORIO.md) | 7.828/7.700 |
+| [#130](https://github.com/souzalrns/viannalegal-site/pull/130) | [H9, H11, H12 e H18](planejamento/REGISTOS-IDENTIDADE-RELATORIO.md) | 6.580/6.500 |
+| [#131](https://github.com/souzalrns/viannalegal-site/pull/131) | [H17, H19, H20 e H21](planejamento/PROVA-COMPLEMENTAR-RELATORIO.md) | 6.564/6.500 |
+| [#132](https://github.com/souzalrns/viannalegal-site/pull/132) | [H6, H14, H22 e integração de C9 em H8](planejamento/PROVA-ESPECIAL-RELATORIO.md) | Consultar relatório |
+| [#133](https://github.com/souzalrns/viannalegal-site/pull/133) | [C2, C4/C16 e C12](planejamento/NETOS-RELATORIO.md) | 6.640/6.400 |
+| [#134](https://github.com/souzalrns/viannalegal-site/pull/134) | [C3, C5/C6 e C14/C13](planejamento/DESCENDENCIA-VINCULOS-RELATORIO.md) | 6.392/6.300 |
+| [#135](https://github.com/souzalrns/viannalegal-site/pull/135) | [C1, B7/C8, D1 e D2](planejamento/DESCENDENCIA-ELEGIBILIDADE-RELATORIO.md) | 10.357/10.300 |
+
+O [guia A1](planejamento/auditoria-a1/GUIA-RELATORIO-FINAL.md), as [revisões A2–A5](planejamento/A2-A5-RELATORIO.md), os [pilares A6–A8](planejamento/A6-A8-RELATORIO.md) e as entregas [A9–A10](planejamento/A9-A10-RELATORIO.md), [A11](planejamento/A11-RELATORIO.md) e [A12](planejamento/A12-RELATORIO.md) têm evidência anterior. Uma decisão positiva no cotejo antigo e o cumprimento da meta de expansão são verificações distintas. A3 ainda exige conciliação de extensão e intenção com E1. D4, D6, D7 e D8 foram tratados em D1 e D5 em D2. D3 aguarda instrução primária específica (dúvidas 30 e 31).
+
+## E1–E6 · Casamento e união de facto
+
+O lote inclui seis rotas editoriais e a ligação da página de serviço de transcrição. A meta de cada intenção foi cumprida. O [relatório](planejamento/CASAMENTO-UNIAO-RELATORIO.md) e a [revisão por pergunta](planejamento/CASAMENTO-UNIAO-REVISAO.json) documentam 26 verificações, 28 exclusões justificadas e os dois «sim» de cada artigo.
+
+| Código | Destino editorial | Palavras/meta |
+|---|---|---:|
+| E1 | [Elegibilidade por casamento ou união estável](../next-app/content/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto.mdx) | 3.053/3.000 |
+| E2 | [Contagem de mais de três anos](../next-app/content/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa.mdx) | 2.036/2.000 |
+| E3 | [Procedimento de reconhecimento judicial](../next-app/content/blog/reconhecimento-judicial-uniao-de-facto-nacionalidade.mdx) | 2.505/2.500 |
+| E4 | [Escritura e sentença brasileira](../next-app/content/blog/uniao-estavel-brasileira-nacionalidade-portuguesa.mdx) | 1.832/1.800 |
+| E5 | [Preparação da transcrição do casamento brasileiro](../next-app/content/blog/como-transcrever-casamento-brasileiro-em-portugal.mdx) | 2.209/2.200 |
+| E6 | [Documentos da aquisição por casamento](../next-app/content/blog/documentos-nacionalidade-portuguesa-por-casamento.mdx) | 2.239/2.200 |
+
+O E1 usa a rota já existente de A3. Manter a meta de 4.000 palavras como saldo da expansão do pilar, com roteiro geral e ligações para guias que respondem a intenções específicas. O E5 serve a preparação autónoma do registo. A rota de serviço permanece disponível para contacto. O H19 responde pela certidão de casamento dos pais na prova de filiação.
+
+## Próximo bloco exato
+
+Trabalhar primeiro E7–E11 em conjunto. E7 e E8 aprofundam oposição, mais de seis anos e filhos comuns, com condições e fundamentos separados e ligações ao E1. E9–E11 esclarecem as alterações do vínculo antes e depois da declaração: separação ou divórcio, falecimento e nulidade ou anulação. Cruzar as datas com a transição da Lei Orgânica n.º 1/2026 e confirmar as fontes primárias por cenário. Registar dúvidas que dependam da Kathia e avançar com os itens independentes. Em seguida, conciliar E12 com o E5 existente e encaminhar E13 para a fonte única de prazos e E14 para a análise de língua e oposição.
+
+Consultar o [cotejo anterior](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) para M01–M10 e usar `src/data/blogContentPart1.ts` e `src/data/blogContentPart2.ts` como acervo antigo. Atualizar o [catálogo](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e a continuidade à medida que cada lote é validado.
+
+### Fontes e pendências jurídicas
+
+- [Lei da Nacionalidade, art. 3.º](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275), [art. 9.º](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-115625162) e [orientação do Portal da Justiça](https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos).
+- E2 e E5. [Código do Registo Civil, art. 188.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58581429) e [serviço gov.pt](https://www2.gov.pt/pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro).
+- E3 e E4. [Acórdão uniformizador n.º 10/2022](https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-justica/10-2022-203840768) e [Regulamento, art. 14.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718700). Preservar a prática já confirmada sobre sentença brasileira confirmada em Portugal ([G3](DUVIDAS.md)).
+- A confirmação pela Kathia do intervalo de transcrição no PDF continua na dúvida 79. Preservar a decisão 5 sobre o prazo de referência e a decisão 70 sobre os emolumentos. A10-JUR-01 continua pendente para o quadro consular completo.
+- O quiz Next contém a expressão «3 ou mais anos» na triagem de cônjuges. Conferir as condições de encaminhamento junto com E2. O art. 3.º diz «mais de três anos».
+
+## Metodologia e reprodução
+
+Para cada intenção, reunir perguntas reais e cotejar a Cidadania e Visto e as outras melhores referências. Recuperar o acervo antigo e o atual. Conferir legislação vigente e transição, orientação do serviço e prática confirmada, com fontes identificadas ao lado da resposta. Trabalhar SEO, GEO, AEO e E-E-A-T com respostas verificáveis, autoria, datas e títulos úteis. Atingir a meta individual sem enchimento. Conferir sobreposição, ligações internas, canónico, sitemap, metadados e dados estruturados no HTML. Validar em computador e telemóvel. Fundamentar os dois «sim» por artigo, com ganhos verificáveis face às páginas consultadas e condições de recomendação e citação. Os vereditos não medem ranking nem frequência de citação.
+
+```bash
+git fetch origin main
+git log --first-parent --oneline origin/main -12
+npm ci --prefix next-app --cache /tmp/vianna-npm
+NEXT_TELEMETRY_DISABLED=1 npm --prefix next-app run build
+python -m venv /tmp/vianna-editorial
+/tmp/vianna-editorial/bin/pip --cache-dir /tmp/vianna-pip install beautifulsoup4 playwright
+PYTHONDONTWRITEBYTECODE=1 /tmp/vianna-editorial/bin/python scripts/cotejo/test_lacunas.py
+/tmp/vianna-editorial/bin/python scripts/cotejo/lacunas.py \
+  --csv docs/planejamento/CASAMENTO-UNIAO-ESTRUTURA.csv \
+  --mapa docs/planejamento/CASAMENTO-UNIAO-MAPA-COTEJO.csv \
+  --revisao docs/planejamento/CASAMENTO-UNIAO-REVISAO.json \
+  --html-dir next-app/.next/server/app --maximo 0 --saida resultado.md
+npm --prefix next-app run start -- --hostname 127.0.0.1 --port 3100
+# Num segundo terminal, com o servidor já em execução.
+/tmp/vianna-editorial/bin/python scripts/cotejo/validar_casamento.py \
+  --base http://127.0.0.1:3100 --chromium /usr/bin/chromium --capturas /tmp/vianna-capturas
+```
+
+A extração deste lote usou o HTML público das três páginas de referência. Para novos lotes, reutilizar o [workflow de extração](../.github/workflows/cotejo-estrutura.yml), o artefato `estrutura-csv` ou o [extrator local](../scripts/cotejo/LEIA-ME.md) e o [método de evidências](../scripts/cotejo/METODO-COTEJO-LACUNAS.md).
+
+O build da base gerou 94/94 páginas e o do lote gerou 99/99. Os dez testes unitários passaram. A porta estrita retornou 0. Playwright conferiu sete rotas em computador e iPhone 13. Nesta sessão o cache do npm foi apontado para `/tmp` porque o cache padrão não estava gravável. Validar o próximo lote localmente antes do envio remoto e agrupar as alterações num PR.
