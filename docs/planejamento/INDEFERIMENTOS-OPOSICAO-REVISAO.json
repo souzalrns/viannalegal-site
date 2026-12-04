@@ -1,0 +1,592 @@
+[
+  {
+    "artigo": "next-app/content/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-indeferida-o-que-fazer",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Motivos de indeferimento, divergência e instrução."
+    },
+    "pontos": [
+      {
+        "id": "k1-1",
+        "pergunta": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "secao_concorrente": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "origem": "csv",
+        "comparacao": "Organiza a prova para aferir a filiação efetivamente posta em causa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer",
+        "secao": "Como analisar o motivo que consta na decisão",
+        "resposta": "Uma divergência de grafia pode suscitar dúvida sobre a identidade ou a filiação",
+        "condicao": "sobretudo quando a via depende de ligar várias gerações",
+        "passo": "Compare o nome, a data, a filiação e os averbamentos nos assentos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Arts. 1.º e 14.º republicados"
+        },
+        "resultado": "supera",
+        "ganho": "Organiza a prova para aferir a filiação efetivamente posta em causa.",
+        "diferencial": "Verifique se a diferença se explica pelos próprios registos ou se é necessário corrigir um documento"
+      },
+      {
+        "id": "k1-2",
+        "pergunta": "Como se distingue falha de apresentação e requisito não cumprido?",
+        "secao_concorrente": "Os 7 Motivos Mais Comuns de Indeferimento da Cidadania Portuguesa",
+        "origem": "corpo",
+        "comparacao": "Vincula as causas à fase em que podem ser apreciadas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer",
+        "secao": "Classifique o fundamento antes de escolher uma resposta",
+        "resposta": "o Regulamento prevê fundamentos específicos de indeferimento liminar",
+        "condicao": "quando a decisão examina se o requerente satisfaz o requisito",
+        "passo": "é preciso ler a norma substantiva correspondente e a data aplicável",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+          "referencia": "Regulamento, arts. 27.º, 32.º e 41.º"
+        },
+        "resultado": "supera",
+        "ganho": "Vincula as causas à fase em que podem ser apreciadas.",
+        "diferencial": "aos documentos que instruem o pedido ou às formalidades do canal"
+      },
+      {
+        "id": "k1-q1",
+        "pergunta": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "secao_concorrente": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio são tratados no guia de reação."
+      },
+      {
+        "id": "k1-q2",
+        "pergunta": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "O prazo judicial especial e a impugnação liminar são tratados no guia K2."
+      },
+      {
+        "id": "k1-q4",
+        "pergunta": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "secao_concorrente": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K3.",
+        "motivo": "A reapresentação com nova data e requisitos tem o seu próprio guia."
+      },
+      {
+        "id": "k1-q5",
+        "pergunta": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A escolha de meio de reação pertence ao K2."
+      },
+      {
+        "id": "k1-q6",
+        "pergunta": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio pertencem ao K2."
+      },
+      {
+        "id": "k1-q7",
+        "pergunta": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "secao_concorrente": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K1/K9.",
+        "motivo": "O diagnóstico do motivo remete ao K1 e a presunção será desenvolvida no K9."
+      },
+      {
+        "id": "k1-q8",
+        "pergunta": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "secao_concorrente": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "O prazo para agir e a duração da decisão têm naturezas distintas, sem previsão genérica."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "por que nacionalidade portuguesa foi indeferida motivos e prova",
+      "url_alternativa": "https://clubedopassaporte.com/blog/cidadania-portuguesa/erros-que-indeferem-o-processo-de-cidadania-portuguesa/",
+      "comparacao_final": "Os comparadores enumeram erros comuns. O guia coteja fundamento, requisito e prova segundo o ato e distingue ausência, insuficiência e data da prova.",
+      "ganhos": [
+        "k1-1",
+        "k1-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-recorrer-indeferimento-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-indeferida-o-que-fazer",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Reação administrativa e judicial; prazos e notificação."
+    },
+    "pontos": [
+      {
+        "id": "k2-1",
+        "pergunta": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "comparacao": "Mostra qual marco processual dá lugar à regra especial e qual remete ao CPTA.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-recorrer-indeferimento-nacionalidade-portuguesa",
+        "secao": "Que prazos podem aplicar-se na via judicial?",
+        "resposta": "prevê prazo de um ano para a reação contenciosa aos atos e omissões que abrange",
+        "condicao": "A norma ressalva o indeferimento liminar",
+        "passo": "Identifique o resultado pretendido antes de escolher o pedido a formular em tribunal",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+          "referencia": "Regulamento, arts. 61.º e 62.º"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra qual marco processual dá lugar à regra especial e qual remete ao CPTA.",
+        "diferencial": "o n.º 2 remete para o Código de Processo nos Tribunais Administrativos"
+      },
+      {
+        "id": "k2-2",
+        "pergunta": "Que significa reclamar perante a autoridade?",
+        "secao_concorrente": "Via 2 — Impugnação administrativa (reclamação ou recurso hierárquico)",
+        "origem": "corpo",
+        "comparacao": "Dá um teste de admissibilidade em função do ato e da autoridade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-recorrer-indeferimento-nacionalidade-portuguesa",
+        "secao": "Quando avaliar uma reação administrativa",
+        "resposta": "A reclamação é dirigida ao autor do ato quando admitida",
+        "condicao": "O recurso hierárquico pressupõe que exista uma relação hierárquica e ato recorrível",
+        "passo": "confira a assinatura, os poderes em que se funda e a regra especial do ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-105602322",
+          "referencia": "CPA, arts. 184.º a 193.º"
+        },
+        "resultado": "supera",
+        "ganho": "Dá um teste de admissibilidade em função do ato e da autoridade.",
+        "diferencial": "A qualificação do recurso como necessário ou facultativo também conta"
+      },
+      {
+        "id": "k2-q1",
+        "pergunta": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "secao_concorrente": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio são tratados no guia de reação."
+      },
+      {
+        "id": "k2-q3",
+        "pergunta": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "secao_concorrente": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K1.",
+        "motivo": "O diagnóstico de identidade e filiação pertence ao K1."
+      },
+      {
+        "id": "k2-q4",
+        "pergunta": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "secao_concorrente": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K3.",
+        "motivo": "A reapresentação com nova data e requisitos tem o seu próprio guia."
+      },
+      {
+        "id": "k2-q5",
+        "pergunta": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A escolha de meio de reação pertence ao K2."
+      },
+      {
+        "id": "k2-q6",
+        "pergunta": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio pertencem ao K2."
+      },
+      {
+        "id": "k2-q7",
+        "pergunta": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "secao_concorrente": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K1/K9.",
+        "motivo": "O diagnóstico do motivo remete ao K1 e a presunção será desenvolvida no K9."
+      },
+      {
+        "id": "k2-q8",
+        "pergunta": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "secao_concorrente": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "O prazo para agir e a duração da decisão têm naturezas distintas, sem previsão genérica."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "prazo recorrer indeferimento liminar nacionalidade art 61 CPTA",
+      "url_alternativa": "https://cidadaniatuttoaposto.com.br/cidadania-portuguesa-negada-o-que-fazer/",
+      "comparacao_final": "As referências explicam diferentes reações mas deixam a contagem exposta a generalizações. O guia confronta expressamente os dois números do art. 61.º, a remissão para o CPTA e a admissão dos meios administrativos.",
+      "ganhos": [
+        "k2-1",
+        "k2-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/novo-pedido-nacionalidade-depois-indeferimento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-indeferida-o-que-fazer",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Reapresentação, lei no tempo e prova que pode ser reutilizada."
+    },
+    "pontos": [
+      {
+        "id": "k3-1",
+        "pergunta": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "secao_concorrente": "Posso apresentar um novo pedido após um indeferimento definitivo?",
+        "origem": "csv",
+        "comparacao": "Identifica a situação em que a redação anterior pode proteger o processo antigo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/novo-pedido-nacionalidade-depois-indeferimento",
+        "secao": "Compare a data antiga com a data de uma nova entrada",
+        "resposta": "A proteção acompanha o procedimento abrangido",
+        "condicao": "Se fizer um pedido novo",
+        "passo": "verifique os requisitos aplicáveis na data desse procedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a situação em que a redação anterior pode proteger o processo antigo.",
+        "diferencial": "procedimentos administrativos pendentes na data da entrada em vigor"
+      },
+      {
+        "id": "k3-2",
+        "pergunta": "O que confrontar entre reapresentar e reagir contra a decisão?",
+        "secao_concorrente": "Novo Pedido ou Recurso? Como Decidir Após a Cidadania Portuguesa Indeferida",
+        "origem": "corpo",
+        "comparacao": "Distingue o que cada procedimento pode conseguir.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/novo-pedido-nacionalidade-depois-indeferimento",
+        "secao": "Compare o que cada via poderia resolver",
+        "resposta": "pretende que outro requerimento seja apreciado com a sua própria data e instrução",
+        "condicao": "Se o requisito só se verificou depois",
+        "passo": "a data nova pode ser central à análise",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+          "referencia": "Regulamento, arts. 61.º e 62.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue o que cada procedimento pode conseguir.",
+        "diferencial": "a finalidade é discutir o ato já praticado"
+      },
+      {
+        "id": "k3-q1",
+        "pergunta": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "secao_concorrente": "Vale a Pena Contratar um Advogado Quando a Cidadania Portuguesa Foi Indeferida?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio são tratados no guia de reação."
+      },
+      {
+        "id": "k3-q2",
+        "pergunta": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Qual o prazo para recorrer após o indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "O prazo judicial especial e a impugnação liminar são tratados no guia K2."
+      },
+      {
+        "id": "k3-q3",
+        "pergunta": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "secao_concorrente": "O processo de cidadania portuguesa pode ser indeferido por divergência de nome?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K1.",
+        "motivo": "O diagnóstico de identidade e filiação pertence ao K1."
+      },
+      {
+        "id": "k3-q5",
+        "pergunta": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Quais são os três caminhos para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A escolha de meio de reação pertence ao K2."
+      },
+      {
+        "id": "k3-q6",
+        "pergunta": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "secao_concorrente": "Preciso de advogado para recorrer do indeferimento da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "A representação e o patrocínio pertencem ao K2."
+      },
+      {
+        "id": "k3-q7",
+        "pergunta": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "secao_concorrente": "O IRN pode negar minha cidadania por antecedentes criminais?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K1/K9.",
+        "motivo": "O diagnóstico do motivo remete ao K1 e a presunção será desenvolvida no K9."
+      },
+      {
+        "id": "k3-q8",
+        "pergunta": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "secao_concorrente": "Quanto tempo demora um recurso de indeferimento de cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K2.",
+        "motivo": "O prazo para agir e a duração da decisão têm naturezas distintas, sem previsão genérica."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "posso reapresentar pedido nacionalidade indeferido lei nova",
+      "url_alternativa": "https://anapimentaadvogados.pt/conhecimento/artigo/nacionalidade-portuguesa-recusada-o-que-fazer",
+      "comparacao_final": "Cidadania e Visto e Ana Pimenta explicam que o fundamento deve ser revisto. O guia verifica a autonomia da data de entrada, o efeito da lei de 2026 e que prova é reutilizável em cada modalidade.",
+      "ganhos": [
+        "k3-1",
+        "k3-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Fundamentos, ação, registo, transição e normas processuais."
+    },
+    "pontos": [
+      {
+        "id": "k4-1",
+        "pergunta": "A partir de quando é contado o prazo do Ministério Público?",
+        "secao_concorrente": "5. Cônjuge ou união de facto com português: 3 anos continuam, mas a oposição ficou mais ampla",
+        "origem": "corpo",
+        "comparacao": "Distingue registo, protocolo, comunicação e citação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10",
+        "secao": "Qual é o prazo para o Ministério Público deduzir oposição?",
+        "resposta": "dois anos a contar da data do registo da aquisição da nacionalidade",
+        "condicao": "Na redação de 2026, o Ministério Público deduz a oposição",
+        "passo": "Confirme a versão da lei aplicável e procure o documento de registo pertinente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 10.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue registo, protocolo, comunicação e citação.",
+        "diferencial": "a data em que recebeu a primeira comunicação e a data de uma eventual citação cumprem funções distintas"
+      },
+      {
+        "id": "k4-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A transição em geral é assunto do J9."
+      },
+      {
+        "id": "k4-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A transição em geral é assunto do J9."
+      },
+      {
+        "id": "k4-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade de netos é matéria da via de descendência."
+      },
+      {
+        "id": "k4-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito de residência pertence à naturalização."
+      },
+      {
+        "id": "k4-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade de netos é matéria da via de descendência."
+      },
+      {
+        "id": "k4-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G7.",
+        "motivo": "O artigo específico da via histórica trata os efeitos da revogação."
+      },
+      {
+        "id": "k4-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "O requisito para apresentar por casamento é tratado no E1."
+      },
+      {
+        "id": "k4-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "A nacionalidade originária por nascimento em Portugal é tratada no F1."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "oposição aquisição nacionalidade art 9 art 10 Ministério Público prazo",
+      "url_alternativa": "https://portal.oa.pt/publicacoes/informacao-juridica/direito-portugues/%C3%A1reas/justica/nacionalidade/",
+      "comparacao_final": "O guia de reforma da Cidadania e Visto resume a ampliação de fundamentos, e a compilação da Ordem remete para o Regulamento. O guia explica a cronologia da oposição segundo a redação de cada período e individualiza a pronúncia e a citação.",
+      "ganhos": [
+        "k4-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/nulidade-nacionalidade-portuguesa-documentos-falsos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/aima-cancela-autorizacao-de-residencia-de-mais-de-4-mil-imigrantes-em-fraude-bra",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Efeito do documento questionado no ato de nacionalidade."
+    },
+    "pontos": [
+      {
+        "id": "k5-1",
+        "pergunta": "O cancelamento da autorização de residência afeta também a cidadania portuguesa já obtida?",
+        "secao_concorrente": "O cancelamento da autorização de residência afeta também a cidadania portuguesa já obtida?",
+        "origem": "csv",
+        "comparacao": "Indica quais decisões e documentos são necessários para apurar o nexo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nulidade-nacionalidade-portuguesa-documentos-falsos",
+        "secao": "E se o documento questionado era um título de residência?",
+        "resposta": "Uma comunicação sobre o título pode ter destinatário, factos e efeitos diferentes",
+        "condicao": "se ele foi fundamento do ato de nacionalidade",
+        "passo": "Guarde ambas as decisões se recebeu comunicações de serviços distintos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 12.º-A e 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Indica quais decisões e documentos são necessários para apurar o nexo.",
+        "diferencial": "a análise deve identificar o ato de nacionalidade e o documento ou declaração em que efetivamente se fundou"
+      },
+      {
+        "id": "k5-2",
+        "pergunta": "Como apurar o impacto da peça no ato registado?",
+        "secao_concorrente": "AIMA e o cancelamento da autorização de residência por fraude: o que diz a lei",
+        "origem": "corpo",
+        "comparacao": "Testa o vínculo entre a peça e o acto de nacionalidade, com exemplos de filiação e declaração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nulidade-nacionalidade-portuguesa-documentos-falsos",
+        "secao": "Como verificar se a peça foi determinante para o ato",
+        "resposta": "O art. 12.º-A descreve atos praticados com fundamento nos documentos ou declarações que enumera",
+        "condicao": "Se foi usada uma certidão de nascimento para ligar duas gerações",
+        "passo": "Compare o motivo do ato com o facto que a peça devia provar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 12.º-A"
+        },
+        "resultado": "supera",
+        "ganho": "Testa o vínculo entre a peça e o acto de nacionalidade, com exemplos de filiação e declaração.",
+        "diferencial": "localize o texto assinado e os elementos que permitem apurar se a informação correspondia aos factos"
+      },
+      {
+        "id": "k5-q1",
+        "pergunta": "A AIMA pode cancelar minha autorização de residência sem me avisar?",
+        "secao_concorrente": "A AIMA pode cancelar minha autorização de residência sem me avisar?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "O procedimento de cancelamento da autorização de residência pertence ao regime de imigração."
+      },
+      {
+        "id": "k5-q3",
+        "pergunta": "Fui regularizado por uma assessoria e não sabia que o documento era falso. Ainda posso perder o título?",
+        "secao_concorrente": "Fui regularizado por uma assessoria e não sabia que o documento era falso. Ainda posso perder o título?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "O alcance da perda do título de residência é distinto do ato de nacionalidade."
+      },
+      {
+        "id": "k5-q4",
+        "pergunta": "O que é um atestado de residência e por que ele era exigido no processo de regularização?",
+        "secao_concorrente": "O que é um atestado de residência e por que ele era exigido no processo de regularização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "O documento era analisado no contexto da regularização migratória."
+      },
+      {
+        "id": "k5-q5",
+        "pergunta": "Quais brasileiros em Portugal não são afetados pela Operação \"Domus\"?",
+        "secao_concorrente": "Quais brasileiros em Portugal não são afetados pela Operação \"Domus\"?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A operação administrativa descrita não é o objeto do artigo de nacionalidade."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nulidade nacionalidade portuguesa documento falso artigo 12-A",
+      "url_alternativa": "https://portal.oa.pt/publicacoes/informacao-juridica/direito-portugues/%C3%A1reas/justica/nacionalidade/",
+      "comparacao_final": "O artigo de fraude da Cidadania e Visto distingue a residência e a nacionalidade. Este guia desenvolve a hipótese de nexo entre o título e o ato de nacionalidade, explica registo, apatridia e o papel da boa-fé.",
+      "ganhos": [
+        "k5-1",
+        "k5-2"
+      ]
+    }
+  }
+]
