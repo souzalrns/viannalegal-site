@@ -15,7 +15,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | A4 | Naturalização por residência: requisitos, prazos e passo a passo | 4000 | P1 | 1 · Brasil, triagem inicial | Guia existente ampliado para os prazos, as provas e o pedido geral. Conciliação com G1, 4.010 palavras. |
 | A5 | Nascidos em Portugal, filhos de estrangeiros: como adquirir a nacionalidade | 3000 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 3.076 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | A6 | Documentos para a cidadania portuguesa: lista por via e como obter cada um | 4500 | P0 | 1 · Brasil, triagem inicial | Artigo documental Next: 445 palavras. |
-| A7 | Quanto custa a cidadania portuguesa: taxas oficiais, apostilas e outros custos | 3500 | P0 | 1 · Brasil, triagem inicial | Custos Next: 265 palavras. |
+| A7 | Quanto custa a cidadania portuguesa: taxas oficiais, apostilas e outros custos | 3500 | P0 | 1 · Brasil, triagem inicial | Pilar de custos ampliado e validado com J4, 3.579 palavras. |
 | A8 | Prazos do IRN, fila de pedidos e como acompanhar o seu processo | 3500 | P0 | 1 · Brasil, triagem inicial | Prazos Next: 623 palavras. |
 | A9 | Lei da Nacionalidade anotada, artigo a artigo (com a Lei Orgânica 1/2026) | 5000 | P0 | 1 · Brasil, triagem inicial | Lei anotada Next: 2.134 palavras. |
 | A10 | Cidadania portuguesa morando no Brasil: canais, consulados e procuração | 3500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -129,10 +129,10 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | I12 | Atualizar dados no processo (morada, contacto, estado civil) | 1200 | P2 | 1 · Brasil, triagem inicial | Novo guia de atualização de contactos, representação e estado civil. |
 | I13 | Pedido de urgência no IRN: quando é possível | 2000 | P0 | 1 · Brasil, triagem inicial | Novo guia de urgência por fundamento, prova e legitimidade. |
 | I14 | Quem tem 75 anos ou mais: pedido de prioridade | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia da regra de idade na deliberação do IRN de maio de 2026. |
-| J1 | Taxa de atribuição: quanto se paga e quem está isento | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J2 | Taxa de aquisição (casamento e naturalização): valores e isenções | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J3 | Quando o pedido é gratuito: o artigo 10.º do RERN | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| J4 | Custos totais por via, com tabela por item (taxas, apostilas, traduções, certidões) | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| J1 | Taxa de atribuição: quanto se paga e quem está isento | 1800 | P0 | 1 · Brasil, triagem inicial | Novo guia de atribuição, menores e documentação oficiosa. |
+| J2 | Taxa de aquisição (casamento e naturalização): valores e isenções | 1800 | P0 | 1 · Brasil, triagem inicial | Novo guia de aquisição, naturalização e atos anteriores de casamento. |
+| J3 | Quando o pedido é gratuito: o artigo 10.º do RERN | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia das gratuidades por ato e modalidade. |
+| J4 | Custos totais por via, com tabela por item (taxas, apostilas, traduções, certidões) | 2500 | P0 | 1 · Brasil, triagem inicial | Orçamento por via consolidado na rota canónica do pilar A7. |
 | J5 | Quanto tempo demora a nacionalidade por via (quadro do IRN) | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | J6 | Quantos pedidos pendentes há no IRN | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | J7 | Como acelerar o processo de forma legítima | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

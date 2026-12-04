@@ -1,0 +1,431 @@
+[
+  {
+    "artigo": "next-app/content/blog/taxa-atribuicao-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/quanto-custa-cidadania-portuguesa-valores",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Emolumentos da atribuição, gratuidade e custo documental."
+    },
+    "pontos": [
+      {
+        "id": "j1-1",
+        "pergunta": "O que o €175 da atribuição inclui?",
+        "secao_concorrente": "A Taxa do IRN: O Que Portugal Cobra pelo Pedido de Cidadania Portuguesa",
+        "origem": "corpo",
+        "comparacao": "Delimita a rubrica e separa certidão encomendada da peça obtida oficiosamente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/taxa-atribuicao-nacionalidade-portuguesa",
+        "secao": "O que está incluído no emolumento",
+        "resposta": "os autos de redução a escrito das declarações verbais, o registo",
+        "condicao": "Se a autoridade pode buscar uma peça por sua iniciativa",
+        "passo": "verifique se a instrução permite indicar a referência do registo",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN, art. 18.º, item 2.1.1"
+        },
+        "resultado": "supera",
+        "ganho": "Delimita a rubrica e separa certidão encomendada da peça obtida oficiosamente.",
+        "diferencial": "Uma certidão que o requerente encomenda para comprovar o vínculo é outra diligência"
+      },
+      {
+        "id": "j1-q1",
+        "pergunta": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J1/J2.",
+        "motivo": "O emolumento por modalidade é tratado pelos dois guias de rubricas."
+      },
+      {
+        "id": "j1-q2",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1.",
+        "motivo": "Canais e representação são tratados no guia de apresentação."
+      },
+      {
+        "id": "j1-q3",
+        "pergunta": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "secao_concorrente": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O custo da apostila depende da entidade, encargo e fonte territorial."
+      },
+      {
+        "id": "j1-q4",
+        "pergunta": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "secao_concorrente": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O orçamento por via distingue requisitos documentais e taxas."
+      },
+      {
+        "id": "j1-q5",
+        "pergunta": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "secao_concorrente": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J2.",
+        "motivo": "A devolução e o indeferimento liminar são tratados na rubrica de aquisição."
+      },
+      {
+        "id": "j1-q6",
+        "pergunta": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de análise é tratado na tabela de prazos."
+      },
+      {
+        "id": "j1-q7",
+        "pergunta": "Como saber qual o custo real do meu caso específico?",
+        "secao_concorrente": "Como saber qual o custo real do meu caso específico?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O cálculo por requerente e por documento pertence ao pilar de custos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "taxa atribuição filho neto maior 175 menor gratuidade",
+      "url_alternativa": "https://cidadanianobolso.com/cidadania-portuguesa/quanto-custa/",
+      "comparacao_final": "As referências dão corretamente o valor de atribuição a maior. O guia acrescenta a delimitação de inscrição, transcrição, documentação oficiosa e confirmação por modalidade ou idade.",
+      "ganhos": [
+        "j1-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/taxa-aquisicao-nacionalidade-casamento-naturalizacao.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/quanto-custa-cidadania-portuguesa-valores",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Aquisição por casamento, custo do procedimento e documentos anteriores."
+    },
+    "pontos": [
+      {
+        "id": "j2-1",
+        "pergunta": "Quando a taxa de aquisição a maior tem outra regra?",
+        "secao_concorrente": "A Taxa do IRN: O Que Portugal Cobra pelo Pedido de Cidadania Portuguesa",
+        "origem": "corpo",
+        "comparacao": "Distingue a rubrica geral e a gratuita e remete às condições.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/taxa-aquisicao-nacionalidade-casamento-naturalizacao",
+        "secao": "Em que casos pode ser diferente?",
+        "resposta": "O item 2.2.2 prevê €200 para aquisição por efeito da vontade ou naturalização referente a incapaz",
+        "condicao": "Antes de aplicar esse valor",
+        "passo": "confirme o fundamento da capacidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775",
+          "referencia": "RERN, arts. 10.º e 18.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a rubrica geral e a gratuita e remete às condições.",
+        "diferencial": "prevê gratuitidade para os procedimentos dos n.os 2, 3 e 4"
+      },
+      {
+        "id": "j2-q1",
+        "pergunta": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J1/J2.",
+        "motivo": "O emolumento por modalidade é tratado pelos dois guias de rubricas."
+      },
+      {
+        "id": "j2-q2",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1.",
+        "motivo": "Canais e representação são tratados no guia de apresentação."
+      },
+      {
+        "id": "j2-q3",
+        "pergunta": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "secao_concorrente": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O custo da apostila depende da entidade, encargo e fonte territorial."
+      },
+      {
+        "id": "j2-q4",
+        "pergunta": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "secao_concorrente": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O orçamento por via distingue requisitos documentais e taxas."
+      },
+      {
+        "id": "j2-q5",
+        "pergunta": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "secao_concorrente": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J2.",
+        "motivo": "A devolução e o indeferimento liminar são tratados na rubrica de aquisição."
+      },
+      {
+        "id": "j2-q6",
+        "pergunta": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de análise é tratado na tabela de prazos."
+      },
+      {
+        "id": "j2-q7",
+        "pergunta": "Como saber qual o custo real do meu caso específico?",
+        "secao_concorrente": "Como saber qual o custo real do meu caso específico?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O cálculo por requerente e por documento pertence ao pilar de custos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "taxa casamento naturalização 250 transcrição 120 incapaz isenção",
+      "url_alternativa": "https://simula.pt/artigos/quanto-custa-nacionalidade-portuguesa-2026/",
+      "comparacao_final": "A Cidadania e Visto e Simula mostram a rubrica de aquisição. O artigo distingue transcrição e convenção, incapaz e hipóteses gratuitas e separa cobranças de diferentes atos.",
+      "ganhos": [
+        "j2-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/quando-pedido-nacionalidade-portuguesa-gratuito.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/quanto-custa-cidadania-portuguesa-valores",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Isenções para menores, documentação e taxas."
+    },
+    "pontos": [
+      {
+        "id": "j3-1",
+        "pergunta": "Que atos de atribuição a menor e aquisições históricas são gratuitos?",
+        "secao_concorrente": "A Taxa do IRN: O Que Portugal Cobra pelo Pedido de Cidadania Portuguesa",
+        "origem": "corpo",
+        "comparacao": "Identifica as alíneas e o ato, indo além de uma referência genérica à gratuitidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/quando-pedido-nacionalidade-portuguesa-gratuito",
+        "secao": "Quais atos gratuitos estão no art. 10.º do RERN?",
+        "resposta": "As alíneas g) e h) do art. 10.º, n.º 1, tratam da declaração e do registo de atribuição",
+        "condicao": "referentes a menor",
+        "passo": "Comece por identificar o ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063",
+          "referencia": "RERN, art. 10.º, n.º 1"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica as alíneas e o ato, indo além de uma referência genérica à gratuitidade.",
+        "diferencial": "As alíneas i) e j) preveem gratuidade para a declaração e registo nas aquisições dos arts. 30.º e 31.º"
+      },
+      {
+        "id": "j3-q1",
+        "pergunta": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J1/J2.",
+        "motivo": "O emolumento por modalidade é tratado pelos dois guias de rubricas."
+      },
+      {
+        "id": "j3-q2",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1.",
+        "motivo": "Canais e representação são tratados no guia de apresentação."
+      },
+      {
+        "id": "j3-q3",
+        "pergunta": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "secao_concorrente": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O custo da apostila depende da entidade, encargo e fonte territorial."
+      },
+      {
+        "id": "j3-q4",
+        "pergunta": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "secao_concorrente": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O orçamento por via distingue requisitos documentais e taxas."
+      },
+      {
+        "id": "j3-q5",
+        "pergunta": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "secao_concorrente": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J2.",
+        "motivo": "A devolução e o indeferimento liminar são tratados na rubrica de aquisição."
+      },
+      {
+        "id": "j3-q6",
+        "pergunta": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de análise é tratado na tabela de prazos."
+      },
+      {
+        "id": "j3-q7",
+        "pergunta": "Como saber qual o custo real do meu caso específico?",
+        "secao_concorrente": "Como saber qual o custo real do meu caso específico?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O cálculo por requerente e por documento pertence ao pilar de custos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quando nacionalidade portuguesa é gratuita artigo 10 emolumentos",
+      "url_alternativa": "https://cidadanianobolso.com/cidadania-portuguesa/quanto-custa/",
+      "comparacao_final": "As referências tratam de menores e certas isenções. O guia separa declaração, registo e certidão, e confronta as modalidades de naturalização e aquisição histórica.",
+      "ganhos": [
+        "j3-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/quanto-custa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/quanto-custa-cidadania-portuguesa-valores",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Custos por perfil, documentos, apostila e possíveis despesas."
+    },
+    "pontos": [
+      {
+        "id": "j4-1",
+        "pergunta": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "secao_concorrente": "Quanto custa o apostilamento de documentos brasileiros para a cidadania portuguesa?",
+        "origem": "csv",
+        "comparacao": "Mostra o que compõe um orçamento de cartório e como ajustar o valor de referência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Como simular as despesas brasileiras",
+        "resposta": "No Rio de Janeiro, o emolumento de R$ 105,24 é só uma parcela",
+        "condicao": "vem antes do ISS municipal",
+        "passo": "Peça que discrimine a rubrica, o número de documentos, os fundos, os tributos e o envio quando aplicáveis",
+        "fonte": {
+          "url": "https://www.tjrj.jus.br/documents/d/cgj/portaria_n_516-26_cgj",
+          "referencia": "Portaria CGJ 516/2026, Tabela 01, arts. 4.º, 5.º e 20"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra o que compõe um orçamento de cartório e como ajustar o valor de referência.",
+        "diferencial": "Pode substituir a referência na calculadora pelo orçamento com todos os encargos"
+      },
+      {
+        "id": "j4-2",
+        "pergunta": "Como organizar as peças antes de pedir orçamentos?",
+        "secao_concorrente": "Custo por Perfil: Quanto Custa Tirar a Cidadania Portuguesa na Prática",
+        "origem": "corpo",
+        "comparacao": "Faz uma linha por ato, inclui a condição de idade e distingue transcrição e nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/quanto-custa",
+        "secao": "Taxas oficiais por procedimento",
+        "resposta": "Identifique a rubrica correspondente à sua modalidade e à idade do requerente antes de pagar",
+        "condicao": "referente a menor",
+        "passo": "a primeira linha do orçamento é o emolumento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-131182565",
+          "referencia": "RERN, art. 18.º"
+        },
+        "resultado": "supera",
+        "ganho": "Faz uma linha por ato, inclui a condição de idade e distingue transcrição e nacionalidade.",
+        "diferencial": "Acresce, se houver convenção antenupcial registada perante entidade que não seja conservatória do registo civil"
+      },
+      {
+        "id": "j4-q1",
+        "pergunta": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "secao_concorrente": "Quanto custa a taxa do IRN para cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J1/J2.",
+        "motivo": "O emolumento por modalidade é tratado pelos dois guias de rubricas."
+      },
+      {
+        "id": "j4-q2",
+        "pergunta": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa sozinho, sem assessoria?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I1.",
+        "motivo": "Canais e representação são tratados no guia de apresentação."
+      },
+      {
+        "id": "j4-q4",
+        "pergunta": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "secao_concorrente": "A nova lei de cidadania portuguesa de 2026 afeta os custos do processo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O orçamento por via distingue requisitos documentais e taxas."
+      },
+      {
+        "id": "j4-q5",
+        "pergunta": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "secao_concorrente": "A taxa do IRN é reembolsada se o pedido for negado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J2.",
+        "motivo": "A devolução e o indeferimento liminar são tratados na rubrica de aquisição."
+      },
+      {
+        "id": "j4-q6",
+        "pergunta": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "secao_concorrente": "Quanto tempo leva o processo de cidadania portuguesa após o protocolo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A11.",
+        "motivo": "O tempo de análise é tratado na tabela de prazos."
+      },
+      {
+        "id": "j4-q7",
+        "pergunta": "Como saber qual o custo real do meu caso específico?",
+        "secao_concorrente": "Como saber qual o custo real do meu caso específico?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J4.",
+        "motivo": "O cálculo por requerente e por documento pertence ao pilar de custos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quanto custa nacionalidade por via taxa certidão apostila orçamento por documento",
+      "url_alternativa": "https://simula.pt/artigos/quanto-custa-nacionalidade-portuguesa-2026/",
+      "comparacao_final": "Cidadania e Visto e Simula comparam os perfis e emolumentos. O pilar acrescenta planilha prática, fontes territoriais, exemplo de composição e distinção de euros e reais.",
+      "ganhos": [
+        "j4-1",
+        "j4-2"
+      ]
+    }
+  }
+]

@@ -118,11 +118,15 @@ O [PR #147](https://github.com/souzalrns/viannalegal-site/pull/147) foi integrad
 
 ## I11–I14 · Notificações, alterações e urgência
 
-Quatro páginas validadas localmente. Metas individuais e evidências no [relatório](planejamento/NOTIFICACOES-URGENCIA-RELATORIO.md) e na [revisão](planejamento/NOTIFICACOES-URGENCIA-REVISAO.json). A [deliberação do IRN de 20 de maio](https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade) confirma a idade de 75 anos como fundamento de urgência e estabelece pressupostos, regras de representação e competência do conservador.
+O [PR #148](https://github.com/souzalrns/viannalegal-site/pull/148) foi integrado na main no commit `04be7589a5e35c57b8472e3650b307bc954868fd`, com quatro páginas validadas. Metas individuais e evidências no [relatório](planejamento/NOTIFICACOES-URGENCIA-RELATORIO.md) e na [revisão](planejamento/NOTIFICACOES-URGENCIA-REVISAO.json). A [deliberação do IRN de 20 de maio](https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade) confirma a idade de 75 anos como fundamento de urgência e estabelece pressupostos, regras de representação e competência do conservador.
+
+## J1–J4 e A7 · Emolumentos e orçamento
+
+Três guias de rubricas e um pilar revisto. J4 ocupa a rota A7 e cumpre a meta superior de 3.500 palavras. O [relatório](planejamento/EMOLUMENTOS-CUSTOS-RELATORIO.md) e a [revisão](planejamento/EMOLUMENTOS-CUSTOS-REVISAO.json) dão as metas, as evidências e os dois «sim». A conferência no TJRJ sustenta o valor de referência anterior, antes do ISS. Foram resolvidas as dúvidas 102, 107 e 108.
 
 ## Próximo bloco exato
 
-Trabalhar **J1–J4**, com as rubricas oficiais de atribuição e aquisição, a gratuitidade por ato e um orçamento por via. Preservar a decisão de não publicar honorários, estimativas ou tabelas de apostila sem fundamento autorizado. Diferenciar emolumentos de nacionalidade de documentos civis, traduções, despesa internacional e taxas posteriores. Conciliar F6, I8 e o pilar de custos com as rotas que já existem. Tratar os pontos 102, 107 e 108 da auditoria no recorte de custos e conferir a regra estadual do Rio de Janeiro na fonte primária.
+Trabalhar **J5–J10**. Conciliar J5 com o pilar A8 e usar os quadros do IRN e a tabela única já aprovada. J6 verifica os números oficiais de processos pendentes, com a data e o âmbito. J7 e J8 tratam atuação legítima e diagnóstico de atraso, reutilizando o guia de processos parados e apontando I13/I14 para urgência. Em J9 e J10 reaproveitar os artigos de lei no tempo e prova de apresentação, corrigir a segunda ocorrência da dúvida 109 depois de cotejar a redação da lei e as instruções oficiais e distinguir pendência de protocolo de residência. Manter a justiça da data de referência e o cutover como etapa própria.
 
 ### Fontes e pendências jurídicas
 
@@ -178,3 +182,5 @@ Para I1–I5, usar `CANAIS-CONSULADOS-ESTRUTURA.csv`, `CANAIS-CONSULADOS-MAPA-CO
 Para I6–I10, usar `INSTRUCAO-ACOMPANHAMENTO-ESTRUTURA.csv`, `INSTRUCAO-ACOMPANHAMENTO-MAPA-COTEJO.csv` e `INSTRUCAO-ACOMPANHAMENTO-REVISAO.json`. Build 130/130. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-instrucao`.
 
 Para I11–I14, usar `NOTIFICACOES-URGENCIA-ESTRUTURA.csv`, `NOTIFICACOES-URGENCIA-MAPA-COTEJO.csv` e `NOTIFICACOES-URGENCIA-REVISAO.json`. Build 134/134. No Playwright, indicar as quatro rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-urgencia`.
+
+Para J1–J4, usar `EMOLUMENTOS-CUSTOS-ESTRUTURA.csv`, `EMOLUMENTOS-CUSTOS-MAPA-COTEJO.csv` e `EMOLUMENTOS-CUSTOS-REVISAO.json`. Build 137/137. No Playwright, indicar o pilar, três guias e o artigo de perguntas finais. Capturas em `/workspace/shared/downloads/viannalegal-emolumentos`.
