@@ -76,9 +76,9 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | F3 | Residência legal dos pais há 5 anos: como se prova | 1600 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.615 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | F4 | Menor nascido em Portugal: naturalização e escolaridade | 1800 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.804 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | F5 | Nascido em Portugal sem outra nacionalidade | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.495 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
-| F6 | Pedido de nacionalidade para filho nascido em Portugal: taxas e gratuitidade | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F7 | Recém-nascido exposto: presunção de nascimento em Portugal | 900 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F8 | Filhos de estrangeiros nascidos em Portugal: perguntas frequentes | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| F6 | Pedido de nacionalidade para filho nascido em Portugal: taxas e gratuitidade | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 1404 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
+| F7 | Recém-nascido exposto: presunção de nascimento em Portugal | 900 | P3 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 915 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
+| F8 | Filhos de estrangeiros nascidos em Portugal: perguntas frequentes | 1500 | P2 | 1 · Brasil, triagem inicial | Validado no lote F6–F8 com 1504 palavras. [Relatório](REGISTOS-NASCIMENTO-RELATORIO.md). |
 | G1 | Naturalização: 7 anos ou 10 anos de residência, quem tem cada prazo | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G2 | Como se conta o prazo de residência legal | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G3 | Teste ou certificado de português: o que a lei exige | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

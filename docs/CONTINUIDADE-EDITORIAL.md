@@ -66,7 +66,7 @@ A tabela única de prazos foi preservada. O quiz passou a distinguir «Até 3 an
 
 ## F1–F5 e A5 · Nascimento em Portugal
 
-Validação local concluída na branch `editorial/lote-nascimento-portugal`. [Relatório](planejamento/NASCIMENTO-PORTUGAL-RELATORIO.md) e [revisão](planejamento/NASCIMENTO-PORTUGAL-REVISAO.json) documentam 13 verificações, 22 exclusões de âmbito e dois «sim» por artigo.
+O [PR #139](https://github.com/souzalrns/viannalegal-site/pull/139) foi integrado na main no commit `f829c229e407bfcb855593aafefd117f5f6bfc6b`, após validações locais e verificações Vercel aprovadas. [Relatório](planejamento/NASCIMENTO-PORTUGAL-RELATORIO.md) e [revisão](planejamento/NASCIMENTO-PORTUGAL-REVISAO.json) documentam 13 verificações, 22 exclusões de âmbito e dois «sim» por artigo.
 
 | Código | Destino editorial | Palavras/meta |
 |---|---|---:|
@@ -78,9 +78,19 @@ Validação local concluída na branch `editorial/lote-nascimento-portugal`. [Re
 
 F2 ocupa a rota A5 e cumpre a meta maior do pilar. F4 separa as listas da Justiça ainda redigidas segundo a lei anterior dos requisitos cumulativos de 2026. A forma atual de instrução fica em F4-JUR-01. F5 identifica a diferença entre a alínea g) e o procedimento de estatuto de apátrida estabelecido pela Lei n.º 47/2026.
 
+## F6–F8 · Registo, taxas e perguntas frequentes
+
+Validação local concluída na branch `editorial/lote-registo-taxas-nascimento`, base `f829c22`. O [relatório](planejamento/REGISTOS-NASCIMENTO-RELATORIO.md) e a [revisão](planejamento/REGISTOS-NASCIMENTO-REVISAO.json) documentam seis verificações, 15 exclusões justificadas e os dois «sim».
+
+| Código | Destino editorial | Palavras/meta |
+|---|---|---:|
+| F6 | [Taxas e gratuitidade](../next-app/content/blog/taxas-nacionalidade-filho-nascido-portugal.mdx) | 1.404/1.400 |
+| F7 | [Presunção de nascimento para recém-nascidos expostos](../next-app/content/blog/recem-nascido-exposto-presuncao-nascimento-portugal.mdx) | 915/900 |
+| F8 | [Perguntas de famílias brasileiras](../next-app/content/blog/perguntas-familias-brasileiras-filho-nascido-portugal.mdx) | 1.504/1.500 |
+
 ## Próximo bloco exato
 
-Trabalhar **F6–F8** em conjunto e conciliar G1–G2 com o pilar de residência A4 para o bloco seguinte. F6 distingue taxa, gratuitidade por via e despesas de documentos. F7 trata a presunção de nascimento em Portugal, com base no art. 1.º, n.º 2, e o assento sem filiação. F8 recolhe as perguntas residuais com destino próprio e encaminha para F1–F7, partindo do pilar A5 e dos comparativos já feitos. Confirmar fontes e evitar páginas duplicadas. G1 separa a duração de sete e dez anos por categoria. G2 explica contagem e janelas interpoladas com regime transitório.
+Trabalhar **G1–G5** sobre naturalização por residência. Primeiro, conciliar G1 (sete ou dez anos) e G2 (contagem e janelas interpoladas) com o [pilar A4](../next-app/content/blog/naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige.mdx), preservando a rota e distinguindo elegibilidade geral de cálculo documentado. Depois, tratar G3 (língua, teste ou certificado), G4 (cultura, história e símbolos) e G5 (capacidade para assegurar a subsistência), com a Lei Orgânica n.º 1/2026 e as fontes de regulamentação atualizadas. Confirmar o que já existe, o que depende de regulamentação e o que exige validação da Kathia. Usar o [catálogo](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e os cotejos anteriores para evitar duplicar o pilar ou transportar regras de outras vias.
 
 ### Fontes e pendências jurídicas
 
@@ -122,3 +132,5 @@ Para repetir a porta estrita de E7–E11, usar o mesmo comando com os arquivos `
 Para E12–E14 e A3, usar `CONCLUSAO-CASAMENTO-ESTRUTURA.csv`, `CONCLUSAO-CASAMENTO-MAPA-COTEJO.csv` e `CONCLUSAO-CASAMENTO-REVISAO.json` com a porta de cotejo. Build 107/107. No Playwright, indicar A3, E5, E7 e E12–E14 com `--rota` e usar `--quiz-casamento` para a triagem.
 
 Para F1–F5 e A5, usar `NASCIMENTO-PORTUGAL-ESTRUTURA.csv`, `NASCIMENTO-PORTUGAL-MAPA-COTEJO.csv` e `NASCIMENTO-PORTUGAL-REVISAO.json` com a porta de cotejo. Build 111/111. No Playwright, indicar as cinco rotas da tabela com `--rota`.
+
+Para F6–F8, usar `REGISTOS-NASCIMENTO-ESTRUTURA.csv`, `REGISTOS-NASCIMENTO-MAPA-COTEJO.csv` e `REGISTOS-NASCIMENTO-REVISAO.json`. Build 114/114. No Playwright, indicar F6–F8 e A5 com `--rota`.
