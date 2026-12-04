@@ -53,7 +53,7 @@ O E9 distingue o momento da declaração e o divórcio posterior pelo acórdão 
 
 ## E12–E14 e A3 · Fecho temático de casamento
 
-Validação local concluída na branch `editorial/lote-transcricao-prazos-lingua`. O [relatório](planejamento/CONCLUSAO-CASAMENTO-RELATORIO.md) e a [revisão](planejamento/CONCLUSAO-CASAMENTO-REVISAO.json) registam 14 verificações, 23 exclusões de âmbito e os dois «sim» por artigo.
+O [PR #138](https://github.com/souzalrns/viannalegal-site/pull/138) foi integrado na main no commit `c0c8ea2fada5180b8c41dbab4ac788c074bdcfd0`, após validações locais e verificações Vercel aprovadas. O [relatório](planejamento/CONCLUSAO-CASAMENTO-RELATORIO.md) e a [revisão](planejamento/CONCLUSAO-CASAMENTO-REVISAO.json) registam 14 verificações, 23 exclusões de âmbito e os dois «sim» por artigo.
 
 | Código | Destino | Palavras/meta |
 |---|---|---:|
@@ -64,9 +64,23 @@ Validação local concluída na branch `editorial/lote-transcricao-prazos-lingua
 
 A tabela única de prazos foi preservada. O quiz passou a distinguir «Até 3 anos» e «Mais de 3 anos», com testes nos dois caminhos. A transcrição brasileira fica no E5. O E12 responde à celebração noutro país e aos documentos de origens diferentes.
 
+## F1–F5 e A5 · Nascimento em Portugal
+
+Validação local concluída na branch `editorial/lote-nascimento-portugal`. [Relatório](planejamento/NASCIMENTO-PORTUGAL-RELATORIO.md) e [revisão](planejamento/NASCIMENTO-PORTUGAL-REVISAO.json) documentam 13 verificações, 22 exclusões de âmbito e dois «sim» por artigo.
+
+| Código | Destino editorial | Palavras/meta |
+|---|---|---:|
+| F1 | [Verificar nacionalidade de quem nasceu em Portugal](../next-app/content/blog/nasci-em-portugal-sou-portugues.mdx) | 2.222/2.200 |
+| F2/A5 | [Três vias originárias para filhos de estrangeiros](../next-app/content/blog/filhos-nascidos-em-portugal-nova-lei-2026.mdx) | 3.076/3.000 |
+| F3 | [Prova de residência legal de um progenitor](../next-app/content/blog/provar-residencia-legal-pais-filho-nascido-portugal.mdx) | 1.615/1.600 |
+| F4 | [Naturalização de menor e escolaridade](../next-app/content/blog/naturalizacao-menor-nascido-portugal-escolaridade.mdx) | 1.804/1.800 |
+| F5 | [Nascido em Portugal sem outra nacionalidade](../next-app/content/blog/nascido-portugal-sem-outra-nacionalidade.mdx) | 1.495/1.400 |
+
+F2 ocupa a rota A5 e cumpre a meta maior do pilar. F4 separa as listas da Justiça ainda redigidas segundo a lei anterior dos requisitos cumulativos de 2026. A forma atual de instrução fica em F4-JUR-01. F5 identifica a diferença entre a alínea g) e o procedimento de estatuto de apátrida estabelecido pela Lei n.º 47/2026.
+
 ## Próximo bloco exato
 
-Trabalhar **F1–F5** sobre nascimento em Portugal, em conjunto. F1 separa local de nascimento, nacionalidade dos progenitores e situação na data de nascimento. F2 concilia o A5 e as alíneas e), f) e g) do art. 1.º, com remissões para F3 (prova de residência legal dos progenitores), F4 (naturalização e escolaridade de menor) e F5 (pessoa sem outra nacionalidade). Preservar a rota existente de A5, os requisitos das alíneas já validados e a distinção entre nacionalidade originária e naturalização. Consultar a versão pós-reforma no Diário da República e as listas do Portal da Justiça, o catálogo, as respostas do acervo antigo e o cotejo com a Cidadania e Visto e alternativas. F6–F7 seguem no catálogo após a validação do bloco.
+Trabalhar **F6–F8** em conjunto e conciliar G1–G2 com o pilar de residência A4 para o bloco seguinte. F6 distingue taxa, gratuitidade por via e despesas de documentos. F7 trata a presunção de nascimento em Portugal, com base no art. 1.º, n.º 2, e o assento sem filiação. F8 recolhe as perguntas residuais com destino próprio e encaminha para F1–F7, partindo do pilar A5 e dos comparativos já feitos. Confirmar fontes e evitar páginas duplicadas. G1 separa a duração de sete e dez anos por categoria. G2 explica contagem e janelas interpoladas com regime transitório.
 
 ### Fontes e pendências jurídicas
 
@@ -106,3 +120,5 @@ O build da base gerou 94/94 páginas e o do lote gerou 99/99. Os dez testes unit
 Para repetir a porta estrita de E7–E11, usar o mesmo comando com os arquivos `OPOSICAO-VINCULO-ESTRUTURA.csv`, `OPOSICAO-VINCULO-MAPA-COTEJO.csv` e `OPOSICAO-VINCULO-REVISAO.json`. Build 104/104. O Playwright aceita `--rota` repetido para as cinco rotas da tabela e a rota do E1.
 
 Para E12–E14 e A3, usar `CONCLUSAO-CASAMENTO-ESTRUTURA.csv`, `CONCLUSAO-CASAMENTO-MAPA-COTEJO.csv` e `CONCLUSAO-CASAMENTO-REVISAO.json` com a porta de cotejo. Build 107/107. No Playwright, indicar A3, E5, E7 e E12–E14 com `--rota` e usar `--quiz-casamento` para a triagem.
+
+Para F1–F5 e A5, usar `NASCIMENTO-PORTUGAL-ESTRUTURA.csv`, `NASCIMENTO-PORTUGAL-MAPA-COTEJO.csv` e `NASCIMENTO-PORTUGAL-REVISAO.json` com a porta de cotejo. Build 111/111. No Playwright, indicar as cinco rotas da tabela com `--rota`.

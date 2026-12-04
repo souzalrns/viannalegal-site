@@ -235,3 +235,9 @@ Conferido e fechado (não repetir): entrada em vigor da LO 1/2026 a 19/05/2026 (
 | E3-JUR-01 | Para uma ação de reconhecimento destinada à nacionalidade após a Lei Orgânica n.º 1/2026, que formulação sobre competência e partes pode ser publicada para casais residentes no Brasil? O art. 3.º, n.º 3, passou de «tribunal cível» a «tribunal competente» e os precedentes anteriores divergem sobre a distribuição interna. | Aberta para Kathia Vianna. O artigo explica as etapas e remete a determinação do tribunal concreto para a análise do caso. |
 | E10-JUR-01 | Para falecimento do cônjuge após declaração em processo ainda pendente, existe orientação atual do IRN aplicável ao envio do óbito ou jurisprudência específica que a Kathia considere publicável? A fonte judicial localizada trata de divórcio e a fonte específica do DN Brasil é opinião jurídica. | Aberta. O rascunho distingue as fontes e limita o passo a confirmar o estado e a documentação. |
 | E11-JUR-01 | Como deve ser apresentada a hipótese em que a decisão de nulidade ou anulação do casamento se torna definitiva depois da declaração e antes do registo da aquisição? O art. 3.º, n.º 2, refere a nacionalidade adquirida. | Aberta. O rascunho separa aquisição registada e procedimento pendente. |
+
+## Nascimento em Portugal · C04.06
+
+| ID | Questão para validação | Estado |
+|---|---|---|
+| F4-JUR-01 | Que comprovativo de inscrição e frequência regular o IRN aceita nos pedidos de menor sujeitos à redação de 2026, especialmente quando houve transferência, e como instrui a prova de residência legal? A página de instrução ainda apresenta as alternativas da redação anterior, divergentes da nota atual da Justiça e do art. 6.º, n.º 2. | Aberta para confirmação da instrução. O artigo aplica a lei vigente e remete a forma da prova ao serviço. |

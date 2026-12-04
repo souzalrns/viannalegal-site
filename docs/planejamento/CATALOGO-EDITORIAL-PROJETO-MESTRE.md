@@ -13,7 +13,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | A2 | Cidadania portuguesa por descendência: filhos, netos e bisnetos | 4500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | A3 | Cidadania portuguesa por casamento ou união de facto: guia completo | 4000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | A4 | Naturalização por residência: requisitos, prazos e passo a passo | 4000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| A5 | Nascidos em Portugal, filhos de estrangeiros: como adquirir a nacionalidade | 3000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| A5 | Nascidos em Portugal, filhos de estrangeiros: como adquirir a nacionalidade | 3000 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 3.076 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | A6 | Documentos para a cidadania portuguesa: lista por via e como obter cada um | 4500 | P0 | 1 · Brasil, triagem inicial | Artigo documental Next: 445 palavras. |
 | A7 | Quanto custa a cidadania portuguesa: taxas oficiais, apostilas e outros custos | 3500 | P0 | 1 · Brasil, triagem inicial | Custos Next: 265 palavras. |
 | A8 | Prazos do IRN, fila de pedidos e como acompanhar o seu processo | 3500 | P0 | 1 · Brasil, triagem inicial | Prazos Next: 623 palavras. |
@@ -71,11 +71,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | E12 | Casamento celebrado no estrangeiro: como pedir a transcrição | 1600 | P1 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1628 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
 | E13 | Prazo do pedido por casamento: quanto tempo leva | 1500 | P0 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1516 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
 | E14 | Cônjuge precisa de saber português? | 1200 | P1 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1214 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
-| F1 | Nasci em Portugal: sou português? | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F2 | Filhos de estrangeiros nascidos em Portugal: as três vias do artigo 1.º | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F3 | Residência legal dos pais há 5 anos: como se prova | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F4 | Menor nascido em Portugal: naturalização e escolaridade | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| F5 | Nascido em Portugal sem outra nacionalidade | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| F1 | Nasci em Portugal: sou português? | 2200 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 2.222 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
+| F2 | Filhos de estrangeiros nascidos em Portugal: as três vias do artigo 1.º | 2500 | P1 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 3.076 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
+| F3 | Residência legal dos pais há 5 anos: como se prova | 1600 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.615 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
+| F4 | Menor nascido em Portugal: naturalização e escolaridade | 1800 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.804 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
+| F5 | Nascido em Portugal sem outra nacionalidade | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote F1–F5 com 1.495 palavras. [Relatório](NASCIMENTO-PORTUGAL-RELATORIO.md). |
 | F6 | Pedido de nacionalidade para filho nascido em Portugal: taxas e gratuitidade | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | F7 | Recém-nascido exposto: presunção de nascimento em Portugal | 900 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | F8 | Filhos de estrangeiros nascidos em Portugal: perguntas frequentes | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
