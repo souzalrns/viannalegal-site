@@ -114,11 +114,15 @@ O [PR #146](https://github.com/souzalrns/viannalegal-site/pull/146) foi integrad
 
 ## I6–I10 · Instrução e acompanhamento
 
-Cinco rotas localmente validadas, das quais duas já existentes. Metas individuais e evidências no [relatório](planejamento/INSTRUCAO-ACOMPANHAMENTO-RELATORIO.md) e na [revisão](planejamento/INSTRUCAO-ACOMPANHAMENTO-REVISAO.json). Foi corrigida a referência desatualizada a oito fases. A página oficial tem quatro estados e apresenta a correspondência com os sete antigos. O processo de como recolher biometria continua dependente da instrução aplicável, com revisão do estado do diploma anunciado em outubro.
+O [PR #147](https://github.com/souzalrns/viannalegal-site/pull/147) foi integrado na main no commit `114927754580a60ee2b908f80ed6ec9e7ad43fef`, com cinco rotas validadas. Metas individuais e evidências no [relatório](planejamento/INSTRUCAO-ACOMPANHAMENTO-RELATORIO.md) e na [revisão](planejamento/INSTRUCAO-ACOMPANHAMENTO-REVISAO.json). Foi corrigida a referência desatualizada a oito fases. A página oficial tem quatro estados e apresenta a correspondência com os sete antigos. O processo de como recolher biometria continua dependente da instrução aplicável, com revisão do estado do diploma anunciado em outubro.
+
+## I11–I14 · Notificações, alterações e urgência
+
+Quatro páginas validadas localmente. Metas individuais e evidências no [relatório](planejamento/NOTIFICACOES-URGENCIA-RELATORIO.md) e na [revisão](planejamento/NOTIFICACOES-URGENCIA-REVISAO.json). A [deliberação do IRN de 20 de maio](https://irn.justica.gov.pt/API/IRNJUSTICA.DocumentPro/file/2026-05-20-uniformizacao-criterios-urgencia-nacionalidade) confirma a idade de 75 anos como fundamento de urgência e estabelece pressupostos, regras de representação e competência do conservador.
 
 ## Próximo bloco exato
 
-Concluir **I11–I14**. I11 trata notificação para documentos adicionais, com distinção da audiência em proposta de indeferimento; I12 trata atualização de contacto, morada ou estado civil; I13 e I14 tratam urgência e prioridade por idade com as respetivas condições, sem presumir deferimento. Reutilizar o pilar de acompanhamento e os artigos de processos antigos. Verificar se a indicação sobre 75 anos continua nas fontes escritas e qual a distinção entre atendimento presencial e tramitação da nacionalidade. Registar questões de instrução sem resposta e avançar com as restantes.
+Trabalhar **J1–J4**, com as rubricas oficiais de atribuição e aquisição, a gratuitidade por ato e um orçamento por via. Preservar a decisão de não publicar honorários, estimativas ou tabelas de apostila sem fundamento autorizado. Diferenciar emolumentos de nacionalidade de documentos civis, traduções, despesa internacional e taxas posteriores. Conciliar F6, I8 e o pilar de custos com as rotas que já existem. Tratar os pontos 102, 107 e 108 da auditoria no recorte de custos e conferir a regra estadual do Rio de Janeiro na fonte primária.
 
 ### Fontes e pendências jurídicas
 
@@ -172,3 +176,5 @@ Para G12–G14, usar `CPLP-RESIDENTES-AUSENCIAS-ESTRUTURA.csv`, `CPLP-RESIDENTES
 Para I1–I5, usar `CANAIS-CONSULADOS-ESTRUTURA.csv`, `CANAIS-CONSULADOS-MAPA-COTEJO.csv` e `CANAIS-CONSULADOS-REVISAO.json`. Build 127/127. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-canais`.
 
 Para I6–I10, usar `INSTRUCAO-ACOMPANHAMENTO-ESTRUTURA.csv`, `INSTRUCAO-ACOMPANHAMENTO-MAPA-COTEJO.csv` e `INSTRUCAO-ACOMPANHAMENTO-REVISAO.json`. Build 130/130. No Playwright, indicar as cinco rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-instrucao`.
+
+Para I11–I14, usar `NOTIFICACOES-URGENCIA-ESTRUTURA.csv`, `NOTIFICACOES-URGENCIA-MAPA-COTEJO.csv` e `NOTIFICACOES-URGENCIA-REVISAO.json`. Build 134/134. No Playwright, indicar as quatro rotas do relatório. Capturas em `/workspace/shared/downloads/viannalegal-urgencia`.
