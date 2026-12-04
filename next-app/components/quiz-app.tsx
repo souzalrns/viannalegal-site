@@ -3,9 +3,14 @@
 import { useState } from "react";
 import { NODES } from "@/content/quiz-nodes-data";
 
-// Slugs de blog que já existem no site novo (SSG). Vazio até o M3 migrar o blog —
-// isto evita links 404 para os 15 artigos que a árvore original referenciava.
-const AVAILABLE_BLOG_SLUGS = new Set<string>(["como-tirar-cidadania-portuguesa"]);
+// Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
+const AVAILABLE_BLOG_SLUGS = new Set<string>([
+  "como-tirar-cidadania-portuguesa",
+  "cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+  "documentos-nacionalidade-portuguesa-por-casamento",
+  "como-contar-tres-anos-casamento-nacionalidade-portuguesa",
+  "reconhecimento-judicial-uniao-de-facto-nacionalidade",
+]);
 
 const colorMap: Record<string, string> = {
   green: "#059669",

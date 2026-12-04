@@ -10,6 +10,7 @@ parser.add_argument("--base", default="http://localhost:3000")
 parser.add_argument("--chromium", help="Executável Chromium do ambiente")
 parser.add_argument("--capturas", required=True, type=Path)
 parser.add_argument("--rota", action="append", help="Rota a testar. Por omissão, verifica E1–E6.")
+parser.add_argument("--quiz-casamento", action="store_true", help="Verifica os dois percursos de cônjuges no quiz.")
 args = parser.parse_args()
 args.capturas.mkdir(parents=True, exist_ok=True)
 
@@ -57,5 +58,23 @@ with sync_playwright() as playwright:
                 animations='disabled',
             )
             print(device, path, f'FAQ={len(faq)} ligações={len(internal)}')
+        if args.quiz_casamento:
+            for label, heading, link in [
+                ('Até 3 anos', 'Casamento ou união de facto — falta ultrapassar três anos',
+                 '/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa'),
+                ('Mais de 3 anos', 'Casamento ou união de facto com português(a)',
+                 '/blog/documentos-nacionalidade-portuguesa-por-casamento'),
+            ]:
+                assert page.goto(args.base.rstrip('/') + '/quiz-elegibilidade').ok
+                refuse = page.get_by_role('button', name='Recusar')
+                if refuse.is_visible():
+                    refuse.click()
+                page.get_by_role('button', name='Não tenho ascendência', exact=False).click()
+                page.get_by_role('button', name='Sou casado(a) ou em união de facto', exact=False).click()
+                page.get_by_role('button', name=label, exact=False).click()
+                page.get_by_role('heading', name=heading, exact=True).wait_for()
+                assert page.locator(f'main a[href="{link}"]').is_visible(), link
+                assert context.request.get(args.base.rstrip('/') + link).ok, link
+                print(device, '/quiz-elegibilidade', label)
         context.close()
     browser.close()

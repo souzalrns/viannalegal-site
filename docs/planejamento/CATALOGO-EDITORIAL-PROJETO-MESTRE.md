@@ -68,9 +68,9 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | E9 | Separação ou divórcio durante o pedido | 1600 | P1 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1616 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
 | E10 | Falecimento do cônjuge português durante o pedido | 1400 | P2 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1413 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
 | E11 | Casamento anulado ou declarado nulo: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Validado no lote E7–E11 com 1217 palavras. [Relatório](OPOSICAO-VINCULO-RELATORIO.md). |
-| E12 | Casamento celebrado no estrangeiro: como pedir a transcrição | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E13 | Prazo do pedido por casamento: quanto tempo leva | 1500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E14 | Cônjuge precisa de saber português? | 1200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| E12 | Casamento celebrado no estrangeiro: como pedir a transcrição | 1600 | P1 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1628 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
+| E13 | Prazo do pedido por casamento: quanto tempo leva | 1500 | P0 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1516 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
+| E14 | Cônjuge precisa de saber português? | 1200 | P1 | 1 · Brasil, triagem inicial | Validado no lote E12–E14 com 1214 palavras. [Relatório](CONCLUSAO-CASAMENTO-RELATORIO.md). |
 | F1 | Nasci em Portugal: sou português? | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | F2 | Filhos de estrangeiros nascidos em Portugal: as três vias do artigo 1.º | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | F3 | Residência legal dos pais há 5 anos: como se prova | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

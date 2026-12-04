@@ -35,11 +35,11 @@ O [PR #136](https://github.com/souzalrns/viannalegal-site/pull/136) foi integrad
 | E5 | [Preparação da transcrição do casamento brasileiro](../next-app/content/blog/como-transcrever-casamento-brasileiro-em-portugal.mdx) | 2.209/2.200 |
 | E6 | [Documentos da aquisição por casamento](../next-app/content/blog/documentos-nacionalidade-portuguesa-por-casamento.mdx) | 2.239/2.200 |
 
-O E1 usa a rota já existente de A3. Manter a meta de 4.000 palavras como saldo da expansão do pilar, com roteiro geral e ligações para guias que respondem a intenções específicas. O E5 serve a preparação autónoma do registo. A rota de serviço permanece disponível para contacto. O H19 responde pela certidão de casamento dos pais na prova de filiação.
+O E1 usa a rota já existente de A3. A meta de 4.000 palavras do pilar foi cumprida no lote E12–E14, que ampliou os roteiros e as ligações para guias específicos. O E5 serve a preparação autónoma do registo. A rota de serviço permanece disponível para contacto. O H19 responde pela certidão de casamento dos pais na prova de filiação.
 
 ## E7–E11 · Oposição e alterações do vínculo
 
-Validados na branch `editorial/lote-oposicao-alteracao-vinculo` com base no merge do #136. O [relatório](planejamento/OPOSICAO-VINCULO-RELATORIO.md) e a [revisão por pergunta](planejamento/OPOSICAO-VINCULO-REVISAO.json) identificam 10 verificações, 41 exclusões justificadas e os dois «sim» de cada artigo.
+O [PR #137](https://github.com/souzalrns/viannalegal-site/pull/137) foi integrado na main no commit `fae33a0e9403bb2e5a120f41d326ab7c79ce8c3e`, após validações locais e verificações Vercel aprovadas. O [relatório](planejamento/OPOSICAO-VINCULO-RELATORIO.md) e a [revisão por pergunta](planejamento/OPOSICAO-VINCULO-REVISAO.json) identificam 10 verificações, 41 exclusões justificadas e os dois «sim» de cada artigo.
 
 | Código | Destino editorial | Palavras/meta |
 |---|---|---:|
@@ -51,11 +51,22 @@ Validados na branch `editorial/lote-oposicao-alteracao-vinculo` com base no merg
 
 O E9 distingue o momento da declaração e o divórcio posterior pelo acórdão TCAS 13069/16. E10-JUR-01 e E11-JUR-01 permanecem no documento de dúvidas para estabelecer tratamento uniforme de casos individuais. O E10 distingue a opinião jurídica específica sobre falecimento da jurisprudência sobre divórcio. O E11 limita a proteção expressa à nacionalidade adquirida de boa-fé e separa a análise de pedidos em curso.
 
+## E12–E14 e A3 · Fecho temático de casamento
+
+Validação local concluída na branch `editorial/lote-transcricao-prazos-lingua`. O [relatório](planejamento/CONCLUSAO-CASAMENTO-RELATORIO.md) e a [revisão](planejamento/CONCLUSAO-CASAMENTO-REVISAO.json) registam 14 verificações, 23 exclusões de âmbito e os dois «sim» por artigo.
+
+| Código | Destino | Palavras/meta |
+|---|---|---:|
+| E12 | [Transcrição de casamento celebrado fora do Brasil](../next-app/content/blog/transcrever-casamento-celebrado-fora-do-brasil-portugal.mdx) | 1.628/1.600 |
+| E13 | [Prazo da nacionalidade por casamento](../next-app/content/blog/quanto-tempo-demora-nacionalidade-portuguesa-casamento.mdx) | 1.516/1.500 |
+| E14 | [Prova de português para cônjuges](../next-app/content/blog/prova-portugues-nacionalidade-por-casamento.mdx) | 1.214/1.200 |
+| A3 | [Pilar de casamento e união de facto](../next-app/content/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto.mdx) | 4.006/4.000 |
+
+A tabela única de prazos foi preservada. O quiz passou a distinguir «Até 3 anos» e «Mais de 3 anos», com testes nos dois caminhos. A transcrição brasileira fica no E5. O E12 responde à celebração noutro país e aos documentos de origens diferentes.
+
 ## Próximo bloco exato
 
-Trabalhar E12–E14 e o saldo editorial do pilar A3. E12 (1.600) deve começar por verificar a cobertura de E5 e distinguir eventuais cenários estrangeiros com documentos fora do Brasil e formalidades por canal. Registar uma revisão única de intenção quando houver consolidação. E13 (1.500) deve ligar a espera do pedido e o acompanhamento à fonte única de prazos, com separação da transcrição e do reconhecimento judicial. E14 (1.200) deve tratar da língua, presunção de nacionais lusófonos, ligação efetiva e diferença face aos outros parâmetros. Conferir a formulação do quiz «3 ou mais anos» perante E2. Depois, iniciar o bloco de nascidos em Portugal, começando por F1–F5.
-
-Consultar o [cotejo anterior](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) para M01–M10 e usar `src/data/blogContentPart1.ts` e `src/data/blogContentPart2.ts` como acervo antigo. Atualizar o [catálogo](planejamento/CATALOGO-EDITORIAL-PROJETO-MESTRE.md) e a continuidade à medida que cada lote é validado.
+Trabalhar **F1–F5** sobre nascimento em Portugal, em conjunto. F1 separa local de nascimento, nacionalidade dos progenitores e situação na data de nascimento. F2 concilia o A5 e as alíneas e), f) e g) do art. 1.º, com remissões para F3 (prova de residência legal dos progenitores), F4 (naturalização e escolaridade de menor) e F5 (pessoa sem outra nacionalidade). Preservar a rota existente de A5, os requisitos das alíneas já validados e a distinção entre nacionalidade originária e naturalização. Consultar a versão pós-reforma no Diário da República e as listas do Portal da Justiça, o catálogo, as respostas do acervo antigo e o cotejo com a Cidadania e Visto e alternativas. F6–F7 seguem no catálogo após a validação do bloco.
 
 ### Fontes e pendências jurídicas
 
@@ -63,7 +74,7 @@ Consultar o [cotejo anterior](planejamento/COTEJO-CONCORRENTE-LOTE-04.md) para M
 - E2 e E5. [Código do Registo Civil, art. 188.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58581429) e [serviço gov.pt](https://www2.gov.pt/pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro).
 - E3 e E4. [Acórdão uniformizador n.º 10/2022](https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-justica/10-2022-203840768) e [Regulamento, art. 14.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718700). Preservar a prática já confirmada sobre sentença brasileira confirmada em Portugal ([G3](DUVIDAS.md)).
 - A confirmação pela Kathia do intervalo de transcrição no PDF continua na dúvida 79. Preservar a decisão 5 sobre o prazo de referência e a decisão 70 sobre os emolumentos. A10-JUR-01 continua pendente para o quadro consular completo.
-- O quiz Next contém a expressão «3 ou mais anos» na triagem de cônjuges. Conferir as condições de encaminhamento junto com E2. O art. 3.º diz «mais de três anos».
+- O ajuste das opções do quiz de cônjuges foi validado. E3-JUR-01, E10-JUR-01 e E11-JUR-01 permanecem no documento de dúvidas.
 
 ## Metodologia e reprodução
 
@@ -93,3 +104,5 @@ A extração deste lote usou o HTML público das três páginas de referência. 
 O build da base gerou 94/94 páginas e o do lote gerou 99/99. Os dez testes unitários passaram. A porta estrita retornou 0. Playwright conferiu sete rotas em computador e iPhone 13. Nesta sessão o cache do npm foi apontado para `/tmp` porque o cache padrão não estava gravável. Validar o próximo lote localmente antes do envio remoto e agrupar as alterações num PR.
 
 Para repetir a porta estrita de E7–E11, usar o mesmo comando com os arquivos `OPOSICAO-VINCULO-ESTRUTURA.csv`, `OPOSICAO-VINCULO-MAPA-COTEJO.csv` e `OPOSICAO-VINCULO-REVISAO.json`. Build 104/104. O Playwright aceita `--rota` repetido para as cinco rotas da tabela e a rota do E1.
+
+Para E12–E14 e A3, usar `CONCLUSAO-CASAMENTO-ESTRUTURA.csv`, `CONCLUSAO-CASAMENTO-MAPA-COTEJO.csv` e `CONCLUSAO-CASAMENTO-REVISAO.json` com a porta de cotejo. Build 107/107. No Playwright, indicar A3, E5, E7 e E12–E14 com `--rota` e usar `--quiz-casamento` para a triagem.
