@@ -1,0 +1,910 @@
+[
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Requisitos, vínculo, nova lei, documentos, prazo, erros e etapas no Brasil."
+    },
+    "pontos": [
+      {
+        "id": "e1-entrada",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "comparacao": "Ambas as páginas identificam o requisito principal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando posso pedir por casamento ou união estável?",
+        "resposta": "mais de três anos de casamento ou união de facto",
+        "condicao": "apresente a declaração enquanto o casamento subsiste",
+        "passo": "Comece por confirmar a data da relação e o documento que a prova",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275",
+          "referencia": "Lei da Nacionalidade, art. 3.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e1-residencia",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "comparacao": "Ambas distinguem residência da via por casamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando posso pedir por casamento ou união estável?",
+        "resposta": "Não precisa morar em Portugal para pedir nesta via",
+        "condicao": "Se mora no Brasil, identifique o canal",
+        "passo": "procure primeiro a certidão portuguesa de casamento ou a decisão judicial aplicável",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — casamento e união de facto"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e1-prazo",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "comparacao": "Distingue a fase judicial da espera administrativa e explicita os limites da fonte.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quanto custa e quanto demora?",
+        "resposta": "A tabela indicativa do portal regista",
+        "condicao": "o quadro original não está disponível para consulta pública",
+        "passo": "Separe a preparação ou o reconhecimento da união da espera",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Consulta do estado do processo"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a fase judicial da espera administrativa e explicita os limites da fonte.",
+        "diferencial": "A diferença entre filas não demonstra a causa de uma demora individual"
+      },
+      {
+        "id": "e1-transcricao",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "comparacao": "Ambas encaminham a transcrição quando o assento ainda falta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Transcrever casamento e reconhecer união são etapas diferentes",
+        "resposta": "trate da transcrição antes de pedir a nacionalidade",
+        "condicao": "o casamento foi celebrado no Brasil e ainda não consta do registo português",
+        "passo": "separe a data da celebração da data da transcrição",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — documentos para esta via"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e1-lingua",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "comparacao": "Distingue a presunção de língua das demais condições e a lei de uma lista de serviço.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Brasileiro precisa fazer prova de português?",
+        "resposta": "A língua não é uma condição autónoma do pedido no art. 3.º",
+        "condicao": "quando esse fundamento de oposição é aplicável",
+        "passo": "Confira primeiro se incide a regra do art. 9.º",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º, 6.º e 9.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a presunção de língua das demais condições e a lei de uma lista de serviço.",
+        "diferencial": "A presunção não abrange os outros parâmetros de ligação"
+      },
+      {
+        "id": "e1-lei",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "comparacao": "Explica a transição com uma ação de prova concreta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "O que a lei de 2026 mudou",
+        "resposta": "O patamar de mais de três anos manteve-se",
+        "condicao": "já tinha procedimento pendente em 19 de maio de 2026",
+        "passo": "Guarde a prova da data de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º"
+        },
+        "resultado": "supera",
+        "ganho": "Explica a transição com uma ação de prova concreta.",
+        "diferencial": "o art. 7.º, n.º 2, manda aplicar a redação anterior"
+      },
+      {
+        "id": "e1-mandato",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "comparacao": "Distingue orientação pontual e apresentação por representante.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Quando vale a pena pedir ajuda?",
+        "resposta": "Uma consulta faz sentido quando a elegibilidade muda conforme a data da união",
+        "condicao": "Se pedir apoio, leve a certidão ou sentença",
+        "passo": "explique qual formalidade ainda precisa resolver",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e1-filhos",
+        "pergunta": "Tempo mínimo de união: mais de três anos, e a marca dos seis anos",
+        "origem": "corpo",
+        "secao_concorrente": "Tempo mínimo de união: mais de três anos, e a marca dos seis anos",
+        "comparacao": "Mostra a prova de cada condição no exemplo dos filhos comuns.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
+        "secao": "Como ler as condições de 2026 antes de preparar a prova",
+        "resposta": "O registo da filha é relevante para demonstrar a condição de filho comum português",
+        "condicao": "quatro anos de casamento e uma filha comum com nacionalidade portuguesa",
+        "passo": "O assento de casamento permite provar a relação e a duração",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 9.º republicado"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra a prova de cada condição no exemplo dos filhos comuns.",
+        "diferencial": "A existência dos dois registos ajuda a aplicar as regras certas aos documentos certos"
+      },
+      {
+        "id": "e1-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "estado": "excluido",
+        "comparacao": "O concorrente investiga as razões de filas longas.",
+        "motivo": "A explicação geral da capacidade pertence ao pilar de prazos. O guia compara preparação e espera administrativa."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Cidadania portuguesa por casamento, requisitos em 2026, Brasil, filhos comuns e oposição.",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-por-casamento-ou-uniao-de-facto",
+      "comparacao_final": "A Cidadania e Visto e o Exame Nacionalidade são fortes na síntese dos requisitos e no caminho operativo do Brasil. O guia acrescenta cenários cruzados do art. 3.º com o art. 9.º, fontes no ponto da afirmação e rotas para cada ato preparatório. Os exemplos permitem recomendar uma sequência concreta e citar a condição legal específica.",
+      "ganhos": [
+        "e1-prazo",
+        "e1-lingua",
+        "e1-lei",
+        "e1-filhos"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Requisitos e marco temporal, transcrição, filhos comuns, processo e perguntas frequentes."
+    },
+    "pontos": [
+      {
+        "id": "e2-entrada",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "A referência cobre a dúvida na apresentação geral da modalidade.",
+        "motivo": "A elegibilidade geral é de E1. E2 explica a data de início da contagem e o documento que a prova."
+      },
+      {
+        "id": "e2-efeitos",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "A referência cobre a dúvida na apresentação geral da modalidade.",
+        "motivo": "A necessidade da transcrição antes do pedido é de E1 e E5. E2 demonstra o efeito da transcrição sobre a contagem."
+      },
+      {
+        "id": "e2-datas",
+        "pergunta": "Como documentar separadamente o marco de três anos e os factos do artigo 9.º?",
+        "origem": "corpo",
+        "secao_concorrente": "Tempo mínimo de união: mais de três anos, e a marca dos seis anos",
+        "comparacao": "Separa os factos a demonstrar em cada patamar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa",
+        "secao": "Três anos de casamento, mais de seis anos e filhos comuns",
+        "resposta": "diz respeito à oposição",
+        "condicao": "filhos comuns com nacionalidade portuguesa",
+        "passo": "anote primeiro se o casamento já dura há mais de três anos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 3.º e 9.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e2-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "estado": "excluido",
+        "comparacao": "Explicação da fila administrativa.",
+        "motivo": "Pertence ao pilar de prazos. E2 responde à duração do casamento."
+      },
+      {
+        "id": "e2-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "estado": "excluido",
+        "comparacao": "O concorrente esclarece a residência.",
+        "motivo": "A elegibilidade por casamento, incluindo residência, pertence a E1."
+      },
+      {
+        "id": "e2-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "estado": "excluido",
+        "comparacao": "O concorrente estima a espera do pedido.",
+        "motivo": "A espera pertence ao guia de prazos, com remissão de E1."
+      },
+      {
+        "id": "e2-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "estado": "excluido",
+        "comparacao": "O concorrente discute a língua.",
+        "motivo": "Pertence ao quadro de requisitos e oposição em E1 e E14."
+      },
+      {
+        "id": "e2-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "estado": "excluido",
+        "comparacao": "O concorrente apresenta as mudanças da lei.",
+        "motivo": "E1 cobre os novos requisitos e E2 cita a transição onde afeta a cronologia."
+      },
+      {
+        "id": "e2-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "estado": "excluido",
+        "comparacao": "O concorrente apresenta apoio profissional.",
+        "motivo": "Pertence a E1. E2 indica consulta na contagem de fronteira."
+      },
+      {
+        "id": "e2-entrada-proprio",
+        "pergunta": "Como escolher a data de início da contagem e confirmar o tempo na declaração?",
+        "origem": "oportunidade",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "comparacao": "Leva do patamar legal à data e à prova concreta.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa",
+        "secao": "A regra de entrada é mais de três anos",
+        "resposta": "permite a aquisição pelo estrangeiro casado há mais de três anos",
+        "condicao": "mediante declaração na constância do casamento",
+        "passo": "encontrar a data da celebração no título oficial",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275",
+          "referencia": "Lei da Nacionalidade, art. 3.º, n.º 1"
+        },
+        "resultado": "supera",
+        "ganho": "Leva do patamar legal à data e à prova concreta.",
+        "diferencial": "Separe as datas da vida do casal, do registo civil e da apresentação do pedido"
+      },
+      {
+        "id": "e2-efeitos-proprio",
+        "pergunta": "A transcrição portuguesa muda a data de celebração usada na contagem?",
+        "origem": "oportunidade",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "comparacao": "Dá a fonte da retroação e um exemplo prático da data de referência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-contar-tres-anos-casamento-nacionalidade-portuguesa",
+        "secao": "A transcrição regista a celebração anterior",
+        "resposta": "os efeitos civis do casamento retroagem à data da celebração",
+        "condicao": "Uma vez efetuado o registo",
+        "passo": "confira as duas datas e use o registo da celebração",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58581429",
+          "referencia": "Código do Registo Civil, art. 188.º"
+        },
+        "resultado": "supera",
+        "ganho": "Dá a fonte da retroação e um exemplo prático da data de referência.",
+        "diferencial": "a celebração indicada no assento continua a ser a de junho de 2022"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Nacionalidade portuguesa casamento mais de três anos desde quando, transcrição e prova.",
+      "url_alternativa": "https://blog.atlanticbridge.com.br/nacionalidade-portuguesa-pelo-casamento-conjuges-e-companheiros",
+      "comparacao_final": "Cidadania e Visto e Atlantic Bridge explicam os marcos de três e seis anos. A cronologia distingue cinco datas e liga a retroação à norma do registo. O exemplo de transcrição posterior e a conferência de registos permitem recomendar um próximo passo e citar a disposição decisiva.",
+      "ganhos": [
+        "e2-entrada-proprio",
+        "e2-efeitos-proprio"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/reconhecimento-judicial-uniao-de-facto-nacionalidade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/homologacao-uniao-estavel-brasileira-portugal",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Reconhecimento judicial, revisão, despesas, documentos, participação e nacionalidade depois da sentença."
+    },
+    "pontos": [
+      {
+        "id": "e3-depois",
+        "pergunta": "E depois da homologação?",
+        "secao_concorrente": "E depois da homologação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "A referência cobre a dúvida na apresentação geral da modalidade.",
+        "motivo": "A resposta geral após a homologação está em E4. E3 cobre a passagem da decisão à declaração de nacionalidade."
+      },
+      {
+        "id": "e3-patamar",
+        "pergunta": "Quanto tempo de união estável é necessário para pedir a cidadania portuguesa?",
+        "secao_concorrente": "Quanto tempo de união estável é necessário para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "A referência cobre a dúvida na apresentação geral da modalidade.",
+        "motivo": "O patamar abstrato está em E4. E3 demonstra como preparar a prova do período."
+      },
+      {
+        "id": "e3-prova",
+        "pergunta": "Fase 1 — Reconhecimento Judicial no Brasil",
+        "origem": "corpo",
+        "secao_concorrente": "Fase 1 — Reconhecimento Judicial no Brasil",
+        "comparacao": "Leva o leitor a montar uma cronologia com lacunas, factos e prova de cada época.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/reconhecimento-judicial-uniao-de-facto-nacionalidade",
+        "secao": "Como tratar uma cronologia com lacunas",
+        "resposta": "Faça primeiro uma versão que distinga três níveis de precisão",
+        "condicao": "Se as contas da casa estavam sempre em nome de uma pessoa",
+        "passo": "procure correspondência recebida pela outra na mesma morada durante o período",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718700",
+          "referencia": "Regulamento da Nacionalidade, art. 14.º, n.os 2 e 4"
+        },
+        "resultado": "supera",
+        "ganho": "Leva o leitor a montar uma cronologia com lacunas, factos e prova de cada época.",
+        "diferencial": "uma mudança de país também pode produzir datas diferentes de chegada para cada companheiro"
+      },
+      {
+        "id": "e3-fora-1",
+        "pergunta": "A escritura pública de união estável do Brasil basta para comprovar a relação em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "A escritura pública de união estável do Brasil basta para comprovar a relação em Portugal?",
+        "estado": "excluido",
+        "comparacao": "O concorrente distingue escritura e decisão.",
+        "motivo": "A triagem detalhada dos títulos brasileiros pertence a E4 e está ligada no primeiro passo."
+      },
+      {
+        "id": "e3-fora-2",
+        "pergunta": "Preciso ir a Portugal para homologar a minha união estável?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir a Portugal para homologar a minha união estável?",
+        "estado": "excluido",
+        "comparacao": "A página propõe uma resposta geral de procedimento à distância.",
+        "motivo": "O artigo cobre participação dependente de diligências no passo 3. Evita prometer ausência de deslocação."
+      },
+      {
+        "id": "e3-fora-3",
+        "pergunta": "Qual é o prazo médio para homologar a união estável em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo médio para homologar a união estável em Portugal?",
+        "estado": "excluido",
+        "comparacao": "A página apresenta estimativas do procedimento judicial.",
+        "motivo": "A amostra pública consultada não permite generalizar um prazo. E3 separa tempos judiciais da nacionalidade."
+      },
+      {
+        "id": "e3-fora-5",
+        "pergunta": "É obrigatório contratar advogado para homologar a união estável em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "É obrigatório contratar advogado para homologar a união estável em Portugal?",
+        "estado": "excluido",
+        "comparacao": "O concorrente descreve advogado na revisão.",
+        "motivo": "O requisito de representação da ação concreta integra E3-JUR-01. O passo 3 distingue a ação e a competência."
+      },
+      {
+        "id": "e3-depois-proprio",
+        "pergunta": "Como preparar a declaração que confirma a manutenção da união após a decisão?",
+        "origem": "oportunidade",
+        "secao_concorrente": "E depois da homologação?",
+        "comparacao": "Distingue a sentença da confirmação recente e dá sequência para a entrega.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/reconhecimento-judicial-uniao-de-facto-nacionalidade",
+        "secao": "5. Prepare a declaração de nacionalidade na etapa própria",
+        "resposta": "O Portal da Justiça indica a certidão da sentença",
+        "condicao": "a declaração prestada há menos de três meses",
+        "passo": "Coordene a sua preparação com a data prevista para apresentar o pedido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718700",
+          "referencia": "Regulamento da Nacionalidade, art. 14.º, n.º 4"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a sentença da confirmação recente e dá sequência para a entrega.",
+        "diferencial": "Uma estabelece o reconhecimento judicial e a outra informa que a relação continua"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Reconhecimento judicial união de facto nacionalidade portuguesa procedimento prova convivência juiz.",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-por-casamento-ou-uniao-de-facto",
+      "comparacao_final": "A Cidadania e Visto cobre a sequência Brasil–Portugal e o Exame Nacionalidade explica a exigência para o brasileiro. O guia melhora a orientação para quem ainda não sabe que ação corresponde ao título e ensina a construir e verificar a prova do período reconhecido. Liga cada etapa à norma ou orientação do serviço.",
+      "ganhos": [
+        "e3-depois-proprio",
+        "e3-prova"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-transcrever-casamento-brasileiro-em-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/transcricao-casamento-portugal-documentos-passo-a-passo",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Canais, documentos, regime de bens, divergências, antepassados, custos, prazos e dúvidas de entrega."
+    },
+    "pontos": [
+      {
+        "id": "e5-registo",
+        "pergunta": "Sou português com dupla cidadania e casei no Brasil há 10 anos. Ainda preciso fazer a transcrição?",
+        "origem": "csv",
+        "secao_concorrente": "Sou português com dupla cidadania e casei no Brasil há 10 anos. Ainda preciso fazer a transcrição?",
+        "comparacao": "Distingue inscrição e transcrição e evita repetir registo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "O que a transcrição faz",
+        "resposta": "A transcrição cria o registo português com base no documento do casamento",
+        "condicao": "Quando foi o cartório brasileiro",
+        "passo": "verifique se o título já foi transcrito em Portugal",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-47400275",
+          "referencia": "Código do Registo Civil, arts. 184.º e 187.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue inscrição e transcrição e evita repetir registo.",
+        "diferencial": "comece pela autoridade que celebrou o casamento"
+      },
+      {
+        "id": "e5-conjuge",
+        "pergunta": "A transcrição de casamento é obrigatória para pedir cidadania portuguesa para meu cônjuge?",
+        "origem": "csv",
+        "secao_concorrente": "A transcrição de casamento é obrigatória para pedir cidadania portuguesa para meu cônjuge?",
+        "comparacao": "Dá o caminho para usar os dados do assento na nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "5. Confira o assento e use-o para a finalidade certa",
+        "resposta": "Portal da Justiça indica a certidão portuguesa de casamento",
+        "condicao": "quando identifica a conservatória, o ano e o número do registo",
+        "passo": "verifique a referência, a data da celebração e a identificação dos cônjuges",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — aquisição por casamento"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e5-taxa",
+        "pergunta": "Quanto custa a transcrição de casamento em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto custa a transcrição de casamento em Portugal?",
+        "comparacao": "Explica a rubrica geral, a adicional e as despesas separadas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "4. Confira taxa, atos adicionais e comprovativos",
+        "resposta": "A taxa geral de transcrição é de 120 euros",
+        "condicao": "registo de convenção antenupcial celebrada perante entidade diversa da conservatória",
+        "passo": "consulte o posto ou a conservatória",
+        "fonte": {
+          "url": "https://www2.gov.pt/pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+          "referencia": "Gov.pt — taxa de transcrição"
+        },
+        "resultado": "supera",
+        "ganho": "Explica a rubrica geral, a adicional e as despesas separadas.",
+        "diferencial": "a respetiva rubrica é de 30 euros"
+      },
+      {
+        "id": "e5-canal",
+        "pergunta": "Posso fazer a transcrição sem ir pessoalmente ao consulado ou à conservatória?",
+        "origem": "csv",
+        "secao_concorrente": "Posso fazer a transcrição sem ir pessoalmente ao consulado ou à conservatória?",
+        "comparacao": "Indica o que confirmar antes de assumir uma forma de envio ou representação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "2. Escolha consulado ou conservatória",
+        "resposta": "prevê a possibilidade de transcrição diretamente em qualquer conservatória",
+        "condicao": "quando o assento não foi lavrado pelo agente diplomático ou consular",
+        "passo": "confirme como o serviço recebe o título",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-47400275",
+          "referencia": "Código do Registo Civil, art. 187.º"
+        },
+        "resultado": "supera",
+        "ganho": "Indica o que confirmar antes de assumir uma forma de envio ou representação.",
+        "diferencial": "confirme a forma e os poderes do mandato exigidos no canal"
+      },
+      {
+        "id": "e5-prazo",
+        "pergunta": "Qual o prazo para concluir a transcrição de casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Qual o prazo para concluir a transcrição de casamento?",
+        "comparacao": "A estimativa aparece como referência do portal e distinguida da fila de nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "4. Confira taxa, atos adicionais e comprovativos",
+        "resposta": "como recebe pedidos e como comunica a conclusão",
+        "condicao": "Se também pretende fazer o pedido de nacionalidade",
+        "passo": "separe o tempo de preparação do registo da espera após a entrega da declaração",
+        "fonte": {
+          "url": "https://www2.gov.pt/pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+          "referencia": "Gov.pt — taxa de transcrição"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e5-instrucoes",
+        "pergunta": "Checklist completo de documentos para transcrição de casamento em Portugal",
+        "origem": "corpo",
+        "secao_concorrente": "Checklist completo de documentos para transcrição de casamento em Portugal",
+        "comparacao": "Distingue documentação geral e requisitos de canal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-transcrever-casamento-brasileiro-em-portugal",
+        "secao": "3. Reúna os documentos pelo checklist do serviço",
+        "resposta": "O posto ou a conservatória pode indicar a forma de identificar os nubentes",
+        "condicao": "convenção antenupcial quando exista",
+        "passo": "Guarde a versão da lista que o serviço lhe indicou",
+        "fonte": {
+          "url": "https://www2.gov.pt/pt/servicos/realizar-o-processo-de-transcricao-do-assento-de-casamento-no-estrangeiro",
+          "referencia": "Gov.pt — documentos para registar o casamento estrangeiro"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "e5-fora-4",
+        "pergunta": "Preciso transcrever o casamento do meu pai português (já falecido) para pedir cidadania?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso transcrever o casamento do meu pai português (já falecido) para pedir cidadania?",
+        "estado": "excluido",
+        "comparacao": "O concorrente cobre o casamento de ascendente falecido.",
+        "motivo": "A necessidade no pedido de filho ou neto depende da finalidade da prova e fica em H19, ligado pelo guia."
+      },
+      {
+        "id": "e5-fora-6",
+        "pergunta": "A certidão de casamento brasileira precisa de tradução juramentada para Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de casamento brasileira precisa de tradução juramentada para Portugal?",
+        "estado": "excluido",
+        "comparacao": "A questão da tradução de documento brasileiro é tratada no concorrente.",
+        "motivo": "A tradução é tratada pelo país e idioma do documento na secção 3 e no guia H20."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Transcrição casamento brasileiro em Portugal checklist consulado conservatória data assento taxas.",
+      "url_alternativa": "https://blog.atlanticbridge.com.br/transcricao-de-casamento-em-portugal",
+      "comparacao_final": "Cidadania e Visto e Atlantic Bridge incluem checklists e canais fortes. O artigo explicita a regra do art. 187.º, ensina a verificar se já existe assento e organiza a preparação de forma a poder citar a regra e escolher o canal sem incorporar exigências de outro posto.",
+      "ganhos": [
+        "e5-registo",
+        "e5-taxa",
+        "e5-canal"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/documentos-nacionalidade-portuguesa-por-casamento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-casamento",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Documentos do requerente, do cidadão português, transcrição, apostila e antecedentes de múltiplos países."
+    },
+    "pontos": [
+      {
+        "id": "e6-transcricao",
+        "pergunta": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "secao_concorrente": "A transcrição do casamento é obrigatória antes de pedir a cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "A referência cobre a dúvida na apresentação geral da modalidade.",
+        "motivo": "A transcrição como ato tem guia próprio em E5. E6 trata o uso do assento no dossiê."
+      },
+      {
+        "id": "e6-assentos",
+        "pergunta": "Documento central: a certidão de casamento transcrita",
+        "origem": "corpo",
+        "secao_concorrente": "Documento central: a certidão de casamento transcrita",
+        "comparacao": "Explica a dispensa nos dois registos com o próximo passo.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-nacionalidade-portuguesa-por-casamento",
+        "secao": "Prova do casamento e assento de nascimento português",
+        "resposta": "dispensar a apresentação das certidões portuguesas",
+        "condicao": "quando indica a conservatória, o ano e o número de cada registo",
+        "passo": "Guarde as referências completas",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — documentos necessários"
+        },
+        "resultado": "supera",
+        "ganho": "Explica a dispensa nos dois registos com o próximo passo.",
+        "diferencial": "O número do assento de nascimento e o do assento de casamento identificam atos distintos"
+      },
+      {
+        "id": "e6-certidao",
+        "pergunta": "Documentos do requerente (cônjuge estrangeiro)",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos do requerente (cônjuge estrangeiro)",
+        "comparacao": "Distingue a preferência oficial da prática confirmada e orienta a tratar legibilidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-nacionalidade-portuguesa-por-casamento",
+        "secao": "Certidão de nascimento e prova da nacionalidade do requerente",
+        "resposta": "prefere, quando possível, cópia integral emitida por fotocópia",
+        "condicao": "Se houver caligrafia ilegível",
+        "passo": "verifique a orientação para juntar uma versão que facilite a leitura",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — documentos necessários"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a preferência oficial da prática confirmada e orienta a tratar legibilidade.",
+        "diferencial": "distingue a preferência oficial da prática confirmada pela advogada"
+      },
+      {
+        "id": "e6-antecedentes",
+        "pergunta": "Antecedentes criminais de só um país",
+        "origem": "corpo",
+        "secao_concorrente": "Antecedentes criminais de só um país",
+        "comparacao": "Aplica a lista de países a um exemplo de mudança de residência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-nacionalidade-portuguesa-por-casamento",
+        "secao": "Registos criminais quando houve mudança de país",
+        "resposta": "países estrangeiros da naturalidade e da nacionalidade",
+        "condicao": "onde viveu a partir dos 16 anos",
+        "passo": "indique qual é a autoridade emissora",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — registo criminal"
+        },
+        "resultado": "supera",
+        "ganho": "Aplica a lista de países a um exemplo de mudança de residência.",
+        "diferencial": "Brasil e Canadá entram na lista de verificação"
+      },
+      {
+        "id": "e6-fora-0",
+        "pergunta": "Por que o prazo é mais longo?",
+        "origem": "csv",
+        "secao_concorrente": "Por que o prazo é mais longo?",
+        "estado": "excluido",
+        "comparacao": "A página pergunta sobre as filas.",
+        "motivo": "Pertence ao pilar de prazos."
+      },
+      {
+        "id": "e6-fora-1",
+        "pergunta": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "origem": "csv",
+        "secao_concorrente": "Cidadania portuguesa por casamento exige tempo de união mínimo?",
+        "estado": "excluido",
+        "comparacao": "A página responde ao patamar de entrada.",
+        "motivo": "E1 e E2 cobrem a elegibilidade. E6 identifica o documento."
+      },
+      {
+        "id": "e6-fora-2",
+        "pergunta": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso morar em Portugal para pedir cidadania por casamento?",
+        "estado": "excluido",
+        "comparacao": "A página esclarece residência.",
+        "motivo": "A condição de residência está no guia E1."
+      },
+      {
+        "id": "e6-fora-3",
+        "pergunta": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora a cidadania portuguesa por casamento em 2026?",
+        "estado": "excluido",
+        "comparacao": "A página estima a tramitação.",
+        "motivo": "O tempo do pedido pertence ao pilar de prazos."
+      },
+      {
+        "id": "e6-fora-5",
+        "pergunta": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Brasileiro precisa fazer prova de português para a cidadania por casamento?",
+        "estado": "excluido",
+        "comparacao": "A página aborda a língua.",
+        "motivo": "E1 cobre a apreciação e E6 aborda os documentos condicionais."
+      },
+      {
+        "id": "e6-fora-6",
+        "pergunta": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "origem": "csv",
+        "secao_concorrente": "A cidadania por casamento é afetada pela nova lei de 2026?",
+        "estado": "excluido",
+        "comparacao": "O artigo enumera mudanças.",
+        "motivo": "E1 cobre a reforma. E6 distingue lista do serviço e lei aplicável."
+      },
+      {
+        "id": "e6-fora-7",
+        "pergunta": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar advogado para a cidadania portuguesa por casamento?",
+        "estado": "excluido",
+        "comparacao": "O artigo discute a contratação.",
+        "motivo": "E1 cobre apoio. E6 discute representação e documentos necessários para apresentar."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Documentos para adquirir nacionalidade portuguesa por casamento Brasil assento antecedentes 2026.",
+      "url_alternativa": "https://blog.atlanticbridge.com.br/nacionalidade-portuguesa-pelo-casamento-conjuges-e-companheiros",
+      "comparacao_final": "A Cidadania e Visto e a Atlantic Bridge separam documentos pessoais e do casamento. O guia cruza as peças com a finalidade, mostra quando a referência do assento pode dispensar certidão, e dá as condições para antecedentes de outros países e documentos condicionais. As listas têm fontes junto às instruções.",
+      "ganhos": [
+        "e6-assentos",
+        "e6-certidao",
+        "e6-antecedentes"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/uniao-estavel-brasileira-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/homologacao-uniao-estavel-brasileira-portugal",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Reconhecimento, revisão, documentação, erros, prazos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "depois",
+        "pergunta": "E depois da homologação?",
+        "origem": "csv",
+        "secao_concorrente": "E depois da homologação?",
+        "comparacao": "A referência encaminha para cidadania, residência ou outros fins. O nosso texto apresenta a preparação específica para a nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/uniao-estavel-brasileira-nacionalidade-portuguesa",
+        "secao": "Depois do reconhecimento judicial",
+        "resposta": "dá destaque à certidão da sentença e à declaração recente da pessoa portuguesa",
+        "condicao": "Para a união de facto",
+        "passo": "Confira a referência do assento de nascimento português",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-casado-ou-vive-em-uniao-de-facto-com-um-portugues-ha-mais-de-3-anos",
+          "referencia": "Portal da Justiça — lista de documentos"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "escritura",
+        "pergunta": "A escritura pública de união estável do Brasil basta para comprovar a relação em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "A escritura pública de união estável do Brasil basta para comprovar a relação em Portugal?",
+        "comparacao": "O concorrente distingue a sentença e a escritura. O nosso texto permite interpretar o acórdão perante resultados de busca que reproduzem jurisprudência anterior.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/uniao-estavel-brasileira-nacionalidade-portuguesa",
+        "secao": "O que a escritura pública brasileira consegue provar?",
+        "resposta": "fica fora da revisão e confirmação dos arts. 978.º e seguintes",
+        "condicao": "a escritura pública declaratória de união estável celebrada no Brasil",
+        "passo": "procure a decisão de uniformização",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-justica/10-2022-203840768",
+          "referencia": "Acórdão do Supremo Tribunal de Justiça n.º 10/2022"
+        },
+        "resultado": "supera",
+        "ganho": "Dá uma instrução verificável para identificar a decisão de uniformização na fonte primária.",
+        "diferencial": "o documento também relata argumentos e decisões anteriores que admitiam a revisão"
+      },
+      {
+        "id": "patamar",
+        "pergunta": "Quanto tempo de união estável é necessário para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo de união estável é necessário para pedir a cidadania portuguesa?",
+        "comparacao": "O concorrente apresenta o tempo e o reconhecimento. O nosso texto liga a condição temporal ao título que a demonstra.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/uniao-estavel-brasileira-nacionalidade-portuguesa",
+        "secao": "Qual documento de união estável você tem?",
+        "resposta": "durar há mais de três anos com nacional português",
+        "condicao": "a relação deve existir à data da declaração",
+        "passo": "comece pela autoridade que emitiu o documento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275",
+          "referencia": "Lei da Nacionalidade, art. 3.º, n.º 3"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "sentenca",
+        "pergunta": "Como verificar o alcance de uma sentença brasileira existente?",
+        "origem": "corpo",
+        "secao_concorrente": "Fase 1 — Reconhecimento Judicial no Brasil",
+        "comparacao": "A fase de reconhecimento e os documentos são explicados pelo concorrente; o nosso artigo ensina a conferir o dispositivo antes de agir.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/uniao-estavel-brasileira-nacionalidade-portuguesa",
+        "secao": "O que muda quando já existe uma sentença?",
+        "resposta": "leia a parte final em que o tribunal declara o que ficou reconhecido",
+        "condicao": "se o tribunal brasileiro reconheceu a união",
+        "passo": "procure no processo a certidão ou o documento que demonstra que a decisão ficou definitiva",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-1123773275",
+          "referencia": "Lei da Nacionalidade, art. 3.º, n.º 3"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue narrativa, dispositivo e estado atual da convivência.",
+        "diferencial": "uma referência à convivência no relato da ação tem uma função diferente de um reconhecimento no dispositivo"
+      },
+      {
+        "id": "viagem",
+        "pergunta": "Preciso ir a Portugal para homologar a minha união estável?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir a Portugal para homologar a minha união estável?",
+        "comparacao": "O concorrente trata a participação pessoal no procedimento de revisão.",
+        "estado": "excluido",
+        "motivo": "Questão de diligências da etapa judicial. O guia E3 trata a preparação de quem reside no Brasil e a confirmação perante o advogado."
+      },
+      {
+        "id": "prazo",
+        "pergunta": "Qual é o prazo médio para homologar a união estável em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é o prazo médio para homologar a união estável em Portugal?",
+        "comparacao": "O concorrente publica estimativas da revisão e das etapas anteriores.",
+        "estado": "excluido",
+        "motivo": "A estimativa pertence à etapa judicial de E3. Não há base oficial comparável para transpor uma média para a triagem documental de E4."
+      },
+      {
+        "id": "advogado",
+        "pergunta": "É obrigatório contratar advogado para homologar a união estável em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "É obrigatório contratar advogado para homologar a união estável em Portugal?",
+        "comparacao": "O concorrente discute representação na revisão.",
+        "estado": "excluido",
+        "motivo": "Questão processual de E3. E4 identifica o título antes de se escolher entre reconhecimento e revisão."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "União estável do Brasil vale em Portugal para nacionalidade? Escritura, sentença e Acórdão n.º 10/2022.",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nacionalidade-por-casamento-ou-uniao-de-facto",
+      "comparacao_final": "Para escolher o próximo passo a partir de um documento brasileiro, a Cidadania e Visto é forte na descrição da tramitação da revisão e o Exame Nacionalidade explica a prática consular. Este artigo acrescenta uma matriz por tipo de título, mostra onde conferir o dispositivo e o trânsito e liga a distinção à jurisprudência primária. As respostas curtas e condições explícitas permitem citar cada afirmação com o seu fundamento.",
+      "ganhos": [
+        "escritura",
+        "sentenca"
+      ]
+    }
+  }
+]

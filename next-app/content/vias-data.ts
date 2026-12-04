@@ -454,7 +454,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     breadcrumbLabel: 'Transcrição de Casamento',
     heroTitle: 'Transcrição de Casamento em Portugal',
     heroSubtitle:
-      'Casou-se no Brasil e um dos cônjuges é (ou vai se tornar) português? A transcrição registra esse casamento nos livros civis portugueses — e costuma ser o passo mais rápido entre todos os nossos serviços.',
+      'Casou no Brasil e um dos cônjuges tem nacionalidade portuguesa? A transcrição regista em Portugal o casamento celebrado perante a autoridade brasileira.',
     heroDuration: '{{prazo:transcricao-casamento}}',
     intro: [
       'A transcrição de casamento é o procedimento que torna um casamento celebrado no Brasil "visível" para o sistema de registo civil português. Sem ela, o casamento existe legalmente no Brasil, mas não produz efeitos automáticos em Portugal — o que pode travar pedidos de cidadania por casamento, herança ou outros atos civis em território português.',
@@ -499,7 +499,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'Preciso viajar a Portugal para fazer a transcrição?',
         answer:
-          'Não. O processo é feito a distância, com procuração para a a ViannaLegal jurídica, sem necessidade de deslocamento.',
+          'A possibilidade de preparar o pedido à distância depende do canal escolhido. Consulte o <a href="/blog/como-transcrever-casamento-brasileiro-em-portugal">guia de transcrição de casamento brasileiro</a> para conferir o posto consular ou a conservatória e os requisitos de representação.',
       },
     ],
     relatedServices: ['conjuges', 'netos'],

@@ -57,12 +57,12 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | D6 | Bisavô nascido em Portugal: por onde começar | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D7 | Bisneto ou neto: qual via compensa | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D8 | Bisnetos e as mudanças de 2026: perguntas e respostas | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E1 | Casar com português dá direito à nacionalidade? Requisitos | 3000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E2 | Três anos de casamento: como se conta e como se prova | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E3 | União de facto: decisão judicial de reconhecimento, passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E4 | União estável do Brasil vale em Portugal? | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E5 | Transcrição do casamento em Portugal: o que é e como se faz | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| E6 | Documentos para o pedido por casamento | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| E1 | Casar com português dá direito à nacionalidade? Requisitos | 3000 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 3053 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
+| E2 | Três anos de casamento: como se conta e como se prova | 2000 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2036 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
+| E3 | União de facto: decisão judicial de reconhecimento, passo a passo | 2500 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2505 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
+| E4 | União estável do Brasil vale em Portugal? | 1800 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 1832 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
+| E5 | Transcrição do casamento em Portugal: o que é e como se faz | 2200 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2209 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
+| E6 | Documentos para o pedido por casamento | 2200 | P0 | 1 · Brasil, triagem inicial | Validado no lote E1–E6 com 2239 palavras. [Relatório](CASAMENTO-UNIAO-RELATORIO.md). |
 | E7 | Oposição à aquisição por casamento: o que é e quando não existe | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | E8 | Casamento com mais de seis anos ou com filhos comuns | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | E9 | Separação ou divórcio durante o pedido | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
