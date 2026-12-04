@@ -6,6 +6,10 @@ Legenda de estado: ABERTA, RESOLVIDA.
 
 Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externas, uma interna) com os textos de `docs/fontes`. Onde divergiam, valeu o texto da lei/RERN; onde nenhum texto decide, valeu a opção mais prudente. Esta tabela é o registo de exceções: o que a lei já responde fecha-se aqui.
 
+## C12-01 · Maioridade durante um pedido de neto
+
+**ABERTA · Para a ronda final com a Kathia.** Quando o requerente apresenta o pedido como menor e completa 18 anos durante a tramitação, em que situações os serviços pedem atualização da declaração, identificação, poderes de representação ou dos elementos relativos aos emolumentos? O [art. 31.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715) regula a representação e o [art. 10.º, n.º 1, alíneas g) e h), do RERN](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063) estabelece a gratuidade dos atos de atribuição a menor. O artigo C12 orienta a confirmar a situação com o serviço e a guardar as comunicações com data.
+
 ## REGISTO DE VALIDAÇÃO COM A KATHIA (não voltar a perguntar: vale para qualquer agente ou IA)
 
 Atualizado em 30/11/2026, por indicação do Luiz.

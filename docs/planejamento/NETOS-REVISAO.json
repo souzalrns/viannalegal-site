@@ -1,0 +1,675 @@
+[
+  {
+    "artigo": "next-app/content/blog/documentos-para-cidadania-portuguesa-netos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-para-cidadania-portuguesa-quais-tirar-e-como-conseguir",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Lista por via, certidões, legalização, formatos e perguntas frequentes"
+    },
+    "pontos": [
+      {
+        "id": "checklist",
+        "pergunta": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para pedir a cidadania portuguesa?",
+        "comparacao": "Especializa o checklist nas três gerações e explicita o que conferir.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-para-cidadania-portuguesa-netos",
+        "secao": "Checklist das três certidões de nascimento",
+        "resposta": "nome do ascendente na filiação",
+        "passo": "confira a forma indicada na lista da via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Três linhas para comparar a prova do ascendente, do progenitor intermédio e do requerente.",
+        "diferencial": "confira a forma indicada na lista da via"
+      },
+      {
+        "id": "traducao",
+        "pergunta": "Os documentos brasileiros precisam de tradução?",
+        "origem": "csv",
+        "secao_concorrente": "Os documentos brasileiros precisam de tradução?",
+        "comparacao": "Separa a língua da legalização do original.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-para-cidadania-portuguesa-netos",
+        "secao": "Apostila, tradução e data das certidões",
+        "resposta": "Uma certidão brasileira escrita em português dispensa tradução por razão da língua",
+        "passo": "use a indicação do país de emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "certidao-recente",
+        "pergunta": "A certidão de nascimento precisa ser recente?",
+        "origem": "csv",
+        "secao_concorrente": "A certidão de nascimento precisa ser recente?",
+        "comparacao": "Remete à referência prática e distingue-a da exigência oficial.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/prazo-de-validade-dos-documentos-na-cidadania-portuguesa",
+        "secao": "A certidão brasileira de nascimento precisa ser recente?",
+        "resposta": "considere a emissão nos últimos 12 meses para certidões brasileiras de nascimento",
+        "passo": "confirme primeiro se reflete o registo atual",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Apostila, tradução e data das certidões"
+      },
+      {
+        "id": "assento",
+        "pergunta": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso apresentar a certidão de nascimento do meu pai ou avô português?",
+        "comparacao": "Expõe os dados necessários à dispensa de emissão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-para-cidadania-portuguesa-netos",
+        "secao": "Posso indicar o número do assento do avô e evitar outra emissão?",
+        "resposta": "nas condições publicadas para um nascimento registado em Portugal",
+        "passo": "Verifique conservatória, ano e número",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "criminal-filho",
+        "pergunta": "Filho de português precisa de antecedentes criminais?",
+        "origem": "csv",
+        "secao_concorrente": "Filho de português precisa de antecedentes criminais?",
+        "comparacao": "Remete a resposta de filho ao artigo sobre antecedentes por via.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-obter-a-certidao-de-antecedentes-criminais-para-portugal",
+        "secao": "Filho de português nascido no estrangeiro",
+        "resposta": "não pede certidão criminal como documento de partida",
+        "passo": "Confira se a sua situação corresponde a essa via",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/Nasceu-no-estrangeiro-e-e-filho-de-um-portugues",
+          "referencia": "Portal da Justiça, documentos de filho no estrangeiro"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Documentação por via"
+      },
+      {
+        "id": "lei-nova",
+        "pergunta": "A nova Lei da Nacionalidade mudou os documentos?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade mudou os documentos?",
+        "comparacao": "Distingue presunção de língua e outras provas definidas pela lei.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-para-cidadania-portuguesa-netos",
+        "secao": "Língua, ligação efetiva e outros conhecimentos",
+        "resposta": "remete para outros requisitos além da língua",
+        "passo": "Confira a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "obito",
+        "pergunta": "O que fazer quando o óbito é o único documento localizado?",
+        "origem": "corpo",
+        "secao_concorrente": "Lista por via, certidões, legalização, formatos e perguntas frequentes",
+        "comparacao": "Acrescenta um percurso específico quando falta a prova principal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/documentos-para-cidadania-portuguesa-netos",
+        "secao": "O avô faleceu e a família tem a certidão de óbito",
+        "resposta": "Use essas pistas para procurar o nascimento português",
+        "passo": "compare os pais e a localidade antes de pedir a emissão",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "checklist de documentos para netos e para cada uma das três gerações",
+      "url_alternativa": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+      "comparacao_final": "A Justiça enumera as peças; o concorrente abrange várias vias. Este guia permite comparar filiação, validação, ordem de emissão e as dúvidas que aparecem entre documentos de gerações diferentes.",
+      "ganhos": [
+        "checklist"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/como-pedir-cidadania-portuguesa-para-netos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Etapas, canais, prazos, contratação, decisão e documentos de identidade"
+    },
+    "pontos": [
+      {
+        "id": "fila-sistema",
+        "pergunta": "Por que as filas estão tão longas?",
+        "origem": "csv",
+        "secao_concorrente": "Por que as filas estão tão longas?",
+        "comparacao": "Assunto separado da apresentação de um pedido individual.",
+        "estado": "excluido",
+        "motivo": "O diagnóstico geral de capacidade e entradas do IRN pertence ao pilar de prazos. Neste guia o leitor tem a interpretação da estimativa e ações para o próprio pedido."
+      },
+      {
+        "id": "mandato",
+        "pergunta": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Vale a pena contratar assessoria jurídica para o processo de cidadania portuguesa?",
+        "comparacao": "Distingue revisão pontual e mandato para apresentar e acompanhar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "Você quer que um profissional apresente o pedido",
+        "resposta": "Vale a pena pedir uma avaliação quando a documentação deixa dúvida",
+        "passo": "conferir a disponibilidade do canal e a forma da declaração",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Nacionalidade/Nacionalidade-Portuguesa",
+          "referencia": "Portal da Justiça, canal digital"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "fila-c4",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa em 2026?",
+        "comparacao": "Usa a fonte única do portal e a consulta de estado oficial.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "5. Acompanhe a análise e responda às notificações",
+        "resposta": "É uma referência de fila",
+        "passo": "compare a situação com a tabela de prazos de nacionalidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, serviço de consulta do estado"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "avo-c4",
+        "pergunta": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "origem": "csv",
+        "secao_concorrente": "Posso pedir cidadania portuguesa se meu avô já faleceu?",
+        "comparacao": "Encaminha a elegibilidade e a prova do ascendente ao guia de netos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "Tenho direito como neto de português?",
+        "resposta": "O falecimento não exclui a via",
+        "passo": "Procure o assento português e verifique se a nacionalidade originária foi mantida",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "1. Confirme a via e a lei aplicável"
+      },
+      {
+        "id": "lei-c4",
+        "pergunta": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "origem": "csv",
+        "secao_concorrente": "A nova Lei da Nacionalidade de 2026 afetou o direito de filhos e netos de portugueses?",
+        "comparacao": "Identifica a regra dos procedimentos pendentes e remete aos requisitos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "1. Confirme a via e a lei aplicável",
+        "resposta": "a regra transitória prevê a aplicação da redação anterior",
+        "passo": "Guarde o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "viagem-c4",
+        "pergunta": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso viajar a Portugal para solicitar a cidadania portuguesa?",
+        "comparacao": "Distingue deslocação a Portugal, ato consular e remessa.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "Preciso viajar a Portugal?",
+        "resposta": "O Portal da Justiça prevê apresentação por correio",
+        "passo": "confirme com o posto quem comparece e como se prova a representação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "certidao-c4",
+        "pergunta": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "origem": "csv",
+        "secao_concorrente": "Como conseguir a certidão portuguesa do meu avô que nasceu em Portugal?",
+        "comparacao": "Remete pesquisa e emissão ao guia existente.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-buscar-certidoes-portuguesas-portugal",
+        "secao": "Como encontrar a certidão de nascimento do seu avô português",
+        "resposta": "Se dispõe de nome, filiação e freguesia aproximada",
+        "passo": "procure o livro para o intervalo provável",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "2. Organize a prova antes de escolher o local de entrega"
+      },
+      {
+        "id": "atrib-c4",
+        "pergunta": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "origem": "csv",
+        "secao_concorrente": "Qual é a diferença entre cidadania portuguesa por atribuição e por naturalização?",
+        "comparacao": "As diferenças entre as vias estão no guia de comparação.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa",
+        "secao": "Até onde vai a descendência?",
+        "resposta": "a lei prevê uma hipótese de naturalização",
+        "passo": "verifique o grau e o tempo de residência",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "1. Confirme a via e a lei aplicável"
+      },
+      {
+        "id": "ue-c4",
+        "pergunta": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "secao_concorrente": "A cidadania portuguesa dá direito a morar em qualquer país da União Europeia?",
+        "comparacao": "Indica a orientação europeia e o guia de direitos após a nacionalidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "6. Depois da decisão, confira o assento",
+        "resposta": "direitos de residência dos cidadãos da União Europeia",
+        "passo": "identifique as formalidades do país em que vai residir",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/",
+          "referencia": "Your Europe, direitos de residência na União Europeia"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "entrada-c4",
+        "pergunta": "A entrega postal já dá um código de consulta?",
+        "origem": "corpo",
+        "secao_concorrente": "Etapas, canais, prazos, contratação, decisão e documentos de identidade",
+        "comparacao": "Acrescenta um quadro com recibo, entrega, número, código e notificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "4. Guarde prova de envio, apresentação e entrada",
+        "resposta": "o código é enviado quando o processo dá entrada no sistema",
+        "passo": "Guarde cada comprovativo com a data e o canal",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+          "referencia": "Portal da Justiça, envio e código de consulta"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Distingue o rastreio postal, a identificação do processo e o código de consulta em cada etapa.",
+        "diferencial": "Guarde cada comprovativo com a data e o canal"
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "passo a passo para apresentar e acompanhar um pedido de neto do Brasil",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Pedido-de-Nacionalidade-por-correio",
+      "comparacao_final": "A Justiça explica a remessa; a Cidadania e Visto descreve as etapas gerais. Esta página aplica os canais à via de netos e liga cada comprovativo à ação seguinte.",
+      "ganhos": [
+        "entrada-c4"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-neto-menor-de-idade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-para-netos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor"
+    },
+    "pontos": [
+      {
+        "id": "via-c12",
+        "pergunta": "Neto de português pode tirar cidadania portuguesa em 2026?",
+        "origem": "csv",
+        "secao_concorrente": "Neto de português pode tirar cidadania portuguesa em 2026?",
+        "comparacao": "Apresenta a via para menores e separa a eventual via de filho.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "O neto menor pode pedir a nacionalidade?",
+        "resposta": "não exige que o neto tenha completado 18 anos",
+        "passo": "confirme quando a nacionalidade produz efeitos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "lingua-c12",
+        "pergunta": "O brasileiro neto de português precisa fazer prova de português?",
+        "origem": "csv",
+        "secao_concorrente": "O brasileiro neto de português precisa fazer prova de português?",
+        "comparacao": "Mantém o detalhe da presunção no guia de requisitos.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "O que mudou para brasileiros em 2026",
+        "resposta": "A língua portuguesa é presumida para brasileiros",
+        "passo": "consulte a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "O neto menor pode pedir a nacionalidade?"
+      },
+      {
+        "id": "avo-c12",
+        "pergunta": "O avô ou a avó português precisa estar vivo?",
+        "origem": "csv",
+        "secao_concorrente": "O avô ou a avó português precisa estar vivo?",
+        "comparacao": "Aplica a mesma condição de nacionalidade originária à situação do menor.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "O neto menor pode pedir a nacionalidade?",
+        "resposta": "O falecimento do avô ou da avó não consta como impedimento nesta via",
+        "passo": "Verifique a prova de nascimento e a nacionalidade do ascendente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "transicao-c12",
+        "pergunta": "Quem pediu antes da nova lei segue qual regra?",
+        "origem": "csv",
+        "secao_concorrente": "Quem pediu antes da nova lei segue qual regra?",
+        "comparacao": "Indica a data de corte e a prova da situação do procedimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "O neto menor pode pedir a nacionalidade?",
+        "resposta": "Se já tinha pedido pendente em 19 de maio de 2026",
+        "passo": "confirme a aplicação da redação anterior e guarde as referências com data",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei Orgânica 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "docs-c12",
+        "pergunta": "Quais documentos preciso para cidadania portuguesa para netos?",
+        "origem": "csv",
+        "secao_concorrente": "Quais documentos preciso para cidadania portuguesa para netos?",
+        "comparacao": "Liga as três gerações e confirma a referência do assento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quais documentos comprovam o parentesco?",
+        "resposta": "o nascimento da mãe ou do pai que o liga à pessoa portuguesa",
+        "passo": "confirme se os dados de conservatória, ano e número são suficientes",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "prazo-c12",
+        "pergunta": "Quanto tempo leva a cidadania portuguesa para netos?",
+        "origem": "csv",
+        "secao_concorrente": "Quanto tempo leva a cidadania portuguesa para netos?",
+        "comparacao": "Usa a tabela única e a consulta do processo; sem projeção especial para menores.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "5. Acompanhe a análise e responda às notificações",
+        "resposta": "É uma referência de fila",
+        "passo": "compare a situação com a tabela de prazos de nacionalidade",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, serviço de consulta do estado"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Exemplo: dois pedidos na mesma família"
+      },
+      {
+        "id": "viagem-c12",
+        "pergunta": "Preciso ir a Portugal para pedir a nacionalidade como neto?",
+        "origem": "csv",
+        "secao_concorrente": "Preciso ir a Portugal para pedir a nacionalidade como neto?",
+        "comparacao": "Remete para o canal e a regra de presença com as condições do art. 17.º.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/como-pedir-cidadania-portuguesa-para-netos",
+        "secao": "Preciso viajar a Portugal?",
+        "resposta": "O Portal da Justiça prevê apresentação por correio",
+        "passo": "confirme com o posto quem comparece e como se prova a representação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "Exemplo: dois pedidos na mesma família"
+      },
+      {
+        "id": "representacao",
+        "pergunta": "Quem intervém como representante legal quando o neto é menor?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Aprofunda como escolher a prova da representação antes de assinar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quem assina pelo menor?",
+        "resposta": "prevê a intervenção dos representantes legais quando o interessado é menor",
+        "passo": "Confira quem detém os poderes para este ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "supera",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "ganho": "Dá próximos passos para pais em países diferentes, decisão de responsabilidades parentais e procuração.",
+        "diferencial": "Confira quem detém os poderes para este ato"
+      },
+      {
+        "id": "gratuidade",
+        "pergunta": "A gratuidade cobre as certidões brasileiras?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Distingue os atos gratuitos das despesas de documentação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quanto custa o pedido de neto menor?",
+        "resposta": "prevê a gratuidade da declaração e do registo de atribuição a menor",
+        "passo": "Separe-as do custo do ato português",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063",
+          "referencia": "RERN, art. 10.º, n.º 1, alíneas g) e h)"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "servico-prazo",
+        "pergunta": "Neto menor tem um prazo de análise próprio?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "A página de serviço anuncia quatro a oito meses. O quadro aprovado do portal não distingue idades e esse número não foi incorporado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quanto custa o pedido de neto menor?",
+        "resposta": "Esse intervalo não distingue maior e menor",
+        "passo": "conserve o código de consulta e confira o estado",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade",
+          "referencia": "Portal da Justiça, serviço de consulta do estado"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "servico-pai",
+        "pergunta": "O pai ou a mãe precisam ter a nacionalidade primeiro?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Distingue a via autónoma de neto de uma possível via de filho.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "O neto menor pode pedir a nacionalidade?",
+        "resposta": "não exige que o pai ou a mãe tenha obtido a nacionalidade primeiro",
+        "passo": "confirme quando a nacionalidade produz efeitos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "servico-pais",
+        "pergunta": "Os dois pais precisam de intervir na declaração?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Em vez de generalizar a titularidade dos poderes, identifica a necessidade de conferir a representação e eventual decisão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quem assina pelo menor?",
+        "resposta": "indica que, em princípio, são os pais",
+        "passo": "confira quem detém os poderes para este ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+          "referencia": "Regulamento, art. 31.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "servico-18",
+        "pergunta": "O que verificar se o neto está prestes a completar 18 anos?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Distingue orientação sobre apresentação e atos gratuitos de uma promessa de prazo ou de fila.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quanto custa o pedido de neto menor?",
+        "resposta": "Se a pessoa está perto dos 18 anos",
+        "passo": "Confirme com o serviço o procedimento para o momento da apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063",
+          "referencia": "RERN, art. 10.º, n.º 1, alíneas g) e h)"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      },
+      {
+        "id": "servico-vinculo",
+        "pergunta": "Como fica a ligação efetiva na lei de 2026?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "O destino explica a presunção, a diferença entre língua e demais requisitos e como vigiar a regulamentação.",
+        "estado": "validado",
+        "tipo": "via_link",
+        "destino": "/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige",
+        "secao": "O que mudou para brasileiros em 2026",
+        "resposta": "A presunção não abrange cultura, história, símbolos nacionais",
+        "passo": "consulte a página sobre regulamentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 6.º, 14.º e 17.º"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável.",
+        "secao_origem": "O neto menor pode pedir a nacionalidade?"
+      },
+      {
+        "id": "servico-assento",
+        "pergunta": "E se ninguém tem a certidão portuguesa do avô?",
+        "origem": "corpo",
+        "secao_concorrente": "Requisitos, documentos, filas e FAQ do guia geral; complemento do concorrente na página de serviço para neto menor",
+        "comparacao": "Encaminha para o guia de pesquisa, com uma primeira diligência por conta própria.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-neto-menor-de-idade",
+        "secao": "Quais documentos comprovam o parentesco?",
+        "resposta": "Se falta a origem do ascendente",
+        "passo": "consulte primeiro a filiação nos documentos brasileiros",
+        "fonte": {
+          "url": "https://justica.gov.pt/Como-obter-nacionalidade-portuguesa/E-neto-de-um-portugues",
+          "referencia": "Portal da Justiça, lista, declaração e canais para netos"
+        },
+        "resultado": "equivale",
+        "sem_condicao": "O trecho indica a situação analisada e o passo aplicável."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nacionalidade de neto menor: representação, documentos e gratuidade",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715",
+      "comparacao_final": "O Regulamento define a representação. O guia geral do concorrente e a página de serviço cobrem requisitos. Este guia relaciona a representação, a via de entrada, a idade para registo criminal e a gratuidade sem misturar modalidades.",
+      "ganhos": [
+        "representacao"
+      ]
+    }
+  }
+]
