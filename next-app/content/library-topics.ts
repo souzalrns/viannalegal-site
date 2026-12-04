@@ -45,6 +45,8 @@ export const libraryTopics = [
     "passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania",
   ] },
   { id: "vias", label: "Vias e elegibilidade", slugs: [
+    "cidadania-portuguesa-para-bisnetos",
+    "residencia-legal-bisnetos-portugueses",
     "cidadania-portuguesa-para-adotados-por-portugueses",
     "cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa",
     "cidadania-portuguesa-para-cidadaos-da-cplp",
