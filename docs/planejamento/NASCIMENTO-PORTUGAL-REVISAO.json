@@ -1,0 +1,575 @@
+[
+  {
+    "artigo": "next-app/content/blog/nasci-em-portugal-sou-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Direito do filho de português, nascimento de filho de estrangeiros, documentos e perguntas."
+    },
+    "pontos": [
+      {
+        "id": "f1-assento",
+        "pergunta": "Como identificar o que prova o meu assento de nascimento?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos Necessários para Requerer a Cidadania Portuguesa de Filho Nascido em Portugal",
+        "comparacao": "Distingue as várias funções do assento e data de um eventual ato de aquisição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nasci-em-portugal-sou-portugues",
+        "secao": "A primeira verificação é o assento",
+        "resposta": "A nacionalidade originária pode resultar do registo",
+        "condicao": "nas hipóteses identificadas no art. 21.º",
+        "passo": "confira o número do assento, o ano e a conservatória ou localidade",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 19.º a 22.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue as várias funções do assento e data de um eventual ato de aquisição.",
+        "diferencial": "Em outros casos, a prova assenta no registo da declaração ou no registo da aquisição"
+      },
+      {
+        "id": "f1-pai",
+        "pergunta": "Como ler registo português do progenitor lavrado depois do meu nascimento?",
+        "origem": "corpo",
+        "secao_concorrente": "1. Filho de pai ou mãe português(a)",
+        "comparacao": "Acrescenta a regra de efeitos e o próximo passo perante registo posterior.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nasci-em-portugal-sou-portugues",
+        "secao": "Se um dos pais era português",
+        "resposta": "identifique se se trata de atribuição de nacionalidade originária ou de aquisição",
+        "condicao": "Se o registo de nacionalidade do progenitor foi feito depois de você nascer",
+        "passo": "Confira a natureza do ato antes de comparar as datas",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 11.º e 12.º"
+        },
+        "resultado": "supera",
+        "ganho": "Acrescenta a regra de efeitos e o próximo passo perante registo posterior.",
+        "diferencial": "O art. 11.º reporta os efeitos da atribuição ao nascimento"
+      },
+      {
+        "id": "f1-fora-0",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "secao_concorrente": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Elegibilidade geral por nascimento em Portugal.",
+        "motivo": "A regra para filhos de estrangeiros é consolidada em A5/F2."
+      },
+      {
+        "id": "f1-fora-1",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "secao_concorrente": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Lei no tempo para procedimentos em andamento.",
+        "motivo": "A comparação de regime está em A5/F2 e no guia da transição."
+      },
+      {
+        "id": "f1-fora-2",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "secao_concorrente": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pai ou mãe portugueses quando o filho nasceu fora de Portugal.",
+        "motivo": "A intenção pertence à alínea c) e ao guia dedicado a filhos nascidos no estrangeiro."
+      },
+      {
+        "id": "f1-fora-3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Espera para análise da nacionalidade de filho nascido em Portugal.",
+        "motivo": "A interpretação de fase e fila pertence ao pilar de prazos. Não se usa referência de outra via."
+      },
+      {
+        "id": "f1-fora-4",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "secao_concorrente": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Nacionalidade dos progenitores depois da nacionalidade do filho.",
+        "motivo": "A5/F2 trata a revogação da via específica e a necessidade de confirmar fundamento próprio."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Nasci em Portugal, sou português? Prova no assento, pais portugueses ou estrangeiros.",
+      "url_alternativa": "https://dnbrasil.dn.pt/guia-do-imigrante/seu-beb-nasceu-em-portugal-mas-no-tem-direito-nacionalidade-veja-quais-so-os-registros-que-deve-fazer",
+      "comparacao_final": "A Cidadania e Visto e o DN Brasil explicam a dúvida de famílias com recém-nascidos. O guia distingue o nascimento de adulto, o assento, a nacionalidade do progenitor e o que fazer para provar nacionalidade ou requerer outro ato.",
+      "ganhos": [
+        "f1-assento",
+        "f1-pai"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/filhos-nascidos-em-portugal-nova-lei-2026.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Nacionalidade originária, naturalização, documentos, transição e direito dos pais."
+    },
+    "pontos": [
+      {
+        "id": "f2-e",
+        "pergunta": "Quando se aplica a alínea e) dos pais também nascidos em Portugal?",
+        "origem": "corpo",
+        "secao_concorrente": "2. Filho de estrangeiros nascido em Portugal — regra pós-maio de 2026",
+        "comparacao": "Mostra os dois factos cumulativos e indica as peças a comparar.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Alínea e) · um progenitor também nasceu e residia em Portugal",
+        "resposta": "a residência do progenitor ao tempo do nascimento do filho é considerada independentemente de título",
+        "condicao": "A naturalidade portuguesa do progenitor é uma condição própria",
+        "passo": "Comece pelo seu assento e pelo assento da criança",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975-854173478",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. e)"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra os dois factos cumulativos e indica as peças a comparar.",
+        "diferencial": "Uma morada atual pode ajudar a localizar a pessoa, mas pode ter sido estabelecida depois do nascimento"
+      },
+      {
+        "id": "f2-f",
+        "pergunta": "Qual é a data dos cinco anos para nacionalidade originária?",
+        "origem": "corpo",
+        "secao_concorrente": "2. Filho de estrangeiros nascido em Portugal — regra pós-maio de 2026",
+        "comparacao": "Distingue declaração e nascimento, e indica a prova do período.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Alínea f) · residência legal de um progenitor no nascimento",
+        "resposta": "resida legalmente em Portugal há pelo menos cinco anos no nascimento",
+        "condicao": "os pais estrangeiros não se encontrem ao serviço do respetivo Estado",
+        "passo": "Confira a situação do progenitor no país",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, al. f)"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue declaração e nascimento, e indica a prova do período.",
+        "diferencial": "A data de emissão de um cartão posterior não explica sozinha a situação no nascimento"
+      },
+      {
+        "id": "f2-auto",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "secao_concorrente": "Perguntas Frequentes sobre Cidadania Portuguesa e Filho Nascido em Portugal",
+        "comparacao": "O quadro permite identificar a condição pertinente em cada alínea.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Nascer em Portugal dá direito à nacionalidade?",
+        "resposta": "O nascimento em Portugal, sozinho, não torna automaticamente português o filho de pais estrangeiros",
+        "condicao": "prevê três hipóteses relevantes para esse caso",
+        "passo": "Identifique primeiro qual linha corresponde à situação da família",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 1.º, n.º 1, als. e) a g)"
+        },
+        "resultado": "supera",
+        "ganho": "O quadro permite identificar a condição pertinente em cada alínea.",
+        "diferencial": "A alínea e) considera essa residência independentemente de título"
+      },
+      {
+        "id": "f2-transicao",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "secao_concorrente": "Perguntas Frequentes sobre Cidadania Portuguesa e Filho Nascido em Portugal",
+        "comparacao": "Reintroduz a prova concreta da apresentação e da pendência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "Qual redação vale para pedidos já pendentes?",
+        "resposta": "A redação anterior aplica-se a procedimentos administrativos pendentes em 19 de maio de 2026",
+        "condicao": "procedimentos administrativos pendentes em 19 de maio de 2026",
+        "passo": "Guarde o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º, n.º 2"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "f2-pais",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "secao_concorrente": "Dois Caminhos que Muitos Brasileiros Não Conhecem",
+        "comparacao": "Distingue revogação e análise da via ou pendência própria.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/filhos-nascidos-em-portugal-nova-lei-2026",
+        "secao": "A nacionalidade do filho passa automaticamente aos pais?",
+        "resposta": "A nacionalidade portuguesa da criança não atribui automaticamente nacionalidade ao pai ou à mãe",
+        "condicao": "A via específica prevista para ascendentes no antigo art. 6.º, n.º 5, foi revogada",
+        "passo": "identifique o fundamento próprio de cada progenitor",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 5.º e 7.º"
+        },
+        "resultado": "equivale"
+      },
+      {
+        "id": "f2-fora-2",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "secao_concorrente": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pai ou mãe portugueses quando o filho nasceu fora de Portugal.",
+        "motivo": "A intenção pertence à alínea c) e ao guia dedicado a filhos nascidos no estrangeiro."
+      },
+      {
+        "id": "f2-fora-3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Espera para análise da nacionalidade de filho nascido em Portugal.",
+        "motivo": "A interpretação de fase e fila pertence ao pilar de prazos. Não se usa referência de outra via."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Filho de estrangeiros nascido em Portugal lei 2026 alíneas e f g nascimento naturalização.",
+      "url_alternativa": "https://dnbrasil.dn.pt/guia-do-imigrante/seu-beb-nasceu-em-portugal-mas-no-tem-direito-nacionalidade-veja-quais-so-os-registros-que-deve-fazer",
+      "comparacao_final": "A Cidadania e Visto relaciona a reforma à situação das famílias e o DN Brasil explica o registo e a condição de residência. O pilar distingue alíneas e, f e g, remete para prova por hipótese e separa os tempos de nascimento, declaração e pedido.",
+      "ganhos": [
+        "f2-e",
+        "f2-f",
+        "f2-auto"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/provar-residencia-legal-pais-filho-nascido-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Cinco anos, documentos de residência, datas e exemplo da família."
+    },
+    "pontos": [
+      {
+        "id": "f3-data",
+        "pergunta": "Em que data os pais devem comprovar os cinco anos de residência legal?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos Necessários para Requerer a Cidadania Portuguesa de Filho Nascido em Portugal",
+        "comparacao": "Separa o nascimento do momento de mostrar título e identificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/provar-residencia-legal-pais-filho-nascido-portugal",
+        "secao": "Comece pelo marco da modalidade",
+        "resposta": "A alínea f) do art. 1.º, n.º 1, exige pelo menos cinco anos de residência legal em Portugal de um progenitor no momento do nascimento",
+        "condicao": "O art. 1.º, n.º 4, prevê que, nesse momento da declaração",
+        "passo": "Guarde separadamente a data do facto que precisa demonstrar",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º e 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa o nascimento do momento de mostrar título e identificação.",
+        "diferencial": "A declaração de querer ser português pertence à mesma via"
+      },
+      {
+        "id": "f3-periodos",
+        "pergunta": "Como reunir a prova de diferentes períodos de residência legal?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos Necessários para Requerer a Cidadania Portuguesa de Filho Nascido em Portugal",
+        "comparacao": "Propõe cronologia por pessoa e lista de lacunas.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/provar-residencia-legal-pais-filho-nascido-portugal",
+        "secao": "Como reconstruir os períodos",
+        "resposta": "Registe o início, o fim, a natureza do título ou estatuto",
+        "condicao": "Se a residência foi interpolada",
+        "passo": "Some somente os períodos que podem ser considerados",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 15.º, n.º 3"
+        },
+        "resultado": "supera",
+        "ganho": "Propõe cronologia por pessoa e lista de lacunas.",
+        "diferencial": "A janela tem uma função diferente da duração mínima necessária"
+      },
+      {
+        "id": "f3-fora-0",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "secao_concorrente": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Elegibilidade geral por nascimento em Portugal.",
+        "motivo": "A regra para filhos de estrangeiros é consolidada em A5/F2."
+      },
+      {
+        "id": "f3-fora-1",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "secao_concorrente": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Lei no tempo para procedimentos em andamento.",
+        "motivo": "A comparação de regime está em A5/F2 e no guia da transição."
+      },
+      {
+        "id": "f3-fora-2",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "secao_concorrente": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pai ou mãe portugueses quando o filho nasceu fora de Portugal.",
+        "motivo": "A intenção pertence à alínea c) e ao guia dedicado a filhos nascidos no estrangeiro."
+      },
+      {
+        "id": "f3-fora-3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Espera para análise da nacionalidade de filho nascido em Portugal.",
+        "motivo": "A interpretação de fase e fila pertence ao pilar de prazos. Não se usa referência de outra via."
+      },
+      {
+        "id": "f3-fora-4",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "secao_concorrente": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Nacionalidade dos progenitores depois da nacionalidade do filho.",
+        "motivo": "A5/F2 trata a revogação da via específica e a necessidade de confirmar fundamento próprio."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Como provar residência legal progenitor cinco anos nascimento declaração Portugal.",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/tempo-de-residencia-7-ou-10-anos",
+      "comparacao_final": "A Cidadania e Visto lista provas e o Exame Nacionalidade explica a diferença de datas. O guia liga identificação, título, histórico, janela e data de corte a uma folha por progenitor.",
+      "ganhos": [
+        "f3-data",
+        "f3-periodos"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/naturalizacao-menor-nascido-portugal-escolaridade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Naturalização de menor, escolaridade, residência legal e documentos."
+    },
+    "pontos": [
+      {
+        "id": "f4-cumula",
+        "pergunta": "Uma matrícula ou um ano de frequência já basta para naturalização de menor?",
+        "origem": "corpo",
+        "secao_concorrente": "3. Naturalização de menor nascido em Portugal",
+        "comparacao": "Mostra a cumulação e distingue o nascimento do pedido.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-menor-nascido-portugal-escolaridade",
+        "secao": "A regra de 2026 é cumulativa",
+        "resposta": "um progenitor deve ter pelo menos cinco anos de residência legal",
+        "condicao": "inscrito e frequentar regularmente a escolaridade obrigatória, quando aplicável",
+        "passo": "levante a data de nascimento e os períodos em que cada progenitor residia legalmente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 2"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra a cumulação e distingue o nascimento do pedido.",
+        "diferencial": "A condição de residência está referida à data do pedido"
+      },
+      {
+        "id": "f4-escola",
+        "pergunta": "Como demonstrar a matrícula e frequência quando a escolaridade obrigatória se aplica?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos Necessários para Requerer a Cidadania Portuguesa de Filho Nascido em Portugal",
+        "comparacao": "Separa as duas provas e inclui como documentar troca de escola.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/naturalizacao-menor-nascido-portugal-escolaridade",
+        "secao": "Como saber se a escolaridade obrigatória se aplica",
+        "resposta": "identifique o estabelecimento, o ano letivo, a data de inscrição",
+        "condicao": "Se mudou de escola",
+        "passo": "Pergunte ao serviço competente qual documento aceita no procedimento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 2, al. b)"
+        },
+        "resultado": "supera",
+        "ganho": "Separa as duas provas e inclui como documentar troca de escola.",
+        "diferencial": "Se mudou de escola, organize as referências da escola anterior e da atual"
+      },
+      {
+        "id": "f4-fora-0",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "secao_concorrente": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Elegibilidade geral por nascimento em Portugal.",
+        "motivo": "A regra para filhos de estrangeiros é consolidada em A5/F2."
+      },
+      {
+        "id": "f4-fora-1",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "secao_concorrente": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Lei no tempo para procedimentos em andamento.",
+        "motivo": "A comparação de regime está em A5/F2 e no guia da transição."
+      },
+      {
+        "id": "f4-fora-2",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "secao_concorrente": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pai ou mãe portugueses quando o filho nasceu fora de Portugal.",
+        "motivo": "A intenção pertence à alínea c) e ao guia dedicado a filhos nascidos no estrangeiro."
+      },
+      {
+        "id": "f4-fora-3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Espera para análise da nacionalidade de filho nascido em Portugal.",
+        "motivo": "A interpretação de fase e fila pertence ao pilar de prazos. Não se usa referência de outra via."
+      },
+      {
+        "id": "f4-fora-4",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "secao_concorrente": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Nacionalidade dos progenitores depois da nacionalidade do filho.",
+        "motivo": "A5/F2 trata a revogação da via específica e a necessidade de confirmar fundamento próprio."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Naturalização de menor nascido em Portugal escolaridade obrigatória frequência matrícula 2026.",
+      "url_alternativa": "https://examenacionalidade.pt/pt/guia/tempo-de-residencia-7-ou-10-anos",
+      "comparacao_final": "A Cidadania e Visto e Exame Nacionalidade descrevem a reforma e a mudança da escolaridade. Este guia traduz o requisito de inscrição e frequência em provas com datas e distingue idade escolar, imputabilidade, menoridade e orientação anterior.",
+      "ganhos": [
+        "f4-cumula",
+        "f4-escola"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/nascido-portugal-sem-outra-nacionalidade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/filho-nascido-em-portugal-tem-direito-a-cidadania-portuguesa-guia-2026",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Regras para filho de estrangeiros, documentação e alternativas após o nascimento."
+    },
+    "pontos": [
+      {
+        "id": "f5-registo",
+        "pergunta": "Onde se verifica a indicação de falta de outra nacionalidade no registo?",
+        "origem": "corpo",
+        "secao_concorrente": "Documentos Necessários para Requerer a Cidadania Portuguesa de Filho Nascido em Portugal",
+        "comparacao": "Identifica a menção especial e as situações particulares citáveis.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nascido-portugal-sem-outra-nacionalidade",
+        "secao": "O que diz o registo de nascimento português?",
+        "resposta": "cujo assento contém menção especial de que não possuem outra nacionalidade",
+        "condicao": "assentos sem filiação estabelecida ou com ambos os progenitores apátridas",
+        "passo": "Comece por consultar a certidão e identifique literalmente as menções e os averbamentos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180719283",
+          "referencia": "Regulamento da Nacionalidade, art. 3.º"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a menção especial e as situações particulares citáveis.",
+        "diferencial": "veja se a menção se refere à criança, ao pai ou à mãe"
+      },
+      {
+        "id": "f5-prova",
+        "pergunta": "O filho de brasileiro sem passaporte é considerado sem outra nacionalidade?",
+        "origem": "corpo",
+        "secao_concorrente": "O Que Muda na Prática para Famílias Brasileiras: Cidadania Portuguesa e Filho Nascido em Portugal",
+        "comparacao": "Mostra como consultar títulos e decisões sem inferir a situação pela falta de passaporte.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/nascido-portugal-sem-outra-nacionalidade",
+        "secao": "Filhos de brasileiros nascidos em Portugal",
+        "resposta": "registo em repartição brasileira competente para nascidos no estrangeiro",
+        "condicao": "se um progenitor é brasileiro",
+        "passo": "identifique a sua nacionalidade à data e quais atos já foram praticados",
+        "fonte": {
+          "url": "https://www.gov.br/pt-br/servicos/registrar-nascimento-no-exterior",
+          "referencia": "Gov.br — registo de nascimento no exterior"
+        },
+        "resultado": "supera",
+        "ganho": "Mostra como consultar títulos e decisões sem inferir a situação pela falta de passaporte.",
+        "diferencial": "a família deve confirmar a existência de registo consular"
+      },
+      {
+        "id": "f5-fora-0",
+        "pergunta": "Filho nascido em Portugal é automaticamente português?",
+        "secao_concorrente": "Filho nascido em Portugal é automaticamente português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Elegibilidade geral por nascimento em Portugal.",
+        "motivo": "A regra para filhos de estrangeiros é consolidada em A5/F2."
+      },
+      {
+        "id": "f5-fora-1",
+        "pergunta": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "secao_concorrente": "A nova lei de 2026 afeta processos de cidadania que já estão em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Lei no tempo para procedimentos em andamento.",
+        "motivo": "A comparação de regime está em A5/F2 e no guia da transição."
+      },
+      {
+        "id": "f5-fora-2",
+        "pergunta": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "secao_concorrente": "Filho de brasileiro com pai ou mãe português tem direito à cidadania mesmo sem nascer em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Pai ou mãe portugueses quando o filho nasceu fora de Portugal.",
+        "motivo": "A intenção pertence à alínea c) e ao guia dedicado a filhos nascidos no estrangeiro."
+      },
+      {
+        "id": "f5-fora-3",
+        "pergunta": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "secao_concorrente": "Quanto tempo demora o processo de cidadania portuguesa para filho nascido em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Espera para análise da nacionalidade de filho nascido em Portugal.",
+        "motivo": "A interpretação de fase e fila pertence ao pilar de prazos. Não se usa referência de outra via."
+      },
+      {
+        "id": "f5-fora-4",
+        "pergunta": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "secao_concorrente": "Se o filho for português, os pais brasileiros têm direito à cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Nacionalidade dos progenitores depois da nacionalidade do filho.",
+        "motivo": "A5/F2 trata a revogação da via específica e a necessidade de confirmar fundamento próprio."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Nascido em Portugal sem outra nacionalidade alínea g, assento apatridia, certidão e filho brasileiro.",
+      "url_alternativa": "https://dnbrasil.dn.pt/guia-do-imigrante/seu-beb-nasceu-em-portugal-mas-no-tem-direito-nacionalidade-veja-quais-so-os-registros-que-deve-fazer",
+      "comparacao_final": "O guia da Cidadania e Visto é panorâmico e o DN Brasil detalha o registo do filho brasileiro. O artigo define a falta de outra nacionalidade, distingue recusa de documento e indica a menção do assento e a diferença para naturalização.",
+      "ganhos": [
+        "f5-registo",
+        "f5-prova"
+      ]
+    }
+  }
+]
