@@ -90,7 +90,7 @@ O [PR #140](https://github.com/souzalrns/viannalegal-site/pull/140) foi integrad
 
 ## G1–G5 e A4 · Naturalização por residência
 
-Cinco rotas validadas localmente. G1 ocupa a rota A4 e cumpre a meta superior de 4.000 palavras. O [relatório](planejamento/NATURALIZACAO-RESIDENCIA-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-RESIDENCIA-REVISAO.json) registam as fontes, metas, evidências e dois «sim» de cada artigo.
+Cinco rotas validadas localmente e enviadas no [PR #143](https://github.com/souzalrns/viannalegal-site/pull/143), com os dois estados Vercel e a verificação de comentários aprovados. A decisão de revisão antes do merge continua na dúvida 106. O [PR #142](https://github.com/souzalrns/viannalegal-site/pull/142) acrescentou as dúvidas 107–111 à main. G1 ocupa a rota A4 e cumpre a meta superior de 4.000 palavras. O [relatório](planejamento/NATURALIZACAO-RESIDENCIA-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-RESIDENCIA-REVISAO.json) registam as fontes, metas, evidências e dois «sim» de cada artigo.
 
 | Código | Intenção | Palavras/meta |
 |---|---|---:|
@@ -100,9 +100,13 @@ Cinco rotas validadas localmente. G1 ocupa a rota A4 e cumpre a meta superior de
 | G4 | Cultura, história e símbolos nacionais | 1.560/1.500 |
 | G5 | Capacidade para assegurar a subsistência | 1.527/1.500 |
 
+## G6–G11 · Condenações e vias especiais
+
+Validação local concluída sobre o PR #143 e o merge do #142. G7 aproveita H6. G6 e G8–G11 são novos. As seis intenções somam 9.337 palavras para 9.200 previstas. Os [resultados por intenção](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-RELATORIO.md) e a [revisão por pergunta](planejamento/NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json) fixam as metas, as evidências e os dois «sim». A Declaração de Retificação n.º 17/2026/1 corrige o n.º 11 do art. 6.º no mesmo Diário da República da publicação inicial. As questões G8-JUR-01 e G9-JUR-01 estão no [registo de dúvidas](DUVIDAS.md).
+
 ## Próximo bloco exato
 
-Trabalhar **G6–G11**. Resolver em primeiro lugar o recorte de G6 (condenação criminal, art. 6.º, n.º 1, al. f), e n.os 14 a 16) e G7 (prova por certificados, origens e alcance do n.º 11), reutilizando as rotas já existentes de prova documental e verificando a discrepância textual entre a alínea f) e o n.º 11. Prosseguir com G8 (via de naturalização de apátridas e distinção do estatuto), G9 (menores acolhidos, intervenção do Ministério Público), G10 (serviços relevantes e regra de transição anual, quando aplicável) e G11 (perda e reaquisição). Reconfirmar o diploma de adaptação do Regulamento antes de fechar correspondências de prova.
+Concluir **G12–G14**. Reutilizar o guia CPLP para G12, rever a aplicação no tempo apontada na dúvida 109 e confirmar a distinção entre nacionalidade do requerente, autorização CPLP, presunção de língua e janela de residência. G13 deve responder à escolha de via para residentes, usando A4 para a via geral e encaminhando para vias familiares. G14 trata ausências e efeitos sobre o estatuto que sustenta o tempo, com distinção da soma do art. 15.º e das regras de residência permanente ou temporária. Verificar sobreposição com G1/G2 e reutilizar os guias existentes quando possível. Atualizar a continuidade com os PRs e merges efetivamente observados.
 
 ### Fontes e pendências jurídicas
 
@@ -148,3 +152,5 @@ Para F1–F5 e A5, usar `NASCIMENTO-PORTUGAL-ESTRUTURA.csv`, `NASCIMENTO-PORTUGA
 Para F6–F8, usar `REGISTOS-NASCIMENTO-ESTRUTURA.csv`, `REGISTOS-NASCIMENTO-MAPA-COTEJO.csv` e `REGISTOS-NASCIMENTO-REVISAO.json`. Build 114/114. No Playwright, indicar F6–F8 e A5 com `--rota`.
 
 Para G1–G5, usar `NATURALIZACAO-RESIDENCIA-ESTRUTURA.csv`, `NATURALIZACAO-RESIDENCIA-MAPA-COTEJO.csv` e `NATURALIZACAO-RESIDENCIA-REVISAO.json`. Build 118/118. No Playwright, indicar as cinco rotas do relatório com `--rota`. Os resultados locais e capturas ficaram em `/workspace/shared/downloads/viannalegal-naturalizacao`. Reconfirmar o estado de publicação do diploma anunciado em 29 de outubro antes de incluir novas instruções; o Modelo 6.1 já identifica rubricas documentais sem uma especificação geral dos comprovativos de subsistência ou formato da avaliação dos novos conhecimentos.
+
+Para G6–G11, usar `NATURALIZACAO-VIAS-ESPECIAIS-ESTRUTURA.csv`, `NATURALIZACAO-VIAS-ESPECIAIS-MAPA-COTEJO.csv` e `NATURALIZACAO-VIAS-ESPECIAIS-REVISAO.json`. Build 123/123. No Playwright, indicar as seis rotas do relatório e A4 com `--rota`. Capturas em `/workspace/shared/downloads/viannalegal-vias-especiais`.

@@ -84,12 +84,12 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | G3 | Teste ou certificado de português: o que a lei exige | 2200 | P1 | 1 · Brasil, triagem inicial | Novo guia de prova documental da língua, certificado e alcance da presunção. |
 | G4 | Conhecimento da cultura, da história e dos símbolos nacionais | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia de cultura, história, símbolos e prova regulamentar. |
 | G5 | Capacidade para assegurar a subsistência: o que conta | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia de subsistência, âmbito da condição e leitura do Modelo 6.1. |
-| G6 | Condenação criminal e naturalização: pena superior a 3 anos | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G7 | Registo criminal: quais países e quais certificados | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G8 | Apátridas: naturalização com 4 anos de residência | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G9 | Menor acolhido em instituição: o que a lei prevê | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G10 | Serviços relevantes ao Estado português | 1000 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| G11 | Reaquisição: quem perdeu a nacionalidade portuguesa | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| G6 | Condenação criminal e naturalização: pena superior a 3 anos | 2200 | P1 | 1 · Brasil, triagem inicial | Novo guia de condenação, limiar retificado, apreciação e suspensão. |
+| G7 | Registo criminal: quais países e quais certificados | 2000 | P0 | 1 · Brasil, triagem inicial | Rota H6 ampliada com a instrução de certificados da naturalização. |
+| G8 | Apátridas: naturalização com 4 anos de residência | 1200 | P3 | 1 · Brasil, triagem inicial | Novo guia de estatuto, residência legal e naturalização de apátridas. |
+| G9 | Menor acolhido em instituição: o que a lei prevê | 1200 | P3 | 1 · Brasil, triagem inicial | Novo guia de acolhimento, medida definitiva e intervenção do Ministério Público. |
+| G10 | Serviços relevantes ao Estado português | 1000 | P3 | 1 · Brasil, triagem inicial | Novo guia da modalidade de serviços relevantes e instrução desportiva. |
+| G11 | Reaquisição: quem perdeu a nacionalidade portuguesa | 1600 | P2 | 1 · Brasil, triagem inicial | Novo guia de recuperação pelo próprio, separado da triagem de descendentes. |
 | G12 | Cidadãos da CPLP: presunção de língua e prazos | 1600 | P1 | 2 · internacional ou misto | Conciliação individual pendente. |
 | G13 | Cidadania portuguesa para quem mora em Portugal | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | G14 | Ausências de Portugal durante o prazo de residência | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
