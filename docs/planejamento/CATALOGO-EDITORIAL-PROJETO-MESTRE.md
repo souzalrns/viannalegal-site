@@ -115,11 +115,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | H20 | Documentos emitidos fora do Brasil: legalização e apostila | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H21 | Busca de documentos em arquivos portugueses: como funciona | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | H22 | Pesquisa genealógica em Portugal: arquivos, paróquias e registos | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I1 | Onde pedir a nacionalidade: online, balcão, correio ou consulado | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I2 | Pedido online no portal da nacionalidade: o que o advogado faz | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I3 | Pedir a partir do Brasil ou a partir de Portugal: comparação | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I4 | Consulados de Portugal no Brasil: lista, funções e jurisdição | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| I5 | Presença pessoal no consulado: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| I1 | Onde pedir a nacionalidade: online, balcão, correio ou consulado | 2200 | P0 | 1 · Brasil, triagem inicial | Novo guia comparativo de balcão, correio, online e posto consular. |
+| I2 | Pedido online no portal da nacionalidade: o que o advogado faz | 2000 | P0 | 1 · Brasil, triagem inicial | Novo guia de mandato, submissão eletrónica e remessa de originais. |
+| I3 | Pedir a partir do Brasil ou a partir de Portugal: comparação | 2200 | P0 | 1 · Brasil, triagem inicial | Artigo existente ampliado para a preparação e entrega nos dois países. |
+| I4 | Consulados de Portugal no Brasil: lista, funções e jurisdição | 2000 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado para rede, ato e confirmação de jurisdição no posto. |
+| I5 | Presença pessoal no consulado: o que a lei prevê | 1200 | P2 | 1 · Brasil, triagem inicial | Novo guia de presença, dispensa e distinção entre atos consulares. |
 | I6 | Recolha de dados biométricos: o que é e onde se faz | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | I7 | Entrevista no IRN: existe? | 1400 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | I8 | Como pagar a taxa do pedido | 1400 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
