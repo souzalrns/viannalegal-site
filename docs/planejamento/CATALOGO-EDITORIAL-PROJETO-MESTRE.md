@@ -159,8 +159,8 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | L8 | Estudar na Europa com a cidadania portuguesa | 1800 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1802 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
 | L9 | Saúde em Portugal e cartão europeu de seguro de doença | 1800 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1809 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
 | L10 | Manter a cidadania ativa: o que a lei exige | 1200 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1210 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
-| L11 | Documentos portugueses depois da aprovação: o que renovar e quando | 1400 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L12 | Mudar-se para Portugal depois da aprovação: primeiros passos | 2200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| L11 | Documentos portugueses depois da aprovação: o que renovar e quando | 1400 | P3 | 1 · Brasil, triagem inicial | Validação local concluída · 1406 palavras. [Evidências](MUDANCA-RENOVACAO-RELATORIO.md). |
+| L12 | Mudar-se para Portugal depois da aprovação: primeiros passos | 2200 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras. [Evidências](MUDANCA-RENOVACAO-RELATORIO.md). |
 | M1 | Dupla nacionalidade Brasil e Portugal: o que muda | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M2 | Perde-se a nacionalidade brasileira ao ter a portuguesa? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

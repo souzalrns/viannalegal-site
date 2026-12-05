@@ -144,9 +144,13 @@ Os cinco guias foram integrados na main pelo [PR #154](https://github.com/souzal
 
 Os cinco guias foram integrados na main pelo [PR #155](https://github.com/souzalrns/viannalegal-site/pull/155), commit `903bafb2afcf91efd6dbe6073ef6e8ca8f507636`. A árvore integrada coincide com a validada localmente. Os checks do Vercel ficaram com falha por quota. A12 liga aos cinco guias. O [relatório](planejamento/DIREITOS-CIDADAO-RELATORIO.md) e a [revisão](planejamento/DIREITOS-CIDADAO-REVISAO.json) registam as contagens, os dois SIM para cada intenção e os comandos de reprodução.
 
+## L11–L12 · Renovação documental e instalação em Portugal
+
+Concluídos e validados localmente na branch `editorial/lote-mudanca-portugal`. L11 tem 1406/1400 palavras e L12 tem 2204/2200. Ambos passaram no cotejo com zero falhas. Build 159/159 e Playwright aprovado em três rotas, incluindo A12, em computador e iPhone 13. A12 liga aos dois guias. O [relatório](planejamento/MUDANCA-RENOVACAO-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-mudanca`. Aguardar o agrupamento com M antes de abrir o PR para conservar a quota do Vercel.
+
 ## Próximo bloco exato
 
-Executar **L11–L12**, seguindo o catálogo e o blueprint. Conferir os guias existentes antes de criar rotas, atualizar as ligações em A12 quando pertinente e agrupar as entregas validadas para preservar a quota do Vercel. Depois seguir para M. Há rascunhos locais de L11 (`renovar-documentos-portugueses-no-brasil`) e L12 (`mudar-para-portugal-depois-da-cidadania`) na branch `editorial/lote-mudanca-portugal`. Completar a pesquisa por intenção, as metas de 1400 e 2200 palavras, o cotejo, as ligações em A12 e as validações antes do envio remoto.
+Trabalhar **M1–M2** em conjunto e conciliar **M12** com a página para brasileiros que já têm outra nacionalidade. Manter M1 na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com foco nos efeitos práticos de ter as duas nacionalidades. O rascunho local de M2 em `perde-nacionalidade-brasileira-ao-obter-portuguesa` vai aprofundar a EC 131/2023, os atos anteriores e a reaquisição. Atualizar A12 e K7 após o cotejo para encaminhar as dúvidas brasileiras a M2. Verificar os papéis de M1 e M10 para evitar duplicar o pilar de vantagens e deveres. Agrupar os guias validados no mesmo PR antes de passar a M3–M6.
 
 ### Fontes e pendências jurídicas
 
