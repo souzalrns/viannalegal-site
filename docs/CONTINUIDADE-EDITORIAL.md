@@ -138,11 +138,11 @@ O [PR #152](https://github.com/souzalrns/viannalegal-site/pull/152) foi integrad
 
 ## L1–L5 · Documentos e atos pós-aprovação
 
-O lote está validado e guardado na branch local `editorial/lote-documentos-pos-aprovacao`, que foi rebaseada sobre `ba14e54` sem conflitos. O [relatório](planejamento/DOCUMENTOS-POS-APROVACAO-RELATORIO.md) e a [revisão](planejamento/DOCUMENTOS-POS-APROVACAO-REVISAO.json) registam as metas e as evidências. A validade de cinco anos, as taxas e a entrega foram conferidas nas fontes oficiais para as dúvidas 105 e 111.
+Os cinco guias foram integrados na main pelo [PR #154](https://github.com/souzalrns/viannalegal-site/pull/154), commit `0fa532ddf5228b1b5aff03079ed45ca7b8032baf`. As duas verificações do Vercel e a verificação de comentários passaram. O [relatório](planejamento/DOCUMENTOS-POS-APROVACAO-RELATORIO.md) e a [revisão](planejamento/DOCUMENTOS-POS-APROVACAO-REVISAO.json) registam as metas e as evidências. A validade de cinco anos, as taxas e a entrega foram conferidas nas fontes oficiais para as dúvidas 105 e 111.
 
 ## Próximo bloco exato
 
-Agrupar os blocos L1–L5 e L6–L10 no mesmo PR depois de validados. Conservar commits locais por bloco e fazer um envio remoto por conjunto, após a quota voltar a permitir builds. O PR #153 registou as duas falhas por quota às 01:37 UTC de 05/12/2026. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
+Concluir L6–L10 e agrupar os próximos blocos validados antes do envio remoto para conservar a quota do Vercel. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
 
 O próximo bloco editorial é **L6–L10**. Verificar voto (Portugal e União Europeia), residência e trabalho na União, estudos, acesso a saúde e conservação da nacionalidade. Conciliar cada destino com A12 e com os guias existentes. Depois executar L11–L12 e os restantes blocos por intenção previstos no catálogo.
 
