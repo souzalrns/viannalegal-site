@@ -149,11 +149,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | K8 | Renúncia à nacionalidade portuguesa | 1000 | P3 | 1 · Brasil, triagem inicial | Novo guia da declaração de perda, Modelo 8 e efeitos do registo. |
 | K9 | Presunção de condenação criminal e o papel do Ministério Público | 1800 | P2 | 1 · Brasil, triagem inicial | Novo guia de presunção ilidível, ponderação e reação judicial. |
 | K10 | Suspensão da instrução do pedido: quando acontece | 1200 | P3 | 1 · Brasil, triagem inicial | Novo guia sobre causas de suspensão, regimes legais e retoma. |
-| L1 | Passaporte português: como pedir, prazos e valores | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L2 | Cartão de cidadão: como pedir a partir do Brasil e em Portugal | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L3 | Inscrição consular: o que é e quando fazer | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L4 | Mudança de nome depois da aprovação | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L5 | Transmissão da nacionalidade aos filhos | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| L1 | Passaporte português: como pedir, prazos e valores | 2200 | P0 | 1 · Brasil, triagem inicial | Guia existente ampliado para o primeiro passaporte, preço, entrega e validade vigente. |
+| L2 | Cartão de cidadão: como pedir a partir do Brasil e em Portugal | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia de primeiro Cartão de Cidadão, atendimento, prazos e entrega. |
+| L3 | Inscrição consular: o que é e quando fazer | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia de inscrição única, transferência, atualização e certificado. |
+| L4 | Mudança de nome depois da aprovação | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia sobre alteração de nome, registo e atualização de identificação. |
+| L5 | Transmissão da nacionalidade aos filhos | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia de transmissão com hipóteses por data, fundamento e filiação. |
 | L6 | Votar em Portugal e nas eleições europeias | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | L7 | Trabalhar e viver na União Europeia com a cidadania portuguesa | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | L8 | Estudar na Europa com a cidadania portuguesa | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
