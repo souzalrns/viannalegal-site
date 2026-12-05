@@ -130,11 +130,15 @@ O [PR #150](https://github.com/souzalrns/viannalegal-site/pull/150) foi integrad
 
 ## K1–K5 · Indeferimento, reação, oposição e nulidade
 
-O lote validado está na branch `editorial/lote-indeferimentos`. Foram corrigidas a referência ao prazo judicial no guia existente e as relações entre notificação administrativa, citação, decisão e registo. O [relatório](planejamento/INDEFERIMENTOS-OPOSICAO-RELATORIO.md) e a [revisão](planejamento/INDEFERIMENTOS-OPOSICAO-REVISAO.json) registam as metas, evidências, cotejo estrito e testes.
+O [PR #151](https://github.com/souzalrns/viannalegal-site/pull/151) foi integrado na main no commit `17073a0bbee245f0df8b742990f4daf0f9ccb00e`, após build 143/143, dez testes, nove verificações de cotejo, 33 exclusões justificadas, seis rotas em computador e iPhone e três verificações do Vercel. Foram corrigidas a referência ao prazo judicial no guia existente e as relações entre notificação administrativa, citação, decisão e registo. O [relatório](planejamento/INDEFERIMENTOS-OPOSICAO-RELATORIO.md) e a [revisão](planejamento/INDEFERIMENTOS-OPOSICAO-REVISAO.json) registam as metas, evidências, cotejo estrito e testes.
+
+## K6–K10 · Consolidação, perda e suspensão
+
+O lote validado está na branch `editorial/lote-perda-suspensao`. O [relatório](planejamento/PERDA-SUSPENSAO-RELATORIO.md) e a [revisão](planejamento/PERDA-SUSPENSAO-REVISAO.json) registam as metas, evidências e testes. A orientação legislativa sobre suspensão distingue o antigo art. 13.º do mecanismo do art. 6.º, n.º 16, conforme o regime transitório.
 
 ## Próximo bloco exato
 
-Trabalhar **K6–K10**. K6 verifica a boa-fé, o marco de contagem e a decisão de consolidação; ligar ao art. 12.º-A tratado no K5. K7 concilia perda com o guia de reaquisição já publicado, distinguindo declaração, nulidade e contextos históricos. K8 trata especificamente a declaração de renúncia e a prova de outra nacionalidade. K9 aprofunda os n.os 14–16 do art. 6.º e o papel do Ministério Público. K10 distingue as causas de suspensão, incluindo autenticidade e apreciação de antecedentes, com as redações aplicáveis e sem transportar automaticamente o regulamento anterior à lei de 2026.
+Trabalhar **L1–L5**. Reutilizar passaporte, Cartão de Cidadão, inscrição consular, mudança de nome e transmissão a filhos já publicados, depois de cotejar a separação de intenções com A12, B e E. Resolver a dúvida 111 nas fontes oficiais de passaporte/CC antes de atualizar tabelas e prazos, com distinção de território, modalidade, requisitos e encargos consulares. Conferir se o quadro que consta de A12 ainda representa as rubricas do serviço. Depois seguir com L6–L10.
 
 ### Fontes e pendências jurídicas
 
@@ -196,3 +200,5 @@ Para J1–J4, usar `EMOLUMENTOS-CUSTOS-ESTRUTURA.csv`, `EMOLUMENTOS-CUSTOS-MAPA-
 Para J5–J10 e A8, usar `PRAZOS-TRANSICAO-ESTRUTURA.csv`, `PRAZOS-TRANSICAO-MAPA-COTEJO.csv` e `PRAZOS-TRANSICAO-REVISAO.json`. Build 139/139. No Playwright, indicar os seis destinos do relatório e a rota de atribuição e aquisição. Capturas em `/workspace/shared/downloads/viannalegal-transicao`.
 
 Para K1–K5, usar `INDEFERIMENTOS-OPOSICAO-ESTRUTURA.csv`, `INDEFERIMENTOS-OPOSICAO-MAPA-COTEJO.csv` e `INDEFERIMENTOS-OPOSICAO-REVISAO.json`. Build 143/143. No Playwright, indicar os cinco destinos e E7. Capturas em `/workspace/shared/downloads/viannalegal-indeferimentos`.
+
+Para K6–K10, usar `PERDA-SUSPENSAO-ESTRUTURA.csv`, `PERDA-SUSPENSAO-MAPA-COTEJO.csv` e `PERDA-SUSPENSAO-REVISAO.json`. Build 148/148. No Playwright, indicar os cinco destinos e os guias de reaquisição, nulidade e antecedentes. Capturas em `/workspace/shared/downloads/viannalegal-perda-suspensao`.

@@ -144,11 +144,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | K3 | Posso pedir de novo depois de um indeferimento? | 1400 | P2 | 1 · Brasil, triagem inicial | Novo guia de reapresentação, nova data, requisitos e comparação da prova. |
 | K4 | Oposição à aquisição da nacionalidade (artigos 9.º e 10.º) | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia geral de oposição e tramitação, ligado ao recorte de casamento E7. |
 | K5 | Nulidade da nacionalidade: documentos falsos e falsas declarações | 1600 | P1 | 1 · Brasil, triagem inicial | Novo guia do art. 12.º-A, apatridia, atos de registo e consolidação. |
-| K6 | Consolidação da nacionalidade ao fim de 10 anos | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K7 | Perda da nacionalidade portuguesa: casos previstos | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K8 | Renúncia à nacionalidade portuguesa | 1000 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K9 | Presunção de condenação criminal e o papel do Ministério Público | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| K10 | Suspensão da instrução do pedido: quando acontece | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| K6 | Consolidação da nacionalidade ao fim de 10 anos | 1400 | P2 | 1 · Brasil, triagem inicial | Novo guia de boa-fé, contagem, pedido de consolidação e averbamento. |
+| K7 | Perda da nacionalidade portuguesa: casos previstos | 1600 | P2 | 1 · Brasil, triagem inicial | Novo guia sobre perda atual, ocorrências históricas e prova registral. |
+| K8 | Renúncia à nacionalidade portuguesa | 1000 | P3 | 1 · Brasil, triagem inicial | Novo guia da declaração de perda, Modelo 8 e efeitos do registo. |
+| K9 | Presunção de condenação criminal e o papel do Ministério Público | 1800 | P2 | 1 · Brasil, triagem inicial | Novo guia de presunção ilidível, ponderação e reação judicial. |
+| K10 | Suspensão da instrução do pedido: quando acontece | 1200 | P3 | 1 · Brasil, triagem inicial | Novo guia sobre causas de suspensão, regimes legais e retoma. |
 | L1 | Passaporte português: como pedir, prazos e valores | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | L2 | Cartão de cidadão: como pedir a partir do Brasil e em Portugal | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | L3 | Inscrição consular: o que é e quando fazer | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
