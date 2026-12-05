@@ -309,3 +309,22 @@ Conferido e fechado (não repetir):
 | 113 | RESOLVIDA. «Art. 24.º n.º 5» do artigo do passaporte é do Decreto-Lei 83/2000 (regime do passaporte), não do Regulamento: o novo passaporte faz-se contra entrega do anterior, salvo vistos que justifiquem conservá-lo. Bate com o texto. «Art. 3.º n.º 5» dos artigos de pedido online é da Portaria 344/2023: originais estrangeiros de pedidos de atribuição remetidos por correio em 5 dias. Bate com o texto | RESOLVIDA | — |
 | 114 | 140 prazos escritos à mão ("36 meses", "5 anos") não têm tabela de referência; os de `{{prazo:...}}` vêm de prazos-data.ts. Conferir na leitura jurídica | ABERTA | Claude |
 | 115 | RESOLVIDA (links do Luiz, 05/12/2026). DL 83/2000, art. 24.º n.º 1, consolidado no DRE (última alteração: Lei 52/2025, de 07/04/2025, sobre passaporte especial, sem mexer na validade): «cinco anos». A página da Justiça (atualizada em 23/11/2026) confirma os preços de Portugal (€65/€85/€95, +€10 em casa; passageiro frequente €100/€120/€130) e não indica validade. O artigo do passaporte já diz cinco anos e trata os dez anos só como objetivo do grupo de trabalho (Despacho 14284/2024): correto, sem alteração | RESOLVIDA | — |
+
+## Ronda 12 — onda 1 (indeferimento e recurso), leitura integral com fonte (05/12/2026)
+
+Lidos na íntegra e conferidos frase a frase contra o DRE e docs/fontes: `como-recorrer-indeferimento-nacionalidade-portuguesa` e `por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer`. Resultado: nenhum erro encontrado; nenhuma alteração ao texto.
+
+Conferido e fechado (não repetir):
+- Regulamento art. 61.º n.º 1 (um ano; exceto impugnação do indeferimento liminar) e n.º 2 (remete para o CPTA); art. 62.º (ação administrativa); art. 63.º (cancelamento ou retificação do registo).
+- Regulamento art. 27.º n.os 2 a 4 (indeferimento liminar em 30 dias; notificação com 30 dias para pronúncia; decisão fundamentada); art. 32.º n.os 3 a 5 (fundamentos liminares das declarações, pronúncia em 30 dias, sem efeitos); art. 41.º n.º 1 al. a) (suprir deficiências em 30 dias), n.º 3 (30 dias para pronúncia) e n.º 7 (carta registada presume-se recebida no 3.º dia útil).
+- CPA art. 191.º n.º 3 (reclamação em 15 dias) e art. 193.º n.º 2 (recurso hierárquico necessário em 30 dias; facultativo no prazo da impugnação contenciosa).
+- CPTA art. 58.º n.º 1 (atos nulos sem prazo; anuláveis: 3 meses para particulares, 1 ano para o MP); art. 59.º (início dos prazos).
+- Lei da Nacionalidade art. 6.º n.º 1 («no momento do pedido»), n.º 1 f) e n.º 11 (pena efetiva superior a 3 anos). Lei art. 10.º n.º 1 (oposição pelo MP em dois anos do registo): os dois artigos de oposição dizem isto e a transição para a redação anterior.
+- Aviso: o Regulamento art. 56.º n.º 1 ainda diz «um ano» para a oposição e não foi adaptado à Lei (que diz dois anos); os artigos seguem a Lei, correto.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 116 | Citados e não abertos por mim: CPA arts. 185.º, 190.º, 192.º, 198.º, 87.º e 88.º (dilação); CPTA art. 11.º; CPC art. 40.º. As afirmações associadas são genéricas e não trazem prazo | ABERTA | Claude |
+| 117 | Regulamento art. 56.º n.º 1 («um ano») e Lei art. 10.º n.º 1 («dois anos»): confirmar com a Kathia qual a leitura aplicada pelo IRN/tribunais até o Regulamento ser alterado. Os artigos seguem a Lei | ABERTA | Kathia |
+
+**Ponto de retoma da onda 1** (ainda por ler na íntegra, por esta ordem): retificar-registo-civil-portugues; ausencias-portugal-residencia-legal-nacionalidade; cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos; oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10; oposicao-nacionalidade-portuguesa-casamento; novo-pedido-nacionalidade-depois-indeferimento; prazo-de-validade-dos-documentos-na-cidadania-portuguesa. Fonte: DRE consolidado do Regulamento (https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-, abre no Chrome); método: ler o artigo, extrair cada remissão e prazo, abrir a norma, anotar «conferido» ou dúvida.
