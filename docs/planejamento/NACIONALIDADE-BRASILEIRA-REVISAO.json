@@ -1,0 +1,146 @@
+[
+  {
+    "artigo": "next-app/content/blog/perde-nacionalidade-brasileira-ao-obter-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Regra constitucional atual e atos anteriores de perda."
+    },
+    "pontos": [
+      {
+        "id": "m2-1",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "comparacao": "Explicita a proteção contra apatridia e o âmbito do pedido brasileiro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/perde-nacionalidade-brasileira-ao-obter-portuguesa",
+        "secao": "Que situações podem levar à perda hoje?",
+        "resposta": "o pedido expresso de perda perante a autoridade brasileira competente",
+        "condicao": "com proteção contra apatridia",
+        "passo": "Uma pessoa pode preencher um formulário português",
+        "fonte": {
+          "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/nacionalidade/o-que-e-perda-de-nacionalidade/perda-da-nacionalidade-brasileira",
+          "referencia": "Ministério da Justiça — perda"
+        },
+        "resultado": "supera",
+        "ganho": "Explicita a proteção contra apatridia e o âmbito do pedido brasileiro.",
+        "diferencial": "o cancelamento da naturalização brasileira por sentença judicial"
+      },
+      {
+        "id": "m2-2",
+        "pergunta": "Como confirmar se já houve perda?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "corpo",
+        "comparacao": "Ajuda a confirmar a decisão anterior e o procedimento correspondente.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/perde-nacionalidade-brasileira-ao-obter-portuguesa",
+        "secao": "E se obtive outra nacionalidade antes da Emenda?",
+        "resposta": "Identifique primeiro se houve ato formal de perda",
+        "condicao": "Se já existe ato publicado",
+        "passo": "conserve o número da portaria ou do processo",
+        "fonte": {
+          "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/nacionalidade/reaquisicao-novo",
+          "referencia": "Ministério da Justiça — reaquisição"
+        },
+        "resultado": "supera",
+        "ganho": "Ajuda a confirmar a decisão anterior e o procedimento correspondente.",
+        "diferencial": "peça informação sobre a via indicada pelo Ministério da Justiça"
+      },
+      {
+        "id": "m2-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "m2-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "m2-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "m2-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "m2-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "m2-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "m2-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "m2-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "m2-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "perco nacionalidade brasileira se obter cidadania portuguesa EC 131 portaria anterior",
+      "url_alternativa": "https://www.nacionalidadeportuguesa.com.br/vantagens-da-nacionalidade-portuguesa/",
+      "comparacao_final": "A Cidadania e Visto responde pela EC 131, mas sua síntese não contempla a apatridia, a hipótese de atentado à ordem constitucional e o caminho para atos anteriores. Nacionalidade Portuguesa contextualiza a regra antiga. O guia distingue o regime atual, a prova do ato de perda e a orientação para saber qual percurso se aplica.",
+      "ganhos": [
+        "m2-1",
+        "m2-2"
+      ]
+    }
+  }
+]

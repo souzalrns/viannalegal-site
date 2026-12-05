@@ -148,9 +148,13 @@ Os cinco guias foram integrados na main pelo [PR #155](https://github.com/souzal
 
 Concluídos e validados localmente na branch `editorial/lote-mudanca-portugal`. L11 tem 1406/1400 palavras e L12 tem 2204/2200. Ambos passaram no cotejo com zero falhas. Build 159/159 e Playwright aprovado em três rotas, incluindo A12, em computador e iPhone 13. A12 liga aos dois guias. O [relatório](planejamento/MUDANCA-RENOVACAO-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-mudanca`. Aguardar o agrupamento com M antes de abrir o PR para conservar a quota do Vercel.
 
+## M2 · Nacionalidade brasileira ao obter a portuguesa
+
+Guia concluído na branch `editorial/lote-mudanca-portugal`, com 1.581 de 1.500 palavras. A12, K7 e a página de dupla cidadania ligam a M2. A evidência dos dois SIM, o cotejo e os comandos estão no [relatório](planejamento/NACIONALIDADE-BRASILEIRA-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Trabalhar **M1–M2** em conjunto e conciliar **M12** com a página para brasileiros que já têm outra nacionalidade. Manter M1 na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com foco nos efeitos práticos de ter as duas nacionalidades. O [rascunho de M2](planejamento/rascunhos/M2-perde-nacionalidade-brasileira-ao-obter-portuguesa.mdx) vai aprofundar a EC 131/2023, os atos anteriores e a reaquisição. Atualizar A12 e K7 após o cotejo para encaminhar as dúvidas brasileiras a M2. Verificar os papéis de M1 e M10 para evitar duplicar o pilar de vantagens e deveres. Agrupar os guias validados no mesmo PR antes de passar a M3–M6.
+Concluir **M1** na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com foco nos efeitos práticos de ter as duas nacionalidades. Conciliar **M12** com a página para brasileiros que já têm outra nacionalidade. Verificar os papéis de M1 e M10 para evitar duplicar o pilar de vantagens e deveres. Agrupar estes guias com L11–L12 e M2 antes do envio remoto, para conservar a quota do Vercel. Em seguida, M3–M6.
 
 ### Fontes e pendências jurídicas
 
