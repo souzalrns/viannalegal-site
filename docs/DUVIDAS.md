@@ -290,3 +290,21 @@ Base: 142 .mdx em next-app/content na main (a 05/12/2026, após o #155). Cobertu
 
 Ressalvas: os níveis C e D só garantem forma (links, promessas, chaves), não correção jurídica. Não repeti a verificação visual (tabelas, FAQs em computador e telemóvel) feita pelo GPT (dúvida 93). Fora do âmbito deste mapa: calculadora, quiz e validar_casamento.py (dúvidas 102 e 104).
 
+
+## Ronda 11 — conferência mecânica dos 134 artigos (05/12/2026)
+
+Ferramenta nova: `scripts/cotejo/conferir_artigos.py` (sem custo de tokens). Lê a Lei da Nacionalidade republicada (anexo da LO 1/2026, em docs/fontes) e o RERN, e confere em todos os .mdx: artigo, n.º e alínea citados, e valores em euros. Resultado em `docs/conferencia/achados.csv` (cada achado traz o trecho do artigo).
+
+Conferido e fechado (não repetir):
+- 1.293 citações da Lei da Nacionalidade: todos os artigos citados existem na republicação; 0 n.º e 0 alíneas inexistentes quando o diploma é a Lei.
+- RERN art. 10.º n.º 1 (atos gratuitos): as 13 alíneas citadas (a, b, f, g, h, l, t...) existem e dizem o que os artigos dizem.
+- RERN art. 18.º, itens 5 (€100) e 5.1 (€40): conferidos no texto (linhas 901-902 de docs/fontes/rern...txt).
+- Renúncia à nacionalidade (€150): RERN, item 2.3.1.
+- Passaporte (dúvida 111): gov.pt, Portaria 361/2023. Portugal, Madeira, São Miguel e Terceira €65/€85/€95 (+€10 em casa); resto do mundo, onde o Brasil entra, €75/€110/€120 (+€30 em casa; €105 normal com envio). Prazos 5/4/3 dias úteis fora; 5/2/1 dentro. Bate com o artigo.
+- Cartão de Cidadão (dúvida 111): eportugal.gov.pt, Portaria 291/2017. Portugal €15/€18 e urgente €30/€33; estrangeiro €20/€23 e urgente €45/€48. Bate com o artigo.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 112 | Falta o texto vigente do Regulamento da Nacionalidade para conferir 56 citações sem diploma indicado e 8 que não batem com a Lei (art. 3.º n.º 5, 24.º n.º 5, 27.º n.os 2 a 4, 30.º-B e 30.º-C). A página consolidada do DRE só abre com JavaScript; o texto do PGDL (DL 237-A/2006 até 2015) está desatualizado. Houve alteração do Regulamento em novembro/2026: usar a versão publicada | ABERTA | Luiz envia o PDF do DRE para docs/fontes, ou Claude lê a página no Chrome |
+| 113 | Artigo sobre passaporte cita «art. 24.º n.º 5» com link para o Decreto-Lei de 2000 (regime do passaporte); não é do Regulamento da Nacionalidade. Conferir o número e o diploma no DL | ABERTA | Claude |
+| 114 | 140 prazos escritos à mão ("36 meses", "5 anos") não têm tabela de referência; os de `{{prazo:...}}` vêm de prazos-data.ts. Conferir na leitura jurídica | ABERTA | Claude |
