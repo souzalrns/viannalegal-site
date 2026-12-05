@@ -134,11 +134,17 @@ O [PR #151](https://github.com/souzalrns/viannalegal-site/pull/151) foi integrad
 
 ## K6–K10 · Consolidação, perda e suspensão
 
-O lote validado está na branch `editorial/lote-perda-suspensao`. O [relatório](planejamento/PERDA-SUSPENSAO-RELATORIO.md) e a [revisão](planejamento/PERDA-SUSPENSAO-REVISAO.json) registam as metas, evidências e testes. A orientação legislativa sobre suspensão distingue o antigo art. 13.º do mecanismo do art. 6.º, n.º 16, conforme o regime transitório.
+O [PR #152](https://github.com/souzalrns/viannalegal-site/pull/152) foi integrado na main por squash em `f650eb8`. A árvore do squash é idêntica à árvore validada localmente. Os checks remotos conservaram a falha por quota. A main passou depois a `ba14e54` pelo [PR #153](https://github.com/souzalrns/viannalegal-site/pull/153), de dependências do Vite. O [relatório](planejamento/PERDA-SUSPENSAO-RELATORIO.md) e a [revisão](planejamento/PERDA-SUSPENSAO-REVISAO.json) registam as metas, evidências e testes. A orientação legislativa sobre suspensão distingue o antigo art. 13.º do mecanismo do art. 6.º, n.º 16, conforme o regime transitório.
+
+## L1–L5 · Documentos e atos pós-aprovação
+
+O lote está validado e guardado na branch local `editorial/lote-documentos-pos-aprovacao`, que foi rebaseada sobre `ba14e54` sem conflitos. O [relatório](planejamento/DOCUMENTOS-POS-APROVACAO-RELATORIO.md) e a [revisão](planejamento/DOCUMENTOS-POS-APROVACAO-REVISAO.json) registam as metas e as evidências. A validade de cinco anos, as taxas e a entrega foram conferidas nas fontes oficiais para as dúvidas 105 e 111.
 
 ## Próximo bloco exato
 
-Trabalhar **L1–L5**. Reutilizar passaporte, Cartão de Cidadão, inscrição consular, mudança de nome e transmissão a filhos já publicados, depois de cotejar a separação de intenções com A12, B e E. Resolver a dúvida 111 nas fontes oficiais de passaporte/CC antes de atualizar tabelas e prazos, com distinção de território, modalidade, requisitos e encargos consulares. Conferir se o quadro que consta de A12 ainda representa as rubricas do serviço. Depois seguir com L6–L10.
+Confirmar a disponibilidade dos builds do Vercel antes do envio de L1–L5. O PR #153 registou as duas falhas por quota às 01:37 UTC de 05/12/2026. Não criar commits remotos intermédios nem fazer redeploy manual. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
+
+O próximo bloco editorial é **L6–L10**. Verificar voto (Portugal e União Europeia), residência e trabalho na União, estudos, acesso a saúde e conservação da nacionalidade. Conciliar cada destino com A12 e com os guias existentes. Depois executar L11–L12 e os restantes blocos por intenção previstos no catálogo.
 
 ### Fontes e pendências jurídicas
 

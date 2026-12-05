@@ -1,0 +1,561 @@
+[
+  {
+    "artigo": "next-app/content/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/como-tirar-passaporte-portugues-apos-cidadania",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Regra vigente de validade, prazo por território e primeiro pedido."
+    },
+    "pontos": [
+      {
+        "id": "l1-1",
+        "pergunta": "Por quanto tempo é válido o passaporte português?",
+        "secao_concorrente": "Por quanto tempo é válido o passaporte português?",
+        "origem": "csv",
+        "comparacao": "Separa expressamente o objetivo do grupo de trabalho da norma atual.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania",
+        "secao": "Validade",
+        "resposta": "fixa cinco anos para o passaporte comum",
+        "condicao": "na redação consolidada vigente",
+        "passo": "o objetivo de alargar a validade para dez anos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-34461675",
+          "referencia": "Decreto-Lei n.º 83/2000, art. 24.º vigente"
+        },
+        "resultado": "supera",
+        "ganho": "Separa expressamente o objetivo do grupo de trabalho da norma atual.",
+        "diferencial": "O cronograma desse trabalho e a redação original do regime de 2000 têm natureza diferente"
+      },
+      {
+        "id": "l1-2",
+        "pergunta": "Onde confirmar prazos e preços do passaporte?",
+        "secao_concorrente": "Prazos e custos do passaporte português: tabela comparativa por modalidade",
+        "origem": "corpo",
+        "comparacao": "Distingue modalidade base, acréscimo de envio e moeda cobrada pelo posto.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania",
+        "secao": "Taxas oficiais",
+        "resposta": "A Justiça apresenta os valores por região e modalidade",
+        "condicao": "confirme no posto quais serviços estão disponíveis",
+        "passo": "Confirme o valor cobrado em reais, o modo de pagamento e a eventual despesa local de entrega",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Identificacao/Passaporte-eletronico",
+          "referencia": "Justiça, quadro de valores e prazos por região"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue modalidade base, acréscimo de envio e moeda cobrada pelo posto.",
+        "diferencial": "Para planear uma viagem, confira também a espera por agendamento"
+      },
+      {
+        "id": "l1-q1",
+        "pergunta": "Posso solicitar o passaporte português logo após a aprovação da cidadania?",
+        "secao_concorrente": "Posso solicitar o passaporte português logo após a aprovação da cidadania?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12.",
+        "motivo": "O ponto de partida é o registo disponível; o roteiro geral fica no pilar."
+      },
+      {
+        "id": "l1-q2",
+        "pergunta": "Qual o prazo para receber o passaporte português após o pedido no consulado?",
+        "secao_concorrente": "Qual o prazo para receber o passaporte português após o pedido no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O prazo de produção e a espera pelo posto são descritos no corpo por modalidade."
+      },
+      {
+        "id": "l1-q3",
+        "pergunta": "Quanto custa o passaporte português em 2026?",
+        "secao_concorrente": "Quanto custa o passaporte português em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "Os valores por região, modalidade e remessa são tratados na tabela do corpo."
+      },
+      {
+        "id": "l1-q5",
+        "pergunta": "Preciso ir pessoalmente ao consulado ou posso enviar representante?",
+        "secao_concorrente": "Preciso ir pessoalmente ao consulado ou posso enviar representante?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "A presença e a exceção de substituição no estrangeiro são explicadas no corpo."
+      },
+      {
+        "id": "l1-q6",
+        "pergunta": "Posso tirar o passaporte português em Portugal mesmo morando no Brasil?",
+        "secao_concorrente": "Posso tirar o passaporte português em Portugal mesmo morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "A escolha de balcão em Portugal e a entrega são tratadas no corpo."
+      },
+      {
+        "id": "l1-q7",
+        "pergunta": "O passaporte português me dá direito de morar em qualquer país da União Europeia?",
+        "secao_concorrente": "O passaporte português me dá direito de morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "As condições de residência na UE são matéria do guia dedicado."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "passaporte português após cidadania prazo custo e validade cinco anos",
+      "url_alternativa": "https://poligrafo.sapo.pt/fact-check/governo-anunciou-em-2024-aumento-da-validade-do-passaporte-de-cinco-para-10-anos-dois-anos-depois-a-medida-continua-por-implementar/",
+      "comparacao_final": "O concorrente organiza a sequência e as taxas mas apresenta dez anos como regra já concretizada. A redação consolidada vigente é de cinco anos. O guia separa o cronograma de implementação, o dia da marcação e o prazo do pedido.",
+      "ganhos": [
+        "l1-1",
+        "l1-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/primeiro-cartao-de-cidadao-portugues-brasil-portugal.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cartao-cidadao-portugues-brasil",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Primeiro pedido e identificação por território; validade, prazos e entrega."
+    },
+    "pontos": [
+      {
+        "id": "l2-1",
+        "pergunta": "Que preço corresponde a cada modalidade para o primeiro cartão?",
+        "secao_concorrente": "Validade do cartão de cidadão português, prazos e casos especiais",
+        "origem": "corpo",
+        "comparacao": "Faz uma comparação completa por duração e território com os quatro valores do estrangeiro.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/primeiro-cartao-de-cidadao-portugues-brasil-portugal",
+        "secao": "Preços de referência e validade",
+        "resposta": "A informação da Justiça distingue a duração de validade e a modalidade",
+        "condicao": "Para quem pede no Brasil",
+        "passo": "devem ser confirmados com o posto",
+        "fonte": {
+          "url": "https://justica.gov.pt/Registos/Identificacao/Cartao-de-Cidadao",
+          "referencia": "Justiça, valores continentais e no estrangeiro"
+        },
+        "resultado": "supera",
+        "ganho": "Faz uma comparação completa por duração e território com os quatro valores do estrangeiro.",
+        "diferencial": "O quadro usa as categorias da Portaria n.º 291/2017 e os valores da Justiça"
+      },
+      {
+        "id": "l2-q1",
+        "pergunta": "Posso tirar o Cartão de Cidadão português sem ir a Portugal?",
+        "secao_concorrente": "Posso tirar o Cartão de Cidadão português sem ir a Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L2.",
+        "motivo": "Os passos no Brasil e em Portugal são tratados por território."
+      },
+      {
+        "id": "l2-q2",
+        "pergunta": "Qual é o prazo de entrega do Cartão de Cidadão pelo consulado no Brasil?",
+        "secao_concorrente": "Qual é o prazo de entrega do Cartão de Cidadão pelo consulado no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L2.",
+        "motivo": "A entrega depende do posto e do país, descritos no corpo."
+      },
+      {
+        "id": "l2-q3",
+        "pergunta": "Preciso ter o Cartão de Cidadão para tirar o passaporte português?",
+        "secao_concorrente": "Preciso ter o Cartão de Cidadão para tirar o passaporte português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O documento exigido para passaporte é tratado no guia L1."
+      },
+      {
+        "id": "l2-q4",
+        "pergunta": "Por quanto tempo o Cartão de Cidadão é válido?",
+        "secao_concorrente": "Por quanto tempo o Cartão de Cidadão é válido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L2.",
+        "motivo": "A validade por duração é explicada com a tabela oficial."
+      },
+      {
+        "id": "l2-q5",
+        "pergunta": "Posso pedir o Cartão de Cidadão se meu estado civil não está atualizado em Portugal?",
+        "secao_concorrente": "Posso pedir o Cartão de Cidadão se meu estado civil não está atualizado em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4.",
+        "motivo": "As alterações do nome e estado civil pertencem ao guia L4 e ao A12."
+      },
+      {
+        "id": "l2-q6",
+        "pergunta": "Quais consulados portugueses no Brasil emitem o Cartão de Cidadão?",
+        "secao_concorrente": "Quais consulados portugueses no Brasil emitem o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "A rede e a jurisdição são tratadas no guia I4."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "primeiro Cartão de Cidadão depois da nacionalidade em Portugal ou Brasil",
+      "url_alternativa": "https://direitoalemdasfronteiras.com/cartao-de-cidadao-portugues-como-pedir-no-brasil-passaporte/",
+      "comparacao_final": "As referências mostram o percurso consular. O guia apresenta o percurso alternativo em Portugal, os requisitos do caso de bebé e a natureza dos prazos de emissão e entrega com a carta PIN.",
+      "ganhos": [
+        "l2-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/inscricao-consular-portuguesa-no-brasil.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Inscrição, identificação e certificado consular."
+    },
+    "pontos": [
+      {
+        "id": "l3-1",
+        "pergunta": "O que é a inscrição e quando se usa?",
+        "secao_concorrente": "Como solicitar o Cartão de Cidadão estando no Brasil",
+        "origem": "corpo",
+        "comparacao": "Fundamenta a inscrição, seus limites e o propósito de cada documento posterior.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/inscricao-consular-portuguesa-no-brasil",
+        "secao": "Para que serve a inscrição consular?",
+        "resposta": "A inscrição consular é um registo de identificação para os serviços consulares",
+        "condicao": "sem prejuízo de a prática de atos consulares depender da inscrição",
+        "passo": "Confirme como o posto atribui ou atualiza a identificação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790",
+          "referencia": "Regulamento Consular, art. 58.º"
+        },
+        "resultado": "supera",
+        "ganho": "Fundamenta a inscrição, seus limites e o propósito de cada documento posterior.",
+        "diferencial": "A Tabela de Emolumentos Consulares trata da inscrição única"
+      },
+      {
+        "id": "l3-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "l3-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "l3-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "l3-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "l3-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "Requisitos do passaporte são tratados em L1."
+      },
+      {
+        "id": "l3-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "l3-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "l3-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "l3-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "l3-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "inscrição consular Portugal Brasil como fazer e atualizar ficha única",
+      "url_alternativa": "https://ffms.pt/pt-pt/direitos-e-deveres/qual-funcao-dos-consulados-portugueses-e-que-actos-se-podem-praticar-neles",
+      "comparacao_final": "Cidadania e Visto situa a etapa no pós-aprovação, e a FFMS explica a função. O guia especifica a inscrição única, identifica meios de atualização e separa certificado e emissão de identificação.",
+      "ganhos": [
+        "l3-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/mudanca-nome-documentos-portugueses-depois-cidadania.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/documentos-renovacao-passaporte-portugues-consulado",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Retificação, averbamento e ordem de atualização."
+    },
+    "pontos": [
+      {
+        "id": "l4-1",
+        "pergunta": "Se eu casei após obter a cidadania, preciso fazer algo antes de renovar o passaporte?",
+        "secao_concorrente": "Se eu casei após obter a cidadania, preciso fazer algo antes de renovar o passaporte?",
+        "origem": "csv",
+        "comparacao": "Identifica o registo e a prova a obter antes da renovação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/mudanca-nome-documentos-portugueses-depois-cidadania",
+        "secao": "Como tratar alterações ocorridas no Brasil",
+        "resposta": "confirme a natureza da decisão",
+        "condicao": "Se o nome mudou por uma decisão brasileira",
+        "passo": "confirme a natureza da decisão e se exige revisão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275",
+          "referencia": "Código do Registo Civil, arts. 69.º e 104.º"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o registo e a prova a obter antes da renovação.",
+        "diferencial": "A certidão do casamento, a forma de composição do nome no registo português e um eventual averbamento"
+      },
+      {
+        "id": "l4-2",
+        "pergunta": "Que ato pode alterar o nome no assento?",
+        "secao_concorrente": "Situação 3 — Alteração de dados (casamento, divórcio, mudança de nome)",
+        "origem": "corpo",
+        "comparacao": "Distingue a alteração voluntária da retificação e alterações como efeito de outros atos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/mudanca-nome-documentos-portugueses-depois-cidadania",
+        "secao": "Como escolher a via perante o Código do Registo Civil",
+        "resposta": "mediante autorização do conservador dos Registos Centrais",
+        "condicao": "O n.º 2 prevê exceções",
+        "passo": "Identifique qual hipótese corresponde aos seus documentos",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34525275-58996090",
+          "referencia": "Código do Registo Civil, art. 104.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a alteração voluntária da retificação e alterações como efeito de outros atos.",
+        "diferencial": "a alteração fundada em casamento posterior ao assento"
+      },
+      {
+        "id": "l4-q1",
+        "pergunta": "Preciso levar foto para renovar o passaporte português no consulado?",
+        "secao_concorrente": "Preciso levar foto para renovar o passaporte português no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "A instrução do ato de passaporte pertence ao L1."
+      },
+      {
+        "id": "l4-q2",
+        "pergunta": "Posso renovar o passaporte português sem o Cartão de Cidadão válido?",
+        "secao_concorrente": "Posso renovar o passaporte português sem o Cartão de Cidadão válido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "Requisitos do passaporte são tratados em L1."
+      },
+      {
+        "id": "l4-q3",
+        "pergunta": "Perdi meu passaporte português. Preciso de Boletim de Ocorrência para pedir um novo?",
+        "secao_concorrente": "Perdi meu passaporte português. Preciso de Boletim de Ocorrência para pedir um novo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "Furto, perda e extravio correspondem ao guia de passaporte."
+      },
+      {
+        "id": "l4-q5",
+        "pergunta": "Quanto tempo demora para receber o passaporte português após o pedido no consulado?",
+        "secao_concorrente": "Quanto tempo demora para receber o passaporte português após o pedido no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "Prazos e recolha correspondem ao guia de passaporte."
+      },
+      {
+        "id": "l4-q6",
+        "pergunta": "Posso renovar o passaporte português em qualquer consulado no Brasil?",
+        "secao_concorrente": "Posso renovar o passaporte português em qualquer consulado no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a I4.",
+        "motivo": "O posto competente é verificado no guia de consulados."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "mudança de nome depois nacionalidade portuguesa atualizar assento e documentos",
+      "url_alternativa": "https://direitoalemdasfronteiras.com/cartao-de-cidadao-portugues-como-pedir-no-brasil-passaporte/",
+      "comparacao_final": "O concorrente recomenda tratar o casamento, e a referência alternativa relaciona documentos e estado civil. O guia identifica a redação do art. 104.º e os casos de casamento, divórcio e erros do assento.",
+      "ganhos": [
+        "l4-1",
+        "l4-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/transmitir-nacionalidade-portuguesa-aos-filhos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-naturalizacao-transmite-para-filhos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Nascimento, filiação, efeito da atribuição e registo da aquisição."
+    },
+    "pontos": [
+      {
+        "id": "l5-1",
+        "pergunta": "O filho nascido depois da naturalização é português de origem?",
+        "secao_concorrente": "O filho nascido depois da naturalização é português de origem?",
+        "origem": "csv",
+        "comparacao": "Distingue o marco do registo da decisão e a situação anterior pela idade e representação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/transmitir-nacionalidade-portuguesa-aos-filhos",
+        "secao": "Filho nascido antes ou depois da aquisição do progenitor",
+        "resposta": "Se a aquisição já produzia efeitos no nascimento, verifique a via de atribuição",
+        "condicao": "Se o filho nasceu antes, o art. 2.º prevê aquisição por declaração",
+        "passo": "identifique o registo da aquisição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 2.º e 12.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue o marco do registo da decisão e a situação anterior pela idade e representação.",
+        "diferencial": "maiores acompanhados que careçam de representação para o ato"
+      },
+      {
+        "id": "l5-2",
+        "pergunta": "Que datas o pedido do filho precisa provar?",
+        "secao_concorrente": "Nacionalidade originária e adquirida: por que a diferença pesa para os filhos",
+        "origem": "corpo",
+        "comparacao": "Relaciona o evento com o comprovativo em vez de usar a data de emissão como atalho.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/transmitir-nacionalidade-portuguesa-aos-filhos",
+        "secao": "Quais datas colocar na cronologia de cada filho",
+        "resposta": "quando houver aquisição, a data do respetivo registo",
+        "condicao": "Se o registo do progenitor foi emitido depois do nascimento do filho",
+        "passo": "identifique se a data indica só a emissão da certidão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 1.º, 2.º e 11.º a 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Relaciona o evento com o comprovativo em vez de usar a data de emissão como atalho.",
+        "diferencial": "a data de estabelecimento da filiação e a idade na apresentação"
+      },
+      {
+        "id": "l5-q1",
+        "pergunta": "Quem tirou cidadania portuguesa por casamento passa para os filhos?",
+        "secao_concorrente": "Quem tirou cidadania portuguesa por casamento passa para os filhos?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "O guia aplica o registo da aquisição independentemente do fundamento nos exemplos."
+      },
+      {
+        "id": "l5-q2",
+        "pergunta": "Quem se naturalizou por residência passa a cidadania para o filho menor?",
+        "secao_concorrente": "Quem se naturalizou por residência passa a cidadania para o filho menor?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "O art. 2.º e o nascimento anterior são tratados no corpo."
+      },
+      {
+        "id": "l5-q3",
+        "pergunta": "Filho maior de naturalizado tem direito à cidadania portuguesa?",
+        "secao_concorrente": "Filho maior de naturalizado tem direito à cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "O corpo trata idade e eventual via independente."
+      },
+      {
+        "id": "l5-q5",
+        "pergunta": "Quanto tempo demora o pedido do filho menor de naturalizado?",
+        "secao_concorrente": "Quanto tempo demora o pedido do filho menor de naturalizado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8.",
+        "motivo": "As referências por modalidade e serviço estão no pilar de prazos."
+      },
+      {
+        "id": "l5-q6",
+        "pergunta": "O neto de um português naturalizado pode pedir a cidadania como neto?",
+        "secao_concorrente": "O neto de um português naturalizado pode pedir a cidadania como neto?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "O art. 1.º, n.º 1, al. d), e a qualidade de português originário são tratados no guia de netos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "transmissão nacionalidade aos filhos antes depois naturalização ou atribuição",
+      "url_alternativa": "https://www.gov.pt/servicos/pedir-a-nacionalidade-portuguesa",
+      "comparacao_final": "Cidadania e Visto indica as vias para descendentes. O guia compara datas por filho e aponta o efeito de reconhecimento de origem, representação, filiação estabelecida na maioridade e alternativa conforme o país de nascimento.",
+      "ganhos": [
+        "l5-1",
+        "l5-2"
+      ]
+    }
+  }
+]
