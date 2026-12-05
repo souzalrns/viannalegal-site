@@ -1,0 +1,535 @@
+[
+  {
+    "artigo": "next-app/content/blog/consolidacao-nacionalidade-portuguesa-dez-anos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/lei-da-nacionalidade-portuguesa-artigo-por-artigo",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Contagem e declaração registral da consolidação."
+    },
+    "pontos": [
+      {
+        "id": "k6-1",
+        "pergunta": "A partir de que evento contam os dez anos?",
+        "secao_concorrente": "Artigos 8.º a 12.º da lei da nacionalidade portuguesa: perda, reaquisição e manutenção da cidadania",
+        "origem": "corpo",
+        "comparacao": "Associa o marco à origem da identificação.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/consolidacao-nacionalidade-portuguesa-dez-anos",
+        "secao": "De que data começam os dez anos?",
+        "resposta": "o registo de nascimento, o registo da nacionalidade ou o primeiro documento de identificação",
+        "condicao": "se a pessoa foi identificada como portuguesa a partir do registo de nascimento",
+        "passo": "procure o registo que documenta a aquisição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 12.º-B"
+        },
+        "resultado": "supera",
+        "ganho": "Associa o marco à origem da identificação.",
+        "diferencial": "A data de uma segunda via da certidão ou da renovação do cartão pode ser posterior ao evento relevante"
+      },
+      {
+        "id": "k6-q1",
+        "pergunta": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "secao_concorrente": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade de netos tem guia próprio."
+      },
+      {
+        "id": "k6-q2",
+        "pergunta": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "secao_concorrente": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O prazo de residência é tratado no guia de naturalização."
+      },
+      {
+        "id": "k6-q3",
+        "pergunta": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A lei aplicável no tempo é tratada no J9."
+      },
+      {
+        "id": "k6-q4",
+        "pergunta": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "secao_concorrente": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a B1.",
+        "motivo": "A via de filho é tratada no respetivo guia."
+      },
+      {
+        "id": "k6-q5",
+        "pergunta": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "secao_concorrente": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1/D1.",
+        "motivo": "A descendência é analisada por modalidade e grau."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "consolidação da nacionalidade dez anos boa fé data registo",
+      "url_alternativa": "https://dgsl.pt/legislacao/lei-lei-n-37-81/artigo/12-b",
+      "comparacao_final": "Cidadania e Visto e DGSL indicam os dez anos e a boa-fé. O guia distingue os marcos, o que os comprova, pedido e averbamento, e individualiza a salvaguarda de terceiros.",
+      "ganhos": [
+        "k6-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/perda-nacionalidade-portuguesa-casos-previstos.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/lei-da-nacionalidade-portuguesa-artigo-por-artigo",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Perda atual, factos históricos e situação registral."
+    },
+    "pontos": [
+      {
+        "id": "k7-1",
+        "pergunta": "A aquisição de outra nacionalidade equivale à perda portuguesa?",
+        "secao_concorrente": "Artigos 8.º a 12.º da lei da nacionalidade portuguesa: perda, reaquisição e manutenção da cidadania",
+        "origem": "corpo",
+        "comparacao": "Une o fundamento atual a seus efeitos registrais.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/perda-nacionalidade-portuguesa-casos-previstos",
+        "secao": "A regra atual do artigo 8.º",
+        "resposta": "a perda por declaração de quem, sendo nacional de outro Estado",
+        "condicao": "A aquisição de outra nacionalidade hoje",
+        "passo": "consulte o guia de renúncia",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 8.º, 12.º, 16.º e 18.º"
+        },
+        "resultado": "supera",
+        "ganho": "Une o fundamento atual a seus efeitos registrais.",
+        "diferencial": "A mudança produz efeitos a partir do registo do ato de que depende"
+      },
+      {
+        "id": "k7-q1",
+        "pergunta": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "secao_concorrente": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade de netos tem guia próprio."
+      },
+      {
+        "id": "k7-q2",
+        "pergunta": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "secao_concorrente": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O prazo de residência é tratado no guia de naturalização."
+      },
+      {
+        "id": "k7-q3",
+        "pergunta": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A lei aplicável no tempo é tratada no J9."
+      },
+      {
+        "id": "k7-q4",
+        "pergunta": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "secao_concorrente": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a B1.",
+        "motivo": "A via de filho é tratada no respetivo guia."
+      },
+      {
+        "id": "k7-q5",
+        "pergunta": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "secao_concorrente": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1/D1.",
+        "motivo": "A descendência é analisada por modalidade e grau."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "quais situações podem levar à perda da nacionalidade portuguesa",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Pedir-para-deixar-de-ter-nacionalidade-portuguesa",
+      "comparacao_final": "O resumo da Cidadania e Visto identifica a perda voluntária. O guia verifica a documentação de cada hipótese, a sucessão temporal e as decisões sobre pena acessória.",
+      "ganhos": [
+        "k7-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/renunciar-nacionalidade-portuguesa-declaracao.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/lei-da-nacionalidade-portuguesa-artigo-por-artigo",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Ato, prova da nacionalidade estrangeira, formulário e registo."
+    },
+    "pontos": [
+      {
+        "id": "k8-1",
+        "pergunta": "Como provar que já tem a outra nacionalidade?",
+        "secao_concorrente": "Artigos 8.º a 12.º da lei da nacionalidade portuguesa: perda, reaquisição e manutenção da cidadania",
+        "origem": "corpo",
+        "comparacao": "Distingue o pedido estrangeiro da prova de titularidade.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/renunciar-nacionalidade-portuguesa-declaracao",
+        "secao": "Quem pode declarar a perda da nacionalidade?",
+        "resposta": "A regra exige a outra nacionalidade já existente",
+        "condicao": "Um procedimento de aquisição estrangeiro em curso pode mostrar",
+        "passo": "obtenha prova emitida pelo órgão competente",
+        "fonte": {
+          "url": "https://justica.gov.pt/Servicos/Pedir-para-deixar-de-ter-nacionalidade-portuguesa",
+          "referencia": "Justiça, documentação e declaração de perda"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue o pedido estrangeiro da prova de titularidade.",
+        "diferencial": "é preciso demonstrar que já a possui"
+      },
+      {
+        "id": "k8-q1",
+        "pergunta": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "secao_concorrente": "A Lei Orgânica n.º 1/2026 extinguiu a cidadania portuguesa para netos de portugueses?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "A elegibilidade de netos tem guia próprio."
+      },
+      {
+        "id": "k8-q2",
+        "pergunta": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "secao_concorrente": "Qual é o prazo de residência legal para naturalização portuguesa em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O prazo de residência é tratado no guia de naturalização."
+      },
+      {
+        "id": "k8-q3",
+        "pergunta": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "secao_concorrente": "Quem já protocolou o pedido de cidadania antes de 19 de maio de 2026 é afetado pela nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A lei aplicável no tempo é tratada no J9."
+      },
+      {
+        "id": "k8-q4",
+        "pergunta": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "secao_concorrente": "A cidadania para filho de português mudou com a Lei Orgânica n.º 1/2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a B1.",
+        "motivo": "A via de filho é tratada no respetivo guia."
+      },
+      {
+        "id": "k8-q5",
+        "pergunta": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "secao_concorrente": "Há limite de gerações para a cidadania portuguesa por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1/D1.",
+        "motivo": "A descendência é analisada por modalidade e grau."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "como renunciar à nacionalidade portuguesa modelo 8 documentos",
+      "url_alternativa": "https://justica.gov.pt/Servicos/Pedir-para-deixar-de-ter-nacionalidade-portuguesa",
+      "comparacao_final": "O resumo da Cidadania e Visto delimita a declaração e o portal oficial indica o serviço. O guia acrescenta a leitura do Modelo 8, o tratamento de dados de identificação divergentes e o momento registral.",
+      "ganhos": [
+        "k8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/presuncao-criminal-nacionalidade-ministerio-publico.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-naturalizacao-requisitos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Âmbito da presunção, fatores de ponderação e reação."
+    },
+    "pontos": [
+      {
+        "id": "k9-1",
+        "pergunta": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "secao_concorrente": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "origem": "csv",
+        "comparacao": "Desdobra a ponderação das datas, pena, reincidência e integração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/presuncao-criminal-nacionalidade-ministerio-publico",
+        "secao": "O que o Ministério Público pondera?",
+        "resposta": "Tempo desde a prática",
+        "condicao": "O documento adequado e a forma de entrega dependem do que foi pedido",
+        "passo": "obtenha a prova do trânsito em julgado se necessário",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.º 14"
+        },
+        "resultado": "supera",
+        "ganho": "Desdobra a ponderação das datas, pena, reincidência e integração.",
+        "diferencial": "A lista documental é uma forma de organizar a análise"
+      },
+      {
+        "id": "k9-2",
+        "pergunta": "O que sucede se o Ministério Público aplica o efeito impeditivo?",
+        "secao_concorrente": "Mito nº 3: “Qualquer condenação criminal impede a naturalização”",
+        "origem": "corpo",
+        "comparacao": "Identifica quem pode requerer a medida e sobre que ato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/presuncao-criminal-nacionalidade-ministerio-publico",
+        "secao": "O que pode fazer se o Ministério Público aplicar o efeito impeditivo?",
+        "resposta": "O n.º 15 permite ao interessado intentar ação judicial para afastar o efeito impeditivo",
+        "condicao": "com base nos elementos de ponderação do n.º 14",
+        "passo": "Obtenha o teor completo da decisão e a prova de como e quando foi notificado",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.os 14 e 15"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica quem pode requerer a medida e sobre que ato.",
+        "diferencial": "organize uma cronologia da sentença criminal"
+      },
+      {
+        "id": "k9-q1",
+        "pergunta": "Existe exceção ao prazo de 7 anos?",
+        "secao_concorrente": "Existe exceção ao prazo de 7 anos?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O tempo de residência tem guia próprio."
+      },
+      {
+        "id": "k9-q2",
+        "pergunta": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "secao_concorrente": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K9.",
+        "motivo": "A ponderação da condenação e do tempo decorrido fica no K9."
+      },
+      {
+        "id": "k9-q3",
+        "pergunta": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "secao_concorrente": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A escolha da modalidade é abordada no pilar principal."
+      },
+      {
+        "id": "k9-q4",
+        "pergunta": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "secao_concorrente": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito de residência pertence à naturalização."
+      },
+      {
+        "id": "k9-q5",
+        "pergunta": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "secao_concorrente": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "O requisito linguístico e as provas têm guia próprio."
+      },
+      {
+        "id": "k9-q7",
+        "pergunta": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "secao_concorrente": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A comparação de vias consta do guia geral."
+      },
+      {
+        "id": "k9-q8",
+        "pergunta": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "secao_concorrente": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8.",
+        "motivo": "A fila e a consulta constam do pilar de prazos."
+      },
+      {
+        "id": "k9-q9",
+        "pergunta": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "secao_concorrente": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A transição tem guia específico."
+      },
+      {
+        "id": "k9-q10",
+        "pergunta": "A cidadania portuguesa por naturalização garante direito de morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa por naturalização garante direito de morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "A mobilidade é tratada no bloco de direitos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nacionalidade presunção ilidível Ministério Público quando aplica",
+      "url_alternativa": "https://www.albuquerquedias.pt/reflexoes/regulamentacao-lei-da-nacionalidade",
+      "comparacao_final": "O concorrente resume as condições e refere a ponderação do crime. O guia detalha a sequência legal, mapeia a prova de cada fator, a ação do interessado e o ato que inicia a suspensão.",
+      "ganhos": [
+        "k9-1",
+        "k9-2"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/suspensao-instrucao-pedido-nacionalidade-portuguesa.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-por-naturalizacao-requisitos",
+    "leitura": {
+      "data": "2026-12-04",
+      "secao": "Suspensão documental, regime transitório e apreciação criminal."
+    },
+    "pontos": [
+      {
+        "id": "k10-1",
+        "pergunta": "Quando se inicia a suspensão durante apreciação criminal?",
+        "secao_concorrente": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "origem": "corpo",
+        "comparacao": "Identifica o evento de início e os marcos de termo da suspensão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/suspensao-instrucao-pedido-nacionalidade-portuguesa",
+        "secao": "Suspensão durante a apreciação pelo Ministério Público",
+        "resposta": "a instrução se suspenda logo que os serviços competentes apresentem o pedido de apreciação",
+        "condicao": "até à conclusão do processo judicial, caso seja instaurado",
+        "passo": "Confirme qual fundamento foi invocado e a data do pedido de apreciação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, art. 6.º, n.os 14 a 16"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o evento de início e os marcos de termo da suspensão.",
+        "diferencial": "A suspensão dura até à pronúncia do Ministério Público"
+      },
+      {
+        "id": "k10-q1",
+        "pergunta": "Existe exceção ao prazo de 7 anos?",
+        "secao_concorrente": "Existe exceção ao prazo de 7 anos?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O tempo de residência tem guia próprio."
+      },
+      {
+        "id": "k10-q2",
+        "pergunta": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "secao_concorrente": "Condenações cumpridas: ainda podem ser impeditivas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K9.",
+        "motivo": "A ponderação da condenação e do tempo decorrido fica no K9."
+      },
+      {
+        "id": "k10-q3",
+        "pergunta": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "secao_concorrente": "Naturalização vs. cidadania por descendência: qual caminho faz mais sentido para você?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A escolha da modalidade é abordada no pilar principal."
+      },
+      {
+        "id": "k10-q4",
+        "pergunta": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "secao_concorrente": "Qual o prazo de residência para um brasileiro obter a cidadania portuguesa por naturalização em 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G1.",
+        "motivo": "O requisito de residência pertence à naturalização."
+      },
+      {
+        "id": "k10-q5",
+        "pergunta": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "secao_concorrente": "Brasileiro precisa fazer teste de língua portuguesa para a naturalização?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G3.",
+        "motivo": "O requisito linguístico e as provas têm guia próprio."
+      },
+      {
+        "id": "k10-q6",
+        "pergunta": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "secao_concorrente": "Uma condenação criminal antiga impede a naturalização portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K9.",
+        "motivo": "A apreciação da condenação é tratada no K9; a suspensão é abordada no K10."
+      },
+      {
+        "id": "k10-q7",
+        "pergunta": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "secao_concorrente": "Qual a diferença entre cidadania por naturalização e cidadania por descendência?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A1.",
+        "motivo": "A comparação de vias consta do guia geral."
+      },
+      {
+        "id": "k10-q8",
+        "pergunta": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "secao_concorrente": "Quanto tempo demora a análise do pedido de naturalização pelo IRN?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A8.",
+        "motivo": "A fila e a consulta constam do pilar de prazos."
+      },
+      {
+        "id": "k10-q9",
+        "pergunta": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "secao_concorrente": "Quem já tem processo em andamento no IRN é afetado pela nova lei de 2026?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J9.",
+        "motivo": "A transição tem guia específico."
+      },
+      {
+        "id": "k10-q10",
+        "pergunta": "A cidadania portuguesa por naturalização garante direito de morar em qualquer país da União Europeia?",
+        "secao_concorrente": "A cidadania portuguesa por naturalização garante direito de morar em qualquer país da União Europeia?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "A mobilidade é tratada no bloco de direitos."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "suspensão instrução nacionalidade Portugal autenticidade diligência antecedentes",
+      "url_alternativa": "https://www.albuquerquedias.pt/reflexoes/regulamentacao-lei-da-nacionalidade",
+      "comparacao_final": "O guia de naturalização da Cidadania e Visto refere a suspensão na apreciação criminal. O artigo distingue o evento que inicia e termina a suspensão de outras diligências e do regime anterior.",
+      "ganhos": [
+        "k10-1"
+      ]
+    }
+  }
+]
