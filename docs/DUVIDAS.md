@@ -324,7 +324,7 @@ Conferido e fechado (não repetir):
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 116 | Citados e não abertos por mim: CPA arts. 185.º, 190.º, 192.º, 198.º, 87.º e 88.º (dilação); CPTA art. 11.º; CPC art. 40.º. As afirmações associadas são genéricas e não trazem prazo | ABERTA | Claude |
+| 116 | CPA arts. 185.º, 190.º, 192.º, 87.º e 88.º (dilação), CPTA art. 11.º e CPC art. 40.º lidos no DRE consolidado em 05/12/2026 e coerentes com os artigos do site (reclamação 15 dias/decisão 30 dias; dilação de 30 dias para residentes fora da Europa, art. 88.º n.º 1 c); mandatário obrigatório). Resta abrir só o CPA art. 198.º | PARCIALMENTE RESOLVIDA | Claude |
 | 117 | Regulamento art. 56.º n.º 1 («um ano») e Lei art. 10.º n.º 1 («dois anos»): confirmar com a Kathia qual a leitura aplicada pelo IRN/tribunais até o Regulamento ser alterado. Os artigos seguem a Lei | ABERTA | Kathia |
 
 **Ponto de retoma da onda 1** (ainda por ler na íntegra, por esta ordem): retificar-registo-civil-portugues; ausencias-portugal-residencia-legal-nacionalidade; cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos; oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10; oposicao-nacionalidade-portuguesa-casamento; novo-pedido-nacionalidade-depois-indeferimento; prazo-de-validade-dos-documentos-na-cidadania-portuguesa. Fonte: DRE consolidado do Regulamento (https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-, abre no Chrome); método: ler o artigo, extrair cada remissão e prazo, abrir a norma, anotar «conferido» ou dúvida.
