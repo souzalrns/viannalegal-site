@@ -142,7 +142,7 @@ O lote está validado e guardado na branch local `editorial/lote-documentos-pos-
 
 ## Próximo bloco exato
 
-Confirmar a disponibilidade dos builds do Vercel antes do envio de L1–L5. O PR #153 registou as duas falhas por quota às 01:37 UTC de 05/12/2026. Não criar commits remotos intermédios nem fazer redeploy manual. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
+Agrupar os blocos L1–L5 e L6–L10 no mesmo PR depois de validados. Conservar commits locais por bloco e fazer um envio remoto por conjunto, após a quota voltar a permitir builds. O PR #153 registou as duas falhas por quota às 01:37 UTC de 05/12/2026. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
 
 O próximo bloco editorial é **L6–L10**. Verificar voto (Portugal e União Europeia), residência e trabalho na União, estudos, acesso a saúde e conservação da nacionalidade. Conciliar cada destino com A12 e com os guias existentes. Depois executar L11–L12 e os restantes blocos por intenção previstos no catálogo.
 
@@ -208,3 +208,7 @@ Para J5–J10 e A8, usar `PRAZOS-TRANSICAO-ESTRUTURA.csv`, `PRAZOS-TRANSICAO-MAP
 Para K1–K5, usar `INDEFERIMENTOS-OPOSICAO-ESTRUTURA.csv`, `INDEFERIMENTOS-OPOSICAO-MAPA-COTEJO.csv` e `INDEFERIMENTOS-OPOSICAO-REVISAO.json`. Build 143/143. No Playwright, indicar os cinco destinos e E7. Capturas em `/workspace/shared/downloads/viannalegal-indeferimentos`.
 
 Para K6–K10, usar `PERDA-SUSPENSAO-ESTRUTURA.csv`, `PERDA-SUSPENSAO-MAPA-COTEJO.csv` e `PERDA-SUSPENSAO-REVISAO.json`. Build 148/148. No Playwright, indicar os cinco destinos e os guias de reaquisição, nulidade e antecedentes. Capturas em `/workspace/shared/downloads/viannalegal-perda-suspensao`.
+
+L6–L10 está em redação local na branch `editorial/lote-direitos-cidadao`. Há um rascunho inicial com fontes oficiais em cada uma das cinco rotas. Faltam profundidade, metas individuais, cotejo, build final e Playwright. A12 será o ponto de entrada para os guias especializados.
+
+O levantamento da Cidadania e Visto começou pelos guias [pós-aprovação](https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada), [processo geral](https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa) e [estudo em Portugal](https://www.cidadaniaevisto.com.br/blog/as-vantagens-de-estudar-em-portugal). O cotejo por intenção ainda precisa de concorrentes específicos, incluindo eleitorado externo, trabalhadores móveis e os casos de estudo com diploma brasileiro. Em L9, distinguir SNS, estada temporária, mudança de residência e tratamento programado. Em L10, remeter para K6–K8 quando houver ato de perda ou de nulidade.
