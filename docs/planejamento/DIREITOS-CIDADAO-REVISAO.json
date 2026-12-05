@@ -1,0 +1,648 @@
+[
+  {
+    "artigo": "next-app/content/blog/votar-com-nacionalidade-portuguesa-no-brasil.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Voto, recenseamento e mudança de morada."
+    },
+    "pontos": [
+      {
+        "id": "l6-1",
+        "pergunta": "Como confirmo a inscrição eleitoral no Brasil?",
+        "secao_concorrente": "Direito de votar e ser votado em Portugal",
+        "origem": "corpo",
+        "comparacao": "Identifica o caderno eleitoral, o efeito da morada e a diligência se faltar a inscrição.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/votar-com-nacionalidade-portuguesa-no-brasil",
+        "secao": "Como confirmar onde está recenseado",
+        "resposta": "o recenseamento usa a morada do documento",
+        "condicao": "onde o recenseamento é voluntário e pode ser cancelado nos termos da lei",
+        "passo": "confirme a freguesia ou o posto de inscrição",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385",
+          "referencia": "Lei n.º 13/99, republicação"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica o caderno eleitoral, o efeito da morada e a diligência se faltar a inscrição.",
+        "diferencial": "contacte a comissão recenseadora competente para verificar a inscrição"
+      },
+      {
+        "id": "l6-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "l6-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "l6-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "l6-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "l6-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "l6-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "l6-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "l6-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "l6-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "l6-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "votar cidadão português Brasil legislativas presidenciais europeias",
+      "url_alternativa": "https://www.gov.pt/guias/votar",
+      "comparacao_final": "O roteiro concorrente indica a possibilidade de votar. O guia acrescenta a decisão por eleição, o caderno depois da mudança e a opção europeia.",
+      "ganhos": [
+        "l6-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/viver-trabalhar-uniao-europeia-cidadao-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Estada, trabalho, família, residência e qualificação."
+    },
+    "pontos": [
+      {
+        "id": "l7-1",
+        "pergunta": "Que documentos podem ser necessários após três meses?",
+        "secao_concorrente": "Livre circulação e residência na União Europeia",
+        "origem": "corpo",
+        "comparacao": "Orienta a escolha do estatuto e da prova.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/viver-trabalhar-uniao-europeia-cidadao-portugues",
+        "secao": "Que formalidades podem surgir após três meses",
+        "resposta": "O Estado de acolhimento pode pedir o registo da residência",
+        "condicao": "O estudante deve confirmar matrícula, meios e cobertura de saúde",
+        "passo": "confirme o balcão que atende a região onde vai morar",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/index_pt.htm",
+          "referencia": "Your Europe — condições de residência"
+        },
+        "resultado": "supera",
+        "ganho": "Orienta a escolha do estatuto e da prova.",
+        "diferencial": "Reúna a prova do pedido, a data e o documento que recebe"
+      },
+      {
+        "id": "l7-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "l7-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "l7-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "l7-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "l7-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "l7-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "l7-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "l7-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "l7-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "l7-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadão português trabalhar noutro Estado-Membro residência três meses",
+      "url_alternativa": "https://www.gov.pt/guias/ir-viver-para-o-estrangeiro",
+      "comparacao_final": "As referências apresentam livre circulação. O guia ajuda a identificar a condição de residência, a prova, o regime do familiar e as formalidades profissionais.",
+      "ganhos": [
+        "l7-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/estudar-na-uniao-europeia-cidadao-portugues.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/as-vantagens-de-estudar-em-portugal",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Admissão, propinas, documentos, bolsa e residência."
+    },
+    "pontos": [
+      {
+        "id": "l8-1",
+        "pergunta": "Propinas e bolsas seguem a mesma regra?",
+        "secao_concorrente": "Quanto custa a propina em Portugal?",
+        "origem": "corpo",
+        "comparacao": "Resolve a diferença que muda o orçamento do estudante.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/estudar-na-uniao-europeia-cidadao-portugues",
+        "secao": "Qual é a diferença entre propina e bolsa?",
+        "resposta": "igualdade de tratamento nas propinas e nos apoios destinados ao pagamento dessas propinas",
+        "condicao": "pode considerar a residência, a condição de trabalhador ou outras circunstâncias",
+        "passo": "Consulte o edital e peça esclarecimento",
+        "fonte": {
+          "url": "https://europa.eu/youreurope/citizens/education/university/fees-and-financial-help/index_pt.htm",
+          "referencia": "Your Europe — propinas e apoio financeiro"
+        },
+        "resultado": "supera",
+        "ganho": "Resolve a diferença que muda o orçamento do estudante.",
+        "diferencial": "das condições das bolsas para despesas de manutenção"
+      },
+      {
+        "id": "l8-q1",
+        "pergunta": "Por que estudar em Portugal?",
+        "secao_concorrente": "Por que estudar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A lista de vantagens institucionais de Portugal tem uma intenção de descoberta; este guia resolve admissão e custos para cidadãos da UE."
+      },
+      {
+        "id": "l8-q2",
+        "pergunta": "Como solicitar um visto de estudante em Portugal?",
+        "secao_concorrente": "Como solicitar um visto de estudante em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta pressupõe visto de estudante de nacional de país terceiro."
+      },
+      {
+        "id": "l8-q3",
+        "pergunta": "Solicitar visto para estudar em Portugal por conta própria ou com assessoria especializada?",
+        "secao_concorrente": "Solicitar visto para estudar em Portugal por conta própria ou com assessoria especializada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta comercial pressupõe visto de nacional de país terceiro."
+      },
+      {
+        "id": "l8-q4",
+        "pergunta": "Qual visto preciso para estudar em Portugal?",
+        "secao_concorrente": "Qual visto preciso para estudar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "A pergunta comercial pressupõe requerente estrangeiro. Este guia trata de cidadãos da União."
+      },
+      {
+        "id": "l8-q5",
+        "pergunta": "Quanto custa a propina em Portugal?",
+        "secao_concorrente": "Quanto custa a propina em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "A resposta por curso e regime encontra-se no corpo do guia."
+      },
+      {
+        "id": "l8-q6",
+        "pergunta": "O estudante pode trabalhar em Portugal?",
+        "secao_concorrente": "O estudante pode trabalhar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "O trabalho e os efeitos sobre bolsas são tratados no corpo do guia para cidadão da UE."
+      },
+      {
+        "id": "l8-q7",
+        "pergunta": "O pedido do visto de estudante pode ser enviado pelo correio?",
+        "secao_concorrente": "O pedido do visto de estudante pode ser enviado pelo correio?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta pressupõe visto de estudante de nacional de país terceiro."
+      },
+      {
+        "id": "l8-q8",
+        "pergunta": "O tempo de estudo conta para a cidadania portuguesa?",
+        "secao_concorrente": "O tempo de estudo conta para a cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A contagem para naturalização corresponde a outro guia."
+      },
+      {
+        "id": "l8-q9",
+        "pergunta": "Brasileiro precisa provar meios de subsistência no visto de estudo?",
+        "secao_concorrente": "Brasileiro precisa provar meios de subsistência no visto de estudo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta trata de prova para visto. O guia distingue o registo de estudante na UE."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "estudar na UE nacionalidade portuguesa diploma brasileiro propinas bolsa",
+      "url_alternativa": "https://www.estudarnaeuropa.eu/s/3902/83716-Estudos-na-Europa/6685141-Portugal.htm",
+      "comparacao_final": "O comparador descreve a experiência em Portugal e vistos. O guia distingue a cidadania da origem do diploma e separa propinas, bolsas de subsistência e residência.",
+      "ganhos": [
+        "l8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/sns-portugal-cartao-europeu-seguro-doenca.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Número de utente, inscrição e cobertura em estada e mudança."
+    },
+    "pontos": [
+      {
+        "id": "l9-1",
+        "pergunta": "Que cuidados estão cobertos pelo cartão em viagem?",
+        "secao_concorrente": "Acesso ao sistema de saúde e educação pública",
+        "origem": "corpo",
+        "comparacao": "Distingue necessidade durante estada, rede e eventual copagamento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/sns-portugal-cartao-europeu-seguro-doenca",
+        "secao": "Que cuidados o CESD cobre numa viagem?",
+        "resposta": "cuidados clinicamente necessários durante uma estada temporária",
+        "condicao": "nas condições e aos custos aplicáveis às pessoas cobertas nesse país",
+        "passo": "confirme se está integrada no sistema que o aceita",
+        "fonte": {
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_pt",
+          "referencia": "Comissão Europeia — Cartão Europeu de Seguro de Doença"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue necessidade durante estada, rede e eventual copagamento.",
+        "diferencial": "As regras locais podem prever copagamentos"
+      },
+      {
+        "id": "l9-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "l9-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "l9-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "l9-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "l9-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "l9-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "l9-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "l9-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "l9-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "l9-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cidadão português SNS CESD Brasil residência viagem temporária",
+      "url_alternativa": "https://www.gov.pt/guias/cartao-europeu-de-seguro-de-doenca",
+      "comparacao_final": "O concorrente indica acesso ao SNS e a Justiça explica o CESD. O guia parte do Estado competente e distingue número, inscrição, cuidados temporários, S1, tratamento programado e CDAM.",
+      "ganhos": [
+        "l9-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/manter-nacionalidade-portuguesa-documentos-validade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Conservação da nacionalidade e validade dos documentos."
+    },
+    "pontos": [
+      {
+        "id": "l10-1",
+        "pergunta": "Preciso morar em Portugal para continuar português?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "corpo",
+        "comparacao": "Separa a residência como condição de aquisição da morada depois da cidadania.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/manter-nacionalidade-portuguesa-documentos-validade",
+        "secao": "Preciso morar em Portugal para continuar português?",
+        "resposta": "viver no estrangeiro não é causa de perda por si só",
+        "condicao": "Uma vez atribuída ou adquirida a nacionalidade",
+        "passo": "verifique a atualização do Cartão de Cidadão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+          "referencia": "Lei da Nacionalidade, arts. 6.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa a residência como condição de aquisição da morada depois da cidadania.",
+        "diferencial": "A Lei da Nacionalidade trata a residência como condição de determinadas vias de aquisição"
+      },
+      {
+        "id": "l10-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "l10-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "l10-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "l10-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "l10-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "l10-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "l10-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "l10-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "l10-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "l10-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "manter cidadania portuguesa passaporte caducado morar Brasil",
+      "url_alternativa": "https://www.gov.pt/guias/ir-viver-para-o-estrangeiro",
+      "comparacao_final": "O concorrente aborda perda no roteiro de benefícios. O guia distingue caducidade, residência, retificação, prova no assento e decisão formal.",
+      "ganhos": [
+        "l10-1"
+      ]
+    }
+  }
+]
