@@ -142,11 +142,11 @@ Os cinco guias foram integrados na main pelo [PR #154](https://github.com/souzal
 
 ## L6–L10 · Direitos e conservação da nacionalidade
 
-Os cinco guias estão validados localmente, com ligação a partir de A12. O [relatório](planejamento/DIREITOS-CIDADAO-RELATORIO.md) e a [revisão](planejamento/DIREITOS-CIDADAO-REVISAO.json) registam as contagens, os dois SIM para cada intenção e os comandos de reprodução.
+Os cinco guias foram integrados na main pelo [PR #155](https://github.com/souzalrns/viannalegal-site/pull/155), commit `903bafb2afcf91efd6dbe6073ef6e8ca8f507636`. A árvore integrada coincide com a validada localmente. Os checks do Vercel ficaram com falha por quota. A12 liga aos cinco guias. O [relatório](planejamento/DIREITOS-CIDADAO-RELATORIO.md) e a [revisão](planejamento/DIREITOS-CIDADAO-REVISAO.json) registam as contagens, os dois SIM para cada intenção e os comandos de reprodução.
 
 ## Próximo bloco exato
 
-Executar **L11–L12**, seguindo o catálogo e o blueprint. Conferir os guias existentes antes de criar rotas, atualizar as ligações em A12 quando pertinente e agrupar as entregas validadas para preservar a quota do Vercel. Depois seguir para M.
+Executar **L11–L12**, seguindo o catálogo e o blueprint. Conferir os guias existentes antes de criar rotas, atualizar as ligações em A12 quando pertinente e agrupar as entregas validadas para preservar a quota do Vercel. Depois seguir para M. Há rascunhos locais de L11 (`renovar-documentos-portugueses-no-brasil`) e L12 (`mudar-para-portugal-depois-da-cidadania`) na branch `editorial/lote-mudanca-portugal`. Completar a pesquisa por intenção, as metas de 1400 e 2200 palavras, o cotejo, as ligações em A12 e as validações antes do envio remoto.
 
 ### Fontes e pendências jurídicas
 
