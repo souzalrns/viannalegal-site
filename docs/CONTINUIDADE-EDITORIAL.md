@@ -140,11 +140,13 @@ O [PR #152](https://github.com/souzalrns/viannalegal-site/pull/152) foi integrad
 
 Os cinco guias foram integrados na main pelo [PR #154](https://github.com/souzalrns/viannalegal-site/pull/154), commit `0fa532ddf5228b1b5aff03079ed45ca7b8032baf`. As duas verificações do Vercel e a verificação de comentários passaram. O [relatório](planejamento/DOCUMENTOS-POS-APROVACAO-RELATORIO.md) e a [revisão](planejamento/DOCUMENTOS-POS-APROVACAO-REVISAO.json) registam as metas e as evidências. A validade de cinco anos, as taxas e a entrega foram conferidas nas fontes oficiais para as dúvidas 105 e 111.
 
+## L6–L10 · Direitos e conservação da nacionalidade
+
+Os cinco guias estão validados localmente, com ligação a partir de A12. O [relatório](planejamento/DIREITOS-CIDADAO-RELATORIO.md) e a [revisão](planejamento/DIREITOS-CIDADAO-REVISAO.json) registam as contagens, os dois SIM para cada intenção e os comandos de reprodução.
+
 ## Próximo bloco exato
 
-Concluir L6–L10 e agrupar os próximos blocos validados antes do envio remoto para conservar a quota do Vercel. Para L1–L5, usar `DOCUMENTOS-POS-APROVACAO-ESTRUTURA.csv`, `DOCUMENTOS-POS-APROVACAO-MAPA-COTEJO.csv` e `DOCUMENTOS-POS-APROVACAO-REVISAO.json`, com as cinco rotas do relatório e A12 no Playwright.
-
-O próximo bloco editorial é **L6–L10**. Verificar voto (Portugal e União Europeia), residência e trabalho na União, estudos, acesso a saúde e conservação da nacionalidade. Conciliar cada destino com A12 e com os guias existentes. Depois executar L11–L12 e os restantes blocos por intenção previstos no catálogo.
+Executar **L11–L12**, seguindo o catálogo e o blueprint. Conferir os guias existentes antes de criar rotas, atualizar as ligações em A12 quando pertinente e agrupar as entregas validadas para preservar a quota do Vercel. Depois seguir para M.
 
 ### Fontes e pendências jurídicas
 
@@ -209,6 +211,4 @@ Para K1–K5, usar `INDEFERIMENTOS-OPOSICAO-ESTRUTURA.csv`, `INDEFERIMENTOS-OPOS
 
 Para K6–K10, usar `PERDA-SUSPENSAO-ESTRUTURA.csv`, `PERDA-SUSPENSAO-MAPA-COTEJO.csv` e `PERDA-SUSPENSAO-REVISAO.json`. Build 148/148. No Playwright, indicar os cinco destinos e os guias de reaquisição, nulidade e antecedentes. Capturas em `/workspace/shared/downloads/viannalegal-perda-suspensao`.
 
-L6–L10 está em redação local na branch `editorial/lote-direitos-cidadao`. Há um rascunho inicial com fontes oficiais em cada uma das cinco rotas. Faltam profundidade, metas individuais, cotejo, build final e Playwright. A12 será o ponto de entrada para os guias especializados.
-
-O levantamento da Cidadania e Visto começou pelos guias [pós-aprovação](https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada), [processo geral](https://www.cidadaniaevisto.com.br/blog/como-funciona-o-processo-de-cidadania-portuguesa) e [estudo em Portugal](https://www.cidadaniaevisto.com.br/blog/as-vantagens-de-estudar-em-portugal). O cotejo por intenção ainda precisa de concorrentes específicos, incluindo eleitorado externo, trabalhadores móveis e os casos de estudo com diploma brasileiro. Em L9, distinguir SNS, estada temporária, mudança de residência e tratamento programado. Em L10, remeter para K6–K8 quando houver ato de perda ou de nulidade.
+Para L6–L10, usar `DIREITOS-CIDADAO-ESTRUTURA.csv`, `DIREITOS-CIDADAO-MAPA-COTEJO.csv` e `DIREITOS-CIDADAO-REVISAO.json`. Build 157/157. O Playwright cobre as cinco rotas e A12. Capturas em `/workspace/shared/downloads/viannalegal-direitos-cidadao`.

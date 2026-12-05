@@ -154,11 +154,11 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | L3 | Inscrição consular: o que é e quando fazer | 1500 | P1 | 1 · Brasil, triagem inicial | Novo guia de inscrição única, transferência, atualização e certificado. |
 | L4 | Mudança de nome depois da aprovação | 1500 | P2 | 1 · Brasil, triagem inicial | Novo guia sobre alteração de nome, registo e atualização de identificação. |
 | L5 | Transmissão da nacionalidade aos filhos | 2000 | P1 | 1 · Brasil, triagem inicial | Novo guia de transmissão com hipóteses por data, fundamento e filiação. |
-| L6 | Votar em Portugal e nas eleições europeias | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L7 | Trabalhar e viver na União Europeia com a cidadania portuguesa | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L8 | Estudar na Europa com a cidadania portuguesa | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L9 | Saúde em Portugal e cartão europeu de seguro de doença | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| L10 | Manter a cidadania ativa: o que a lei exige | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| L6 | Votar em Portugal e nas eleições europeias | 1400 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1425 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
+| L7 | Trabalhar e viver na União Europeia com a cidadania portuguesa | 2000 | P1 | 1 · Brasil, triagem inicial | Guia concluído e validado · 2010 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
+| L8 | Estudar na Europa com a cidadania portuguesa | 1800 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1802 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
+| L9 | Saúde em Portugal e cartão europeu de seguro de doença | 1800 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1809 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
+| L10 | Manter a cidadania ativa: o que a lei exige | 1200 | P2 | 1 · Brasil, triagem inicial | Guia concluído e validado · 1210 palavras. [Evidências](DIREITOS-CIDADAO-RELATORIO.md). |
 | L11 | Documentos portugueses depois da aprovação: o que renovar e quando | 1400 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | L12 | Mudar-se para Portugal depois da aprovação: primeiros passos | 2200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M1 | Dupla nacionalidade Brasil e Portugal: o que muda | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
