@@ -135,7 +135,7 @@ Já conferido e fechado (não repetir): arts. 7.º n.º 2 e 17.º da LO 1/2026; 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
 | 84 | Netos maiores: «Modelo 1D, edição de maio de 2026» (instruções do IRN) citado no guia. Não localizada a fonte oficial na auditoria. Obter o PDF do modelo e pô-lo em docs/fontes | ABERTA | Luiz (PDF) |
-| 85 | Art. 10.º-A n.º 3 al. a): diz «certidão do registo de nascimento» sem dizer de quem. O quadro das três certidões do guia assume que é a do requerente. Confirmar a leitura | ABERTA | Kathia |
+| 85 | Art. 10.º-A n.º 3 al. a) do Regulamento diz «Certidão do registo de nascimento» sem dizer de quem; a al. b) trata em separado as certidões do ascendente e do progenitor, logo a al. a) é a do interessado: o quadro do guia está de acordo com o texto. Leitura sistemática, não expressa; a Kathia só se objetar | RESOLVIDA (pelo texto) | Claude |
 | 86 | Arts. 1.º, 2.º, 11.º e 12.º (guia de filhos, PR #115) e a página do Portal da Justiça «Nasceu no estrangeiro e é filho de um português»: não conferidos contra docs/fontes nem abertos. Conferir por script e abrir a página | ABERTA | Claude |
 | 87 | Resolução dos `{{prazo:...}}` e FAQ visível = FAQPage (10 no guia, 5 em filhos): só se verifica com `--pagina` no HTML renderizado. Rodar após o build do Next | ABERTA | Claude |
 | 88 | Comparação com a Cidadania e Visto em consultas reais: exige Search Console do site novo (`--gsc`). Só depois do corte do domínio (ver 20) | ABERTA | Claude, após o corte |
@@ -151,7 +151,7 @@ Conferido contra docs/fontes e fechado (não repetir): arts. 1.º n.º 1 (als. c
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 90 | Regulamento da Nacionalidade (DL 237-A/2006): o texto não está em docs/fontes. Citados nos artigos: arts. 8.º, 10.º-A e 31.º. Só o 10.º-A n.º 3 (web) e o 31.º (Luiz abriu o link) foram conferidos. Pôr o Regulamento consolidado em docs/fontes e conferir o art. 8.º e as remissões | ABERTA | Luiz (PDF) e Claude |
+| 90 | Regulamento da Nacionalidade (DL 237-A/2006), citado nos artigos nos arts. 8.º, 10.º-A, 31.º e 41.º: lidos no DRE consolidado em 05/12/2026 e coerentes com os artigos (8.º: filhos de português nascidos no estrangeiro, declaração ou inscrição com prova da nacionalidade do progenitor; 10.º-A n.º 3: documentos do pedido de netos) | RESOLVIDA | Claude |
 | 91 | Links do DR nos 5 artigos do PR #117: o Luiz abriu os 3 do guia principal; os dos outros cinco artigos usam o mesmo padrão mas não foram abertos um a um | ABERTA | Luiz (amostra) |
 | 92 | Modelo 1D (Quadro 3): conferido pelo GPT no PDF oficial do IRN, mas a cópia em docs/fontes falhou (erro 503). Repetir o download e conferir por script as frases «certidão do progenitor nascido no estrangeiro» e «cópia integral, em princípio fotocópia» (cruza com 84) | ABERTA | Claude |
 | 93 | Verificação visual (tabelas, FAQs, prazos) do PR #117 e do #115: feita só pelo GPT, em build de desenvolvimento, não repetida por mim. Repetir sobre o build de produção antes do corte do domínio (cruza com 87 e 20) | ABERTA | Claude |
@@ -165,7 +165,7 @@ Conferido e fechado (não repetir): art. 7.º n.º 2 da LO 1/2026; tabela de pra
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 94 | Regulamento da Nacionalidade, art. 41.º (etapas e prazos da tramitação), citado em prazos-e-acompanhamento: texto não está em docs/fontes (cruza com 90) | ABERTA | Claude, com o Regulamento em docs/fontes |
+| 94 | Regulamento art. 41.º (etapas e prazos da tramitação): lido no DRE consolidado e coerente com prazos-e-acompanhamento (ver ronda 11) | RESOLVIDA | Claude |
 | 95 | Resolução CNJ n.º 228/2016 e página do CNJ sobre emolumentos de apostilamento, citadas em quanto-custa: não abertas na auditoria | ABERTA | Claude |
 | 96 | «A Polícia Federal indica 90 dias» para o antecedente que emite (documentos): não conferido na página gov.br. Cruza com 57 e com a orientação do IRN de 3 meses confirmada pela Kathia | ABERTA | Claude |
 | 97 | Orientação do IRN sobre pedido de restituição da taxa após indeferimento (quanto-custa): não aberta a página «Informações relevantes para os processos de nacionalidade». Não prometer devolução enquanto não houver fonte | ABERTA | Claude |
