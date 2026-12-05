@@ -275,3 +275,18 @@ Método: extração por script de todos os valores em euros, prazos, remissões 
 |---|---|---|
 | G8-JUR-01 | Em G8, como está a ser certificada a residência ao abrigo de autorizações provisórias emitidas no procedimento de reconhecimento do estatuto de apátrida e anteriores à decisão final? A Lei n.º 47/2026 distingue a autorização provisória do título após reconhecimento. | A confirmar na instrução aplicável quando a contagem depende destes intervalos. |
 | G9-JUR-01 | Em G9, qual peça acompanha a promoção do Ministério Público quando a medida definitiva é administrativa? O art. 6.º, n.º 4, contempla decisão judicial ou administrativa e o art. 20.º-A do regulamento publicado menciona certidão da decisão judicial transitada. | A confirmar no serviço competente. |
+
+## Ronda 10 — mapa de cobertura da auditoria do Claude (05/12/2026)
+
+Base: 142 .mdx em next-app/content na main (a 05/12/2026, após o #155). Cobertura por nível:
+
+| Nível | Ficheiros | O que foi feito | O que falta |
+|---|---|---|---|
+| **A. Integral** (conferido artigo a artigo contra docs/fontes, com remissões ao Regulamento pela web) | 6: guia «Como tirar a cidadania» (3 lacunas e fontes), netos (O que a lei exige), casamento/união de facto, naturalização por residência, filhos nascidos em Portugal, filho vs neto | Remissões à LO 1/2026, RERN, art. 10.º-A, EC 131/2023, Portaria 344/2023, art. 14.º | Regulamento da Nacionalidade (arts. 8.º e 41.º) e Modelo 1D (dúvidas 90 e 92) |
+| **B. Parcial** (só alguns artigos/valores conferidos) | 6: filhos de portugueses (#115), lei anotada (A9), quem mora no Brasil (A10), quanto custa, prazos e acompanhamento, lista de documentos | Art. 7.º, 14.º, 17.º, 1.º n.º 3, 6.º n.os 7 e 8, taxas RERN, apostila MG | Arts. 1.º, 2.º, 11.º, 12.º (filhos); Portaria 344/2023 e gov.pt (A10); CNJ 228/2016, PF 90 dias, restituição IRN, apostila RJ (dúvidas 86, 95 a 97, 99, 100, 102) |
+| **C. Só automática** (higiene, promessas, chaves de prazo, tsc, varredura cruzada de € e advogado) | 64 | 0 links sem destino, 0 promessas, 0 «RG com menos de 10 anos», todas as chaves `{{prazo}}` existem | Leitura jurídica artigo a artigo (dúvida 103) |
+| **D. Higiene a 05/12** (lotes #141 a #155: prazos e transição, indeferimentos, provas de naturalização, direitos pós-nacionalidade) | 47 | Higiene rodada hoje: 0 links sem destino, 0 promessas, chaves `{{prazo}}` ok | Leitura jurídica; 11 destes (L6 a L10, após o #152) nunca foram lidos por mim |
+| **E. Antigos** (não alterados pelo GPT) | 23 | Só a varredura cruzada de valores, prazos e advogado | Leitura; achados 107 a 111 (perguntas finais, CPLP, atribuição × aquisição) |
+
+Ressalvas: os níveis C e D só garantem forma (links, promessas, chaves), não correção jurídica. Não repeti a verificação visual (tabelas, FAQs em computador e telemóvel) feita pelo GPT (dúvida 93). Fora do âmbito deste mapa: calculadora, quiz e validar_casamento.py (dúvidas 102 e 104).
+
