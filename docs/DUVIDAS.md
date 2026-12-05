@@ -290,3 +290,41 @@ Base: 142 .mdx em next-app/content na main (a 05/12/2026, após o #155). Cobertu
 
 Ressalvas: os níveis C e D só garantem forma (links, promessas, chaves), não correção jurídica. Não repeti a verificação visual (tabelas, FAQs em computador e telemóvel) feita pelo GPT (dúvida 93). Fora do âmbito deste mapa: calculadora, quiz e validar_casamento.py (dúvidas 102 e 104).
 
+
+## Ronda 11 — conferência mecânica dos 134 artigos (05/12/2026)
+
+Ferramenta nova: `scripts/cotejo/conferir_artigos.py` (sem custo de tokens). Lê a Lei da Nacionalidade republicada (anexo da LO 1/2026, em docs/fontes) e o RERN, e confere em todos os .mdx: artigo, n.º e alínea citados, e valores em euros. Resultado em `docs/conferencia/achados.csv` (cada achado traz o trecho do artigo).
+
+Conferido e fechado (não repetir):
+- 1.293 citações da Lei da Nacionalidade: todos os artigos citados existem na republicação; 0 n.º e 0 alíneas inexistentes quando o diploma é a Lei.
+- RERN art. 10.º n.º 1 (atos gratuitos): as 13 alíneas citadas (a, b, f, g, h, l, t...) existem e dizem o que os artigos dizem.
+- RERN art. 18.º, itens 5 (€100) e 5.1 (€40): conferidos no texto (linhas 901-902 de docs/fontes/rern...txt).
+- Renúncia à nacionalidade (€150): RERN, item 2.3.1.
+- Passaporte (dúvida 111): gov.pt, Portaria 361/2023. Portugal, Madeira, São Miguel e Terceira €65/€85/€95 (+€10 em casa); resto do mundo, onde o Brasil entra, €75/€110/€120 (+€30 em casa; €105 normal com envio). Prazos 5/4/3 dias úteis fora; 5/2/1 dentro. Bate com o artigo.
+- Cartão de Cidadão (dúvida 111): eportugal.gov.pt, Portaria 291/2017. Portugal €15/€18 e urgente €30/€33; estrangeiro €20/€23 e urgente €45/€48. Bate com o artigo.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 112 | RESOLVIDA (link do Luiz, 05/12/2026). Regulamento da Nacionalidade lido no DRE. A página «Modificações» do DL 237-A/2006 lista 13 modificações e a mais recente é o Acórdão do TC 522/2025 (23/07/2025); não há alteração de 2026. O decreto-lei aprovado em Conselho de Ministros a 29/10/2026 não está publicado no DRE: o texto consolidado que li é o vigente. Conferido nele: art. 27.º n.os 2 a 4 (indeferimento liminar em 30 dias e notificação), art. 30.º-B (consolidação, 10 anos, 18 meses para menores), art. 30.º-C (averbamento), art. 24.º n.º 5 (documento do departamento competente). Reabrir só quando o DRE listar o novo diploma: então reconferir a numeração dos arts. 18.º, 20.º-A, 24.º, 27.º e 30.º-B/C | RESOLVIDA | — (monitorizar a página «Modificações») |
+| 113 | RESOLVIDA. «Art. 24.º n.º 5» do artigo do passaporte é do Decreto-Lei 83/2000 (regime do passaporte), não do Regulamento: o novo passaporte faz-se contra entrega do anterior, salvo vistos que justifiquem conservá-lo. Bate com o texto. «Art. 3.º n.º 5» dos artigos de pedido online é da Portaria 344/2023: originais estrangeiros de pedidos de atribuição remetidos por correio em 5 dias. Bate com o texto | RESOLVIDA | — |
+| 114 | 140 prazos escritos à mão ("36 meses", "5 anos") não têm tabela de referência; os de `{{prazo:...}}` vêm de prazos-data.ts. Conferir na leitura jurídica | ABERTA | Claude |
+| 115 | RESOLVIDA (links do Luiz, 05/12/2026). DL 83/2000, art. 24.º n.º 1, consolidado no DRE (última alteração: Lei 52/2025, de 07/04/2025, sobre passaporte especial, sem mexer na validade): «cinco anos». A página da Justiça (atualizada em 23/11/2026) confirma os preços de Portugal (€65/€85/€95, +€10 em casa; passageiro frequente €100/€120/€130) e não indica validade. O artigo do passaporte já diz cinco anos e trata os dez anos só como objetivo do grupo de trabalho (Despacho 14284/2024): correto, sem alteração | RESOLVIDA | — |
+
+## Ronda 12 — onda 1 (indeferimento e recurso), leitura integral com fonte (05/12/2026)
+
+Lidos na íntegra e conferidos frase a frase contra o DRE e docs/fontes: `como-recorrer-indeferimento-nacionalidade-portuguesa` e `por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer`. Resultado: nenhum erro encontrado; nenhuma alteração ao texto.
+
+Conferido e fechado (não repetir):
+- Regulamento art. 61.º n.º 1 (um ano; exceto impugnação do indeferimento liminar) e n.º 2 (remete para o CPTA); art. 62.º (ação administrativa); art. 63.º (cancelamento ou retificação do registo).
+- Regulamento art. 27.º n.os 2 a 4 (indeferimento liminar em 30 dias; notificação com 30 dias para pronúncia; decisão fundamentada); art. 32.º n.os 3 a 5 (fundamentos liminares das declarações, pronúncia em 30 dias, sem efeitos); art. 41.º n.º 1 al. a) (suprir deficiências em 30 dias), n.º 3 (30 dias para pronúncia) e n.º 7 (carta registada presume-se recebida no 3.º dia útil).
+- CPA art. 191.º n.º 3 (reclamação em 15 dias) e art. 193.º n.º 2 (recurso hierárquico necessário em 30 dias; facultativo no prazo da impugnação contenciosa).
+- CPTA art. 58.º n.º 1 (atos nulos sem prazo; anuláveis: 3 meses para particulares, 1 ano para o MP); art. 59.º (início dos prazos).
+- Lei da Nacionalidade art. 6.º n.º 1 («no momento do pedido»), n.º 1 f) e n.º 11 (pena efetiva superior a 3 anos). Lei art. 10.º n.º 1 (oposição pelo MP em dois anos do registo): os dois artigos de oposição dizem isto e a transição para a redação anterior.
+- Aviso: o Regulamento art. 56.º n.º 1 ainda diz «um ano» para a oposição e não foi adaptado à Lei (que diz dois anos); os artigos seguem a Lei, correto.
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 116 | CPA arts. 185.º, 190.º, 192.º, 87.º e 88.º (dilação), CPTA art. 11.º e CPC art. 40.º lidos no DRE consolidado em 05/12/2026 e coerentes com os artigos do site (reclamação 15 dias/decisão 30 dias; dilação de 30 dias para residentes fora da Europa, art. 88.º n.º 1 c); mandatário obrigatório). CPA art. 198.º (texto enviado pelo Luiz): recurso hierárquico decidido em 30 dias, até 60 com nova instrução; silêncio permite impugnar (n.º 4); em vigor para procedimentos iniciados após 01/12/2020 | RESOLVIDA | Claude |
+| 117 | Regulamento art. 56.º n.º 1 («um ano») e Lei art. 10.º n.º 1 («dois anos»): confirmar com a Kathia qual a leitura aplicada pelo IRN/tribunais até o Regulamento ser alterado. Os artigos seguem a Lei | ABERTA | Kathia |
+
+**Ponto de retoma da onda 1** (ainda por ler na íntegra, por esta ordem): retificar-registo-civil-portugues; ausencias-portugal-residencia-legal-nacionalidade; cidadania-portuguesa-para-quem-tem-processo-parado-ha-anos; oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10; oposicao-nacionalidade-portuguesa-casamento; novo-pedido-nacionalidade-depois-indeferimento; prazo-de-validade-dos-documentos-na-cidadania-portuguesa. Fonte: DRE consolidado do Regulamento (https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-, abre no Chrome); método: ler o artigo, extrair cada remissão e prazo, abrir a norma, anotar «conferido» ou dúvida.
