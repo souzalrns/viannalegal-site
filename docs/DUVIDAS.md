@@ -386,3 +386,12 @@ Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações
 | 131 | Decreto-lei regulamentar aprovado a 29/10/2026: confirmar se já foi publicado no DR (última verificação nesta ronda: só o comunicado do Conselho de Ministros; sem publicação localizada). Atualizar `lei-organica-1-2026-...-o-que-mudou`. | ABERTA | Técnico (semanal) |
 
 Ponto de retoma: Onda 4 = restantes artigos de oposição (arts. 9.º/10.º), resto do tema pedidos pendentes e `uniao-estavel-brasileira-nacionalidade-portuguesa` (dúvida 123).
+
+## Ronda 20 · Onda 4, artigos 1 a 4 (06/12/2026)
+
+| N.º | Dúvida | Estado | Quem decide |
+|---|---|---|---|
+| 133 | Deliberação do Conselho Diretivo do IRN de 20/05/2026 (urgência): a ligação usada em `pedido-de-urgencia-no-irn-quando-e-possivel` e `urgencia-nacionalidade-portuguesa-75-anos` devolve «Document not found» (com e sem .pdf, 06/12/2026). Os pontos citados (2 al. h, 7, 75 anos, «dano grave e irreparável») não foram conferidos no texto oficial; só fontes secundárias confirmam a data e a existência dos 75 anos. Precisa do PDF da deliberação ou de nova ligação. | ABERTA | Luiz (PDF) |
+| 134 | `uniao-estavel-brasileira`: a dúvida 123 mantém-se. O acórdão STJ 924/22.4YRLSB.S1 mostra uma sentença brasileira confirmada em Portugal, mas não diz que a revisão é obrigatória para o art. 3.º n.º 3. A frase «prática confirmada» (atribuída à Kathia) foi retirada do site. | ABERTA | Kathia (ronda final) |
+
+Ponto de retoma: Onda 4 continua com `urgencia-nacionalidade-portuguesa-75-anos`, `como-acelerar-processo-nacionalidade-portuguesa`, `quanto-tempo-demora-nacionalidade-portuguesa-casamento`, `consolidacao-nacionalidade-portuguesa-dez-anos`, `presenca-pessoal-consulado-nacionalidade-portuguesa`, `atualizar-morada-contactos-processo-nacionalidade` (os dois de urgência dependem da dúvida 133).
