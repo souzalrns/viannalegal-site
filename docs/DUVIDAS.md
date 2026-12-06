@@ -345,7 +345,7 @@ Lidos e conferidos: `nacionalidade-casamento-seis-anos-filhos-comuns` e `cidadan
 |---|---|---|---|
 | 123 | Sentença brasileira de reconhecimento de união estável: nenhuma norma de docs/fontes diz se, para o art. 3.º n.º 3 da Lei e o art. 14.º n.º 4 do Regulamento (que pedem «certidão da sentença judicial»), a decisão estrangeira tem de ser revista e confirmada em Portugal. A linha da tabela deixou de o afirmar; mantém-se a pergunta condicional («confirme se a decisão estrangeira precisa de ser reconhecida»). Ligada ao artigo uniao-estavel-brasileira-nacionalidade-portuguesa, que repete a ideia 7 vezes e será lido numa onda seguinte | ABERTA | Claude (norma: CPC e prática do IRN) / Kathia |
 
-**Ponto de retoma atual (06/12/2026):** Onda 2 em curso, 5 de 10 lidos. Por ler: presuncao-criminal-nacionalidade-ministerio-publico, vinculo-efetivo-como-comprovar, responder-pedido-documentos-irn-nacionalidade, divorcio-durante-pedido-nacionalidade-portuguesa, lei-da-nacionalidade-anotada-artigos-principais. Ver docs/conferencia/ONDA-2.md.
+**Ponto de retoma atual (06/12/2026):** Onda 2 em curso, 9 de 10 lidos (ver Ronda 17). Por ler: lei-da-nacionalidade-anotada-artigos-principais. Ver docs/conferencia/ONDA-2.md.
 
 ## Ronda 16 · Dependabot e corte do domínio (06/12/2026)
 
@@ -354,3 +354,15 @@ Lidos e conferidos: `nacionalidade-casamento-seis-anos-filhos-comuns` e `cidadan
 | 89 | Alertas do Dependabot. Depois do merge do Luiz, `npm audit` sobre `package-lock.json` (raiz) e `next-app/package-lock.json`: 0 vulnerabilidades (0 baixas, 0 moderadas, 0 altas, 0 críticas); sem PRs abertos. Esta sessão continua sem acesso à API de alertas (403), por isso a contagem da aba Segurança do GitHub não foi vista | RESOLVIDA (por `npm audit`) | Claude |
 | 125 | Corte do domínio, verificação de SEO (06/12/2026). Domínio `viannalegal.com.br` e `www` estão no projeto Vercel `viannalegal-site` (Vite); o Next está no projeto `viannalegal-site-ht7m`. Conferido: o sitemap novo usa o mesmo domínio (canónico não muda); os 100 URLs do `public/sitemap.xml` antigo têm página ou 301 no Next, exceto `/blog/bisnetos-via1-vs-via2-cidadania-portuguesa` (404 ao vivo, regra comentada desde 29/08/2026 à espera da revisão da Kathia sobre Via1/Via2, texto entretanto removido): 301 para `/cidadania-portuguesa/bisnetos` adicionado. O PDF do checklist no site atual devolve a página inicial (HTML), por isso o 301 para `/documentos` não perde nada. `/informacoes-legais` (noindex) não existe no Next: sem impacto de posicionamento. Mesmo GA4 (G-HLQ0ZPK4BP), mesma chave Web3Forms no código, sem variáveis de ambiente a migrar. O redirect `www` para o apex (hoje no `vercel.json` antigo) tem de ser recriado nas definições de domínios do projeto novo | EM CURSO | Claude |
 
+## Ronda 17 · Onda 2, artigos 6 a 9 (06/12/2026)
+
+Lidos e conferidos: presuncao-criminal-nacionalidade-ministerio-publico, vinculo-efetivo-como-comprovar, responder-pedido-documentos-irn-nacionalidade, divorcio-durante-pedido-nacionalidade-portuguesa (detalhe em docs/conferencia/ONDA-2.md).
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 126 | divorcio-durante-pedido: o artigo assentava num «acórdão do TCAS, proc. 13069/16, de 07/04/2016». O link do DRE não existe e o processo não foi encontrado; saiu do artigo. A lei (art. 3.º n.º 1) só exige declaração «na constância do casamento» e não regula o divórcio posterior à declaração. Falta: (a) o acórdão verificado (dgsi.pt), se existir; (b) a prática do IRN quando o casamento se dissolve com o pedido pendente. | ABERTA | Luiz (acórdão) · Kathia (prática do IRN, ronda final) |
+| 127 | vinculo-efetivo: o Regulamento da Nacionalidade (DRE consolidado) art. 10.º-A n.º 2 ainda define a ligação efetiva do neto com o texto de 2022 (língua, sem condenação a 3 anos ou mais, sem perigo de terrorismo), enquanto a Lei art. 1.º n.º 3 remete agora para as alíneas c) a h) do art. 6.º n.º 1. Qual a lista de documentos que o IRN exige na prática para o neto, e se o Regulamento já foi ou vai ser adaptado, não está nas fontes. O artigo diz só o que as duas normas dizem. | ABERTA | Kathia (ronda final) |
+
+Fechado nesta ronda: o acórdão do TC n.º 1133/2025 é a fiscalização preventiva do Decreto n.º 17/XVII (não trata de alteração do registo criminal na pendência); a frase foi retirada de presuncao-criminal.
+
+**Ponto de retoma atual (06/12/2026):** Onda 2, 9 de 10 lidos. Por ler: lei-da-nacionalidade-anotada-artigos-principais (38 KB; ler por artigo). Depois, ondas por tema (oposição arts. 9.º e 10.º; restantes de pedidos pendentes) e o artigo uniao-estavel-brasileira (dúvida 123). O corte do domínio (125) fica em pausa a pedido do Luiz até acabar a revisão.

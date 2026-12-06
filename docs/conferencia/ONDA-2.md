@@ -1,6 +1,6 @@
 # Onda 2 — indeferimento, oposição e pedidos pendentes a 19/05/2026
 
-Estado: **5 de 10 lidos** (3 e 4 desta sessão; os dois de indeferimento já tinham sido lidos frase a frase na ronda 12 do DUVIDAS.md, 05/12/2026, e não se repetem). Esta onda parte do ramo da Onda 1 (PR #163, ainda por mergear).
+Estado: **9 de 10 lidos** (artigos 4 a 9 em 06/12/2026; os dois de indeferimento já tinham sido lidos frase a frase na ronda 12 do DUVIDAS.md, 05/12/2026, e não se repetem). Esta onda parte do ramo da Onda 1 (PR #163, ainda por mergear).
 
 ## 1. pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica — LIDO, 2 correções
 
@@ -47,7 +47,35 @@ Alterações:
 - Frase do art. 9.º n.º 2 («mantém possíveis os fundamentos») reescrita como na lei («não há oposição, exceto…»).
 FAQ: schema vem do corpo visível (4 perguntas, coincide).
 
+## 6. presuncao-criminal-nacionalidade-ministerio-publico — LIDO, 3 correções
+
+Conferido (docs/fontes, LO 1/2026 republicada): art. 6.º n.º 1 f) (pena de prisão efetiva superior a 3 anos, categorias de crimes, trânsito em julgado), n.os 14 (presunção ilidível, apreciação do Ministério Público, as seis alíneas de ponderação), 15 (ação judicial para afastar o efeito impeditivo) e 16 (suspensão da instrução desde o pedido de apreciação até à pronúncia ou ao fim do processo judicial); art. 9.º n.º 1 a) (remete para as alíneas c) a i) do n.º 1 do art. 6.º); LO 1/2026 art. 7.º n.º 2 (procedimentos pendentes: redação anterior).
+
+Alterações:
+- Retirada a frase que atribuía ao Acórdão do TC n.º 1133/2025 uma análise de «alteração do registo na pendência». O acórdão (página do TC lida em 06/12/2026) é a fiscalização preventiva do Decreto n.º 17/XVII, não trata dessa matéria. Passou a remeter para o art. 7.º n.º 2 da LO 1/2026.
+- «Pedido por descendência»: a frase vaga sobre remissões passou a dizer o que a lei diz (art. 1.º n.º 1 d) e n.º 3, que pressupõe as alíneas c) a h) do n.º 1 do art. 6.º).
+- Art. 9.º n.º 1 a): indicadas as alíneas c) a i).
+FAQ: visível, 3 perguntas, `faq: []` (coincide).
+
+## 7. vinculo-efetivo-como-comprovar — LIDO, 1 correção (1 dúvida nova)
+
+Conferido: art. 1.º n.º 1 c) e d), n.º 3; art. 3.º; art. 6.º n.º 1 a) a i), n.os 6, 8, 10, 11; art. 9.º n.os 1 a) e 2; art. 10.º n.º 1 (dois anos); arts. 30.º e 31.º; LO 1/2026 arts. 7.º e 8.º; prazo {{prazo:netos}} (chave existe); ligações internas (existem).
+Alteração: a frase «a Lei não enumera um dossier de provas» ficou incompleta: o Regulamento da Nacionalidade (DRE consolidado, lido em 06/12/2026) tem o art. 10.º-A, n.º 3, com a lista de documentos do neto (certidões, certificados de registo criminal, prova da língua), e o n.º 2 ainda define a ligação efetiva com o texto de 2022. A frase passou a dizer isto (dúvida 127).
+FAQ: visível, 4 perguntas, `faq: []` (coincide).
+
+## 8. responder-pedido-documentos-irn-nacionalidade — LIDO, 1 acrescento
+
+Conferido: Regulamento art. 41.º n.º 1 a) (30 dias para suprir deficiências), n.º 3 (notificação dos fundamentos, 30 dias, modo de consulta do processo), n.º 4, n.º 7 (notificação por carta registada presume-se no 3.º dia útil); art. 27.º (tramitação da naturalização); Portal da Justiça «Pedido de nacionalidade por correio» (atualizado 09.11.2026): juntar documentos a processo existente por correio.
+Alteração: a frase «o art. 41.º menciona prazos de 30 dias» passou a indicar o n.º de cada prazo e a presunção de notificação do n.º 7. Sem FAQ (nem no schema nem visível).
+
+## 9. divorcio-durante-pedido-nacionalidade-portuguesa — LIDO, correção grande (1 dúvida nova)
+
+Conferido: Lei art. 3.º n.os 1 e 3 (e 4), art. 12.º (efeitos só a partir do registo), 12.º-A, 22.º; Regulamento art. 14.º n.º 4; Código Civil art. 1789.º (DRE consolidado: efeitos a partir do trânsito em julgado; retroagem à proposição da ação só nas relações patrimoniais; n.º 2 separação de facto); CPC arts. 978.º a 985.º (revisão e confirmação de decisões estrangeiras, DRE).
+Retirado: o «acórdão do TCAS, proc. 13069/16, de 7/4/2016» e tudo o que dele decorria (resumo do caso, resposta do FAQ, resposta da introdução, exemplo). A ligação do DRE devolve «A página não se encontra disponível» e o n.º de processo não aparece em nenhuma base consultada (o proc. 12891/16 da mesma data é outro assunto). Sem o acórdão verificado, o artigo diz o que a lei diz: art. 3.º n.º 1 exige declaração «na constância do casamento»; o efeito do divórcio posterior não está nesse artigo (dúvida 126).
+Também retirada a frase sobre as formas de assinatura no Portal da Justiça (página em manutenção, sem confirmação); ficou só o que foi conferido em 28/07/2026.
+FAQ: as 2 perguntas estavam só no frontmatter; passaram para a secção visível, `faq: []` (dúvida 119).
+
 ## Ponto de retoma da Onda 2
 
-Por ler, por esta ordem: presuncao-criminal-nacionalidade-ministerio-publico; vinculo-efetivo-como-comprovar; responder-pedido-documentos-irn-nacionalidade; divorcio-durante-pedido-nacionalidade-portuguesa; lei-da-nacionalidade-anotada-artigos-principais.
+Falta 1: lei-da-nacionalidade-anotada-artigos-principais (38 KB, o maior; ler em fatias por artigo). Depois da Onda 2: ondas por tema seguintes (oposição arts. 9.º e 10.º, restantes de pedidos pendentes) e o artigo uniao-estavel-brasileira-nacionalidade-portuguesa (dúvida 123).
 Método igual ao da Onda 1. Nos artigos que citam o IRN, abrir a notícia citada e conferir a frase.
