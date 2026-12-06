@@ -373,6 +373,16 @@ Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 128 | Via sefardita: a Lei (n.º 7 do art. 6.º) já consta como «[Revogado.]» na versão consolidada até à LO 1/2024 e o art. 5.º da LO 1/2026 volta a citá-lo; o Regulamento ainda tem o art. 24.º-A (descendentes de judeus sefarditas). As fontes do repositório não dizem o que sucede aos pedidos desta via ainda pendentes nem se o art. 24.º-A produz efeitos. O artigo diz só o que as normas dizem. A decidir com o artigo sobre sobrenomes sefarditas (planeamento N08). | ABERTA | Kathia (ronda final) |
+| 128 | Via sefardita: a Lei (n.º 7 do art. 6.º) já consta como «[Revogado.]» na versão consolidada até à LO 1/2024 e o art. 5.º da LO 1/2026 volta a citá-lo; o Regulamento ainda tem o art. 24.º-A (descendentes de judeus sefarditas). A página do IRN sobre pedidos submetidos online liga o n.º 7 aos sefarditas (citada no artigo). As fontes do repositório não dizem o que sucede aos pedidos desta via ainda pendentes nem se o art. 24.º-A produz efeitos. O artigo diz só o que as normas dizem. A decidir com o artigo sobre sobrenomes sefarditas (planeamento N08). | ABERTA | Kathia (ronda final) |
 
 **Ponto de retoma atual (06/12/2026):** Onda 2 concluída (10 de 10). Próximo: ondas por tema seguintes (oposição arts. 9.º e 10.º; restantes de pedidos pendentes a 19/05/2026) e o artigo uniao-estavel-brasileira-nacionalidade-portuguesa (dúvida 123). Corte do domínio (125) em pausa a pedido do Luiz.
+
+## Ronda 19 · Onda 3, artigos 1 a 10 (06/12/2026)
+
+| N.º | Dúvida | Estado | Quem decide |
+|---|---|---|---|
+| 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência foi retirada de `falecimento-conjuge-durante-nacionalidade-portuguesa` e de `divorcio-durante-pedido-nacionalidade-portuguesa`. A prática do IRN quando o cônjuge português falece antes do registo fica para a ronda final. | ABERTA | Kathia (ronda final) |
+| 130 | O Regulamento (art. 56.º n.º 5, versão consolidada consultada) ainda não reflete a LO 1/2026 e o Portal da Justiça lista hipóteses de ligação efetiva (ex.: casado há 6 anos) que não constam dessa versão. Confirmar quando o decreto-lei de 29/10/2026 for publicado. | ABERTA | Retoma após publicação |
+| 131 | Decreto-lei regulamentar aprovado a 29/10/2026: confirmar se já foi publicado no DR (última verificação nesta ronda: só o comunicado do Conselho de Ministros; sem publicação localizada). Atualizar `lei-organica-1-2026-...-o-que-mudou`. | ABERTA | Técnico (semanal) |
+
+Ponto de retoma: Onda 4 = restantes artigos de oposição (arts. 9.º/10.º), resto do tema pedidos pendentes e `uniao-estavel-brasileira-nacionalidade-portuguesa` (dúvida 123).

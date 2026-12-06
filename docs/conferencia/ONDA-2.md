@@ -81,7 +81,7 @@ Conferido: as 57 citações em bloco foram comparadas por script com docs/fontes
 
 Alterações:
 - Retificação: a frase dizia que «esclarece» a pena do n.º 11; passou a dizer o que corrige (de «igual ou superior a 2 anos» para «prisão efetiva superior a 3 anos»).
-- Sefarditas: a frase «a LO 1/2026 revogou o n.º 7 do art. 6.º, relativo à antiga via sefardita» não tinha fonte: a versão consolidada em docs/fontes (até à LO 1/2024) já mostra o n.º 7 como «[Revogado.]», e nenhuma fonte liga o n.º 7 aos sefarditas. Passou a dizer o que as fontes dizem (n.º 7 revogado; art. 5.º da LO 1/2026; art. 24.º-A do Regulamento ainda no texto consolidado). Dúvida 128.
+- Sefarditas: a frase «a LO 1/2026 revogou o n.º 7 do art. 6.º, relativo à antiga via sefardita» não tinha fonte: a versão consolidada em docs/fontes (até à LO 1/2024) já mostra o n.º 7 como «[Revogado.]», (o IRN, no balanço «1,5 milhões de pedidos em 5 anos», identifica o art. 6.º n.º 7 como o fundamento dos pedidos sefarditas; ligação conferida em 06/12/2026, ver Onda 3). Passou a dizer o que as fontes dizem (n.º 7 revogado; art. 5.º da LO 1/2026; art. 24.º-A do Regulamento ainda no texto consolidado). Dúvida 128.
 - Regulamento: o comunicado de 29/10 anuncia um decreto-lei que regulamenta a nova lei, não necessariamente a alteração do Regulamento; frase reescrita, com o prazo de 90 dias do art. 4.º da LO.
 - Data de verificação passou a 06/12/2026.
 
