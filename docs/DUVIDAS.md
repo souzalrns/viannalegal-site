@@ -334,3 +334,5 @@ Conferido e fechado (não repetir):
 
 
 **Ponto de retoma (Onda 1 concluída, 05/12/2026):** os 7 artigos da Onda 1 estão lidos na íntegra e o resultado está em docs/conferencia/ONDA-1.md. Próximo passo: Onda 2, por tema, 10 a 12 artigos de cada vez, começando por indeferimento, oposição (arts. 9.º e 10.º) e pedidos pendentes a 19/05/2026. Método: ler o artigo, extrair cada remissão e prazo (incluindo os escritos à mão), abrir a norma no texto de docs/fontes ou no DRE consolidado (Regulamento: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-, abre no Chrome), anotar «conferido» ou dúvida e alinhar o FAQ (dúvida 119).
+
+**Ponto de retoma atual (06/12/2026):** Onda 2 em curso, 1 de 10 lidos. Ver docs/conferencia/ONDA-2.md (lista e ordem do que falta).
