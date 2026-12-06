@@ -14,7 +14,7 @@ Conferido (texto em docs/fontes e páginas do IRN abertas em 06/12/2026):
 
 Alterações:
 - Retirada a frase de que «a norma de transição» tem uma disposição sobre a menção da nacionalidade dos progenitores nos assentos. O art. 7.º da LO 1/2026 só tem dois números. A regra sobre assentos é o art. 37.º da própria Lei 37/81, e refere-se à entrada em vigor da lei de 1981.
-- A orientação postal de 2022 passou a dizer o que a notícia diz, com a data, e a avisar que não trata do art. 7.º.
+- A orientação postal de 2022 passou a dizer o que a notícia diz, com a data, (sem a ressalva sobre o art. 7.º, que não fazia sentido num artigo sobre esse mesmo artigo).
 
 FAQ: schema vem do corpo visível (4 perguntas, coincide).
 
