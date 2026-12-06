@@ -345,7 +345,7 @@ Lidos e conferidos: `nacionalidade-casamento-seis-anos-filhos-comuns` e `cidadan
 |---|---|---|---|
 | 123 | Sentença brasileira de reconhecimento de união estável: nenhuma norma de docs/fontes diz se, para o art. 3.º n.º 3 da Lei e o art. 14.º n.º 4 do Regulamento (que pedem «certidão da sentença judicial»), a decisão estrangeira tem de ser revista e confirmada em Portugal. A linha da tabela deixou de o afirmar; mantém-se a pergunta condicional («confirme se a decisão estrangeira precisa de ser reconhecida»). Ligada ao artigo uniao-estavel-brasileira-nacionalidade-portuguesa, que repete a ideia 7 vezes e será lido numa onda seguinte | ABERTA | Claude (norma: CPC e prática do IRN) / Kathia |
 
-**Ponto de retoma atual (06/12/2026):** Onda 2 em curso, 9 de 10 lidos (ver Ronda 17). Por ler: lei-da-nacionalidade-anotada-artigos-principais. Ver docs/conferencia/ONDA-2.md.
+**Ponto de retoma atual (06/12/2026):** Onda 2 concluída, 10 de 10 lidos (ver Rondas 17 e 18). Ver docs/conferencia/ONDA-2.md.
 
 ## Ronda 16 · Dependabot e corte do domínio (06/12/2026)
 
@@ -365,4 +365,14 @@ Lidos e conferidos: presuncao-criminal-nacionalidade-ministerio-publico, vinculo
 
 Fechado nesta ronda: o acórdão do TC n.º 1133/2025 é a fiscalização preventiva do Decreto n.º 17/XVII (não trata de alteração do registo criminal na pendência); a frase foi retirada de presuncao-criminal.
 
-**Ponto de retoma atual (06/12/2026):** Onda 2, 9 de 10 lidos. Por ler: lei-da-nacionalidade-anotada-artigos-principais (38 KB; ler por artigo). Depois, ondas por tema (oposição arts. 9.º e 10.º; restantes de pedidos pendentes) e o artigo uniao-estavel-brasileira (dúvida 123). O corte do domínio (125) fica em pausa a pedido do Luiz até acabar a revisão.
+**Ponto de retoma (superado pela Ronda 18):** Onda 2, 9 de 10 lidos. Depois, ondas por tema (oposição arts. 9.º e 10.º; restantes de pedidos pendentes) e o artigo uniao-estavel-brasileira (dúvida 123). O corte do domínio (125) fica em pausa a pedido do Luiz até acabar a revisão.
+
+## Ronda 18 · Onda 2 concluída (06/12/2026)
+
+Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações da lei comparadas por script com docs/fontes: todas idênticas; detalhe em docs/conferencia/ONDA-2.md).
+
+| # | Dúvida | Estado | Quem fecha |
+|---|---|---|---|
+| 128 | Via sefardita: a Lei (n.º 7 do art. 6.º) já consta como «[Revogado.]» na versão consolidada até à LO 1/2024 e o art. 5.º da LO 1/2026 volta a citá-lo; o Regulamento ainda tem o art. 24.º-A (descendentes de judeus sefarditas). As fontes do repositório não dizem o que sucede aos pedidos desta via ainda pendentes nem se o art. 24.º-A produz efeitos. O artigo diz só o que as normas dizem. A decidir com o artigo sobre sobrenomes sefarditas (planeamento N08). | ABERTA | Kathia (ronda final) |
+
+**Ponto de retoma atual (06/12/2026):** Onda 2 concluída (10 de 10). Próximo: ondas por tema seguintes (oposição arts. 9.º e 10.º; restantes de pedidos pendentes a 19/05/2026) e o artigo uniao-estavel-brasileira-nacionalidade-portuguesa (dúvida 123). Corte do domínio (125) em pausa a pedido do Luiz.

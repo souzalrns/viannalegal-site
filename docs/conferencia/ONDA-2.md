@@ -1,6 +1,6 @@
 # Onda 2 — indeferimento, oposição e pedidos pendentes a 19/05/2026
 
-Estado: **9 de 10 lidos** (artigos 4 a 9 em 06/12/2026; os dois de indeferimento já tinham sido lidos frase a frase na ronda 12 do DUVIDAS.md, 05/12/2026, e não se repetem). Esta onda parte do ramo da Onda 1 (PR #163, ainda por mergear).
+Estado: **10 de 10 lidos** (artigos 4 a 9 em 06/12/2026; os dois de indeferimento já tinham sido lidos frase a frase na ronda 12 do DUVIDAS.md, 05/12/2026, e não se repetem). Esta onda parte do ramo da Onda 1 (PR #163, ainda por mergear).
 
 ## 1. pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica — LIDO, 2 correções
 
@@ -75,7 +75,16 @@ Retirado: o «acórdão do TCAS, proc. 13069/16, de 7/4/2016» e tudo o que dele
 Também retirada a frase sobre as formas de assinatura no Portal da Justiça (página em manutenção, sem confirmação); ficou só o que foi conferido em 28/07/2026.
 FAQ: as 2 perguntas estavam só no frontmatter; passaram para a secção visível, `faq: []` (dúvida 119).
 
-## Ponto de retoma da Onda 2
+## 10. lei-da-nacionalidade-anotada-artigos-principais — LIDO, 4 correções (1 dúvida nova)
 
-Falta 1: lei-da-nacionalidade-anotada-artigos-principais (38 KB, o maior; ler em fatias por artigo). Depois da Onda 2: ondas por tema seguintes (oposição arts. 9.º e 10.º, restantes de pedidos pendentes) e o artigo uniao-estavel-brasileira-nacionalidade-portuguesa (dúvida 123).
-Método igual ao da Onda 1. Nos artigos que citam o IRN, abrir a notícia citada e conferir a frase.
+Conferido: as 57 citações em bloco foram comparadas por script com docs/fontes/lei-organica-1-2026.txt (todas encontradas, texto idêntico). Anotações: art. 1.º n.º 3; art. 3.º; art. 6.º n.os 2, 8, 10, 11, 14 a 16; art. 9.º n.º 2; art. 10.º n.º 1; arts. 11.º, 12.º, 12.º-A, 12.º-B, 14.º (n.os 2 e 3: três anos), 15.º n.º 3 (6, 9 ou 12 anos) e n.º 4 revogado, 17.º, 19.º n.º 2 (efeitos constitutivos), 21.º, 22.º, 24.º, 26.º; LO 1/2026 arts. 4.º (90 dias), 5.º, 7.º, 8.º; Retificação 17/2026; comunicado do Conselho de Ministros de 29/10/2026 (lido no portugal.gov.pt). FAQ visível (6 perguntas), `faq: []`.
+
+Alterações:
+- Retificação: a frase dizia que «esclarece» a pena do n.º 11; passou a dizer o que corrige (de «igual ou superior a 2 anos» para «prisão efetiva superior a 3 anos»).
+- Sefarditas: a frase «a LO 1/2026 revogou o n.º 7 do art. 6.º, relativo à antiga via sefardita» não tinha fonte: a versão consolidada em docs/fontes (até à LO 1/2024) já mostra o n.º 7 como «[Revogado.]», e nenhuma fonte liga o n.º 7 aos sefarditas. Passou a dizer o que as fontes dizem (n.º 7 revogado; art. 5.º da LO 1/2026; art. 24.º-A do Regulamento ainda no texto consolidado). Dúvida 128.
+- Regulamento: o comunicado de 29/10 anuncia um decreto-lei que regulamenta a nova lei, não necessariamente a alteração do Regulamento; frase reescrita, com o prazo de 90 dias do art. 4.º da LO.
+- Data de verificação passou a 06/12/2026.
+
+## Onda 2 concluída
+
+Os 10 artigos estão lidos. Próximas ondas: oposição arts. 9.º e 10.º (ler oposicao-aquisicao-nacionalidade-portuguesa-artigos-9-10 já foi na Onda 1; ver restantes do tema), restantes de pedidos pendentes a 19/05/2026, e uniao-estavel-brasileira-nacionalidade-portuguesa (dúvida 123). Método igual: citações por script contra docs/fontes; em cada artigo, abrir a norma de cada remissão e prazo; nos artigos que citam o IRN, abrir a notícia citada.
