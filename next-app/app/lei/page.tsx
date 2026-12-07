@@ -1,0 +1,73 @@
+import fs from "node:fs";
+import path from "node:path";
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { DIPLOMAS } from "@/content/leis-data";
+import styles from "@/components/leis.module.css";
+
+export const metadata: Metadata = buildMetadata({
+  path: "/lei",
+  title: "Legislação da nacionalidade portuguesa: leis, regulamentos e deliberações",
+  description:
+    "Os diplomas que sustentam os guias do site: Lei da Nacionalidade, Lei Orgânica n.º 1/2026, Regulamento, RERN e deliberações do IRN, com ligação ao Diário da República ou ao texto integral.",
+});
+
+function contarCitacoes(): Record<string, number> {
+  const dir = path.join(process.cwd(), "content", "blog");
+  const textos = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".mdx"))
+    .map((f) => fs.readFileSync(path.join(dir, f), "utf-8"));
+  const out: Record<string, number> = {};
+  for (const d of DIPLOMAS) out[d.id] = textos.filter((t) => d.citacao.test(t)).length;
+  return out;
+}
+
+export default function LeiPage() {
+  const citacoes = contarCitacoes();
+  return (
+    <main className={styles.pagina}>
+      <h1>Legislação da nacionalidade portuguesa</h1>
+      <div className="answer-block">
+        Os diplomas em que se apoiam os guias deste site. Cada card abre o Diário da República. Quando não há ligação
+        oficial disponível, abre o texto integral que guardámos. Os guias indicam o artigo exato de cada norma.
+      </div>
+      <ul className={styles.grade}>
+        {DIPLOMAS.map((d) => {
+          const alvo = d.dre ?? d.textoIntegral?.href ?? "#";
+          const externo = Boolean(d.dre);
+          const n = citacoes[d.id];
+          return (
+            <li key={d.id} className={styles.card}>
+              <span className={styles.tipo}>{d.tipo}</span>
+              <h2>
+                <a href={alvo} {...(externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+                  {d.nome}
+                </a>
+              </h2>
+              <p>{d.resumo}</p>
+              {d.nota && <p className={styles.nota}>{d.nota}</p>}
+              <div className={styles.acoes}>
+                {d.dre && (
+                  <a href={d.dre} target="_blank" rel="noopener noreferrer">
+                    Ver no Diário da República
+                  </a>
+                )}
+                {d.textoIntegral && (
+                  <a href={d.textoIntegral.href} target="_blank" rel="noopener noreferrer">
+                    {d.textoIntegral.rotulo}
+                  </a>
+                )}
+              </div>
+              {n > 0 && <p className={styles.citada}>Citada em {n} {n === 1 ? "guia" : "guias"}</p>}
+            </li>
+          );
+        })}
+      </ul>
+      <p className={styles.aviso}>
+        Conteúdo informativo. Os textos guardados são cópias dos documentos oficiais na data indicada. O que vale é o
+        Diário da República.
+      </p>
+    </main>
+  );
+}
