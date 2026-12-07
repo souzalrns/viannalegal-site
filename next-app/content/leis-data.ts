@@ -12,6 +12,8 @@ export interface Diploma {
   resumo: string;
   /** Ligação oficial ao diploma (Diário da República). Sem ela, o card abre o texto integral. */
   dre?: string;
+  /** Outras ligações oficiais externas (ex.: texto no site da organização que o publica). */
+  extras?: { href: string; rotulo: string }[];
   /** Texto integral guardado no site (PDF em /public/leis). */
   textoIntegral?: { href: string; rotulo: string };
   /** Nota curta sobre o que o leitor deve saber da versão. */
@@ -25,7 +27,9 @@ export type Grupo =
   | "Registos, emolumentos e documentos"
   | "Família: casamento, divórcio e união de facto"
   | "Estrangeiros e residência"
-  | "Processo: civil, administrativo e penal";
+  | "Processo: civil, administrativo e penal"
+  | "Fiscalidade"
+  | "Constituição";
 
 export const GRUPOS: Grupo[] = [
   "Nacionalidade",
@@ -33,6 +37,8 @@ export const GRUPOS: Grupo[] = [
   "Família: casamento, divórcio e união de facto",
   "Estrangeiros e residência",
   "Processo: civil, administrativo e penal",
+  "Fiscalidade",
+  "Constituição",
 ];
 
 const DR = "https://diariodarepublica.pt/dr/";
@@ -298,5 +304,37 @@ export const DIPLOMAS: Diploma[] = [
     resumo: "Código Penal. Os guias citam o art. 19.º (inimputabilidade dos menores de 16 anos).",
     dre: DR + "legislacao-consolidada/decreto-lei/1995-34437675",
     citacao: /Código Penal/,
+  },
+  {
+    id: "portaria-352-2024-1",
+    grupo: "Fiscalidade",
+    tipo: "Portaria",
+    nome: "Portaria n.º 352/2024/1, de 23 de dezembro",
+    resumo: "Regulamenta o regime de incentivo fiscal à investigação científica e inovação, previsto no artigo 58.º-A do Estatuto dos Benefícios Fiscais.",
+    dre: DR + "detalhe/portaria/352-2024-901014291",
+    citacao: /Portaria n\.º 352\/2024/,
+  },
+  {
+    id: "convencao-apostila",
+    grupo: "Registos, emolumentos e documentos",
+    tipo: "Convenção internacional",
+    nome: "Convenção da Apostila (Haia, 1961) e Decreto-Lei n.º 48450",
+    resumo: "Convenção Relativa à Supressão da Exigência da Legalização dos Atos Públicos Estrangeiros: dispensa a legalização diplomática ou consular, que é substituída pela apostila. Aprovada para ratificação pelo Decreto-Lei n.º 48450, de 24 de junho de 1968.",
+    dre: DR + "detalhe/decreto-lei/48450-1968-272047",
+    extras: [
+      { href: "https://assets.hcch.net/docs/2d395a71-f5c2-4725-9419-ddb2f9470dd3.pdf", rotulo: "Texto da Convenção (Conferência da Haia)" },
+      { href: "https://dgpj.justica.gov.pt/Dossiers-tematicos/Apostila", rotulo: "A apostila em Portugal (DGPJ)" },
+    ],
+    nota: "O texto em português é uma tradução: a Convenção foi feita em francês e inglês, e prevalece o francês em caso de divergência.",
+    citacao: /Convenção de Haia|apostila|apostilad/i,
+  },
+  {
+    id: "crp",
+    grupo: "Constituição",
+    tipo: "Constituição",
+    nome: "Constituição da República Portuguesa (CRP)",
+    resumo: "Constituição da República Portuguesa, na versão consolidada do Diário da República.",
+    dre: DR + "legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775",
+    citacao: /Constituição da República|\bCRP\b|Constituição Portuguesa/,
   },
 ];
