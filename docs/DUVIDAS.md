@@ -391,7 +391,7 @@ Ponto de retoma: Onda 4 = restantes artigos de oposição (arts. 9.º/10.º), re
 
 | N.º | Dúvida | Estado | Quem decide |
 |---|---|---|---|
-| 133 | Deliberação do Conselho Diretivo do IRN de 20/05/2026 (urgência): a ligação usada em `pedido-de-urgencia-no-irn-quando-e-possivel` e `urgencia-nacionalidade-portuguesa-75-anos` devolve «Document not found» (com e sem .pdf, 06/12/2026). Os pontos citados (2 al. h, 7, 75 anos, «dano grave e irreparável») não foram conferidos no texto oficial; só fontes secundárias confirmam a data e a existência dos 75 anos. Precisa do PDF da deliberação ou de nova ligação. | ABERTA | Luiz (PDF) |
+| 133 | Deliberação do Conselho Diretivo do IRN de 20/05/2026 (urgência): a ligação oficial deixou de abrir (06/12/2026). **Resolvida em 07/12/2026:** o Luiz enviou o PDF (`docs/fontes/irn-deliberacao-urgencia-2026-05-20.pdf`). Pontos 1 a 8 e alíneas a) a h) conferidos; 75 anos = ponto 2, al. g); formulação oficial «dano grave, irreparável e iminente»; ponto 8 revoga a deliberação de 27/10/2022. | RESOLVIDA | Luiz (PDF) |
 | 134 | `uniao-estavel-brasileira`: a dúvida 123 mantém-se. O acórdão STJ 924/22.4YRLSB.S1 mostra uma sentença brasileira confirmada em Portugal, mas não diz que a revisão é obrigatória para o art. 3.º n.º 3. A frase «prática confirmada» (atribuída à Kathia) foi retirada do site. | ABERTA | Kathia (ronda final) |
 
-Ponto de retoma (07/12/2026): Onda 4 com 8 de 10 lidos. Faltam `urgencia-nacionalidade-portuguesa-75-anos` e `como-acelerar-processo-nacionalidade-portuguesa` (dependem da dúvida 133). Depois, Onda 5 = naturalização (residência, língua/cultura, subsistência, condenação) e nascidos em Portugal. A página `/lei` (cards de leis e órgãos) fica para PR próprio.
+Ponto de retoma (07/12/2026): Onda 4 concluída (10 de 10). Próxima: Onda 5 = naturalização (residência, língua/cultura, subsistência, condenação) e nascidos em Portugal. A página `/lei` (cards de leis e órgãos) fica para PR próprio.
