@@ -25,7 +25,8 @@ export type Grupo =
   | "Registos, emolumentos e documentos"
   | "Família: casamento, divórcio e união de facto"
   | "Estrangeiros e residência"
-  | "Processo: civil, administrativo e penal";
+  | "Processo: civil, administrativo e penal"
+  | "Fiscalidade";
 
 export const GRUPOS: Grupo[] = [
   "Nacionalidade",
@@ -33,6 +34,7 @@ export const GRUPOS: Grupo[] = [
   "Família: casamento, divórcio e união de facto",
   "Estrangeiros e residência",
   "Processo: civil, administrativo e penal",
+  "Fiscalidade",
 ];
 
 const DR = "https://diariodarepublica.pt/dr/";
@@ -298,5 +300,14 @@ export const DIPLOMAS: Diploma[] = [
     resumo: "Código Penal. Os guias citam o art. 19.º (inimputabilidade dos menores de 16 anos).",
     dre: DR + "legislacao-consolidada/decreto-lei/1995-34437675",
     citacao: /Código Penal/,
+  },
+  {
+    id: "portaria-352-2024-1",
+    grupo: "Fiscalidade",
+    tipo: "Portaria",
+    nome: "Portaria n.º 352/2024/1, de 23 de dezembro",
+    resumo: "Regulamenta o regime de incentivo fiscal à investigação científica e inovação, previsto no artigo 58.º-A do Estatuto dos Benefícios Fiscais.",
+    dre: DR + "detalhe/portaria/352-2024-901014291",
+    citacao: /Portaria n\.º 352\/2024/,
   },
 ];
