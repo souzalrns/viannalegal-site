@@ -13,6 +13,7 @@ export const NAV_ITEMS = [
   { label: "Quanto Custa", href: "/quanto-custa" },
   { label: "Documentos", href: "/documentos" },
   { label: "Biblioteca jurídica", href: "/blog" },
+  { label: "Legislação", href: "/lei" },
   { label: "Elegibilidade", href: "/quiz-elegibilidade", highlight: true },
   { label: "Contato", href: "/contato" },
 ] as const;
