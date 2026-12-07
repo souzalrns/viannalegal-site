@@ -156,7 +156,7 @@ Guia concluído na branch `editorial/lote-mudanca-portugal`, com 1.581 de 1.500 
 
 M1 foi ampliado na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com 2243 de 2200 palavras. M12 tem uma página própria na main. A atualização corrige a explicação da regra brasileira e distingue as exigências do terceiro Estado. M12 conserva o estado de cobertura parcial até atingir a meta e passar no cotejo dedicado. [Relatório conjunto](planejamento/DUPLA-CIDADANIA-RELATORIO.md).
 
-O lote reúne L11, L12, M1 e M2, com a correção de M12 e ligações a partir de A12 e K7. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
+O lote L11, L12, M1 e M2 foi integrado no [PR #177](https://github.com/souzalrns/viannalegal-site/pull/177), commit `a62c8e53001d859a4e0fa3a484de333899194fc8`, com as três verificações remotas aprovadas. A correção de M12 e as ligações em A12 e K7 também foram integradas. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
 
 ## Próximo bloco exato
 
