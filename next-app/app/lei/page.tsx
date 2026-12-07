@@ -40,8 +40,8 @@ export default function LeiPage() {
             <h2 className={styles.grupo}>{g}</h2>
       <ul className={styles.grade}>
               {itens.map((d) => {
-                const alvo = d.dre ?? d.textoIntegral?.href ?? "#";
-                const externo = Boolean(d.dre);
+                const alvo = d.dre ?? d.extras?.[0]?.href ?? d.textoIntegral?.href ?? "#";
+                const externo = alvo.startsWith("http");
                 const n = citacoes[d.id];
                 return (
                   <li key={d.id} className={styles.card}>
@@ -59,6 +59,11 @@ export default function LeiPage() {
                           Ver no Diário da República
                         </a>
                       )}
+                      {d.extras?.map((e) => (
+                        <a key={e.href} href={e.href} target="_blank" rel="noopener noreferrer">
+                          {e.rotulo}
+                        </a>
+                      ))}
                       {d.textoIntegral && (
                         <a href={d.textoIntegral.href} target="_blank" rel="noopener noreferrer">
                           {d.textoIntegral.rotulo}
