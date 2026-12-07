@@ -386,3 +386,12 @@ Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações
 | 131 | Decreto-lei regulamentar aprovado a 29/10/2026: confirmar se já foi publicado no DR (última verificação nesta ronda: só o comunicado do Conselho de Ministros; sem publicação localizada). Atualizar `lei-organica-1-2026-...-o-que-mudou`. | ABERTA | Técnico (semanal) |
 
 Ponto de retoma: Onda 4 = restantes artigos de oposição (arts. 9.º/10.º), resto do tema pedidos pendentes e `uniao-estavel-brasileira-nacionalidade-portuguesa` (dúvida 123).
+
+## Ronda 20 · Onda 4, artigos 1 a 4 (06/12/2026)
+
+| N.º | Dúvida | Estado | Quem decide |
+|---|---|---|---|
+| 133 | Deliberação do Conselho Diretivo do IRN de 20/05/2026 (urgência): a ligação oficial deixou de abrir (06/12/2026). **Resolvida em 07/12/2026:** o Luiz enviou o PDF (`docs/fontes/irn-deliberacao-urgencia-2026-05-20.pdf`). Pontos 1 a 8 e alíneas a) a h) conferidos; 75 anos = ponto 2, al. g); formulação oficial «dano grave, irreparável e iminente»; ponto 8 revoga a deliberação de 27/10/2022. | RESOLVIDA | Luiz (PDF) |
+| 134 | `uniao-estavel-brasileira`: a dúvida 123 mantém-se. O acórdão STJ 924/22.4YRLSB.S1 mostra uma sentença brasileira confirmada em Portugal, mas não diz que a revisão é obrigatória para o art. 3.º n.º 3. A frase «prática confirmada» (atribuída à Kathia) foi retirada do site. | ABERTA | Kathia (ronda final) |
+
+Ponto de retoma (07/12/2026): Onda 4 concluída (10 de 10). Próxima: Onda 5 = naturalização (residência, língua/cultura, subsistência, condenação) e nascidos em Portugal. A página `/lei` (cards de leis e órgãos) fica para PR próprio.
