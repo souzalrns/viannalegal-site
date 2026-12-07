@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { DIPLOMAS } from "@/content/leis-data";
+import { DIPLOMAS, GRUPOS } from "@/content/leis-data";
 import styles from "@/components/leis.module.css";
 
 export const metadata: Metadata = buildMetadata({
@@ -32,38 +32,47 @@ export default function LeiPage() {
         Os diplomas em que se apoiam os guias deste site. Cada card abre o Diário da República. Quando não há ligação
         oficial disponível, abre o texto integral que guardámos. Os guias indicam o artigo exato de cada norma.
       </div>
+      {GRUPOS.map((g) => {
+        const itens = DIPLOMAS.filter((d) => d.grupo === g);
+        if (itens.length === 0) return null;
+        return (
+          <section key={g}>
+            <h2 className={styles.grupo}>{g}</h2>
       <ul className={styles.grade}>
-        {DIPLOMAS.map((d) => {
-          const alvo = d.dre ?? d.textoIntegral?.href ?? "#";
-          const externo = Boolean(d.dre);
-          const n = citacoes[d.id];
-          return (
-            <li key={d.id} className={styles.card}>
-              <span className={styles.tipo}>{d.tipo}</span>
-              <h2>
-                <a href={alvo} {...(externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-                  {d.nome}
-                </a>
-              </h2>
-              <p>{d.resumo}</p>
-              {d.nota && <p className={styles.nota}>{d.nota}</p>}
-              <div className={styles.acoes}>
-                {d.dre && (
-                  <a href={d.dre} target="_blank" rel="noopener noreferrer">
-                    Ver no Diário da República
-                  </a>
-                )}
-                {d.textoIntegral && (
-                  <a href={d.textoIntegral.href} target="_blank" rel="noopener noreferrer">
-                    {d.textoIntegral.rotulo}
-                  </a>
-                )}
-              </div>
-              {n > 0 && <p className={styles.citada}>Citada em {n} {n === 1 ? "guia" : "guias"}</p>}
-            </li>
-          );
-        })}
-      </ul>
+              {itens.map((d) => {
+                const alvo = d.dre ?? d.textoIntegral?.href ?? "#";
+                const externo = Boolean(d.dre);
+                const n = citacoes[d.id];
+                return (
+                  <li key={d.id} className={styles.card}>
+                    <span className={styles.tipo}>{d.tipo}</span>
+                    <h3>
+                      <a href={alvo} {...(externo ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+                        {d.nome}
+                      </a>
+                    </h3>
+                    <p>{d.resumo}</p>
+                    {d.nota && <p className={styles.nota}>{d.nota}</p>}
+                    <div className={styles.acoes}>
+                      {d.dre && (
+                        <a href={d.dre} target="_blank" rel="noopener noreferrer">
+                          Ver no Diário da República
+                        </a>
+                      )}
+                      {d.textoIntegral && (
+                        <a href={d.textoIntegral.href} target="_blank" rel="noopener noreferrer">
+                          {d.textoIntegral.rotulo}
+                        </a>
+                      )}
+                    </div>
+                    {n > 0 && <p className={styles.citada}>Citada em {n} {n === 1 ? "guia" : "guias"}</p>}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
       <p className={styles.aviso}>
         Conteúdo informativo. Os textos guardados são cópias dos documentos oficiais na data indicada. O que vale é o
         Diário da República.
