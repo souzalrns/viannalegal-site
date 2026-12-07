@@ -146,15 +146,21 @@ Os cinco guias foram integrados na main pelo [PR #155](https://github.com/souzal
 
 ## L11–L12 · Renovação documental e instalação em Portugal
 
-Concluídos e validados localmente na branch `editorial/lote-mudanca-portugal`. L11 tem 1406/1400 palavras e L12 tem 2204/2200. Ambos passaram no cotejo com zero falhas. Build 159/159 e Playwright aprovado em três rotas, incluindo A12, em computador e iPhone 13. A12 liga aos dois guias. O [relatório](planejamento/MUDANCA-RENOVACAO-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-mudanca`. Aguardar o agrupamento com M antes de abrir o PR para conservar a quota do Vercel.
+Concluídos e validados localmente na branch `editorial/lote-mudanca-portugal`. L11 tem 1406/1400 palavras e L12 tem 2204/2200. Ambos passaram no cotejo com zero falhas. Build 159/159 e Playwright aprovado em três rotas, incluindo A12, em computador e iPhone 13. A12 liga aos dois guias. O [relatório](planejamento/MUDANCA-RENOVACAO-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-mudanca`. Incluídos no lote com M1 e M2.
 
 ## M2 · Nacionalidade brasileira ao obter a portuguesa
 
 Guia concluído na branch `editorial/lote-mudanca-portugal`, com 1.581 de 1.500 palavras. A12, K7 e a página de dupla cidadania ligam a M2. A evidência dos dois SIM, o cotejo e os comandos estão no [relatório](planejamento/NACIONALIDADE-BRASILEIRA-RELATORIO.md).
 
+## M1 · Dupla nacionalidade e conciliação de M12
+
+M1 foi ampliado na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com 2243 de 2200 palavras. M12 tem uma página própria na main. A atualização corrige a explicação da regra brasileira e distingue as exigências do terceiro Estado. M12 conserva o estado de cobertura parcial até atingir a meta e passar no cotejo dedicado. [Relatório conjunto](planejamento/DUPLA-CIDADANIA-RELATORIO.md).
+
+O lote reúne L11, L12, M1 e M2, com a correção de M12 e ligações a partir de A12 e K7. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
+
 ## Próximo bloco exato
 
-Concluir **M1** na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com foco nos efeitos práticos de ter as duas nacionalidades. Conciliar **M12** com a página para brasileiros que já têm outra nacionalidade. Verificar os papéis de M1 e M10 para evitar duplicar o pilar de vantagens e deveres. Agrupar estes guias com L11–L12 e M2 antes do envio remoto, para conservar a quota do Vercel. Em seguida, M3–M6.
+Concluir **M12** na rota existente e avançar com **M3–M6**. Para M3, reaproveitar o guia de benefícios fiscais e verificar o IRS, a residência fiscal e as condições do IFICI antes de decidir se há necessidade de nova URL. Para M4, verificar as regras em vigor de IMT e Imposto do Selo. Para M5, conciliar a rota existente de herança. Para M6, cotejar as obrigações militares nos dois países. Preservar M10 como pilar de direitos e deveres.
 
 ### Fontes e pendências jurídicas
 
