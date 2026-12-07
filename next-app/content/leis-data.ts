@@ -28,7 +28,8 @@ export type Grupo =
   | "Família: casamento, divórcio e união de facto"
   | "Estrangeiros e residência"
   | "Processo: civil, administrativo e penal"
-  | "Fiscalidade";
+  | "Fiscalidade"
+  | "Constituição";
 
 export const GRUPOS: Grupo[] = [
   "Nacionalidade",
@@ -37,6 +38,7 @@ export const GRUPOS: Grupo[] = [
   "Estrangeiros e residência",
   "Processo: civil, administrativo e penal",
   "Fiscalidade",
+  "Constituição",
 ];
 
 const DR = "https://diariodarepublica.pt/dr/";
@@ -325,5 +327,14 @@ export const DIPLOMAS: Diploma[] = [
     ],
     nota: "O texto em português é uma tradução: a Convenção foi feita em francês e inglês, e prevalece o francês em caso de divergência.",
     citacao: /Convenção de Haia|apostila|apostilad/i,
+  },
+  {
+    id: "crp",
+    grupo: "Constituição",
+    tipo: "Constituição",
+    nome: "Constituição da República Portuguesa (CRP)",
+    resumo: "Constituição da República Portuguesa, na versão consolidada do Diário da República.",
+    dre: DR + "legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775",
+    citacao: /Constituição da República|\bCRP\b|Constituição Portuguesa/,
   },
 ];
