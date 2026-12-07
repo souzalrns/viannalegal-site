@@ -12,6 +12,8 @@ export interface Diploma {
   resumo: string;
   /** Ligação oficial ao diploma (Diário da República). Sem ela, o card abre o texto integral. */
   dre?: string;
+  /** Outras ligações oficiais externas (ex.: texto no site da organização que o publica). */
+  extras?: { href: string; rotulo: string }[];
   /** Texto integral guardado no site (PDF em /public/leis). */
   textoIntegral?: { href: string; rotulo: string };
   /** Nota curta sobre o que o leitor deve saber da versão. */
@@ -309,5 +311,18 @@ export const DIPLOMAS: Diploma[] = [
     resumo: "Regulamenta o regime de incentivo fiscal à investigação científica e inovação, previsto no artigo 58.º-A do Estatuto dos Benefícios Fiscais.",
     dre: DR + "detalhe/portaria/352-2024-901014291",
     citacao: /Portaria n\.º 352\/2024/,
+  },
+  {
+    id: "convencao-apostila",
+    grupo: "Registos, emolumentos e documentos",
+    tipo: "Convenção internacional",
+    nome: "Convenção da Apostila (Haia, 5 de outubro de 1961)",
+    resumo: "Convenção Relativa à Supressão da Exigência da Legalização dos Atos Públicos Estrangeiros: dispensa a legalização diplomática ou consular, que é substituída pela apostila.",
+    extras: [
+      { href: "https://assets.hcch.net/docs/2d395a71-f5c2-4725-9419-ddb2f9470dd3.pdf", rotulo: "Texto da Convenção em português (Conferência da Haia)" },
+      { href: "https://dgpj.justica.gov.pt/Dossiers-tematicos/Apostila", rotulo: "A apostila em Portugal (DGPJ)" },
+    ],
+    nota: "O texto em português é uma tradução: a Convenção foi feita em francês e inglês, e prevalece o francês em caso de divergência.",
+    citacao: /Convenção de Haia|apostila|apostilad/i,
   },
 ];
