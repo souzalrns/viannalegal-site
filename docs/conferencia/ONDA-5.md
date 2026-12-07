@@ -1,0 +1,18 @@
+# Onda 5 — naturalização por residência
+
+Estado: **10 de 10 lidos** (07/12/2026). Fontes locais: `docs/fontes` (Lei Orgânica 1/2026, Lei 37/81 consolidada, Retificação 17/2026, RERN). Fontes lidas no DRE e guardadas em `docs/fontes/excertos-dre-lei-23-2007-e-37-2006.md`.
+
+| # | Artigo | Resultado |
+|---|---|---|
+| 1 | naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige | Conferidos: Lei arts. 6.º e 15.º, LO 1/2026 arts. 5.º, 7.º e 8.º, RERN 2.2.1, Modelo 6.1, Retificação (n.º 11), página gov.pt «Pedir a nacionalidade portuguesa» (7/10 anos) e comunicado de 29/10/2026 (existe; aprova decreto-lei sobre provas, subsistência e biometria). Sem alteração de conteúdo; só `date_modified` |
+| 2 | como-contar-residencia-legal-naturalizacao-portuguesa | Art. 15.º n.os 1 a 5 conferidos com a republicação (n.º 3: 6/9/12 anos; n.º 4 revogado). Exemplos de cálculo refeitos à mão. Ligações do art. 15.º uniformizadas para a versão consolidada atual; FAQ passou a visível |
+| 3 | ausencias-portugal-residencia-legal-nacionalidade | Lei 23/2007 art. 85.º n.os 2 a 4 (6/8 meses; 24/30 meses em 3 anos; justificação na AIMA; atividade profissional/cultural/social) e Lei 37/2006 art. 10.º n.os 1, 4 e 5 (5 anos; 6 meses/ano; 12 meses; perda após 2 anos) conferidos no DRE; página da AIMA (título CPLP) existe. Só ligações e data |
+| 4 | capacidade-subsistencia-naturalizacao-portuguesa | Art. 6.º n.º 1 al. i), n.os 2, 3 e 8 e art. 1.º n.os 1 d) e 3 conferidos. Ligação do art. 15.º uniformizada; FAQ passou a visível |
+| 5 | condenacao-criminal-naturalizacao-portuguesa | Al. f), n.os 11 e 14 a 16 conferidos; redação anterior («igual ou superior a 3 anos», «crime punível») confirmada na LO 2/2020 (DRE). TC 1133/2025 conferido na página do TC (fiscalização preventiva; 2 anos; proporcionalidade e automaticidade). **Corrigido:** a regra de suspensão não é do art. 19.º do Regulamento (que trata da naturalização) mas do art. 42.º n.º 4 (5 anos após trânsito, pena superior a 1 ano); passou a citar o art. 42.º com a data de consulta. Arts. 3.º n.º 4 e 9.º precisados. FAQ visível e no frontmatter (estava vazio) |
+| 6 | prova-cultura-historia-simbolos-naturalizacao | Art. 6.º n.os 1 c) a e) e 10 e art. 4.º da LO 1/2026 (90 dias para o Regulamento) conferidos. **Retirada** a menção a «certificado A2» no exemplo da brasileira (regra do registo de validação). FAQ visível |
+| 7 | prova-portugues-naturalizacao-portuguesa | Regulamento art. 25.º n.º 2 lido no DRE (habilitações, prova de língua, certificado PLE, A2, PLA). **Retirada** a frase sobre «listas da Justiça» (sem fonte); a frase passou a descrever o art. 25.º. Páginas da AIMA existem. FAQ visível |
+| 8 | naturalizacao-servicos-relevantes-estado-portugues | Art. 6.º n.º 9, Despacho 8343/2026 (n.º 1: documento do art. 24.º n.º 5, assinado pelo Secretário de Estado do Desporto, declaração da federação) conferidos no DRE; Modelo 6.6 e página do Portal da Justiça existem |
+| 9 | naturalizacao-apatridas-quatro-anos-portugal | Art. 6.º n.os 3 e 12, art. 15.º n.º 3 e art. 1.º n.º 1 g) conferidos. Lei 47/2026 lida no DRE: art. 9.º (autorização provisória de 6 meses), art. 17.º (2 anos), art. 21.º (em vigor a 1/09/2026; publicada a 17/08). Definição de apátrida alinhada ao texto da lei; Modelo 6.3 confere |
+| 10 | residencia-legal-bisnetos-portugueses | Art. 6.º n.º 8 (3.º grau, 5 anos, dispensa da al. b)) e art. 15.º conferidos. Ligações uniformizadas; FAQ no frontmatter (estava vazio) |
+
+Nota técnica: cerca de 30 outros artigos ainda ligam o art. 15.º/6.º a `legislacao-consolidada/lei/1981-34536975`. Falta decidir se é só uniformização (tarefa mecânica para uma onda própria).

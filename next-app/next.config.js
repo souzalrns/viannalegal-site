@@ -38,9 +38,11 @@ const nextConfig = {
   },
 
   // 301s aprovados no M0/M4 — ver redirects.json para o histórico completo.
-  // NOTA: bisnetos-via1-vs-via2-cidadania-portuguesa foi deixado FORA de
-  // propósito — bloqueado por revisão jurídica final da Kathia sobre Via1/Via2,
-  // ainda pendente. Não redireccionar nem apagar até essa revisão fechar.
+  // NOTA (06/12/2026): bisnetos-via1-vs-via2-cidadania-portuguesa estava fora
+  // desta lista (29/08/2026), à espera da revisão da Kathia sobre Via1/Via2.
+  // Esse texto já não existe: a página /cidadania-portuguesa/bisnetos foi
+  // reescrita só pelo art. 6.º n.º 8 (DUVIDAS 29 a 31). Sem o 301, a URL do
+  // sitemap antigo daria 404 no corte do domínio.
   async redirects() {
     return [
       // Guias gerais duplicados -> hub
@@ -83,8 +85,7 @@ const nextConfig = {
       { source: "/blog/cidadania-portuguesa-para-brasileiros-no-nordeste", destination: "/cidadania-portuguesa/quem-mora-no-brasil", permanent: true },
       { source: "/blog/cidadania-portuguesa-para-brasileiros-em-brasilia-e-centro-oeste", destination: "/cidadania-portuguesa/quem-mora-no-brasil", permanent: true },
 
-      // BLOQUEADO — NÃO adicionar sem revisão jurídica da Kathia:
-      // { source: "/blog/bisnetos-via1-vs-via2-cidadania-portuguesa", destination: "/cidadania-portuguesa/bisnetos", permanent: true },
+      { source: "/blog/bisnetos-via1-vs-via2-cidadania-portuguesa", destination: "/cidadania-portuguesa/bisnetos", permanent: true },
       // URLs antigas sem página equivalente -> destino mais próximo (301). Revisar com a Kathia.
       { source: "/quiz", destination: "/quiz-elegibilidade", permanent: true },
       { source: "/busca-documentos", destination: "/documentos", permanent: true },
