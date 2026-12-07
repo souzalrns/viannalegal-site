@@ -395,3 +395,12 @@ Ponto de retoma: Onda 4 = restantes artigos de oposição (arts. 9.º/10.º), re
 | 134 | `uniao-estavel-brasileira`: a dúvida 123 mantém-se. O acórdão STJ 924/22.4YRLSB.S1 mostra uma sentença brasileira confirmada em Portugal, mas não diz que a revisão é obrigatória para o art. 3.º n.º 3. A frase «prática confirmada» (atribuída à Kathia) foi retirada do site. | ABERTA | Kathia (ronda final) |
 
 Ponto de retoma (07/12/2026): Onda 4 concluída (10 de 10). Próxima: Onda 5 = naturalização (residência, língua/cultura, subsistência, condenação) e nascidos em Portugal. A página `/lei` (cards de leis e órgãos) fica para PR próprio.
+
+## Ronda 21 · Onda 5, naturalização por residência (07/12/2026)
+
+| # | Dúvida | Estado | Quem |
+|---|---|---|---|
+| 135 | `condenacao-criminal`: o texto consolidado do Regulamento (art. 42.º n.º 4) ainda prevê suspensão de 5 anos após condenação em pena superior a 1 ano. Confirmar se continua aplicável ao lado do art. 6.º n.º 16 da lei de 2026. O artigo passou a citar a regra com a data de consulta e sem tirar conclusão. | ABERTA | Kathia (ronda final) |
+| 136 | Lei 23/2007 e Lei 37/2006 só têm ligação ao DRE na página `/lei`. Foram guardados excertos (art. 85.º e art. 10.º). Opcional: enviar os PDFs integrais para ficarem na base do site. | ABERTA | Luiz (opcional) |
+
+Ponto de retoma (07/12/2026): Onda 5 concluída (10 de 10). Próxima: Onda 6 = nascidos em Portugal (nasci-em-portugal-sou-portugues, filhos-nascidos-em-portugal-nova-lei-2026, nascido-portugal-sem-outra-nacionalidade, naturalizacao-menor-nascido-portugal-escolaridade, naturalizacao-menor-acolhido-instituicao-portugal, e as de taxas e prova de residência dos pais). Depois: uniformizar as ligações `lei/1981-34536975`.
