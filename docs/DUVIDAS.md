@@ -404,3 +404,12 @@ Ponto de retoma (07/12/2026): Onda 4 concluída (10 de 10). Próxima: Onda 5 = n
 | 136 | Lei 23/2007 e Lei 37/2006 só têm ligação ao DRE na página `/lei`. Foram guardados excertos (art. 85.º e art. 10.º). Opcional: enviar os PDFs integrais para ficarem na base do site. | ABERTA | Luiz (opcional) |
 
 Ponto de retoma (07/12/2026): Onda 5 concluída (10 de 10). Próxima: Onda 6 = nascidos em Portugal (nasci-em-portugal-sou-portugues, filhos-nascidos-em-portugal-nova-lei-2026, nascido-portugal-sem-outra-nacionalidade, naturalizacao-menor-nascido-portugal-escolaridade, naturalizacao-menor-acolhido-instituicao-portugal, e as de taxas e prova de residência dos pais). Depois: uniformizar as ligações `lei/1981-34536975`.
+
+## Ronda 22 · Portal da Justiça fora do ar (07/12/2026, ~22h30 Lisboa)
+
+| # | Dúvida | Estado | Quem |
+|---|---|---|---|
+| 137 | `justica.gov.pt` (domínio principal e `/Como-obter-nacionalidade-portuguesa/...`) mostra uma página de defacement («HACKED BY GOTHIC PANDA / SITE APREENDIDO») no navegador. Muitos artigos ligam a esse portal. Verificar se foi reposto antes de conferir páginas do Portal na Onda 6; decidir se se retiram temporariamente as ligações (decisão do Luiz). O `irn.justica.gov.pt` não foi reverificado. | ABERTA | Luiz / técnico |
+
+Ponto de retoma (07/12/2026): Onda 6 iniciada. Artigo 1 (`nasci-em-portugal-sou-portugues`) lido: frase sobre «naturalização de maior filho de estrangeiros por residência habitual» sem apoio (art. 6.º n.os 5 e 7 revogados) a retirar; ligações `lei/1981-34536975-854173478` a uniformizar; Gov.pt «registar um nascimento» (20 dias, pais estrangeiros) e página do gov.br conferidas. Falta a ligação ao Portal da Justiça (ver 137). Restantes 9 artigos por ler.
+
