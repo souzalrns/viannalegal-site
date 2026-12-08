@@ -158,9 +158,13 @@ M1 foi ampliado na rota existente `dupla-cidadania-brasil-portugal-vantagens`, c
 
 O lote L11, L12, M1 e M2 foi integrado no [PR #177](https://github.com/souzalrns/viannalegal-site/pull/177), commit `a62c8e53001d859a4e0fa3a484de333899194fc8`, com as três verificações remotas aprovadas. A correção de M12 e as ligações em A12 e K7 também foram integradas. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
 
+## M12 · Cidadania portuguesa com outra nacionalidade
+
+Concluído e validado localmente na rota existente com 1501 de 1500 palavras. Build 161/161, dez testes, cotejo sem ocorrências e Playwright em três rotas em computador e iPhone 13. O [relatório M12](planejamento/MULTIPLA-NACIONALIDADE-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-m12`.
+
 ## Próximo bloco exato
 
-Concluir **M12** na rota existente e avançar com **M3–M6**. Para M3, reaproveitar o guia de benefícios fiscais e verificar o IRS, a residência fiscal e as condições do IFICI antes de decidir se há necessidade de nova URL. Para M4, verificar as regras em vigor de IMT e Imposto do Selo. Para M5, conciliar a rota existente de herança. Para M6, cotejar as obrigações militares nos dois países. Preservar M10 como pilar de direitos e deveres.
+Concluir **M3–M6** antes de enviar o lote com M12. Todos já têm uma URL na main. Para M3, integrar o [rascunho de IRS e IFICI](planejamento/rascunhos/M3-IRS-IFICI.md) após verificação fiscal e cotejo. A versão publicada tem 508 de 2200 palavras. M4 tem 473 de 2000 na rota `cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal`. M5 tem 313 de 1800 na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar as regras em vigor de IMT e Imposto do Selo, as regras de sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
 
 ### Fontes e pendências jurídicas
 

@@ -172,7 +172,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Cobertura parcial na rota existente. Correção jurídica incluída no lote. Meta e cotejo dedicado pendentes. [Conciliação](DUPLA-CIDADANIA-RELATORIO.md). |
+| M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras na rota existente. [Evidências](MULTIPLA-NACIONALIDADE-RELATORIO.md). |
 | N1 | Como escolher um advogado de cidadania portuguesa | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N2 | Advogado, despachante ou assessoria: quem pode fazer o quê | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N3 | Como verificar se o advogado está inscrito na Ordem dos Advogados | 1500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
