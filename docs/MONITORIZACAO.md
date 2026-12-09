@@ -14,7 +14,7 @@ Cada fonte tem um **marcador de mudança** (data/versão visível). Compara-se c
 | 4 | CRC (DRE `decreto-lei/1995-34525275`) | «Alterado pelo/a …» | 09/12/2026 | Semestral | certidões, casamento, nome |
 | 5 | Deliberação IRN de urgência (20/05/2026) | Nova deliberação ou revogação | 09/12/2026 | Semestral | 6 páginas de urgência |
 | 6 | Portal da Justiça: «Como obter a nacionalidade» (filho, neto, cônjuge, residência, menores…) | «Atualizado em» no topo de cada página | Filho de português: 23.11.2026; Pedido por correio: 09.11.2026 | Semestral | listas de documentos (34 artigos citam «neto») |
-| 7 | Portal da Justiça: Consultar estado do processo | «Atualizado em» | a registar | Semestral | 35 artigos |
+| 7 | Portal da Justiça: Consultar estado do processo; Pedir certidão de óbito; IRN «Informações relevantes» e «Tradução de documentos» | «Atualizado em» | Óbito 20.11.2026; IRN informações 29.10.2026; IRN tradução 28.07.2026; estado do processo a registar | Semestral | 35 artigos |
 | 8 | IRN: Custos, Tradução de documentos, Modelos 1C/1D (só leitura interna; não linkar no site) | Valores e «ver=» do PDF | Modelo 1D: ver=2019-06-06 (consulta 09/12/2026) | Semestral | `docs/fontes/modelo-1*.md` |
 | 9 | Portal das Comunidades (registo de nascimento/casamento/óbito no estrangeiro) | Data da página | a registar | Semestral | registos consulares |
 | 10 | Quadros de prazos do IRN (compilação de outubro/2026; `next-app/content/prazos-data.ts`) | Novo quadro publicado | outubro/2026 | Semestral | 10 chaves `{{prazo:…}}` (ver matriz) |
