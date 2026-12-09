@@ -318,3 +318,13 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
   .hero-photo figcaption strong { font-size: 1rem; }
   .hero-ctas { margin-bottom: .5rem; }
 }
+
+/* Quiz: cor de texto e aspeto das opções (evita o azul padrão do iOS) */
+.quiz-option-button, .quiz-comparison-button, .quiz-nav-button { color: var(--texto); -webkit-tap-highlight-color: transparent; }
+.quiz-option-button { gap: .25rem; font-weight: 500; line-height: 1.35; border-width: 1px; border-color: #e6dfcc; box-shadow: 0 1px 6px rgba(27,77,62,.06); transition: border-color .15s, box-shadow .15s, transform .1s; }
+.quiz-option-button::after { content: "›"; margin-left: auto; padding-left: .75rem; color: #b8923a; font-size: 1.5rem; line-height: 1; }
+.quiz-option-button:hover, .quiz-option-button:focus-visible { border-color: #d4b46a; box-shadow: 0 6px 18px rgba(27,77,62,.12); }
+.quiz-option-button:active { transform: scale(.99); background: #f6f3ea; }
+.quiz-comparison-button { border-color: #e6dfcc; }
+.quiz-nav-button { color: var(--verde); font-weight: 500; border-color: #cfc6ad; }
+.quiz-nav-button:disabled { opacity: .45; }
