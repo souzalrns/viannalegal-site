@@ -25,6 +25,6 @@
 - `naturalizacao-por-residencia-...-o-que-a-lei-exige`, `erros-comuns-na-arvore-genealogica...`, `onde-pedir-nacionalidade-portuguesa`: «minuta» → «modelo».
 
 ## Pontos em aberto (não bloqueiam)
-- 4 artigos nunca tiveram FAQ (frontmatter `faq: []` já em main): `onde-pedir-nacionalidade-portuguesa`, `pedido-online-nacionalidade-portuguesa-advogado`, `recolha-dados-biometricos-nacionalidade-portuguesa`, `urgencia-nacionalidade-portuguesa-75-anos`. Acrescentar FAQ é conteúdo novo; fica para decisão.
-- Art. 58.º n.º 6 do Regulamento Consular (gratuidade da inscrição consular): citado em `inscricao-consular-portuguesa-no-brasil`; fica para a leitura semestral confrontar com o texto consolidado.
+- A releitura de janeiro/julho é uma atualização geral da legislação (todas as fontes da matriz), não itens isolados.
+- Os 4 artigos que não tinham FAQ passaram a ter FAQ visível (PR seguinte).
 - Dúvidas 123/134 (união estável), 131 (decreto regulamentar do art. 4.º), 60 (apostila digital): seguem abertas em `docs/DUVIDAS.md`.
