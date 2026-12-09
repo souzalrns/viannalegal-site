@@ -11,9 +11,6 @@ Páginas institucionais fora do blog: `home`, `cidadania-portuguesa`, `documento
 | cidadania-portuguesa | Taxas (€175 / €250 / €120 / isento) coerentes com o RERN; prazos pelos marcadores. Sem alterações. |
 | documentos | Sem referências legais; sem alterações. |
 | politica-privacidade | RGPD cap. V, LGPD arts. 7.º e 33.º, Lei 41/2004 art. 5.º: coerentes. Sem alterações. |
-| quem-somos | Retirada a afirmação «única forma legal de representar clientes» (a Justiça admite também solicitadores); retirada a referência a «7 fases internas do IRN» (o portal agrupa em quatro estados); «resposta imediata» passou a «dentro dos prazos indicados». Credenciais e números da Kathia mantidos como estão (validação dela). |
-| home | Retirada a frase «quem entra hoje, sai na frente» (sugeria vantagem de fila sem fonte). |
+| quem-somos | Retirada a afirmação «única forma legal de representar clientes» (a Justiça admite também solicitadores); retirada a referência a «7 fases internas do IRN» (o portal agrupa em quatro estados); «resposta imediata» passou a «dentro dos prazos indicados». «20 anos» e «800 processos» mantidos: já decididos (DUVIDAS.md, 7, 72 e 82). |
+| home | Frase «quem entra hoje, sai na frente» mantida (ordem de entrada na fila, decisão do Luiz). |
 | leis-data.ts, quiz | Sem afirmações jurídicas à mão; sem alterações. |
-
-## Em aberto
-- `quem-somos`: «mais de 20 anos», «mais de 800 processos» e a pós-graduação da Portucalense são dados da Kathia; confirmar na ronda final (`docs/RONDA-FINAL-KATHIA.md`).
