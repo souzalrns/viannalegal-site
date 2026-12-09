@@ -166,9 +166,13 @@ Concluído e validado localmente na rota existente com 1501 de 1500 palavras. Bu
 
 Concluído e validado localmente na rota existente com 2204 de 2200 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em duas rotas nos perfis computador e iPhone 13. [Relatório M3](planejamento/IRS-IFICI-RELATORIO.md).
 
+## M4 · Compra de imóvel, IMT e Imposto do Selo
+
+Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em computador e iPhone 13. [Relatório M4](planejamento/COMPRA-IMOVEL-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Concluir **M4–M6** antes de enviar o lote com M3 e M12. M4 tem 473 de 2000 palavras na rota `cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal` e já tem [secções em redação](planejamento/rascunhos/M4-IMT-IMPOSTO-DO-SELO.md). Conferir o CIMT consolidado e em especial as disposições de não residentes na data da transmissão. M5 tem 313 de 1800 palavras na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
+Concluir **M5–M6** antes de enviar o lote com M3, M4 e M12. M5 tem 313 de 1800 palavras publicadas na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. O [rascunho de M5](planejamento/rascunhos/M5-CIDADANIA-E-HERANCA.md) identifica correções jurídicas e inicia a redação. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar a sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
 
 ### Fontes e pendências jurídicas
 
