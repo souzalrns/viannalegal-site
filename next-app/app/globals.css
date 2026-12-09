@@ -305,3 +305,16 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .fase-n { display: inline-flex; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #d4b46a; color: #1b4d3e; font-weight: 700; font-size: .85rem; flex: none; }
 
 @media (max-width: 480px) { .via-card { padding: .8rem; gap: .5rem; } .via-label { font-size: .95rem; } .via-go { display: none; } .fases-list li { padding: .7rem .8rem; border-radius: 1rem; } }
+
+/* Ajustes de telemóvel */
+@media (max-width: 640px) {
+  .whatsapp-float { width: 48px; height: 48px; right: .75rem; bottom: .75rem; opacity: .94; }
+  .whatsapp-float svg { width: 24px; height: 24px; }
+  main { padding-bottom: 2rem; }
+  .site-footer { margin-top: 1.5rem; }
+  .answer-block { font-size: .95rem; line-height: 1.55; padding: .9rem 1rem; }
+  .hero-photo { order: -1; max-width: 170px; }
+  .hero-photo figcaption { font-size: .75rem; }
+  .hero-photo figcaption strong { font-size: 1rem; }
+  .hero-ctas { margin-bottom: .5rem; }
+}
