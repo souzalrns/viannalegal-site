@@ -163,7 +163,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | L12 | Mudar-se para Portugal depois da aprovação: primeiros passos | 2200 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras. [Evidências](MUDANCA-RENOVACAO-RELATORIO.md). |
 | M1 | Dupla nacionalidade Brasil e Portugal: o que muda | 2200 | P0 | 1 · Brasil, triagem inicial | Validação local concluída · 2243 palavras. [Evidências](DUPLA-CIDADANIA-RELATORIO.md). |
 | M2 | Perde-se a nacionalidade brasileira ao ter a portuguesa? | 1500 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 1581 palavras. [Evidências](NACIONALIDADE-BRASILEIRA-RELATORIO.md). |
-| M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras na rota existente. [Evidências](IRS-IFICI-RELATORIO.md). |
 | M4 | Comprar imóvel em Portugal com a cidadania: IMT e Imposto do Selo | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

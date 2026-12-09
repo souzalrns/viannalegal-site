@@ -162,9 +162,13 @@ O lote L11, L12, M1 e M2 foi integrado no [PR #177](https://github.com/souzalrns
 
 Concluído e validado localmente na rota existente com 1501 de 1500 palavras. Build 161/161, dez testes, cotejo sem ocorrências e Playwright em três rotas em computador e iPhone 13. O [relatório M12](planejamento/MULTIPLA-NACIONALIDADE-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-m12`.
 
+## M3 · IRS e IFICI
+
+Concluído e validado localmente na rota existente com 2204 de 2200 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em duas rotas nos perfis computador e iPhone 13. [Relatório M3](planejamento/IRS-IFICI-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Concluir **M3–M6** antes de enviar o lote com M12. Todos já têm uma URL na main. Para M3, integrar o [rascunho de IRS e IFICI](planejamento/rascunhos/M3-IRS-IFICI.md) após verificação fiscal e cotejo. A versão publicada tem 508 de 2200 palavras. M4 tem 473 de 2000 na rota `cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal`. M5 tem 313 de 1800 na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar as regras em vigor de IMT e Imposto do Selo, as regras de sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
+Concluir **M4–M6** antes de enviar o lote com M3 e M12. M4 tem 473 de 2000 palavras na rota `cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal` e já tem [secções em redação](planejamento/rascunhos/M4-IMT-IMPOSTO-DO-SELO.md). Conferir o CIMT consolidado e em especial as disposições de não residentes na data da transmissão. M5 tem 313 de 1800 palavras na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
 
 ### Fontes e pendências jurídicas
 
