@@ -19,8 +19,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR">
       <body>
+        <a href="#conteudo" className="skip-link">Saltar para o conteúdo</a>
         <SiteHeader />
-        {children}
+        <div id="conteudo" tabIndex={-1}>{children}</div>
         <SiteFooter />
         <WhatsAppButton />
         <CookieConsent />
