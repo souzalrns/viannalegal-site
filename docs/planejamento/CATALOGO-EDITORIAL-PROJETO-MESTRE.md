@@ -165,8 +165,8 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | M2 | Perde-se a nacionalidade brasileira ao ter a portuguesa? | 1500 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 1581 palavras. [Evidências](NACIONALIDADE-BRASILEIRA-RELATORIO.md). |
 | M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras na rota existente. [Evidências](IRS-IFICI-RELATORIO.md). |
 | M4 | Comprar imóvel em Portugal com a cidadania: IMT e Imposto do Selo | 2000 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2007 palavras na rota existente. [Evidências](COMPRA-IMOVEL-RELATORIO.md). |
-| M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1800 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
+| M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1500 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
 | M7 | Investir em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M8 | Trabalhar ou estudar em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

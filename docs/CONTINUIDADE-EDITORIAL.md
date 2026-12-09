@@ -170,9 +170,13 @@ Concluído e validado localmente na rota existente com 2204 de 2200 palavras. Bu
 
 Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em computador e iPhone 13. [Relatório M4](planejamento/COMPRA-IMOVEL-RELATORIO.md).
 
+## M5–M6 · Herança e deveres militares
+
+Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. M5 distingue a competência e lei sucessórias, o Imposto do Selo e a nacionalidade por descendência. M6 distingue o Dia da Defesa Nacional do serviço em tempo de paz e do alistamento brasileiro. [Relatório conjunto M3–M6 e M12](planejamento/HERANCA-DEVERES-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Concluir **M5–M6** antes de enviar o lote com M3, M4 e M12. M5 tem 313 de 1800 palavras publicadas na rota `cidadania-portuguesa-e-heranca-o-que-os-descendentes-precisam-saber`. O [rascunho de M5](planejamento/rascunhos/M5-CIDADANIA-E-HERANCA.md) identifica correções jurídicas e inicia a redação. M6 tem 268 de 1500 na rota `cidadania-portuguesa-e-servico-militar-obrigatorio`. Verificar a sucessão e tributação da herança e os deveres militares em Portugal e no Brasil.
+Concluir **M7–M11** com o mesmo método e um único PR para o lote. Conciliar M7 e M8 com as rotas existentes de investimento e naturalização. M9 trata da manutenção de vínculos entre os países, em complemento a M1 e ao roteiro de instalação. M10 é o guia de direitos e deveres. M11 é o guia de mitos e deve encaminhar as dúvidas especializadas para os destinos canónicos. Conferir os candidatos antes de decidir criar uma página.
 
 ### Fontes e pendências jurídicas
 
