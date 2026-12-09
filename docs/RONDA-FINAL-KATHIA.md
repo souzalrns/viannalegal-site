@@ -33,3 +33,5 @@ Gerada em 09/12/2026 a partir de `docs/DUVIDAS.md` (só dúvidas ABERTAS cujo re
 | 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência |
 | 134 | `uniao-estavel-brasileira`: a dúvida 123 mantém-se. O acórdão STJ 924/22.4YRLSB.S1 mostra uma sentença brasile |
 | 135 | `condenacao-criminal`: o texto consolidado do Regulamento (art. 42.º n.º 4) ainda prevê suspensão de 5 anos ap |
+
+- **Onda 14 (a confirmar):** promessa «resposta em até 24 horas» (contato, formulário, quiz) e WhatsApp +351 913 134 260 «segunda a sexta, 9h às 18h» — sem registo prévio; ver `docs/conferencia/ONDA-14.md`.

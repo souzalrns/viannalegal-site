@@ -28,7 +28,7 @@ export default function ContatoPage() {
       <h1>Entre em contato</h1>
       <div className="answer-block">
         Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia
-        Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp directo.
+        Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.
       </div>
 
       <h2>WhatsApp</h2>
