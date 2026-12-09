@@ -1,0 +1,133 @@
+[
+  {
+    "artigo": "next-app/content/blog/beneficios-fiscais-para-novos-cidadaos-portugueses.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Situação fiscal após mudança e rendimentos no Brasil."
+    },
+    "pontos": [
+      {
+        "id": "m3-1",
+        "pergunta": "Posso ser residente em Portugal mesmo sem permanecer mais de 183 dias?",
+        "secao_concorrente": "Regularize sua situação fiscal nos dois países",
+        "origem": "corpo",
+        "comparacao": "Explica o critério alternativo e indica quais provas reunir.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/beneficios-fiscais-para-novos-cidadaos-portugueses",
+        "secao": "Que informação apresentar para confirmar a residência fiscal",
+        "resposta": "dispor de habitação em condições que indiquem intenção de a ocupar como residência habitual",
+        "condicao": "mesmo com permanência inferior",
+        "passo": "confirme a data relevante quando a mudança ocorreu a meio do ano",
+        "fonte": {
+          "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs16.aspx",
+          "referencia": "Código do IRS, art. 16.º"
+        },
+        "resultado": "supera",
+        "ganho": "Explica o critério alternativo e indica quais provas reunir.",
+        "diferencial": "as datas em que permaneceu em Portugal e no Brasil"
+      },
+      {
+        "id": "m3-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "m3-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "m3-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "m3-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "m3-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "m3-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "m3-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "m3-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "m3-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "m3-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "IRS e IFICI para novo cidadão português que se muda do Brasil",
+      "url_alternativa": "https://www.pwc.pt/pt/pwcinforfisco/guia-fiscal/2026/irs.html",
+      "comparacao_final": "A Cidadania e Visto aponta formalidades nos dois países. A PwC descreve o regime especial. O guia distingue o critério de residência e a prova necessária, organiza rendimentos por fonte e explica como documentar a atividade elegível.",
+      "ganhos": [
+        "m3-1"
+      ]
+    }
+  }
+]

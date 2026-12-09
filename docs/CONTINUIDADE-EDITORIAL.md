@@ -156,11 +156,27 @@ Guia concluído na branch `editorial/lote-mudanca-portugal`, com 1.581 de 1.500 
 
 M1 foi ampliado na rota existente `dupla-cidadania-brasil-portugal-vantagens`, com 2243 de 2200 palavras. M12 tem uma página própria na main. A atualização corrige a explicação da regra brasileira e distingue as exigências do terceiro Estado. M12 conserva o estado de cobertura parcial até atingir a meta e passar no cotejo dedicado. [Relatório conjunto](planejamento/DUPLA-CIDADANIA-RELATORIO.md).
 
-O lote reúne L11, L12, M1 e M2, com a correção de M12 e ligações a partir de A12 e K7. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
+O lote L11, L12, M1 e M2 foi integrado no [PR #177](https://github.com/souzalrns/viannalegal-site/pull/177), commit `a62c8e53001d859a4e0fa3a484de333899194fc8`, com as três verificações remotas aprovadas. A correção de M12 e as ligações em A12 e K7 também foram integradas. O build e o cotejo final foram executados após incorporar a main em `eeb7006`.
+
+## M12 · Cidadania portuguesa com outra nacionalidade
+
+Concluído e validado localmente na rota existente com 1501 de 1500 palavras. Build 161/161, dez testes, cotejo sem ocorrências e Playwright em três rotas em computador e iPhone 13. O [relatório M12](planejamento/MULTIPLA-NACIONALIDADE-RELATORIO.md) contém as decisões e os comandos. Capturas em `/workspace/shared/downloads/viannalegal-m12`.
+
+## M3 · IRS e IFICI
+
+Concluído e validado localmente na rota existente com 2204 de 2200 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em duas rotas nos perfis computador e iPhone 13. [Relatório M3](planejamento/IRS-IFICI-RELATORIO.md).
+
+## M4 · Compra de imóvel, IMT e Imposto do Selo
+
+Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Build e dez testes aprovados, cotejo sem ocorrências e Playwright em computador e iPhone 13. [Relatório M4](planejamento/COMPRA-IMOVEL-RELATORIO.md).
+
+## M5–M6 · Herança e deveres militares
+
+Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. M5 distingue a competência e lei sucessórias, o Imposto do Selo e a nacionalidade por descendência. M6 distingue o Dia da Defesa Nacional do serviço em tempo de paz e do alistamento brasileiro. [Relatório conjunto M3–M6 e M12](planejamento/HERANCA-DEVERES-RELATORIO.md).
 
 ## Próximo bloco exato
 
-Concluir **M12** na rota existente e avançar com **M3–M6**. Para M3, reaproveitar o guia de benefícios fiscais e verificar o IRS, a residência fiscal e as condições do IFICI antes de decidir se há necessidade de nova URL. Para M4, verificar as regras em vigor de IMT e Imposto do Selo. Para M5, conciliar a rota existente de herança. Para M6, cotejar as obrigações militares nos dois países. Preservar M10 como pilar de direitos e deveres.
+Concluir **M7–M11** com o mesmo método e um único PR para o lote. Conciliar M7 e M8 com as rotas existentes de investimento e naturalização. M9 trata da manutenção de vínculos entre os países, em complemento a M1 e ao roteiro de instalação. M10 é o guia de direitos e deveres. M11 é o guia de mitos e deve encaminhar as dúvidas especializadas para os destinos canónicos. Conferir os candidatos antes de decidir criar uma página.
 
 ### Fontes e pendências jurídicas
 

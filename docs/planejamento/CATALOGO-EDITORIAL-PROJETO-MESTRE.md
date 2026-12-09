@@ -163,16 +163,16 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | L12 | Mudar-se para Portugal depois da aprovação: primeiros passos | 2200 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras. [Evidências](MUDANCA-RENOVACAO-RELATORIO.md). |
 | M1 | Dupla nacionalidade Brasil e Portugal: o que muda | 2200 | P0 | 1 · Brasil, triagem inicial | Validação local concluída · 2243 palavras. [Evidências](DUPLA-CIDADANIA-RELATORIO.md). |
 | M2 | Perde-se a nacionalidade brasileira ao ter a portuguesa? | 1500 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 1581 palavras. [Evidências](NACIONALIDADE-BRASILEIRA-RELATORIO.md). |
-| M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M4 | Comprar imóvel em Portugal com a cidadania: IMT e Imposto do Selo | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| M3 | Impostos em Portugal para novos cidadãos: IRS e IFICI | 2200 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2204 palavras na rota existente. [Evidências](IRS-IFICI-RELATORIO.md). |
+| M4 | Comprar imóvel em Portugal com a cidadania: IMT e Imposto do Selo | 2000 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2007 palavras na rota existente. [Evidências](COMPRA-IMOVEL-RELATORIO.md). |
+| M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1800 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
+| M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1500 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
 | M7 | Investir em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M8 | Trabalhar ou estudar em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Cobertura parcial na rota existente. Correção jurídica incluída no lote. Meta e cotejo dedicado pendentes. [Conciliação](DUPLA-CIDADANIA-RELATORIO.md). |
+| M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras na rota existente. [Evidências](MULTIPLA-NACIONALIDADE-RELATORIO.md). |
 | N1 | Como escolher um advogado de cidadania portuguesa | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N2 | Advogado, despachante ou assessoria: quem pode fazer o quê | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N3 | Como verificar se o advogado está inscrito na Ordem dos Advogados | 1500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
