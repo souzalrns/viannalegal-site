@@ -278,3 +278,7 @@ form button[type="submit"]:hover { background: var(--verde-escuro); }
 .cookie-actions button:focus-visible, .cookie-prefs:focus-visible { outline: 2px solid var(--dourado-escuro); outline-offset: 2px; }
 .cookie-prefs { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
 @media (max-width: 640px) { .cookie-card { left: 10px; right: 84px; bottom: 10px; max-width: none; } }
+
+.skip-link { position:absolute; left:-9999px; top:0; z-index:1000; background:#fff; color:#0f2d23; padding:.75rem 1rem; }
+.skip-link:focus { left:.5rem; top:.5rem; }
+#conteudo:focus { outline:none; }

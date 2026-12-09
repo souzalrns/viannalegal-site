@@ -60,7 +60,7 @@ export function ContactForm() {
 
   if (formState === "success") {
     return (
-      <div className="answer-block">
+      <div className="answer-block" role="status">
         <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna responde em até 24 horas.
       </div>
     );
@@ -74,6 +74,7 @@ export function ContactForm() {
         style={{ display: "none" }}
         tabIndex={-1}
         autoComplete="off"
+        aria-hidden="true"
       />
 
       <div style={{ marginBottom: "1rem" }}>
@@ -81,13 +82,16 @@ export function ContactForm() {
         <br />
         <input
           id="contact-name"
+          aria-invalid={errors.name ? true : undefined}
+          aria-describedby={errors.name ? "contact-name-erro" : undefined}
+          autoComplete="name"
           type="text"
           value={formData.name}
           onChange={(e) => setFormData((p) => ({ ...p, name: e.target.value }))}
           required
           style={{ width: "100%", padding: "0.6rem", marginTop: "0.25rem" }}
         />
-        {errors.name && <p style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.name}</p>}
+        {errors.name && <p id="contact-name-erro" role="alert" style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.name}</p>}
       </div>
 
       <div style={{ marginBottom: "1rem" }}>
@@ -95,13 +99,16 @@ export function ContactForm() {
         <br />
         <input
           id="contact-email"
+          aria-invalid={errors.email ? true : undefined}
+          aria-describedby={errors.email ? "contact-email-erro" : undefined}
+          autoComplete="email"
           type="email"
           value={formData.email}
           onChange={(e) => setFormData((p) => ({ ...p, email: e.target.value }))}
           required
           style={{ width: "100%", padding: "0.6rem", marginTop: "0.25rem" }}
         />
-        {errors.email && <p style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.email}</p>}
+        {errors.email && <p id="contact-email-erro" role="alert" style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.email}</p>}
       </div>
 
       <div style={{ marginBottom: "1rem" }}>
@@ -109,6 +116,7 @@ export function ContactForm() {
         <br />
         <input
           id="contact-phone"
+          autoComplete="tel"
           type="tel"
           value={formData.phone}
           onChange={(e) => setFormData((p) => ({ ...p, phone: e.target.value }))}
@@ -121,13 +129,15 @@ export function ContactForm() {
         <br />
         <textarea
           id="contact-message"
+          aria-invalid={errors.message ? true : undefined}
+          aria-describedby={errors.message ? "contact-message-erro" : undefined}
           value={formData.message}
           onChange={(e) => setFormData((p) => ({ ...p, message: e.target.value }))}
           required
           rows={5}
           style={{ width: "100%", padding: "0.6rem", marginTop: "0.25rem" }}
         />
-        {errors.message && <p style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.message}</p>}
+        {errors.message && <p id="contact-message-erro" role="alert" style={{ color: "#b91c1c", fontSize: "0.85rem" }}>{errors.message}</p>}
       </div>
 
       <p style={{ fontSize: "0.8rem", color: "#555", marginBottom: "0.75rem" }}>
@@ -140,7 +150,7 @@ export function ContactForm() {
       </button>
 
       {formState === "error" && (
-        <p style={{ color: "#b91c1c", marginTop: "0.75rem" }}>
+        <p role="alert" style={{ color: "#b91c1c", marginTop: "0.75rem" }}>
           Não foi possível enviar agora.{" "}
           <a href="https://wa.me/351913134260" target="_blank" rel="noopener noreferrer">
             Fale por WhatsApp
