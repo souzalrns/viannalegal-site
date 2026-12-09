@@ -413,3 +413,13 @@ Ponto de retoma (07/12/2026): Onda 5 concluída (10 de 10). Próxima: Onda 6 = n
 
 Ponto de retoma (07/12/2026): Onda 6 iniciada. Artigo 1 (`nasci-em-portugal-sou-portugues`) lido: frase sobre «naturalização de maior filho de estrangeiros por residência habitual» sem apoio (art. 6.º n.os 5 e 7 revogados) a retirar; ligações `lei/1981-34536975-854173478` a uniformizar; Gov.pt «registar um nascimento» (20 dias, pais estrangeiros) e página do gov.br conferidas. Falta a ligação ao Portal da Justiça (ver 137). Restantes 9 artigos por ler.
 
+
+## Ronda 23 · Onda 6, nascidos em Portugal (09/12/2026)
+
+| # | Dúvida | Estado | Quem |
+|---|---|---|---|
+| 138 | O Portal da Justiça («Nasceu em Portugal», atualizado em 28/07/2026) ainda descreve a naturalização de maiores nascidos em Portugal com residência habitual de 5 anos, mas os n.os 5 e 7 do art. 6.º foram revogados pela LO 1/2026 (art. 5.º). Os artigos passaram a citar o Portal e remeter para o art. 6.º n.º 1, sem concluir. Confirmar a via aplicável. | ABERTA | Kathia (ronda final) |
+| 139 | Regulamento art. 20.º-A n.º 2 (menor acolhido, idade de imputabilidade penal: condenação a 3 anos ou mais) não foi harmonizado com o art. 6.º n.º 4 da lei de 2026. Confirmar a prática. | ABERTA | Kathia (ronda final) |
+| 140 | RERN item 3.4 al. h): confirmar se a transcrição de casamento lavrado no estrangeiro respeitante a nacional português cobre os €120/€200 mesmo no pedido de nacionalidade por casamento. | ABERTA | Kathia (ronda final) |
+
+Ponto de retoma (09/12/2026): Onda 6 concluída (10 de 10). Próximo: uniformizar as ligações `lei/1981-34536975` nos restantes artigos (tarefa mecânica) e conferir os artigos de transcrição de casamento/registo.
