@@ -47,9 +47,22 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-          <div className="hero-logo desktop-only" aria-hidden="true">
-            <img src="/kv-monogram-v2-inverse.svg" alt="" width={320} height={220} />
-          </div>
+          <figure className="hero-photo">
+            <picture>
+              <source srcSet="/kathia-vianna.webp" type="image/webp" />
+              <img
+                src="/kathia-vianna.jpg"
+                alt="Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal"
+                width={800}
+                height={873}
+                fetchPriority="high"
+              />
+            </picture>
+            <figcaption>
+              <strong>Kathia Vianna</strong>
+              <span>Advogada · Ordem dos Advogados · Inscrição n.º 56666p</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
       <main>
@@ -59,6 +72,38 @@ export default function HomePage() {
           <p><a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo</a> · <a href="/blog">Biblioteca jurídica</a></p>
         </section>
         <div className="answer-block">{content.answerBlock}</div>
+        <section className="vias-section" aria-labelledby="vias-titulo">
+          <h2 id="vias-titulo">Qual é a sua via?</h2>
+          <p className="vias-lead">Escolha o seu vínculo com Portugal e veja requisitos, documentos e etapas.</p>
+          <ul className="vias-grid">
+            {[
+              ["Filhos menores", "/cidadania-portuguesa/filhos-menores", "👶"],
+              ["Filhos maiores", "/cidadania-portuguesa/filhos-maiores", "🧑"],
+              ["Netos", "/cidadania-portuguesa/netos", "👨‍👩‍👧"],
+              ["Bisnetos", "/cidadania-portuguesa/bisnetos", "🌳"],
+              ["Cônjuges", "/cidadania-portuguesa/conjuges", "💍"],
+              ["Residência", "/cidadania-portuguesa/residencia", "🏠"],
+            ].map(([label, href, icon]) => (
+              <li key={href}>
+                <a href={href} className="via-card">
+                  <span className="via-icon" aria-hidden="true">{icon}</span>
+                  <span className="via-label">{label}</span>
+                  <span className="via-go" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="vias-more"><a href="/cidadania-portuguesa">Ver o mapa completo das vias</a> · <a href="/quiz-elegibilidade">Fazer o teste de elegibilidade</a></p>
+        </section>
+        <section className="fases-section" aria-labelledby="fases-titulo">
+          <h2 id="fases-titulo">Acompanhe o pedido no portal da Justiça</h2>
+          <ol className="fases-list">
+            {["Submetido", "Em análise", "Para decisão", "Concluído"].map((f, i) => (
+              <li key={f}><span className="fase-n">{i + 1}</span><span>{f}</span></li>
+            ))}
+          </ol>
+          <p className="vias-more">São as quatro fases que o portal mostra. <a href="/blog/como-acompanhar-processo-cidadania-portuguesa">Como acompanhar o processo</a></p>
+        </section>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </main>
     </>
