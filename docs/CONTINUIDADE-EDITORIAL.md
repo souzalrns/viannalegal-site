@@ -173,6 +173,7 @@ Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Bu
 ## M5–M6 · Herança e deveres militares
 
 Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. M5 distingue a competência e lei sucessórias, o Imposto do Selo e a nacionalidade por descendência. M6 distingue o Dia da Defesa Nacional do serviço em tempo de paz e do alistamento brasileiro. [Relatório conjunto M3–M6 e M12](planejamento/HERANCA-DEVERES-RELATORIO.md).
+ O lote M3–M6 e M12 foi integrado no [PR #192](https://github.com/souzalrns/viannalegal-site/pull/192), commit `d912dbcf2dffcafbf2da3fd5bdf98b3bd3cb643a`, com as três verificações remotas aprovadas.
 
 ## Próximo bloco exato
 
