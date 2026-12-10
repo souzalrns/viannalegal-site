@@ -1,0 +1,137 @@
+[
+  {
+    "artigo": "next-app/content/blog/trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/as-vantagens-de-estudar-em-portugal",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Estudos, visto e tempo para nacionalidade."
+    },
+    "pontos": [
+      {
+        "id": "m8-1",
+        "pergunta": "O tempo de estudo conta para a cidadania portuguesa?",
+        "secao_concorrente": "O tempo de estudo conta para a cidadania portuguesa?",
+        "origem": "csv",
+        "comparacao": "Distingue a duração do curso e a prova da residência.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade",
+        "secao": "A residência para estudo pode contar?",
+        "resposta": "A duração letiva e o período de residência podem ser diferentes.",
+        "condicao": "o período de residência podem ser diferentes",
+        "passo": "Identifique o título usado durante o curso",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a duração do curso e a prova da residência.",
+        "diferencial": "confira o documento migratório e o regime que sustentava a permanência"
+      },
+      {
+        "id": "m8-2",
+        "pergunta": "Como provar a residência quando passei de estudante a trabalhador?",
+        "secao_concorrente": "O tempo de estudo conta para a cidadania portuguesa?",
+        "origem": "corpo",
+        "comparacao": "Identifica documentos da mudança de título e prova de intervalos.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade",
+        "secao": "Se passou de estudante a trabalhador",
+        "resposta": "anote a autorização de residência para estudos",
+        "condicao": "Se houve renovação pendente",
+        "passo": "conserve o comprovativo, as comunicações e a decisão final",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 15.º"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica documentos da mudança de título e prova de intervalos.",
+        "diferencial": "Identifique separadamente os intervalos entre esses atos"
+      },
+      {
+        "id": "m8-q1",
+        "pergunta": "Por que estudar em Portugal?",
+        "secao_concorrente": "Por que estudar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A lista de vantagens institucionais de Portugal tem uma intenção de descoberta; este guia resolve admissão e custos para cidadãos da UE."
+      },
+      {
+        "id": "m8-q2",
+        "pergunta": "Como solicitar um visto de estudante em Portugal?",
+        "secao_concorrente": "Como solicitar um visto de estudante em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta pressupõe visto de estudante de nacional de país terceiro."
+      },
+      {
+        "id": "m8-q3",
+        "pergunta": "Solicitar visto para estudar em Portugal por conta própria ou com assessoria especializada?",
+        "secao_concorrente": "Solicitar visto para estudar em Portugal por conta própria ou com assessoria especializada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta comercial pressupõe visto de nacional de país terceiro."
+      },
+      {
+        "id": "m8-q4",
+        "pergunta": "Qual visto preciso para estudar em Portugal?",
+        "secao_concorrente": "Qual visto preciso para estudar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "A pergunta comercial pressupõe requerente estrangeiro. Este guia trata de cidadãos da União."
+      },
+      {
+        "id": "m8-q5",
+        "pergunta": "Quanto custa a propina em Portugal?",
+        "secao_concorrente": "Quanto custa a propina em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "A resposta por curso e regime encontra-se no corpo do guia."
+      },
+      {
+        "id": "m8-q6",
+        "pergunta": "O estudante pode trabalhar em Portugal?",
+        "secao_concorrente": "O estudante pode trabalhar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L8.",
+        "motivo": "O trabalho e os efeitos sobre bolsas são tratados no corpo do guia para cidadão da UE."
+      },
+      {
+        "id": "m8-q7",
+        "pergunta": "O pedido do visto de estudante pode ser enviado pelo correio?",
+        "secao_concorrente": "O pedido do visto de estudante pode ser enviado pelo correio?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta pressupõe visto de estudante de nacional de país terceiro."
+      },
+      {
+        "id": "m8-q9",
+        "pergunta": "Brasileiro precisa provar meios de subsistência no visto de estudo?",
+        "secao_concorrente": "Brasileiro precisa provar meios de subsistência no visto de estudo?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a fora.",
+        "motivo": "A pergunta trata de prova para visto. O guia distingue o registo de estudante na UE."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "trabalhar estudar conta como residência para nacionalidade portuguesa",
+      "url_alternativa": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
+      "comparacao_final": "A Cidadania e Visto aborda estudo, visto e prazo. A orientação oficial descreve o visto. O guia distingue o facto de estudar ou trabalhar da base legal de residência e explica a transição entre títulos.",
+      "ganhos": [
+        "m8-1",
+        "m8-2"
+      ]
+    }
+  }
+]

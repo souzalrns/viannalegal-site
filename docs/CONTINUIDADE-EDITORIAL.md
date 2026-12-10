@@ -179,9 +179,13 @@ Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. 
 
 Concluído e validado localmente na rota existente com 1600 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M9](planejamento/VIDA-ENTRE-PAISES-RELATORIO.md).
 
+## M8 · Trabalho, estudo e naturalização portuguesa
+
+Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M8](planejamento/TRABALHO-ESTUDO-NACIONALIDADE-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Concluir **M7, M8, M10 e M11** e agrupar com M9 num único PR. M7 tem [rascunho de investimento e nacionalidade](planejamento/rascunhos/M7-INVESTIMENTO-E-NACIONALIDADE.md). Confirmar a redação consolidada da Lei n.º 23/2007 e a orientação vigente da AIMA sobre ARI. M8 distingue autorização para trabalho ou estudo e naturalização. M10 é o guia de direitos e deveres e deve complementar M1. M11 reaproveita `cidadania-portuguesa-mitos-e-verdades` e encaminha dúvidas especializadas para destinos canónicos.
+Concluir **M7, M10 e M11** e agrupar com M8 e M9 num único PR. M7 tem [rascunho de investimento e nacionalidade](planejamento/rascunhos/M7-INVESTIMENTO-E-NACIONALIDADE.md). A página pública da AIMA devolveu 503, o Diário da República retornou HTML em vez do PDF e o portal de pedidos ARI abriu. Confirmar as modalidades em fonte normativa antes de publicar. M10 é o guia de direitos e deveres e deve complementar M1. M11 reaproveita `cidadania-portuguesa-mitos-e-verdades` e encaminha dúvidas especializadas para destinos canónicos.
 
 ### Fontes e pendências jurídicas
 
