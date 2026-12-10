@@ -175,9 +175,13 @@ Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Bu
 Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. M5 distingue a competência e lei sucessórias, o Imposto do Selo e a nacionalidade por descendência. M6 distingue o Dia da Defesa Nacional do serviço em tempo de paz e do alistamento brasileiro. [Relatório conjunto M3–M6 e M12](planejamento/HERANCA-DEVERES-RELATORIO.md).
  O lote M3–M6 e M12 foi integrado no [PR #192](https://github.com/souzalrns/viannalegal-site/pull/192), commit `d912dbcf2dffcafbf2da3fd5bdf98b3bd3cb643a`, com as três verificações remotas aprovadas.
 
+## M9 · Viver entre Brasil e Portugal
+
+Concluído e validado localmente na rota existente com 1600 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M9](planejamento/VIDA-ENTRE-PAISES-RELATORIO.md).
+
 ## Próximo bloco exato
 
-Concluir **M7–M11** com o mesmo método e um único PR para o lote. Conciliar M7 e M8 com as rotas existentes de investimento e naturalização. M9 trata da manutenção de vínculos entre os países, em complemento a M1 e ao roteiro de instalação. M10 é o guia de direitos e deveres. M11 é o guia de mitos e deve encaminhar as dúvidas especializadas para os destinos canónicos. Conferir os candidatos antes de decidir criar uma página.
+Concluir **M7, M8, M10 e M11** e agrupar com M9 num único PR. M7 tem [rascunho de investimento e nacionalidade](planejamento/rascunhos/M7-INVESTIMENTO-E-NACIONALIDADE.md). Confirmar a redação consolidada da Lei n.º 23/2007 e a orientação vigente da AIMA sobre ARI. M8 distingue autorização para trabalho ou estudo e naturalização. M10 é o guia de direitos e deveres e deve complementar M1. M11 reaproveita `cidadania-portuguesa-mitos-e-verdades` e encaminha dúvidas especializadas para destinos canónicos.
 
 ### Fontes e pendências jurídicas
 
