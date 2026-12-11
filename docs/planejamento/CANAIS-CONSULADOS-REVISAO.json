@@ -19,7 +19,7 @@
         "secao": "Como confirmar pagamento e receção no correio",
         "resposta": "O serviço indica remessa por correio registado e envio de código de consulta",
         "condicao": "Quando prevê pagamento por cartão",
-        "passo": "Compare a instrução com a minuta e guarde o comprovativo no dossier que vai remeter",
+        "passo": "Compare a instrução com o modelo e guarde o comprovativo no dossier que vai remeter",
         "fonte": {
           "url": "https://justica.gov.pt/Servicos/Pedido-de-nacionalidade-por-correio",
           "referencia": "Portal da Justiça — pedido por correio"

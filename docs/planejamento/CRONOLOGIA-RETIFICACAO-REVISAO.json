@@ -1,0 +1,228 @@
+[
+  {
+    "artigo": "next-app/content/blog/lei-da-nacionalidade-anotada-artigos-principais.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Datas e transição da reforma."
+    },
+    "pontos": [
+      {
+        "id": "p8-1",
+        "pergunta": "Como usar as datas da reforma?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "corpo",
+        "comparacao": "Separa o ato de publicação da aplicação a um procedimento.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-da-nacionalidade-anotada-artigos-principais",
+        "secao": "Cronologia da lei, da retificação e do regulamento",
+        "resposta": "a data de publicação e a de entrada em vigor são diferentes",
+        "condicao": "Se já tinha pedido",
+        "passo": "localize o comprovativo de apresentação",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, arts. 7.º e 8.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa o ato de publicação da aplicação a um procedimento.",
+        "diferencial": "a data do facto ou do procedimento que a regra toma como referência"
+      },
+      {
+        "id": "p8-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p8-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p8-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p8-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A contagem da residência está no guia de naturalização."
+      },
+      {
+        "id": "p8-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p8-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "O âmbito histórico e temporal da via tem tratamento próprio."
+      },
+      {
+        "id": "p8-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "O prazo e a oposição são explicados no guia de casamento."
+      },
+      {
+        "id": "p8-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A5.",
+        "motivo": "O guia de nascidos em Portugal explica as condições."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "cronologia lei nacionalidade portuguesa datas de publicação vigência e retificação",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nova-lei-da-nacionalidade-2026",
+      "comparacao_final": "Os comparadores explicam as alterações de 2026. A página junta a cronologia dos atos, a publicação, a entrada em vigor e a retificação ao ponto em que se escolhe a disposição a consultar.",
+      "ganhos": [
+        "p8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Alterações da lei e limiar criminal."
+    },
+    "pontos": [
+      {
+        "id": "p10-1",
+        "pergunta": "O que a retificação de 18 de maio corrigiu?",
+        "secao_concorrente": "Mudanças na naturalização",
+        "origem": "corpo",
+        "comparacao": "Identifica a diferença entre as duas redações e a remissão para a alínea aplicável.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou",
+        "secao": "O que foi retificado no Diário da República de 18 de maio de 2026?",
+        "resposta": "corrigiu o art. 6.º, n.º 11, da Lei da Nacionalidade",
+        "condicao": "a versão inicial referia pena de prisão igual ou superior a dois anos",
+        "passo": "compare com a retificação antes de usar esse texto",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997",
+          "referencia": "Declaração de Retificação n.º 17/2026/1"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a diferença entre as duas redações e a remissão para a alínea aplicável.",
+        "diferencial": "pena de prisão efetiva superior a três anos e continua a remeter para a alínea f"
+      },
+      {
+        "id": "p10-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p10-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p10-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p10-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A contagem da residência está no guia de naturalização."
+      },
+      {
+        "id": "p10-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p10-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "O âmbito histórico e temporal da via tem tratamento próprio."
+      },
+      {
+        "id": "p10-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "O prazo e a oposição são explicados no guia de casamento."
+      },
+      {
+        "id": "p10-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A5.",
+        "motivo": "O guia de nascidos em Portugal explica as condições."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "retificação 17 2026 nacionalidade artigo 6 n.º 11 data dois três anos",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nova-lei-da-nacionalidade-2026",
+      "comparacao_final": "Os guias gerais tratam da reforma. A página localiza a disposição retificada, compara as duas redações e ensina a conferir o ato que sustenta o texto atual.",
+      "ganhos": [
+        "p10-1"
+      ]
+    }
+  }
+]
