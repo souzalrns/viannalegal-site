@@ -1,3 +1,5 @@
+import { CtaBand } from "@/components/page-hero";
+import { whatsappUrl } from "@/lib/site-config";
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -22,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#conteudo" className="skip-link">Saltar para o conteúdo</a>
         <SiteHeader />
         <div id="conteudo" tabIndex={-1}>{children}</div>
+        <CtaBand whatsapp={whatsappUrl()} />
         <SiteFooter />
         <WhatsAppButton />
         <CookieConsent />

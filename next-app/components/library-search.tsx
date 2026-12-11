@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 interface LibraryEntry {
   href: string;
@@ -18,7 +18,14 @@ interface LibraryTopic {
   label: string;
 }
 
-export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; topics: LibraryTopic[] }) {
+export function LibrarySearch({ entries, topics, introduction, facts, discovery, shortcuts }: {
+  entries: LibraryEntry[];
+  topics: LibraryTopic[];
+  introduction: ReactNode;
+  facts: ReactNode;
+  discovery: ReactNode;
+  shortcuts: ReactNode;
+}) {
   const [query, setQuery] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
   useEffect(() => {
@@ -47,43 +54,63 @@ export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; to
     return terms.every((term) => text.includes(term));
   });
 
+  const groups = [
+    ...topics,
+    { id: "", label: "Outros artigos" },
+  ].map(({ id, label }) => ({ id, label, entries: results.filter((entry) => (entry.topic ?? "") === id) }))
+    .filter((group) => group.entries.length > 0);
+
   return (
-    <section aria-labelledby="library-results-heading">
-      <h2 id="library-results-heading">Explore os artigos</h2>
-      <div className="library-search" role="search" aria-label="Biblioteca jurídica">
-        <div className="library-filter-fields">
-          <div>
-            <label htmlFor="library-query">Pesquisar artigos</label>
-            <input
-              id="library-query"
-              type="search"
-              placeholder="Ex.: certidões, netos, casamento"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-            />
+    <>
+      <header className="library-intro">
+        {introduction}
+        <form className="library-search" role="search" aria-label="Biblioteca jurídica" onSubmit={(event) => {
+          event.preventDefault();
+          document.getElementById("library-results-heading")?.scrollIntoView();
+        }}>
+          <label htmlFor="library-query">Pesquisar artigos</label>
+          <div className="library-query-bar">
+            <input id="library-query" type="search" placeholder="Ex.: certidões, netos, casamento"
+              value={query} onChange={(event) => setQuery(event.target.value)} />
+            <button type="submit">Pesquisar</button>
           </div>
-          <div>
+        </form>
+      </header>
+      {facts}
+      <div className="library-feature">
+        <div className="library-discovery">{discovery}</div>
+        <div className="library-aside">
+          <div className="library-search library-results-filter">
+            <h2>Encontre o conteúdo certo</h2>
             <label htmlFor="library-topic">Tema</label>
             <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
               <option value="">Todos os temas</option>
               {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
             </select>
+            <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
           </div>
+          {shortcuts}
         </div>
-        <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
       </div>
+      <section aria-labelledby="library-results-heading">
+        <h2 id="library-results-heading">Explore os artigos</h2>
       {results.length === 0 && (
         <p>Nenhum artigo encontrado. Experimente outro termo ou tema.</p>
       )}
-      <ul className="library-grid">
-        {results.map(({ href, title, description, topic }) => (
-          <li key={href}>
-            {topic && <span className="library-topic-label">{topics.find(({ id }) => id === topic)?.label}</span>}
-            <h3><a href={href}>{title}</a></h3>
-            <p>{description}</p>
-          </li>
-        ))}
-      </ul>
-    </section>
+      {groups.map(({ id, label, entries }, index) => (
+        <details className="library-topic" key={id} open={index === 0 || Boolean(query.trim())}>
+          <summary>{label} <span>{entries.length}</span></summary>
+          <ul className="library-grid">
+            {entries.map(({ href, title, description }) => (
+              <li key={href}>
+                <h3><a href={href}>{title}</a></h3>
+                <p>{description}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+      </section>
+    </>
   );
 }

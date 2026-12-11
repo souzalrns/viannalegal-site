@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { jsonLd } from "@/lib/schema";
+import { PageHero } from "@/components/page-hero";
 
 const content = getPage("documentos");
 
@@ -25,11 +26,12 @@ export default function DocumentosPage() {
   };
 
   return (
+    <>
+    <PageHero eyebrow="Documentos e genealogia" title={content.h1} lead={content.answerBlock} image="arquivo-historico" crumbs={[{label:"Início",href:"/"},{label:"Documentos"}]} />
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
-      <h1>{content.h1}</h1>
-      <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
     </main>
+    </>
   );
 }
