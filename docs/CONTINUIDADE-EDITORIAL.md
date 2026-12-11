@@ -197,9 +197,21 @@ Validação local fechada em N2, N5 e N6, nas rotas de pedido online e de canais
 
 ## O4 e O6 · Antecedentes e cumprimento de pena
 
-Validação local fechada em O4 e O6 nas duas rotas existentes. Ambos seguem com P2. [Relatório conjunto](planejamento/ANTECEDENTES-CUMPRIMENTO-RELATORIO.md).
+Validação local fechada em O4 e O6 nas duas rotas existentes. O4, O6 e P2 foram integrados na main pelo [PR #213](https://github.com/souzalrns/viannalegal-site/pull/213), commit `65d7032339d4fde12441505973735e7b149a05e5`, com os três checks remotos aprovados. [Relatório conjunto](planejamento/ANTECEDENTES-CUMPRIMENTO-RELATORIO.md).
 
 ## Próximo bloco exato
+
+O lote N1, N3 e O5 revê as rotas de escolha de advogado e canais de apresentação. Metas de 2500, 1500 e 1400 palavras. Os totais apurados no HTML foram 2635 para N1/N3 e 3164 para O5. Integrado na main pelo [PR #214](https://github.com/souzalrns/viannalegal-site/pull/214), commit `8cd24fe74d4d95d12e83ea8bcbb41f127e19d8ca`, com os três checks remotos aprovados. Consultar o [relatório de representação e inscrição](planejamento/REPRESENTACAO-ORDEM-RELATORIO.md).
+
+O2, M10 e M11 foram integrados na main pelo [PR #215](https://github.com/souzalrns/viannalegal-site/pull/215), commit `9a1778a1c97a69f9b45b5d1090a231685a85c36f`, com três checks remotos aprovados. Validação local em lote com 2068, 2664 e 2537 palavras no HTML, build, dez testes, cotejo estrito sem falhas e Playwright em computador e iPhone 13. [Relatório de O2](planejamento/ASCENDENTE-DUPLA-NACIONALIDADE-RELATORIO.md) · [Relatório de M10 e M11](planejamento/DIREITOS-DEVERES-MITOS-RELATORIO.md).
+
+O10, C7 e O1 foram integrados na main pelo [PR #217](https://github.com/souzalrns/viannalegal-site/pull/217), commit `9d1d401eb0af3c220a0c1a55ec9c1b6bcba28f07`, com os três checks remotos aprovados. O Decreto-Lei 30-A/2015 está disponível na base da Procuradoria-Geral Distrital de Lisboa. O Acórdão 319/1989 do Tribunal Constitucional transcreve os artigos do Decreto-Lei 308-A/75 e distingue Macau, o antigo Estado da Índia e os territórios africanos. [Relatório de fontes históricas](planejamento/FONTES-HISTORICAS-RELATORIO.md).
+
+B10, O3 e N4 também foram integrados no PR #217. B10 distingue a alínea b) no nascimento no estrangeiro e O3 examina a condição da alínea f) para filho de estrangeiros nascido em Portugal. N4 acrescenta instruções para verificar a identidade e cobranças. [Relatório de serviço ao Estado e prevenção de golpes](planejamento/SERVICO-ESTADO-GOLPES-RELATORIO.md).
+
+P6, P7, O7, O8, D3, M7 e P3 foram integrados na main pelo [PR #218](https://github.com/souzalrns/viannalegal-site/pull/218), commit `47c7452800a20acc715cc191859dfae1b5ac0e27`, com os três checks remotos aprovados. O inventário conferido nesse commit tem 189 de 190 intenções com cobertura integrada ou cotejo aprovado, incluindo 33 das 34 prioritárias. D3 preserva as decisões 30 e 31. M7 foi conferido na redação da Lei n.º 23/2007 disponível na PGDL. P3 contém a atualização de dezembro com as origens e datas discriminadas. [Relatório do lote](planejamento/CANAIS-JURISPRUDENCIA-RELATORIO.md).
+
+P9 ganhou o ranking histórico de 2012 atribuído ao IRN e recuperado no Arquivo.pt. A rota distingue a ordem publicada das contagens por país e do indicador de aquisições do Eurostat. Permanece por confirmar uma série de entradas por nacionalidade do requerente, com datas e definição de contagem. Consultar a [trilha de pesquisa](planejamento/rascunhos/P3-P9-ESTATISTICAS-IRN.md).
 
 Em paralelo com Macau e Goa, retomar as intenções legislativas P1–P5 e P8–P10 nas páginas existentes. P10 ganhou uma secção sobre a retificação de 18 de maio, a partir da declaração guardada em `next-app/public/leis`. P8 ganhou cronologia no guia anotado. P8 e P10 validados localmente com build, cotejo e Playwright. [Relatório da cronologia e retificação](planejamento/CRONOLOGIA-RETIFICACAO-RELATORIO.md). P1, P4 e P5 foram validados na rota partilhada com 3505 palavras. O lote P1, P4, P5, P8 e P10 foi integrado pelo [PR #211](https://github.com/souzalrns/viannalegal-site/pull/211), commit `0da5d35663fd3e30612b4f117a6847df56bf7ade`, com os três checks remotos aprovados. Ver [relatório do lote da reforma](planejamento/REFORMA-2026-RELATORIO.md). P2 foi concluído e validado localmente com 1805 palavras. [Relatório de regulamentação](planejamento/REGULAMENTO-2026-RELATORIO.md). P3 e P9 têm [rascunho e trilha de fontes](planejamento/rascunhos/P3-P9-ESTATISTICAS-IRN.md). A pesquisa em dados.gov.pt não encontrou série de pedidos. O Eurostat fornece aquisições por nacionalidade anterior, um indicador diferente. P3 e P9 permanecem pendentes de dados adequados. As três entregas validadas seguem agrupadas.
 
@@ -269,3 +281,5 @@ Para K1–K5, usar `INDEFERIMENTOS-OPOSICAO-ESTRUTURA.csv`, `INDEFERIMENTOS-OPOS
 Para K6–K10, usar `PERDA-SUSPENSAO-ESTRUTURA.csv`, `PERDA-SUSPENSAO-MAPA-COTEJO.csv` e `PERDA-SUSPENSAO-REVISAO.json`. Build 148/148. No Playwright, indicar os cinco destinos e os guias de reaquisição, nulidade e antecedentes. Capturas em `/workspace/shared/downloads/viannalegal-perda-suspensao`.
 
 Para L6–L10, usar `DIREITOS-CIDADAO-ESTRUTURA.csv`, `DIREITOS-CIDADAO-MAPA-COTEJO.csv` e `DIREITOS-CIDADAO-REVISAO.json`. Build 157/157. O Playwright cobre as cinco rotas e A12. Capturas em `/workspace/shared/downloads/viannalegal-direitos-cidadao`.
+
+Para repetir N1, N3 e O5, usar os três arquivos com prefixo `REPRESENTACAO-ORDEM` na porta estrita. No Playwright, passar `--rota` para `/blog/como-escolher-um-advogado-de-cidadania-portuguesa`, `/blog/onde-pedir-nacionalidade-portuguesa` e `/blog/pedido-online-nacionalidade-portuguesa-advogado`.

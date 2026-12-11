@@ -1,5 +1,6 @@
 "use client";
 
+import { Icon } from "@/components/icons";
 import { useState } from "react";
 import styles from "./calculadora-documentos.module.css";
 
@@ -57,6 +58,8 @@ export function CalculadoraDocumentos() {
       <h2 id="calculadora-titulo">Calculadora de certidões e apostilas</h2>
       <p>Selecione o estado do cartório que vai apostilar ou use o preço que ele informou. Insira o total das certidões numa linha separada.</p>
 
+      <div className={styles.paineis}>
+      <div>
       <div className={styles.campos}>
         <label>
           Estado do apostilamento
@@ -98,7 +101,10 @@ export function CalculadoraDocumentos() {
         </p>
       )}
 
-      <div className={styles.resultado} aria-live="polite">
+      </div>
+      <div className={styles.resultado}>
+        <h3><Icon name="custos" size={26} /> Resultado da estimativa</h3>
+        <div aria-live="polite">
         {numeroApostilas === null || (temValorDoCartorio && unitario === null) || certidoes === null ? (
           <p>Confira a quantidade e os valores informados.</p>
         ) : total === null ? (
@@ -110,6 +116,8 @@ export function CalculadoraDocumentos() {
             {numeroApostilas > 0 && !temValorDoCartorio && <small>Estimativa a partir da tabela estadual. Confirme o valor final no cartório.</small>}
           </>
         )}
+        </div>
+      </div>
       </div>
       <small>Acrescente separadamente a taxa portuguesa, o envio e outros atos aplicáveis.</small>
     </section>

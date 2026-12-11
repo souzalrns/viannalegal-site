@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 
 
 CONCORRENTE = "cidadaniaevisto.com.br"
-FONTE_OFICIAL = ("diariodarepublica.pt", "dre.pt", "gov.pt", "gov.br", "europa.eu", "parlamento.pt", "tribunalconstitucional.pt")
+FONTE_OFICIAL = ("diariodarepublica.pt", "dre.pt", "gov.pt", "gov.br", "europa.eu", "parlamento.pt", "tribunalconstitucional.pt", "portal.oa.pt")
 SUFIXOS_OFICIAIS = (".gov.pt", ".gov.br", ".jus.br", ".europa.eu")
 ROTA = re.compile(r"/(?:[a-z0-9-]+/)*[a-z0-9-]+")
 TITULOS = {"h1", "h2", "h3", "h4", "h5", "h6"}

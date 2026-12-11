@@ -1,0 +1,1 @@
+Arquivo integral dos materiais gerados disponíveis. Usar apenas entrega-v2 na implementação; originais-gerados são arquivo histórico, não ativos aprovados. Não publicar retratos artificiais, documentos fictícios ou mockups como conteúdo real. Orientações finais: https://github.com/souzalrns/viannalegal-site/blob/design/viannalegal-handoff-v2/docs/design/viannalegal-v2/EXECUCAO.md

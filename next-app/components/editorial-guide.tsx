@@ -35,7 +35,10 @@ export function EditorialGuide({ content }: { content: ContentPiece }) {
           <p className={styles.eyebrow}>Biblioteca jurídica · Guia de referência</p>
           <h1>{content.h1}</h1>
           <p>{content.description}</p>
-          <div className={styles.meta}><a href="/quem-somos">{content.author ?? "ViannaLegal"}</a> · Atualizado em {formatDatePt(content.dateModified ?? content.datePublished)}</div>
+          <div className={styles.meta}>
+            {content.author?.includes("Kathia") && <img src="/kathia-vianna.webp" width={52} height={52} alt="" />}
+            <span><a href="/quem-somos">{content.author ?? "ViannaLegal"}</a> · Atualizado em {formatDatePt(content.dateModified ?? content.datePublished)}</span>
+          </div>
         </div>
       </header>
       <nav className={styles.crumb} aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a> / Guia de cidadania</nav>

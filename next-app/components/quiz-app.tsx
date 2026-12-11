@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NODES } from "@/content/quiz-nodes-data";
 
 // Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
@@ -30,24 +30,34 @@ export function QuizApp() {
   const currentKey = history[history.length - 1];
   const currentNode = NODES[currentKey];
 
+  const questionPanel = useRef<HTMLDivElement>(null);
+  const moveFocus = useRef(false);
+
+  useEffect(() => {
+    if (!moveFocus.current) return;
+    moveFocus.current = false;
+    questionPanel.current?.focus({ preventScroll: true });
+    questionPanel.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  }, [currentKey]);
+
   function goTo(key: string) {
+    moveFocus.current = true;
     setHistory((prev) => [...prev, key]);
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function goBack() {
     if (history.length > 1) {
+      moveFocus.current = true;
       setHistory((prev) => prev.slice(0, -1));
-      if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }
 
   function restart() {
+    moveFocus.current = true;
     setHistory(["q1"]);
     setShowLead(false);
     setSent(false);
     setSendError(false);
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   async function handleLead(e: React.FormEvent) {
@@ -87,16 +97,12 @@ export function QuizApp() {
   if (!currentNode) return null;
 
   return (
-    <div>
+    <div ref={questionPanel} tabIndex={-1} className="quiz-interaction">
       {!isResult && (
-        <div style={{ marginBottom: "1.5rem" }}>
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.8rem", color: "#666", marginBottom: "0.25rem" }}>
-            <span>Progresso</span>
-            <span>{progress}%</span>
-          </div>
-          <div style={{ width: "100%", background: "#eee", borderRadius: "999px", height: "6px" }}>
-            <div style={{ width: `${progress}%`, background: "#163c2c", height: "6px", borderRadius: "999px" }} />
-          </div>
+        <div className="quiz-progress-row">
+          <span>Progresso</span>
+          <progress className="quiz-progress" value={progress} max={100} aria-label="Progresso" />
+          <span>{progress}%</span>
         </div>
       )}
 
@@ -108,7 +114,7 @@ export function QuizApp() {
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem", marginTop: "1rem" }}>
             {currentNode.options.map((opt, i) => (
               <button key={i} onClick={() => goTo(opt.next)} className="quiz-option-button">
-                <span style={{ fontSize: "1.4rem", marginRight: "0.75rem" }}>{opt.icon}</span>
+                <span className="quiz-emoji" aria-hidden="true">{opt.icon}</span>
                 {opt.label}
               </button>
             ))}
@@ -127,7 +133,7 @@ export function QuizApp() {
             {currentNode.options.map((opt, i) => (
               <button key={i} onClick={() => goTo(opt.next)} className="quiz-comparison-button">
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "0.75rem" }}>
-                  <span style={{ fontSize: "1.4rem" }}>{opt.icon}</span>
+                  <span className="quiz-emoji" aria-hidden="true">{opt.icon}</span>
                   <strong>{opt.label}</strong>
                   <span style={{ fontSize: "0.75rem", background: "#f6f3ea", padding: "0.15rem 0.5rem", borderRadius: "999px" }}>
                     {opt.tag}
@@ -165,7 +171,7 @@ export function QuizApp() {
             <div>
               <div style={{ border: `2px solid ${colorMap[r.type]}`, borderRadius: "1rem", padding: "1.5rem" }}>
                 <div style={{ display: "flex", gap: "1rem", marginBottom: "0.75rem" }}>
-                  <span style={{ fontSize: "2rem" }}>{r.icon}</span>
+                  <span className="quiz-emoji" aria-hidden="true">{r.icon}</span>
                   <div>
                     <span style={{ fontSize: "0.75rem", fontWeight: 700, textTransform: "uppercase", opacity: 0.7 }}>
                       {r.tag}

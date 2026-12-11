@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { faqSchema, jsonLd } from "@/lib/schema";
 import { servicesContent, serviceSlugs } from "@/content/vias-data";
+import type { ImageId } from "@/components/responsive-image";
+import { PageHero, ServiceStrip } from "@/components/page-hero";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -64,46 +66,47 @@ export default async function ViaPage({ params }: Props) {
     description: content.metaDescription,
   };
 
-  const sections = [
-    { id: "requisitos", label: "Requisitos" },
-    { id: "documentos", label: "Documentos" },
-    { id: "etapas", label: "Etapas e prazos" },
-    { id: "perguntas", label: "Perguntas frequentes" },
-  ];
+  const images: Record<string, ImageId> = {
+    "filhos-menores": "memoria-familiar",
+    "filhos-maiores": "memoria-familiar",
+    netos: "avos-netos",
+    bisnetos: "geracoes",
+    conjuges: "organizacao-processos",
+    residencia: "patrimonio-urbano",
+    "transcricao-casamento": "arquivo-historico",
+  };
 
   return (
+    <div className={slug === "netos" ? "service-layout service-netos" : "service-layout"}>
+    <PageHero
+      eyebrow="Cidadania portuguesa"
+      title={content.heroTitle}
+      image={images[slug] ?? "arquivo-historico"}
+      crumbs={[{ label: "Início", href: "/" }, { label: "Cidadania portuguesa", href: "/cidadania-portuguesa" }, { label: content.breadcrumbLabel }]}
+      lead={<>{content.heroSubtitle}{content.heroDurationNote && <small className="hero-note">{content.heroDurationNote}</small>}</>}
+    >
+      <a className="btn btn-gold" href="/quiz-elegibilidade">Veja se tem direito</a>
+      {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
+    </PageHero>
+    <ServiceStrip />
     <main className="service-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(content.faqs.map((f) => ({ q: f.question, a: f.answer }))))} />
 
-      <nav className="meta-line" aria-label="Localização">
-        <a href="/">Início</a> / <a href="/cidadania-portuguesa">Cidadania portuguesa</a> /{" "}
-        <span aria-current="page">{content.breadcrumbLabel}</span>
-      </nav>
-      <h1>{content.heroTitle}</h1>
-      {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
-      <div className="answer-block">
-        {content.heroSubtitle}
-        {content.heroDurationNote && (
-          <p style={{ marginTop: "0.5rem", fontSize: "0.85rem", opacity: 0.75 }}>
-            {content.heroDurationNote}
-          </p>
-        )}
-      </div>
 
-      <nav className="service-index" aria-label="Nesta página">
-        <ul>
-          {sections.map(({ id, label }) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}
-        </ul>
-      </nav>
-
+      <div className="service-summary">
       <p className="service-duration"><strong>Prazo estimado</strong> {content.heroDuration}</p>
 
+      <div className="service-intro">
+      <h2>Em resumo</h2>
       {content.intro.map((p, i) => (
         <p key={i}>{p}</p>
       ))}
 
+      </div>
+      </div>
+      <section className="service-requirements">
       <h2 id="requisitos">{content.whoQualifiesIntro}</h2>
       <ul>
         {content.whoQualifies.map((item, i) => (
@@ -123,6 +126,8 @@ export default async function ViaPage({ params }: Props) {
         </>
       )}
 
+      </section>
+      <section className="service-documents">
       <h2 id="documentos">Documentos necessários</h2>
       <table>
         <thead>
@@ -141,6 +146,8 @@ export default async function ViaPage({ params }: Props) {
         </tbody>
       </table>
 
+      </section>
+      <section className="service-timeline">
       <h2 id="etapas">Linha do tempo do processo</h2>
       <table>
         <thead>
@@ -159,6 +166,8 @@ export default async function ViaPage({ params }: Props) {
         </tbody>
       </table>
 
+      </section>
+      <section className="service-mistakes">
       <h2>Erros comuns a evitar</h2>
       <ul>
         {content.commonMistakes.map((m, i) => (
@@ -166,14 +175,17 @@ export default async function ViaPage({ params }: Props) {
         ))}
       </ul>
 
+      </section>
+      <section className="service-faq">
       <h2 id="perguntas">Perguntas frequentes</h2>
       {content.faqs.map((f, i) => (
-        <div className="faq-item" key={i}>
-          <h3>{f.question}</h3>
+        <details className="faq-item" key={i}>
+          <summary><h3>{f.question}</h3></summary>
           <p dangerouslySetInnerHTML={{ __html: f.answer }} />
-        </div>
+        </details>
       ))}
 
+      </section>
       {content.relatedServices.length > 0 && (
         <>
           <h2>Vias relacionadas</h2>
@@ -209,5 +221,6 @@ export default async function ViaPage({ params }: Props) {
         </p>
       )}
     </main>
+    </div>
   );
 }
