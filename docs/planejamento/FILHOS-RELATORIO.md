@@ -16,7 +16,7 @@ Base `3ba8aaa`, CSV do artefacto `15562910789` e leitura pública em 03/12/2026.
 
 ```bash
 TZ=Europe/Lisbon python scripts/cotejo/lacunas.py \
-  --csv estrutura.csv \
+  --csv docs/planejamento/FILHOS-ESTRUTURA.csv \
   --artigo next-app/content/blog/cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige.mdx \
   --url https://www.cidadaniaevisto.com.br/blog/cidadania-portuguesa-para-filhos-o-guia-completo-para-2026 \
   --html-dir next-app/.next/server/app \
@@ -25,3 +25,12 @@ TZ=Europe/Lisbon python scripts/cotejo/lacunas.py \
   --elementos 'Kathia Vianna;pedir uma avaliação do seu caso' \
   --maximo 0 --saida relatorio.md
 ```
+
+## Reconciliação B3–B4 · 11/12/2026
+
+O guia mantém uma única URL e ganhou duas secções, «Se o filho já é maior de idade» e «Se o filho é menor de idade». O cotejo anterior foi reproduzido sobre o HTML atual com `--maximo 0`, após alinhar as duas referências ao art. 31.º com o diploma consolidado citado no corpo. Build 162/162. O Playwright aprovou o guia e três rotas relacionadas em computador e iPhone 13 antes do ajuste das referências.
+
+- **B3.** A comparação favorece a secção do filho maior porque distingue a idade do requerente da data da filiação, identifica a situação judicial e explica qual certidão consultar. A resposta liga o passo à lei e pode ser citada sem depender da leitura da secção de menores.
+- **B4.** A secção do menor distingue a prova de filiação da prova dos poderes de representação e indica como avançar quando os pais vivem separados. A orientação tem referência normativa próxima e uma ligação para o caso parental específico.
+
+A avaliação editorial é favorável para as duas intenções. O destino conjunto preserva as metas individuais do catálogo como referência, sem criar artigos duplicados.

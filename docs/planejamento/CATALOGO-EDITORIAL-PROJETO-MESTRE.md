@@ -168,8 +168,8 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1800 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
 | M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1500 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
 | M7 | Investir em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M8 | Trabalhar ou estudar em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| M8 | Trabalhar ou estudar em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras. [Evidências](TRABALHO-ESTUDO-NACIONALIDADE-RELATORIO.md). |
+| M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1600 palavras na rota existente. [Evidências](VIDA-ENTRE-PAISES-RELATORIO.md). |
 | M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras na rota existente. [Evidências](MULTIPLA-NACIONALIDADE-RELATORIO.md). |
