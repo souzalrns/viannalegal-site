@@ -11,3 +11,4 @@ pedido-online-nacionalidade-portuguesa-advogado 6a9e53094ed3f88c9c4cbea70f40c8cf
 divergencias-de-nome-na-cidadania-portuguesa 6a9e53094ed3f88c9c4cbea70f40c8cf7afbf51b
 erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa 4ee4e7c39b3a6c89ea966bbafa404d9b58386761
 estudar-na-uniao-europeia-cidadao-portugues fdd8be5a00a316deacc7fbb62f38346f552febd7
+inscricao-consular-portuguesa-no-brasil 81e95eb9078eff5a8fa58704ba225eba7ecae9b3
