@@ -15,11 +15,25 @@ export const metadata: Metadata = buildMetadata({
   ogType: content.ogType,
 });
 
-const TRUST = [
-  "Advogada inscrita na Ordem dos Advogados (OA 56666p)",
-  "mais de 20 anos de advocacia entre o Brasil e Portugal, 10 dedicados à nacionalidade portuguesa",
-  "Mais de 800 processos acompanhados",
-  "Atuação presencial em Portugal",
+const TRUST: { icon: IconName; figure: string; label: string; description: string }[] = [
+  {
+    icon: "prazos",
+    figure: "20+",
+    label: "anos de advocacia",
+    description: "mais de 20 anos de advocacia entre o Brasil e Portugal, 10 dedicados à nacionalidade portuguesa",
+  },
+  {
+    icon: "processo",
+    figure: "800+",
+    label: "processos acompanhados",
+    description: "Mais de 800 processos acompanhados",
+  },
+  {
+    icon: "seguranca",
+    figure: "OA PT",
+    label: "Inscrição n.º 56666p",
+    description: "Advogada inscrita na Ordem dos Advogados (OA 56666p)",
+  },
 ];
 
 const WHY: [IconName, string][] = [
@@ -29,13 +43,12 @@ const WHY: [IconName, string][] = [
   ["legislacao", "Atualizada com a Lei Orgânica 1/2026"],
 ];
 
-const VIAS: [string, string, IconName][] = [
-  ["Filhos menores", "/cidadania-portuguesa/filhos-menores", "filhos"],
-  ["Filhos maiores", "/cidadania-portuguesa/filhos-maiores", "genealogia"],
-  ["Netos", "/cidadania-portuguesa/netos", "netos"],
-  ["Bisnetos", "/cidadania-portuguesa/bisnetos", "descendencia"],
-  ["Cônjuges", "/cidadania-portuguesa/conjuges", "casamento"],
-  ["Residência", "/cidadania-portuguesa/residencia", "residencia"],
+const VIAS: { title: string; icon: IconName; href: string; description: string }[] = [
+  { title: "Netos", icon: "netos", href: "/cidadania-portuguesa/netos", description: "Cidadania por origem familiar" },
+  { title: "Bisnetos", icon: "descendencia", href: "/cidadania-portuguesa/bisnetos", description: "Regime de descendência" },
+  { title: "Casamento e união estável", icon: "casamento", href: "/cidadania-portuguesa/conjuges", description: "Cidadania por vínculo familiar" },
+  { title: "Residência", icon: "residencia", href: "/cidadania-portuguesa/residencia", description: "Residência legal em Portugal" },
+  { title: "Documentos", icon: "documentos", href: "/documentos", description: "Certidões, transcrições e averbações" },
 ];
 
 const FASES: [string, IconName][] = [
@@ -63,23 +76,14 @@ export default function HomePage() {
       <main className="home">
       <section className="hero hero-mockup">
         <div className="container-width hero-grid">
-          <div>
-            <span className="hero-badge">Atualizado com a Lei Orgânica 1/2026</span>
-            <p className="hero-tagline">Cidadania Portuguesa — a herança que nenhum inventário divide.</p>
+          <div className="hero-copy">
+            <p className="hero-tagline">Cidadania Portuguesa</p>
             <h1 className="hero-title">{content.h1}</h1>
             <p className="hero-lead">
               A dupla cidadania é o presente que você deixa para os filhos, passando de geração em geração.
             </p>
           </div>
           <div className="hero-actions">
-            <ul className="hero-trust">
-              {TRUST.map((t, i) => (
-                <li key={t}>
-                  <Icon name={(["seguranca", "prazos", "processo", "residencia"] as IconName[])[i]} size={28} />
-                  <span>{t}</span>
-                </li>
-              ))}
-            </ul>
             <div className="hero-ctas">
               <a className="btn btn-gold" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
                 Falar com a Kathia
@@ -88,6 +92,17 @@ export default function HomePage() {
                 Veja se tem direito
               </a>
             </div>
+            <ul className="hero-trust">
+              {TRUST.map(({ icon, figure, label }) => (
+                <li key={figure}>
+                  <span className="home-fact-display">
+                    <Icon name={icon} size={29} />
+                    <strong>{figure}</strong>
+                    <span>{label}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
           </div>
           <figure className="hero-photo">
             <picture>
@@ -111,15 +126,27 @@ export default function HomePage() {
       <section className="section section-ivory home-vias" aria-labelledby="vias-titulo">
         <div className="container-width">
           <div className="section-head">
-            <h2 id="vias-titulo">Qual é a sua via?</h2>
+            <p className="home-section-kicker">O seu caminho para Portugal</p>
+            <h2 id="vias-titulo">Qual é o seu vínculo com Portugal?</h2>
             <p>Escolha o seu vínculo com Portugal e veja requisitos, documentos e etapas.</p>
           </div>
           <ul className="vias-grid">
-            {VIAS.map(([label, href, icon]) => (
+            <li className="via-family">
+              <div className="via-card">
+                <span className="via-icon"><Icon name="filhos" size={40} /></span>
+                <span className="via-label">Filhos</span>
+                <div className="via-options">
+                  <a href="/cidadania-portuguesa/filhos-menores">Filhos menores</a>
+                  <a href="/cidadania-portuguesa/filhos-maiores">Filhos maiores</a>
+                </div>
+              </div>
+            </li>
+            {VIAS.map(({ title, href, icon, description }) => (
               <li key={href}>
                 <a href={href} className="via-card">
                   <span className="via-icon"><Icon name={icon} size={40} /></span>
-                  <span className="via-label">{label}</span>
+                  <span className="via-label">{title}</span>
+                  <span className="via-description">{description}</span>
                   <span className="via-go" aria-hidden="true">→</span>
                 </a>
               </li>
@@ -129,7 +156,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" aria-label="Biblioteca jurídica">
+      <section className="home-story" aria-label="Biblioteca jurídica">
         <div className="container-width">
           <div className="story">
             <div className="story-media">
@@ -145,7 +172,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section section-ivory" aria-labelledby="fases-titulo">
+      <section className="section home-stages" aria-labelledby="fases-titulo">
         <div className="container-width">
           <div className="section-head">
             <h2 id="fases-titulo">Acompanhe o pedido no portal da Justiça</h2>
@@ -179,9 +206,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" aria-label="Conteúdo para decidir">
+      <section className="section home-resources" aria-labelledby="home-resources-title">
         <div className="container-width">
-          <div className="answer-block">{content.answerBlock}</div>
+          <div className="home-resources-heading">
+            <h2 id="home-resources-title">Conteúdo para decidir com segurança</h2>
+            <a href="/blog">Ver todos os artigos →</a>
+          </div>
           <ul className="resources">
             {RECURSOS.map((r) => (
               <li key={r.href}>
@@ -199,6 +229,13 @@ export default function HomePage() {
       </section>
 
       <div className="home-prose">
+          <div className="home-editorial-notes">
+            <p>Atualizado com a Lei Orgânica 1/2026</p>
+            <p>Cidadania Portuguesa — a herança que nenhum inventário divide.</p>
+            <p>Atuação presencial em Portugal</p>
+            {TRUST.map(({ description }) => <p key={description}>{description}</p>)}
+          </div>
+          <div className="answer-block">{content.answerBlock}</div>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </div>
 
