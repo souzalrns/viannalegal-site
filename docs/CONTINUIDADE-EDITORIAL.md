@@ -185,6 +185,10 @@ Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e 
 
 ## Próximo bloco exato
 
+Prioridade acordada em 11/12/2026: trabalhar as [34 intenções com página candidata](planejamento/CONCILIACAO-34-INTENCOES.md) por grupos de páginas. Começar por B2–B9 na lista, aproveitando a auditoria de filiação e a revisão do PR que a integrou. B3 e B4 já têm passos próprios no guia comum. Conferir separadamente os casos de adoção e perda em B11–B12. Registar o que está coberto e o que necessita de redação, com cotejo, dois SIM e validação. Preservar a fila de PRs agrupados.
+
+### Lote M7–M11 já iniciado
+
 Concluir **M7, M10 e M11** e agrupar com M8 e M9 num único PR. M7 tem [rascunho de investimento e nacionalidade](planejamento/rascunhos/M7-INVESTIMENTO-E-NACIONALIDADE.md). A página pública da AIMA devolveu 503, o Diário da República retornou HTML em vez do PDF e o portal de pedidos ARI abriu. Confirmar as modalidades em fonte normativa antes de publicar. M10 é o guia de direitos e deveres e deve complementar M1. M11 reaproveita `cidadania-portuguesa-mitos-e-verdades` e encaminha dúvidas especializadas para destinos canónicos.
 
 ### Fontes e pendências jurídicas
