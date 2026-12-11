@@ -163,3 +163,12 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 
 ## Seguimento do artigo 31
 - `next-app/content/quiz-nodes-data.ts`: duas frases «100% do Brasil… sem viagem» (filhos menores e filhos maiores) alinhadas com o art. 17.º; corrigido «nationalidade». `vias-data.ts`: sem ocorrência da frase.
+
+## Reconferência de fontes pendentes (11/12/2026, permissão dada pelo Luiz)
+- Portal das Finanças, CIRS art. 16.º n.º 1: confirmados os três critérios (183 dias em qualquer período de 12 meses; habitação com intenção de manter como residência habitual; tripulante a 31/12). Textos genéricos dos artigos estão corretos.
+- AIMA: Lei 9/2025 (13/02) — AR CPLP passa a ser emitida no modelo uniforme da UE; validade 2 anos na nova concessão (aima.gov.pt/pt/noticias/kgljg existe). A frase do artigo CPLP fica confirmada; ligação mantida.
+- CNJ `perguntas-frequentes-5`: existe; confirma que a apostila só vale entre países signatários da Convenção. Ligação mantida.
+- gov.br CDAM: serviço existe em gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica (URL sem «-a-»-extra: o link antigo deu erro). Verificar se os artigos usam o URL certo.
+- Portal da Ordem dos Advogados: pesquisa de advogados existe em portal.oa.pt/advogados/pesquisa-de-advogados/.
+- DÚVIDA ABERTA (a resolver com fonte oficial, sem inventar): gov.pt «Pedir a atribuição… residente no estrangeiro» indica «adultos pagam €250»; o RERN consolidado (art. 18.º 2.1.1) indica €175 para atribuição a maior. Os artigos e o quanto-custa usam €175 (RERN). Não alterado até se esclarecer qual vale no balcão consular.
+- Ainda por abrir/confirmar: Justiça «filho de português» (erro de servidor, tentei novamente), AIMA «familiares», gov.pt «inscrever no centro de saúde», Curitiba.
