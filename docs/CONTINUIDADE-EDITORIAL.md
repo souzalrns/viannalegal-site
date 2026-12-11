@@ -197,9 +197,11 @@ Validação local fechada em N2, N5 e N6, nas rotas de pedido online e de canais
 
 ## O4 e O6 · Antecedentes e cumprimento de pena
 
-Validação local fechada em O4 e O6 nas duas rotas existentes. Ambos seguem com P2. [Relatório conjunto](planejamento/ANTECEDENTES-CUMPRIMENTO-RELATORIO.md).
+Validação local fechada em O4 e O6 nas duas rotas existentes. O4, O6 e P2 foram integrados na main pelo [PR #213](https://github.com/souzalrns/viannalegal-site/pull/213), commit `65d7032339d4fde12441505973735e7b149a05e5`, com os três checks remotos aprovados. [Relatório conjunto](planejamento/ANTECEDENTES-CUMPRIMENTO-RELATORIO.md).
 
 ## Próximo bloco exato
+
+Avançar com O5 no roteiro de canais, a partir do [rascunho de representação](planejamento/rascunhos/O5-MAIOR-ACOMPANHADO.md), e com N1/N3 na rota de escolha de advogado. Confirmar o conteúdo específico de O2 e O10. Continuar a busca de fontes históricas para C7/O1 e séries mensais e por nacionalidade para P3/P9.
 
 Em paralelo com Macau e Goa, retomar as intenções legislativas P1–P5 e P8–P10 nas páginas existentes. P10 ganhou uma secção sobre a retificação de 18 de maio, a partir da declaração guardada em `next-app/public/leis`. P8 ganhou cronologia no guia anotado. P8 e P10 validados localmente com build, cotejo e Playwright. [Relatório da cronologia e retificação](planejamento/CRONOLOGIA-RETIFICACAO-RELATORIO.md). P1, P4 e P5 foram validados na rota partilhada com 3505 palavras. O lote P1, P4, P5, P8 e P10 foi integrado pelo [PR #211](https://github.com/souzalrns/viannalegal-site/pull/211), commit `0da5d35663fd3e30612b4f117a6847df56bf7ade`, com os três checks remotos aprovados. Ver [relatório do lote da reforma](planejamento/REFORMA-2026-RELATORIO.md). P2 foi concluído e validado localmente com 1805 palavras. [Relatório de regulamentação](planejamento/REGULAMENTO-2026-RELATORIO.md). P3 e P9 têm [rascunho e trilha de fontes](planejamento/rascunhos/P3-P9-ESTATISTICAS-IRN.md). A pesquisa em dados.gov.pt não encontrou série de pedidos. O Eurostat fornece aquisições por nacionalidade anterior, um indicador diferente. P3 e P9 permanecem pendentes de dados adequados. As três entregas validadas seguem agrupadas.
 
