@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { getPage } from "@/lib/content";
+import { getPage, getBlogPost } from "@/lib/content";
+import { Icon, type IconName } from "@/components/icons";
+import { EditorialImage, type ImageId } from "@/components/responsive-image";
 import { buildMetadata } from "@/lib/seo";
 import { organizationSchema, jsonLd } from "@/lib/schema";
 import { whatsappUrl } from "@/lib/site-config";
@@ -20,10 +22,38 @@ const TRUST = [
   "Atuação presencial em Portugal",
 ];
 
+const VIAS: [string, string, IconName][] = [
+  ["Filhos menores", "/cidadania-portuguesa/filhos-menores", "filhos"],
+  ["Filhos maiores", "/cidadania-portuguesa/filhos-maiores", "genealogia"],
+  ["Netos", "/cidadania-portuguesa/netos", "netos"],
+  ["Bisnetos", "/cidadania-portuguesa/bisnetos", "descendencia"],
+  ["Cônjuges", "/cidadania-portuguesa/conjuges", "casamento"],
+  ["Residência", "/cidadania-portuguesa/residencia", "residencia"],
+];
+
+const FASES: [string, IconName][] = [
+  ["Submetido", "documentos"],
+  ["Em análise", "pesquisa"],
+  ["Para decisão", "legislacao"],
+  ["Concluído", "processo"],
+];
+
+const RECURSOS: { href: string; title: string; text: string; img: ImageId }[] = [
+  ...["como-tirar-cidadania-portuguesa", "como-acompanhar-processo-cidadania-portuguesa"].map((slug, i) => {
+    const post = getBlogPost(slug);
+    return { href: post.routePath, title: post.h1, text: post.description, img: (["pesquisa-origens", "organizacao-processos"] as ImageId[])[i] };
+  }),
+  (() => {
+    const page = getPage("documentos");
+    return { href: page.routePath, title: page.h1, text: page.description, img: "materiais-juridicos" as ImageId };
+  })(),
+];
+
 export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationSchema())} />
+      <main className="home">
       <section className="hero">
         <div className="container-width hero-grid">
           <div>
@@ -35,7 +65,7 @@ export default function HomePage() {
             </p>
             <ul className="hero-trust">
               {TRUST.map((t) => (
-                <li key={t}>✓ {t}</li>
+                <li key={t}>{t}</li>
               ))}
             </ul>
             <div className="hero-ctas">
@@ -65,28 +95,18 @@ export default function HomePage() {
           </figure>
         </div>
       </section>
-      <main>
-        <section aria-label="Biblioteca jurídica">
-          <h2>Guia de cidadania portuguesa</h2>
-          <p>Conheça as vias de nacionalidade, os documentos e as etapas do pedido.</p>
-          <p><a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo</a> · <a href="/blog">Biblioteca jurídica</a></p>
-        </section>
-        <div className="answer-block">{content.answerBlock}</div>
-        <section className="vias-section" aria-labelledby="vias-titulo">
-          <h2 id="vias-titulo">Qual é a sua via?</h2>
-          <p className="vias-lead">Escolha o seu vínculo com Portugal e veja requisitos, documentos e etapas.</p>
+
+      <section className="section section-ivory" aria-labelledby="vias-titulo">
+        <div className="container-width">
+          <div className="section-head">
+            <h2 id="vias-titulo">Qual é a sua via?</h2>
+            <p>Escolha o seu vínculo com Portugal e veja requisitos, documentos e etapas.</p>
+          </div>
           <ul className="vias-grid">
-            {[
-              ["Filhos menores", "/cidadania-portuguesa/filhos-menores", "👶"],
-              ["Filhos maiores", "/cidadania-portuguesa/filhos-maiores", "🧑"],
-              ["Netos", "/cidadania-portuguesa/netos", "👨‍👩‍👧"],
-              ["Bisnetos", "/cidadania-portuguesa/bisnetos", "🌳"],
-              ["Cônjuges", "/cidadania-portuguesa/conjuges", "💍"],
-              ["Residência", "/cidadania-portuguesa/residencia", "🏠"],
-            ].map(([label, href, icon]) => (
+            {VIAS.map(([label, href, icon]) => (
               <li key={href}>
                 <a href={href} className="via-card">
-                  <span className="via-icon" aria-hidden="true">{icon}</span>
+                  <span className="via-icon"><Icon name={icon} size={40} /></span>
                   <span className="via-label">{label}</span>
                   <span className="via-go" aria-hidden="true">→</span>
                 </a>
@@ -94,17 +114,75 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="vias-more"><a href="/cidadania-portuguesa">Ver o mapa completo das vias</a> · <a href="/quiz-elegibilidade">Fazer o teste de elegibilidade</a></p>
-        </section>
-        <section className="fases-section" aria-labelledby="fases-titulo">
-          <h2 id="fases-titulo">Acompanhe o pedido no portal da Justiça</h2>
-          <ol className="fases-list">
-            {["Submetido", "Em análise", "Para decisão", "Concluído"].map((f, i) => (
-              <li key={f}><span className="fase-n">{i + 1}</span><span>{f}</span></li>
+        </div>
+      </section>
+
+      <section className="section" aria-label="Biblioteca jurídica">
+        <div className="container-width">
+          <div className="story">
+            <div className="story-media">
+              <EditorialImage id="heranca-chave" sizes="(min-width: 900px) 50vw, 100vw" />
+            </div>
+            <div className="story-copy">
+              <h2>Guia de cidadania portuguesa</h2>
+              <p>Conheça as vias de nacionalidade, os documentos e as etapas do pedido.</p>
+              <p><a className="btn btn-gold" href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo</a></p>
+              <p><a href="/blog">Biblioteca jurídica</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-ivory" aria-labelledby="fases-titulo">
+        <div className="container-width">
+          <div className="section-head">
+            <h2 id="fases-titulo">Acompanhe o pedido no portal da Justiça</h2>
+            <p>São as quatro fases que o portal mostra. <a href="/blog/como-acompanhar-processo-cidadania-portuguesa">Como acompanhar o processo</a></p>
+          </div>
+          <ol className="steps">
+            {FASES.map(([f, icon], i) => (
+              <li key={f}>
+                <span className="step-icon"><Icon name={icon} size={32} /></span>
+                <span className="step-n">Fase {i + 1}</span>
+                <span className="step-title">{f}</span>
+              </li>
             ))}
           </ol>
-          <p className="vias-more">São as quatro fases que o portal mostra. <a href="/blog/como-acompanhar-processo-cidadania-portuguesa">Como acompanhar o processo</a></p>
-        </section>
+        </div>
+      </section>
+
+      <section className="section" aria-label="Conteúdo para decidir">
+        <div className="container-width">
+          <div className="answer-block">{content.answerBlock}</div>
+          <ul className="resources">
+            {RECURSOS.map((r) => (
+              <li key={r.href}>
+                <a className="resource-card" href={r.href}>
+                  <EditorialImage id={r.img} sizes="(min-width: 768px) 33vw, 100vw" />
+                  <div className="resource-card-body">
+                    <h3>{r.title}</h3>
+                    <p>{r.text}</p>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <div className="home-prose">
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
+      </div>
+
+      <section className="section cta-final">
+        <div className="container-width">
+          <h2>Falar com a Kathia</h2>
+          <div className="hero-ctas" style={{ justifyContent: "center" }}>
+            <a className="btn btn-gold" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Falar com a Kathia</a>
+            <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
+          </div>
+        </div>
+      </section>
       </main>
     </>
   );
