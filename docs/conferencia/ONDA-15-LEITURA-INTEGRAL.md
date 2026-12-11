@@ -36,3 +36,9 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Justiça («Pedir para deixar de ter nacionalidade portuguesa»): 150 €, cartão/cheque por correio, canais (online só com mandatário; balcões, consulado; correio para a Conservatória dos Registos Centrais), documentos (declaração, certidão dispensável com conservatória/ano/número, prova da outra nacionalidade com tradução certificada). Confere. A página não fala de legalização: o artigo já só manda confirmar com o serviço.
 - Regulamento da Nacionalidade (DRE): art. 29.º é a regra de perda; a exigência de documento comprovativo da nacionalidade estrangeira está no art. 30.º n.º 3. Corrigida a citação («arts. 29.º e 30.º»).
 - Ligações internas existem.
+
+## 6. readquirir-nacionalidade-portuguesa-perda (11/12/2026)
+- Lei (docs/fontes): arts. 4.º, 6.º n.º 6, 8.º, 30.º (n.º 3 efeitos desde o casamento), 31.º (efeitos desde a aquisição estrangeira) conferem. Regulamento (DRE): art. 15.º (perda na menoridade/maior acompanhado) e art. 21.º n.º 2 (documentos das autoridades dos países de origem, residência e progenitores) conferem.
+- IRN impressos: Modelos 4, 6.4, 30, 31 conferem, mas a página da Justiça «Já foi português» não os nomeia; ligação ao IRN acrescentada como fonte.
+- Justiça: ficha «nunca adquiriu outra» = 250 €; ficha «optou por nacionalidade estrangeira» = gratuita, perda por aquisição antes de 3/10/1981 com perda registada. Acrescentados, com a fonte.
+- Citado o art. 15.º no parágrafo da incapacidade; corrigido «..». Ligações internas existem.
