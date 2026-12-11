@@ -30,7 +30,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | B7 | Pai ou mãe falecidos: como pedir a nacionalidade | 1600 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | B8 | Pai que nunca registou o filho: o que fazer | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | B9 | Pai que se naturalizou português depois do nascimento do filho | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| B10 | Filho de português ao serviço do Estado português no estrangeiro | 1200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| B10 | Filho de português ao serviço do Estado português no estrangeiro | 1200 | P2 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #217](SERVICO-ESTADO-GOLPES-RELATORIO.md). |
 | B11 | Filho adotado por português: o que a lei diz | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | B12 | Filho de português que perdeu a nacionalidade | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C1 | Neto de português: quem tem direito e quais os requisitos | 3500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -39,7 +39,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | C4 | Neto de português: passo a passo do pedido | 2500 | P1 | 1 · Brasil, triagem inicial | Guia novo de apresentação a partir do Brasil, 2.536 palavras. Integra C16. |
 | C5 | Avô português que perdeu a nacionalidade: o neto ainda tem direito? | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C6 | Avô português naturalizado brasileiro: o que muda | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| C7 | Avô nascido em Macau, Goa ou nas antigas colónias | 2000 | P2 | 2 · internacional ou misto | Conciliação individual pendente. |
+| C7 | Avô nascido em Macau, Goa ou nas antigas colónias | 2000 | P2 | 2 · internacional ou misto | [Cobertura integrada no PR #217](FONTES-HISTORICAS-RELATORIO.md). |
 | C8 | Avô falecido: como reunir os documentos | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C9 | Como encontrar a certidão de nascimento do avô em Portugal | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | C10 | Não sei a freguesia do meu avô: como descobrir | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -51,7 +51,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | C16 | Neto precisa de ir a Portugal? | 1200 | P1 | 1 · Brasil, triagem inicial | Integrado em C4, secção «Preciso viajar a Portugal?». Sem rota duplicada. |
 | D1 | Bisneto de português: o que a lei prevê em 2026 | 3000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D2 | Bisneto: residência legal de 5 anos em Portugal, o que significa | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| D3 | Bisneto: documentos necessários | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| D3 | Bisneto: documentos necessários | 2000 | P1 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | D4 | Bisneto: a via do pai ou da mãe primeiro | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D5 | Bisneto que vive no Brasil: como se preparar | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | D6 | Bisavô nascido em Portugal: por onde começar | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -167,35 +167,35 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | M4 | Comprar imóvel em Portugal com a cidadania: IMT e Imposto do Selo | 2000 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 2007 palavras na rota existente. [Evidências](COMPRA-IMOVEL-RELATORIO.md). |
 | M5 | Cidadania portuguesa e herança | 1800 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1800 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
 | M6 | Serviço militar e a cidadania portuguesa | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1500 palavras. [Evidências](HERANCA-DEVERES-RELATORIO.md). |
-| M7 | Investir em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| M7 | Investir em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | M8 | Trabalhar ou estudar em Portugal dá direito à cidadania? | 1500 | P1 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras. [Evidências](TRABALHO-ESTUDO-NACIONALIDADE-RELATORIO.md). |
 | M9 | Viver entre o Brasil e Portugal depois da cidadania | 1600 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1600 palavras na rota existente. [Evidências](VIDA-ENTRE-PAISES-RELATORIO.md). |
-| M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](DIREITOS-DEVERES-MITOS-RELATORIO.md). |
-| M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](DIREITOS-DEVERES-MITOS-RELATORIO.md). |
+| M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #215](DIREITOS-DEVERES-MITOS-RELATORIO.md). |
+| M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #215](DIREITOS-DEVERES-MITOS-RELATORIO.md). |
 | M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras na rota existente. [Evidências](MULTIPLA-NACIONALIDADE-RELATORIO.md). |
 | N1 | Como escolher um advogado de cidadania portuguesa | 2500 | P0 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #214](REPRESENTACAO-ORDEM-RELATORIO.md). |
 | N2 | Advogado, despachante ou assessoria: quem pode fazer o quê | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N3 | Como verificar se o advogado está inscrito na Ordem dos Advogados | 1500 | P0 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #214](REPRESENTACAO-ORDEM-RELATORIO.md). |
-| N4 | Sinais de golpe em processos de cidadania portuguesa | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| N4 | Sinais de golpe em processos de cidadania portuguesa | 2000 | P0 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #217](SERVICO-ESTADO-GOLPES-RELATORIO.md). |
 | N5 | Posso fazer o pedido sem advogado? | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N6 | Como funciona o acompanhamento por um advogado, passo a passo | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| O1 | Antepassados de Macau ou Goa | 2000 | P2 | 2 · internacional ou misto | Conciliação individual pendente. |
-| O2 | Ascendente com outra nacionalidade além da portuguesa | 1500 | P3 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](ASCENDENTE-DUPLA-NACIONALIDADE-RELATORIO.md). |
-| O3 | Ascendente ao serviço de outro Estado | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| O1 | Antepassados de Macau ou Goa | 2000 | P2 | 2 · internacional ou misto | [Cobertura integrada no PR #217](FONTES-HISTORICAS-RELATORIO.md). |
+| O2 | Ascendente com outra nacionalidade além da portuguesa | 1500 | P3 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #215](ASCENDENTE-DUPLA-NACIONALIDADE-RELATORIO.md). |
+| O3 | Ascendente ao serviço de outro Estado | 1200 | P3 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #217](SERVICO-ESTADO-GOLPES-RELATORIO.md). |
 | O4 | Requerente com antecedentes criminais | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | O5 | Requerente maior acompanhado ou incapaz | 1400 | P3 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #214](REPRESENTACAO-ORDEM-RELATORIO.md). |
 | O6 | Requerente a cumprir pena | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| O7 | Requerente que vive noutro país (nem Brasil nem Portugal) | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| O8 | Descendentes de emigrantes que regressaram a Portugal | 1500 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| O7 | Requerente que vive noutro país (nem Brasil nem Portugal) | 1800 | P2 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
+| O8 | Descendentes de emigrantes que regressaram a Portugal | 1500 | P3 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | O9 | Grafias de nome antigas: Antônio, António e variantes | 1400 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| O10 | Documentos de famílias judias sefarditas: o que a lei de 2015 prevê | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| O10 | Documentos de famílias judias sefarditas: o que a lei de 2015 prevê | 1800 | P2 | 1 · Brasil, triagem inicial | [Cobertura integrada no PR #217](FONTES-HISTORICAS-RELATORIO.md). |
 | P1 | Lei Orgânica 1/2026: o que mudou, em linguagem clara | 3500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | P2 | Regulamentação da Lei da Nacionalidade: o que já foi aprovado | 1800 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| P3 | Atualização mensal do IRN: números, prazos e notícias | 900 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| P3 | Atualização mensal do IRN: números, prazos e notícias | 900 | P0 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | P4 | Tabela comparativa: lei anterior e lei atual | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | P5 | Perguntas mais comuns sobre a nova lei | 2200 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| P6 | Tribunal Constitucional e a lei da nacionalidade | 1600 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| P7 | Como ler um acórdão ou despacho do IRN | 1500 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| P6 | Tribunal Constitucional e a lei da nacionalidade | 1600 | P2 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
+| P7 | Como ler um acórdão ou despacho do IRN | 1500 | P3 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | P8 | Cronologia legislativa da nacionalidade portuguesa | 2200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| P9 | Estatísticas de pedidos de nacionalidade por país | 1500 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| P9 | Estatísticas de pedidos de nacionalidade por país | 1500 | P2 | 1 · Brasil, triagem inicial | [Cobertura parcial. Falta série oficial de entradas por nacionalidade do requerente](rascunhos/P3-P9-ESTATISTICAS-IRN.md). |
 | P10 | Retificações e alterações do Diário da República, com data | 900 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |

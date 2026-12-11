@@ -1,0 +1,12 @@
+# B10, O3 e N4 · Serviço ao Estado e verificação de cobranças
+
+| Intenção | Meta | HTML compilado | SIM 1 | SIM 2 |
+| --- | ---: | ---: | --- | --- |
+| B10 · Filho de português ao serviço do Estado português | 1200 | 2521 | A Cidadania e Visto e a Martins Castro explicam a cadeia familiar e a prova de descendência. O guia distingue o serviço estatal no momento do nascimento da hipótese ordinária de inscrição ou declaração, com exemplos de datas e documentos. | As condições da alínea b) e a prova pelo assento aparecem juntas. Quatro factos verificáveis ligam a resposta aos documentos de família e de serviço. |
+| O3 · Progenitor ao serviço de outro Estado | 1200 | 3667 | A Cidadania e Visto descreve as vias para filhos. O texto vai ao caso específico do progenitor estrangeiro em missão, liga a prova ao assento e indica quais datas devem ser conferidas. | A condição da alínea f) vem com a referência à menção do art. 21.º, n.º 3, e com os limites da hipótese face às restantes alíneas. |
+| N4 · Sinais de golpe | 2000 | 3119 | O roteiro de contratação e entrega da Cidadania e Visto informa sobre o serviço prestado. O guia acrescenta passos perante mensagem, conta bancária ou recibo suspeitos e o que fazer se já houve pagamento. A consulta da Ordem permite executar uma das verificações. | A matriz identifica o sinal e o passo seguinte. Os links apontam para as entidades de consulta e separam a identidade do representante, a apresentação e a transação. |
+
+- [Cidadania e Visto — guia de nacionalidade](https://www.cidadaniaevisto.com.br/portugal/cidadania-portuguesa) · [Pós-aprovação](https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada) · [Martins Castro — prova de descendência](https://martinscastro.pt/service/nacionalidade-portuguesa-para-netos-brasil/).
+- [Lei da Nacionalidade, arts. 1.º e 21.º](https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975) · [Ordem dos Advogados](https://portal.oa.pt/advogados/pesquisa-de-advogados/) · [Justiça — consulta individual](https://justica.gov.pt/Servicos/Consultar-estado-do-processo-de-nacionalidade) · [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/med).
+
+Build de produção, cotejo estrito sem falhas e Playwright em computador e iPhone 13. Repetir com `SERVICO-ESTADO-GOLPES-{ESTRUTURA.csv,MAPA-COTEJO.csv,REVISAO.json}` e com as rotas do guia para filho de português, do guia para filho nascido em Portugal e da contratação de advogado.
