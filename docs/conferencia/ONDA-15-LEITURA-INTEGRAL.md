@@ -133,3 +133,8 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 ## 25. cidadania-portuguesa-neto-menor-de-idade (11/12/2026)
 - Lido na íntegra. Conferido: Lei art. 1.º n.os 1 d) e 3 (remete só para art. 6.º n.º 1 c)–h), sem a maioridade), art. 6.º n.os 10, 11 b), 12; art. 17.º; RERN art. 10.º n.º 1 g) e h) (declaração e registo de atribuição, a menor, gratuitos); Regulamento da Nacionalidade art. 31.º n.os 1–2 (DR, texto consolidado); Justiça «É neto de um português» (representantes legais, pais, procurador; registo criminal «a partir dos 16 anos»; sem documentos próprios de menor). CP art. 19.º (16 anos) conhecido; ligações internas já usadas noutros artigos.
 - Edições: acrescentado que o art. 1.º n.º 3 não remete para a maioridade; art. 31.º n.º 2 do Regulamento (procuração) acrescentado.
+
+## 26. cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal (11/12/2026)
+- Lido na íntegra. Conferido: Lei art. 8.º (perda só por declaração de quem seja nacional de outro Estado), art. 6.º n.os 1 b) e 8 (bisnetos: residência legal ≥ 5 anos, dispensa só da alínea b)), art. 1.º n.º 1 a) e c), art. 12.º-A (nulidade); gov.pt «Alterar a morada do Cartão de Cidadão» (60 dias; confirmação por carta).
+- Edições: acrescentada a nulidade (art. 12.º-A) para não dar a ideia de que nada pode afetar a nacionalidade; prazo de 60 dias e confirmação da morada do CC.
+- Por conferir (pedido de permissão sem resposta; não repetir até o Luiz escrever): Portal das Finanças CIRS art. 16.º (texto genérico «presença» e «habitação» mantido), gov.br CDAM (erro do servidor), Portal das Matrículas (página exige JavaScript).
