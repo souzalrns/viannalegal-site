@@ -63,3 +63,18 @@
 .resultado p + p {
   margin-top: .35rem;
 }
+
+.paineis { display: grid; gap: 1.25rem; margin-block: 1.25rem; }
+.campos { margin-top: 0; }
+.resultado {
+  align-self: start;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--brand);
+  color: var(--paper);
+  border-left-color: var(--gold);
+}
+.resultado strong { display: block; margin-top: .5rem; color: var(--gold); font-size: 1.25rem; }
+@media (min-width: 720px) {
+  .paineis { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; }
+}

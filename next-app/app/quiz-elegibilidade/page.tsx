@@ -23,12 +23,12 @@ export default function QuizPage() {
   };
 
   return (
-    <>
+    <main className="quiz-layout">
     <PageHero eyebrow="Teste de elegibilidade" title="Você tem direito à cidadania portuguesa?" image="heranca-chave" crumbs={[{label:"Início",href:"/"},{label:"Elegibilidade"}]} lead={<>Responda algumas perguntas e descubra qual é o caminho mais adequado para o seu caso — leva cerca de 2 minutos. O resultado é indicativo; a Kathia Vianna confirma o seu caso específico depois.</>} />
-    <main style={{ maxWidth: "640px" }}>
+    <section className="quiz-panel" aria-label="Questionário">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
       <QuizApp />
+    </section>
     </main>
-    </>
   );
 }

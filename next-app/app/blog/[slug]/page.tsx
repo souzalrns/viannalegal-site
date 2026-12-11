@@ -69,6 +69,17 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3)
     .map(getBlogPost);
 
+  const headings: { id: string; label: string }[] = [];
+  const reservedIds = new Set(Array.from(content.bodyHtml.matchAll(/\bid=["']([^"']+)["']/g), ([, id]) => id));
+  const articleHtml = content.bodyHtml.replace(/<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g, (original, attributes: string | undefined, label: string) => {
+    const existingId = attributes?.match(/\bid=["']([^"']+)["']/)?.[1];
+    let id = existingId ?? `secao-${headings.length + 1}`;
+    while (!existingId && reservedIds.has(id)) id += "-artigo";
+    reservedIds.add(id);
+    headings.push({ id, label });
+    return existingId ? original : `<h2 id="${id}"${attributes ?? ""}>${label}</h2>`;
+  });
+
   return (
     <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
@@ -100,7 +111,19 @@ export default async function BlogPostPage({ params }: Props) {
       </p>
       <div className="answer-block">{content.answerBlock}</div>
 
-      <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
+      {headings.length >= 3 && (
+        <details className="article-index">
+          <summary>Índice do artigo</summary>
+          <nav aria-label="Índice do artigo">
+            <ol>
+              {headings.map(({ id, label }) => (
+                <li key={id}><a href={`#${id}`} dangerouslySetInnerHTML={{ __html: label.replace(/<[^>]*>/g, "") }} /></li>
+              ))}
+            </ol>
+          </nav>
+        </details>
+      )}
+      <article dangerouslySetInnerHTML={{ __html: articleHtml }} />
 
       {content.faq.length > 0 && content.faqFromBody.length === 0 && (
         <section aria-label="Perguntas frequentes">

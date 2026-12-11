@@ -1,3 +1,4 @@
+import { EditorialImage } from "@/components/responsive-image";
 import type { Metadata } from "next";
 import { libraryTopics } from "@/content/library-topics";
 import { LibrarySearch } from "@/components/library-search";
@@ -24,6 +25,7 @@ export default function BlogIndexPage() {
 
   return (
     <main className="library-page">
+      <header className="library-intro">
       <p className="library-eyebrow">Kathia Vianna — Advogada</p>
       <h1>Biblioteca jurídica de cidadania portuguesa</h1>
       <div className="answer-block">
@@ -31,10 +33,15 @@ export default function BlogIndexPage() {
         pela advogada Kathia Vianna (OA n.º 56666p) e atualizada com a Lei Orgânica 1/2026. Os
         prazos baseiam-se nos quadros do IRN de outubro de 2026.
       </div>
+      <a className="btn btn-gold" href="#library-query">Pesquisar artigos</a>
+      </header>
       <section className="library-feature">
+        <EditorialImage id="pesquisa-origens" />
+        <div>
         <h2>Guia de referência</h2>
         <p>Vias de nacionalidade, documentos e etapas do pedido.</p>
         <a className="btn btn-gold" href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia</a>
+        </div>
       </section>
       <LibrarySearch
         topics={libraryTopics.map(({ id, label }) => ({ id, label }))}

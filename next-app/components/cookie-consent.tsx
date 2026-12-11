@@ -42,10 +42,13 @@ export function CookieConsent() {
   useEffect(() => {
     const c = readChoice();
     if (c === "granted") loadAnalytics();
-    if (c === null) setOpen(true);
+    const frame = c === null ? requestAnimationFrame(() => setOpen(true)) : null;
     const reopen = () => setOpen(true);
     window.addEventListener(OPEN_EVENT, reopen);
-    return () => window.removeEventListener(OPEN_EVENT, reopen);
+    return () => {
+      if (frame !== null) cancelAnimationFrame(frame);
+      window.removeEventListener(OPEN_EVENT, reopen);
+    };
   }, []);
 
   function choose(c: Choice) {

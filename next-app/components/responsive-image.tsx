@@ -1,5 +1,5 @@
 /** Ilustração editorial com variantes 480/960/1600 (WebP) de /public/design/img. */
-const WIDTHS: Record<string, [number, number]> = {
+const WIDTHS = {
   // [largura, altura] da variante de 960 px (proporção do original)
   "heranca-chave": [960, 640],
   "memoria-familiar": [960, 540],
@@ -11,7 +11,9 @@ const WIDTHS: Record<string, [number, number]> = {
   "pesquisa-juridica": [960, 540],
   "organizacao-processos": [960, 540],
   "materiais-juridicos": [960, 540],
-};
+  "avos-netos": [960, 541],
+  "geracoes": [960, 540],
+} satisfies Record<string, [number, number]>;
 
 export type ImageId = keyof typeof WIDTHS;
 
@@ -30,12 +32,10 @@ export function EditorialImage({
 }) {
   const [w, h] = WIDTHS[id];
   const base = `/design/img/${id}`;
-  const big = id === "heranca-chave" ? 1600 : 1600;
   return (
-    // eslint-disable-next-line @next/next/no-img-element
     <img
       src={`${base}-960.webp`}
-      srcSet={`${base}-480.webp 480w, ${base}-960.webp 960w, ${base}-${big}.webp ${id === "heranca-chave" ? 1536 : 1600}w`}
+      srcSet={`${base}-480.webp 480w, ${base}-960.webp 960w, ${base}-1600.webp ${id === "heranca-chave" ? 1536 : 1600}w`}
       sizes={sizes}
       width={w}
       height={h}

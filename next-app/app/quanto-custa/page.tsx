@@ -18,7 +18,9 @@ export const metadata: Metadata = buildMetadata({
 export default function QuantoCustaPage() {
   return (
     <>
-    <PageHero eyebrow="Custos e taxas" title={content.h1} lead={content.answerBlock} image="materiais-juridicos" crumbs={[{label:"Início",href:"/"},{label:"Quanto custa"}]} />
+    <PageHero eyebrow="Custos e taxas" title={content.h1} lead={content.answerBlock} image="materiais-juridicos" crumbs={[{label:"Início",href:"/"},{label:"Quanto custa"}]}>
+      <a className="btn btn-gold" href="#calculadora-documentos">Abrir a calculadora</a>
+    </PageHero>
     <main>
       {faq.length > 0 && (
         <script

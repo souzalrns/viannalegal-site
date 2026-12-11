@@ -116,7 +116,6 @@ export function CtaBand({ whatsapp }: { whatsapp: string }) {
 }
 
 const MARCOS: [string, string][] = [
-  ["2004", "Inscrição na Ordem dos Advogados do Brasil, secção do Rio de Janeiro (OAB/RJ)."],
   ["2017", "Inscrição na Ordem dos Advogados de Portugal (OA n.º 56666p), com atuação presencial nas Conservatórias e Tribunais portugueses."],
   ["Hoje", "Mais de 800 processos de nacionalidade acompanhados, entre o Brasil e Portugal."],
 ];
@@ -138,10 +137,7 @@ export function ProfileTimeline() {
           </ol>
         </div>
         <figure className="pullquote">
-          <blockquote>
-            A cidadania portuguesa é mais do que um processo jurídico. É a ligação com a história, com a família e com
-            um futuro com mais oportunidades.
-          </blockquote>
+          <EditorialImage id="pesquisa-juridica" sizes="(min-width: 900px) 40vw, 100vw" />
         </figure>
       </div>
     </section>

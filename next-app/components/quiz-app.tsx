@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NODES } from "@/content/quiz-nodes-data";
 
 // Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
@@ -30,24 +30,34 @@ export function QuizApp() {
   const currentKey = history[history.length - 1];
   const currentNode = NODES[currentKey];
 
+  const questionPanel = useRef<HTMLDivElement>(null);
+  const moveFocus = useRef(false);
+
+  useEffect(() => {
+    if (!moveFocus.current) return;
+    moveFocus.current = false;
+    questionPanel.current?.focus({ preventScroll: true });
+    questionPanel.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  }, [currentKey]);
+
   function goTo(key: string) {
+    moveFocus.current = true;
     setHistory((prev) => [...prev, key]);
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function goBack() {
     if (history.length > 1) {
+      moveFocus.current = true;
       setHistory((prev) => prev.slice(0, -1));
-      if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }
 
   function restart() {
+    moveFocus.current = true;
     setHistory(["q1"]);
     setShowLead(false);
     setSent(false);
     setSendError(false);
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   async function handleLead(e: React.FormEvent) {
@@ -87,16 +97,14 @@ export function QuizApp() {
   if (!currentNode) return null;
 
   return (
-    <div>
+    <div ref={questionPanel} tabIndex={-1} className="quiz-interaction">
       {!isResult && (
         <div style={{ marginBottom: "1.5rem" }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.8rem", color: "#666", marginBottom: "0.25rem" }}>
             <span>Progresso</span>
             <span>{progress}%</span>
           </div>
-          <div style={{ width: "100%", background: "#eee", borderRadius: "999px", height: "6px" }}>
-            <div style={{ width: `${progress}%`, background: "#163c2c", height: "6px", borderRadius: "999px" }} />
-          </div>
+          <progress className="quiz-progress" value={progress} max={100} aria-label="Progresso" />
         </div>
       )}
 

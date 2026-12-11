@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { faqSchema, jsonLd } from "@/lib/schema";
 import { servicesContent, serviceSlugs } from "@/content/vias-data";
+import type { ImageId } from "@/components/responsive-image";
 import { PageHero, ServiceStrip } from "@/components/page-hero";
 
 interface Props {
@@ -65,19 +66,22 @@ export default async function ViaPage({ params }: Props) {
     description: content.metaDescription,
   };
 
-  const sections = [
-    { id: "requisitos", label: "Requisitos" },
-    { id: "documentos", label: "Documentos" },
-    { id: "etapas", label: "Etapas e prazos" },
-    { id: "perguntas", label: "Perguntas frequentes" },
-  ];
+  const images: Record<string, ImageId> = {
+    "filhos-menores": "memoria-familiar",
+    "filhos-maiores": "memoria-familiar",
+    netos: "avos-netos",
+    bisnetos: "geracoes",
+    conjuges: "organizacao-processos",
+    residencia: "patrimonio-urbano",
+    "transcricao-casamento": "arquivo-historico",
+  };
 
   return (
     <>
     <PageHero
       eyebrow="Cidadania portuguesa"
       title={content.heroTitle}
-      image="patrimonio-urbano"
+      image={images[slug] ?? "arquivo-historico"}
       crumbs={[{ label: "Início", href: "/" }, { label: "Cidadania portuguesa", href: "/cidadania-portuguesa" }, { label: content.breadcrumbLabel }]}
       lead={<>{content.heroSubtitle}{content.heroDurationNote && <small className="hero-note">{content.heroDurationNote}</small>}</>}
     >

@@ -3,12 +3,23 @@
 import { useEffect, useRef, useState } from "react";
 import { NAV_ITEMS, whatsappUrl } from "@/lib/site-config";
 
+const modalities = [
+  ["Filhos menores", "filhos-menores"],
+  ["Filhos maiores", "filhos-maiores"],
+  ["Netos", "netos"],
+  ["Bisnetos", "bisnetos"],
+  ["Cônjuges", "conjuges"],
+  ["Residência", "residencia"],
+  ["Transcrição de casamento", "transcricao-casamento"],
+] as const;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const menuToggle = useRef<HTMLButtonElement>(null);
   const desktopNav = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const close = (e: PointerEvent) => { if (!desktopNav.current?.contains(e.target as Node)) desktopNav.current?.querySelectorAll("details[open]").forEach(d => d.removeAttribute("open")); };
-    const escape = (e: KeyboardEvent) => { if (e.key === "Escape") desktopNav.current?.querySelectorAll("details[open]").forEach(d => { d.removeAttribute("open"); if (d.contains(document.activeElement)) d.querySelector("summary")?.focus(); }); };
+    const escape = (e: KeyboardEvent) => { if (e.key === "Escape") desktopNav.current?.querySelectorAll("details[open]").forEach(d => { if (d.contains(document.activeElement)) d.querySelector("summary")?.focus(); d.removeAttribute("open"); }); };
     document.addEventListener("pointerdown", close);
     document.addEventListener("keydown", escape);
     return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", escape); };
@@ -17,11 +28,20 @@ export function SiteHeader() {
   // Menu móvel: fecha com Escape e bloqueia o scroll do fundo enquanto está aberto.
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        menuToggle.current?.focus();
+      }
+    };
+    const desktop = window.matchMedia("(min-width: 1280px)");
+    const closeOnDesktop = () => { if (desktop.matches) setOpen(false); };
+    desktop.addEventListener("change", closeOnDesktop);
     document.addEventListener("keydown", onKey);
     document.body.style.overflow = "hidden";
     return () => {
       document.removeEventListener("keydown", onKey);
+      desktop.removeEventListener("change", closeOnDesktop);
       document.body.style.overflow = "";
     };
   }, [open]);
@@ -29,7 +49,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <nav aria-label="Navegação principal" className="nav-bar container-width">
-        <a href="/" className="brand" aria-label="Kathia Vianna — Advogada, página inicial">
+        <a href="/" className="brand">
           <img src="/kv-monogram-v2.svg" alt="" width={64} height={44} />
           <span className="brand-name">Kathia Vianna<small>Advogada</small></span>
         </a>
@@ -48,11 +68,14 @@ export function SiteHeader() {
                 {NAV_ITEMS.filter(item => group.paths.includes(item.href)).map(item => (
                   <a key={item.href} href={item.href}>{item.label}</a>
                 ))}
+                {group.label === "Serviços" && modalities.map(([label, slug]) => (
+                  <a key={slug} href={`/cidadania-portuguesa/${slug}`}>{label}</a>
+                ))}
               </div>
             </details>
           ))}
           <a className="nav-highlight" href="/quiz-elegibilidade">Elegibilidade</a>
-          <a href="/blog" aria-label="Pesquisar na biblioteca jurídica" title="Pesquisar na biblioteca jurídica">
+          <a href="/blog#library-query" aria-label="Pesquisar na biblioteca jurídica" title="Pesquisar na biblioteca jurídica">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           </a>
         </div>
@@ -69,6 +92,8 @@ export function SiteHeader() {
         <button
           type="button"
           className="menu-toggle mobile-only"
+          ref={menuToggle}
+          aria-controls="mobile-menu"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
@@ -77,7 +102,14 @@ export function SiteHeader() {
         </button>
       </nav>
 
-      <div className={`mobile-menu mobile-only${open ? " is-open" : ""}`}>
+      <div id="mobile-menu" className={`mobile-menu mobile-only${open ? " is-open" : ""}`}>
+        <a href="/blog#library-query" onClick={() => setOpen(false)}>Pesquisar na biblioteca jurídica</a>
+        <details className="mobile-modalities">
+          <summary>Modalidades de cidadania</summary>
+          {modalities.map(([label, slug]) => (
+            <a key={slug} href={`/cidadania-portuguesa/${slug}`} onClick={() => setOpen(false)}>{label}</a>
+          ))}
+        </details>
         {NAV_ITEMS.map((item) => (
           <a
             key={item.href}

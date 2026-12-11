@@ -70,6 +70,8 @@ export default function HomePage() {
             <p className="hero-lead">
               A dupla cidadania é o presente que você deixa para os filhos, passando de geração em geração.
             </p>
+          </div>
+          <div className="hero-actions">
             <ul className="hero-trust">
               {TRUST.map((t, i) => (
                 <li key={t}>
