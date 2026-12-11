@@ -51,7 +51,7 @@ const FACTS: [IconName, string, string][] = [
   ["prazos", "20+", "anos de advocacia entre o Brasil e Portugal"],
   ["processo", "800+", "processos acompanhados"],
   ["seguranca", "OA 56666p", "Inscrita na Ordem dos Advogados de Portugal"],
-  ["residencia", "Em Portugal", "Atuação presencial em Portugal"],
+  ["residencia", "Presença em Portugal", "Atendimento direto e acompanhamento local"],
 ];
 
 /** Faixa de credenciais (mockups 01 e 02), só com factos já publicados no site. */
@@ -110,6 +110,67 @@ export function CtaBand({ whatsapp }: { whatsapp: string }) {
           <a className="btn btn-gold" href={whatsapp} target="_blank" rel="noopener noreferrer">Falar com a Kathia</a>
           <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
         </div>
+      </div>
+    </section>
+  );
+}
+
+const MARCOS: [string, string][] = [
+  ["2004", "Inscrição na Ordem dos Advogados do Brasil, secção do Rio de Janeiro (OAB/RJ)."],
+  ["2017", "Inscrição na Ordem dos Advogados de Portugal (OA n.º 56666p), com atuação presencial nas Conservatórias e Tribunais portugueses."],
+  ["Hoje", "Mais de 800 processos de nacionalidade acompanhados, entre o Brasil e Portugal."],
+];
+
+/** Trajetória e frase (mockup 02). Datas confirmadas pela advogada/Ordem; frase sem atribuição. */
+export function ProfileTimeline() {
+  return (
+    <section className="section profile-timeline" aria-labelledby="trajetoria-titulo">
+      <div className="container-width profile-timeline-grid">
+        <div>
+          <h2 id="trajetoria-titulo">Trajetória profissional</h2>
+          <ol className="timeline">
+            {MARCOS.map(([ano, txt]) => (
+              <li key={ano}>
+                <strong>{ano}</strong>
+                <span>{txt}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <figure className="pullquote">
+          <blockquote>
+            A cidadania portuguesa é mais do que um processo jurídico. É a ligação com a história, com a família e com
+            um futuro com mais oportunidades.
+          </blockquote>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
+const AREAS: [IconName, string, string][] = [
+  ["filhos", "Cidadania por descendência", "/cidadania-portuguesa"],
+  ["casamento", "Casamento e união estável", "/cidadania-portuguesa/conjuges"],
+  ["residencia", "Residência", "/cidadania-portuguesa/residencia"],
+  ["documentos", "Documentos e pesquisa genealógica", "/documentos"],
+];
+
+export function ProfileAreas() {
+  return (
+    <section className="section section-ivory" aria-labelledby="areas-titulo">
+      <div className="container-width">
+        <div className="section-head"><h2 id="areas-titulo">Áreas de atuação</h2></div>
+        <ul className="vias-grid areas-grid">
+          {AREAS.map(([icon, label, href]) => (
+            <li key={href}>
+              <a href={href} className="via-card">
+                <span className="via-icon"><Icon name={icon} size={40} /></span>
+                <span className="via-label">{label}</span>
+                <span className="via-go" aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

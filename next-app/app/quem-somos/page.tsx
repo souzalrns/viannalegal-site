@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { personSchema, jsonLd } from "@/lib/schema";
-import { CredentialStrip } from "@/components/page-hero";
+import { CredentialStrip, ProfileTimeline, ProfileAreas } from "@/components/page-hero";
 
 const content = getPage("quem-somos");
 
@@ -43,9 +43,11 @@ export default function QuemSomosPage() {
         </div>
       </header>
       <CredentialStrip />
+      <ProfileTimeline />
       <main className="profile-page">
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </main>
+      <ProfileAreas />
     </>
   );
 }

@@ -399,3 +399,16 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .site-footer { margin-top: var(--s8); padding-top: var(--s12); }
 }
 .quiz-emoji { display: none; } /* emojis decorativos fora da nova identidade; dados do quiz intactos */
+
+/* Perfil: trajetória, frase e áreas */
+.profile-timeline-grid { display: grid; gap: var(--s8); grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 900px) { .profile-timeline-grid { grid-template-columns: 1fr 1fr; gap: var(--s16); } }
+.timeline { list-style: none; margin: var(--s6) 0 0; padding: 0 0 0 var(--s6); border-left: 1px solid var(--gold); }
+.timeline li { position: relative; display: grid; grid-template-columns: 4.5rem 1fr; gap: var(--s3); padding-bottom: var(--s6); }
+.timeline li::before { content: ""; position: absolute; left: calc(-1 * var(--s6) - 5px); top: 0.55rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+.timeline strong { font-family: var(--font-display); font-size: 1.375rem; color: var(--brand); }
+.pullquote { margin: 0; padding: var(--s8); background: var(--ivory); border-radius: var(--radius-lg); border: 1px solid var(--border); }
+.pullquote blockquote { margin: 0; padding: 0; border: 0; font-family: var(--font-display); font-size: clamp(1.25rem, 1rem + 1vw, 1.625rem); line-height: 1.4; color: var(--brand); }
+.pullquote blockquote::before { content: "“"; display: block; font-size: 3rem; line-height: 0.6; color: var(--gold); }
+.areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .areas-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
