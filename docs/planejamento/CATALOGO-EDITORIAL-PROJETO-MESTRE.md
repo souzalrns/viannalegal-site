@@ -173,9 +173,9 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | M10 | Vantagens e deveres da cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M11 | Mitos e verdades sobre a cidadania portuguesa | 2500 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | M12 | Cidadania portuguesa para quem tem outra nacionalidade | 1500 | P2 | 1 · Brasil, triagem inicial | Validação local concluída · 1501 palavras na rota existente. [Evidências](MULTIPLA-NACIONALIDADE-RELATORIO.md). |
-| N1 | Como escolher um advogado de cidadania portuguesa | 2500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| N1 | Como escolher um advogado de cidadania portuguesa | 2500 | P0 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](REPRESENTACAO-ORDEM-RELATORIO.md). |
 | N2 | Advogado, despachante ou assessoria: quem pode fazer o quê | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| N3 | Como verificar se o advogado está inscrito na Ordem dos Advogados | 1500 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| N3 | Como verificar se o advogado está inscrito na Ordem dos Advogados | 1500 | P0 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](REPRESENTACAO-ORDEM-RELATORIO.md). |
 | N4 | Sinais de golpe em processos de cidadania portuguesa | 2000 | P0 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N5 | Posso fazer o pedido sem advogado? | 1800 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | N6 | Como funciona o acompanhamento por um advogado, passo a passo | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
@@ -183,7 +183,7 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | O2 | Ascendente com outra nacionalidade além da portuguesa | 1500 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | O3 | Ascendente ao serviço de outro Estado | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | O4 | Requerente com antecedentes criminais | 2000 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| O5 | Requerente maior acompanhado ou incapaz | 1400 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
+| O5 | Requerente maior acompanhado ou incapaz | 1400 | P3 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](REPRESENTACAO-ORDEM-RELATORIO.md). |
 | O6 | Requerente a cumprir pena | 1200 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | O7 | Requerente que vive noutro país (nem Brasil nem Portugal) | 1800 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
 | O8 | Descendentes de emigrantes que regressaram a Portugal | 1500 | P3 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
