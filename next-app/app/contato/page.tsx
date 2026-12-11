@@ -24,9 +24,9 @@ export default function ContatoPage() {
         lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.</>}
       >
         <ul className="contact-hero-points" aria-label="Canais e atendimento">
-          <li><Icon name="consulta" /><a href="#formulario-contacto">Avaliação do seu caso</a></li>
-          <li><Icon name="seguranca" /><a href="/quem-somos">Kathia Vianna · OA n.º 56666p</a></li>
-          <li><Icon name="contacto" /><a href="#whatsapp-contacto">Atendimento por WhatsApp</a></li>
+          <li><Icon name="consulta" /><a className="icon-copy" href="#formulario-contacto"><strong>Avaliação do seu caso</strong><small>Conte a sua situação no formulário</small></a></li>
+          <li><Icon name="seguranca" /><a className="icon-copy" href="/quem-somos"><strong>Kathia Vianna</strong><small>Ordem dos Advogados · n.º 56666p</small></a></li>
+          <li><Icon name="contacto" /><a className="icon-copy" href="#whatsapp-contacto"><strong>Atendimento por WhatsApp</strong><small>Consulte o número e o horário</small></a></li>
         </ul>
       </PageHero>
 

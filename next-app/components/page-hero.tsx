@@ -73,11 +73,11 @@ export function CredentialStrip() {
   );
 }
 
-const ITEMS: [string, IconName, string][] = [
-  ["requisitos", "legislacao", "Requisitos"],
-  ["documentos", "documentos", "Documentos"],
-  ["etapas", "processo", "Etapas e prazos"],
-  ["perguntas", "consulta", "Perguntas frequentes"],
+const ITEMS: [string, IconName, string, string][] = [
+  ["requisitos", "legislacao", "Requisitos", "Quem pode pedir"],
+  ["documentos", "documentos", "Documentos", "O que reunir para o pedido"],
+  ["etapas", "processo", "Etapas e prazos", "Do pedido à decisão"],
+  ["perguntas", "consulta", "Perguntas frequentes", "Respostas sobre esta via"],
 ];
 
 /** Faixa de atalhos com ícone (mockup 03) sobre as âncoras que já existem nas páginas de via. */
@@ -85,11 +85,11 @@ export function ServiceStrip() {
   return (
     <nav className="cred-strip service-strip" aria-label="Nesta página">
       <ul className="container-width">
-        {ITEMS.map(([id, icon, label]) => (
+        {ITEMS.map(([id, icon, label, detail]) => (
           <li key={id}>
             <a href={`#${id}`}>
               <Icon name={icon} size={32} />
-              <strong>{label}</strong>
+              <span className="icon-copy"><strong>{label}</strong><small>{detail}</small></span>
             </a>
           </li>
         ))}
@@ -118,9 +118,18 @@ export function CtaBand({ whatsapp, home = false }: { whatsapp: string; home?: b
   );
 }
 
-const MARCOS: [string, string][] = [
-  ["2017", "Inscrição na Ordem dos Advogados de Portugal (OA n.º 56666p), com atuação presencial nas Conservatórias e Tribunais portugueses."],
-  ["Hoje", "Mais de 800 processos de nacionalidade acompanhados, entre o Brasil e Portugal."],
+const MARCOS = [
+  { ano: "2004", titulo: "Início da carreira no Brasil" },
+  {
+    ano: "2017",
+    titulo: "Inscrição na Ordem dos Advogados de Portugal",
+    detalhe: "OA n.º 56666p, com atuação presencial nas Conservatórias e Tribunais portugueses.",
+  },
+  {
+    ano: "Hoje",
+    titulo: "Mais de 800 processos de nacionalidade acompanhados",
+    detalhe: "Atuação entre o Brasil e Portugal.",
+  },
 ];
 
 /** Trajetória e frase (mockup 02). Datas confirmadas pela advogada/Ordem; frase sem atribuição. */
@@ -131,10 +140,13 @@ export function ProfileTimeline() {
         <div>
           <h2 id="trajetoria-titulo">Trajetória profissional</h2>
           <ol className="timeline">
-            {MARCOS.map(([ano, txt]) => (
+            {MARCOS.map(({ ano, titulo, detalhe }) => (
               <li key={ano}>
                 <strong>{ano}</strong>
-                <span>{txt}</span>
+                <span className="icon-copy">
+                  <strong>{titulo}</strong>
+                  {detalhe && <small>{detalhe}</small>}
+                </span>
               </li>
             ))}
           </ol>
@@ -148,11 +160,11 @@ export function ProfileTimeline() {
   );
 }
 
-const AREAS: [IconName, string, string][] = [
-  ["filhos", "Cidadania por descendência", "/cidadania-portuguesa"],
-  ["casamento", "Casamento e união estável", "/cidadania-portuguesa/conjuges"],
-  ["residencia", "Residência", "/cidadania-portuguesa/residencia"],
-  ["documentos", "Documentos e pesquisa genealógica", "/documentos"],
+const AREAS: [IconName, string, string, string][] = [
+  ["filhos", "Cidadania por descendência", "Filhos, netos e bisnetos", "/cidadania-portuguesa"],
+  ["casamento", "Casamento e união estável", "Cidadania por vínculo familiar", "/cidadania-portuguesa/conjuges"],
+  ["residencia", "Residência", "Residência legal em Portugal", "/cidadania-portuguesa/residencia"],
+  ["documentos", "Documentos e pesquisa genealógica", "Certidões, transcrições e averbações", "/documentos"],
 ];
 
 export function ProfileAreas() {
@@ -161,11 +173,11 @@ export function ProfileAreas() {
       <div className="container-width">
         <div className="section-head"><h2 id="areas-titulo">Áreas de atuação</h2></div>
         <ul className="vias-grid areas-grid">
-          {AREAS.map(([icon, label, href]) => (
+          {AREAS.map(([icon, label, detail, href]) => (
             <li key={href}>
               <a href={href} className="via-card">
                 <span className="via-icon"><Icon name={icon} size={40} /></span>
-                <span className="via-label">{label}</span>
+                <span className="icon-copy"><strong className="via-label">{label}</strong><small>{detail}</small></span>
                 <span className="via-go" aria-hidden="true">→</span>
               </a>
             </li>

@@ -72,3 +72,7 @@ A comparação e as capturas deste lote estão em `/workspace/vianna-lote-intern
 O segundo cotejo detalhou o trilho e o quadro de acompanhamento no perfil, o painel de resumo nas vias, a barra de progresso e as orientações no quiz, os ícones da navegação e o subtotal na calculadora, e as três ações e o cabeçalho do formulário na página de contacto. Os textos jurídicos, campos operacionais, datas, fórmulas e condições continuam na implementação existente. Os dados exemplificativos dos mockups não integram a interface.
 
 A prancha e as capturas deste cotejo foram guardadas em `/workspace/vianna-detalhes-internos`.
+
+## Ícones com texto de apoio e trajetória profissional
+
+A hierarquia de título em negrito e descrição regular foi aplicada aos atalhos de serviços, aos tópicos e ferramentas da biblioteca, às áreas de atuação e aos canais de contacto. A trajetória inclui o marco de 2004, início da carreira no Brasil, informado pelo proprietário. Os ícones e as descrições das etapas e da faixa verde da home ganharam escala. A grelha de modalidades que já estava aprovada conserva os seus estilos.

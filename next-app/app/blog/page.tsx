@@ -12,6 +12,14 @@ export const metadata: Metadata = buildMetadata({
     "Artigos da ViannaLegal sobre cidadania portuguesa para brasileiros: vias, documentos, prazos do IRN e a Lei Orgânica 1/2026.",
 });
 
+const topicDescriptions: Record<string, string> = {
+  lei: "Regras e alterações legislativas",
+  documentos: "Certidões e registos familiares",
+  processo: "Etapas, custos e acompanhamento",
+  depois: "Documentos e próximos passos",
+  vias: "Modalidades e requisitos",
+};
+
 export default function BlogIndexPage() {
   const posts = getBlogSlugs()
     .map((slug) => getBlogPost(slug))
@@ -56,7 +64,8 @@ export default function BlogIndexPage() {
           <ul>
             {libraryTopics.map(({ id, label }, index) => (
               <li key={id}><a href={`/blog?tema=${id}#library-results-heading`}>
-                <Icon name={topicIcons[index] ?? "biblioteca"} /><strong>{label}</strong>
+                <Icon name={topicIcons[index] ?? "biblioteca"} />
+                <span className="icon-copy"><strong>{label}</strong><small>{topicDescriptions[id]}</small></span>
               </a></li>
             ))}
           </ul>
@@ -77,8 +86,8 @@ export default function BlogIndexPage() {
         </>}
         shortcuts={
         <aside className="library-shortcuts" aria-label="Ferramentas">
-          <a href="/quiz-elegibilidade"><Icon name="processo" />Quiz de elegibilidade</a>
-          <a href="/quanto-custa#calculadora-documentos"><Icon name="custos" />Calculadora de certidões e apostilas</a>
+          <a href="/quiz-elegibilidade"><Icon name="processo" /><span className="icon-copy"><strong>Quiz de elegibilidade</strong><small>Veja que vias podem aplicar-se</small></span></a>
+          <a href="/quanto-custa#calculadora-documentos"><Icon name="custos" /><span className="icon-copy"><strong>Calculadora de certidões e apostilas</strong><small>Estime o subtotal em reais</small></span></a>
         </aside>
         }
         topics={libraryTopics.map(({ id, label }) => ({ id, label }))}

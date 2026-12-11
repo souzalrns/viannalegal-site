@@ -913,17 +913,17 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home .home-stages .section-head h2 { margin-bottom: .5rem; font-size: clamp(1.55rem, 2.73vw, 2.62rem); }
 .home .home-stages .section-head p { font-size: clamp(.93rem, 1.09vw, 1.05rem); line-height: 1.38; }
 .home .steps li { padding: .5rem .3rem; gap: .55rem; }
-.home .step-icon { width: clamp(3.55rem, 4.65vw, 4.45rem); height: clamp(3.55rem, 4.65vw, 4.45rem); background: #f2e7d2; border-color: #e7d6b1; color: #79500f; }
-.home .step-icon svg { width: clamp(2.1rem, 2.9vw, 2.75rem); height: clamp(2.1rem, 2.9vw, 2.75rem); stroke-width: 1.9; }
+.home .step-icon { width: clamp(3.65rem, 5vw, 4.8rem); height: clamp(3.65rem, 5vw, 4.8rem); background: #f2e7d2; border-color: #e7d6b1; color: #79500f; }
+.home .step-icon svg { width: clamp(2.3rem, 3.28vw, 3.1rem); height: clamp(2.3rem, 3.28vw, 3.1rem); stroke-width: 1.9; }
 .home .step-title { font-size: clamp(1.04rem, 1.53vw, 1.46rem); line-height: 1.2; font-weight: 750; }
-.home .step-description { max-width: 24ch; font-size: clamp(.9rem, 1.16vw, 1.12rem); line-height: 1.28; }
+.home .step-description { max-width: 24ch; font-size: clamp(.95rem, 1.22vw, 1.18rem); line-height: 1.32; }
 .home .why { padding-block: clamp(1.1rem, 2vw, 2rem); }
 .home .why .section-head { max-width: none; }
 .home .why .section-head h2 { margin: 0; font-size: clamp(1.5rem, 2.49vw, 2.4rem); }
 .home .why .section-head p { font-size: clamp(.94rem, 1.12vw, 1.08rem); line-height: 1.35; }
-.home .why-item > svg { width: clamp(2.25rem, 3.3vw, 3.2rem); height: clamp(2.25rem, 3.3vw, 3.2rem); stroke-width: 1.8; }
+.home .why-item > svg { width: clamp(2.45rem, 3.65vw, 3.5rem); height: clamp(2.45rem, 3.65vw, 3.5rem); stroke-width: 1.85; }
 .home .why-item strong { font-family: var(--font-body); font-size: clamp(1rem, 1.14vw, 1.1rem); line-height: 1.22; }
-.home .why-item span { font-size: clamp(.9rem, 1.09vw, 1.045rem); line-height: 1.33; }
+.home .why-item span { font-size: clamp(.95rem, 1.17vw, 1.12rem); line-height: 1.38; }
 .home .home-resources, .home .home-prose { background: #f8f2eb; }
 .home-resources-heading h2 { font-size: clamp(1.45rem, 2.28vw, 2.2rem); }
 .home-resources-heading p { margin: .28rem 0 0; font-size: clamp(.84rem, 1.02vw, .98rem); }
@@ -1126,13 +1126,13 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 }
 .contact-panel, .contact-channel { scroll-margin-top: 6rem; }
 .service-strip li a > svg { width: 2.45rem; height: 2.45rem; flex: none; }
-.service-strip a strong { font-family: var(--font-display); font-size: 1.08rem; font-weight: 750; }
+.service-strip li a strong { font-family: var(--font-display); font-size: 1.08rem; font-weight: 750; }
 .library-aside .library-results-filter { padding: clamp(.85rem, 2vw, 1.4rem); }
 .library-aside .library-results-filter h2 { font-size: clamp(1.2rem, 1.7vw, 1.55rem); }
 .library-discovery .library-topics li a { min-height: 6.7rem; }
 .library-discovery .library-topics li svg { width: 2.4rem; height: 2.4rem; }
 .profile-timeline .timeline li { grid-template-columns: 4.75rem minmax(0,1fr); gap: .65rem; }
-.profile-timeline .timeline li strong { font-weight: 750; }
+.profile-timeline .timeline li > strong { font-weight: 750; }
 .profile-hero .profile-head .page-hero-crumbs { margin-bottom: 1rem; }
 @media (min-width: 900px) {
   .quiz-layout {
@@ -1151,4 +1151,21 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   .service-netos .page-hero-media::after { background: linear-gradient(90deg,var(--brand), #0f2d2300 63%); }
   .cost-layout .page-hero h1 { max-width: 48rem; }
   .cost-layout .page-hero .answer-block { max-width: 45rem; line-height: 1.4; }
+}
+
+.icon-copy { display: grid; min-width: 0; gap: .22rem; }
+.icon-copy strong { font-weight: 750; line-height: 1.22; }
+.icon-copy small { color: var(--ink-soft); font: 400 .88rem/1.35 var(--font-body); }
+.cred-strip .icon-copy small { font-size: .88rem; }
+.contact-hero-points .icon-copy small { color: var(--ivory); }
+.contact-hero-points li { align-items: flex-start; }
+.profile-timeline .timeline .icon-copy strong { color: var(--brand); font: 750 1.08rem/1.25 var(--font-display); }
+.profile-timeline .timeline .icon-copy small { font-size: .96rem; }
+.areas-grid .via-card .icon-copy { gap: .45rem; }
+.library-discovery .library-topics li a { padding-block: 1rem; }
+@media (max-width: 599px) {
+  .service-strip li a { gap: .5rem; }
+  .service-strip li a > svg { width: 1.8rem; height: 1.8rem; }
+  .service-strip li a strong { font-size: .99rem; }
+  .service-strip .icon-copy small { font-size: .8rem; }
 }
