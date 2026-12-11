@@ -716,7 +716,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home-editorial-notes p { margin: 0; }
 @media (min-width: 900px) {
   .hero-mockup::before {
-    background: linear-gradient(90deg, #102f26 50%, #102f2600 76%),
+    background: linear-gradient(90deg, #102f26 57%, #102f2600 78%),
       url("/design/mockup/porto.webp") right center / 43% 100% no-repeat;
   }
   .hero-mockup .hero-grid {
@@ -724,24 +724,24 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
     padding-inline: 5.75vw;
     min-height: calc(100vw * 511 / 1536);
     padding-block: clamp(1.2rem,2.8vw,3rem) clamp(1.1rem,2.5vw,2.5rem);
-    grid-template-columns: minmax(0, .94fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
     gap: clamp(.65rem,1.3vw,1.25rem) 1rem;
     grid-template-rows: auto auto 1fr;
     align-content: start;
   }
   .hero-mockup .hero-grid > .hero-copy { align-self: start; }
-  .hero-mockup .hero-title { max-width: none; font-size: clamp(2.5rem,4.28vw,5.25rem); }
+  .hero-mockup .hero-title { max-width: none; font-size: clamp(2.5rem,3.83vw,5rem); }
   .hero-mockup .hero-ctas { gap: clamp(.55rem,1.3vw,1.25rem); }
   .hero-mockup .hero-ctas .btn { min-width: clamp(8.5rem,16vw,15rem); }
   .hero-mockup .hero-trust { margin: 0; align-self: end; max-width: 35rem; }
-  .hero-mockup .hero-photo { position: absolute; inset: auto auto 0 42%; width: clamp(24rem,34vw,44rem); max-width: none; margin: 0; }
+  .hero-mockup .hero-photo { grid-area: auto; position: absolute; inset: auto auto 0 44%; width: min(30.4vw, 39rem); max-width: none; margin: 0; }
   .hero-mockup .hero-photo figcaption {
     left: 100%;
     right: auto;
     bottom: clamp(1rem,2.2vw,2.5rem);
     width: clamp(8rem,14vw,14rem);
     padding: .4rem;
-    transform: translateX(-6%);
+    transform: translateX(1%);
     background: #102f26d9;
     border: 0;
   }
@@ -752,7 +752,11 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .nav-bar { min-height: clamp(4.1rem,4.9vw,5.5rem); }
 }
 @media (max-width: 639px) {
-  .hero-mockup .hero-photo img { object-position: center 24%; }
+  body:has(main.home) .site-header { background: var(--paper); border-bottom-color: var(--border); }
+  body:has(main.home) .site-header .brand-name, body:has(main.home) .site-header .menu-toggle { color: var(--brand); }
+  body:has(main.home) .site-header .brand img { content: url("/kv-monogram-v2.svg"); }
+  .hero-mockup .hero-title { font-size: clamp(2.1rem,9.3vw,2.7rem); }
+  .hero-mockup .hero-photo img { object-position: center 24%; border-radius: 0; }
   .hero-mockup .hero-trust { gap: .4rem; }
   .hero-mockup .hero-trust li + li { padding-inline-start: .45rem; }
   .home-fact-display svg { width: 18px; height: 18px; }
