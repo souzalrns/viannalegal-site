@@ -313,7 +313,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🌟', tag: 'Via mais rápida de todas!',
     title: 'Ótima notícia — filho(a) menor de português(a)',
-    desc: 'Como filho(a) menor de cidadão(ã) português(a), você tem o processo mais simples e mais rápido. Prazo estimado: {{prazo:filhos-menores}} (inscrição ou transcrição). Pode ser feito 100% do Brasil, por procuração, sem precisar viajar a Portugal.',
+    desc: 'Como filho(a) menor de cidadão(ã) português(a), você tem o processo mais simples e mais rápido. Prazo estimado: {{prazo:filhos-menores}} (inscrição ou transcrição). Não é preciso viajar a Portugal para pedir; confirme com o serviço o canal e se é exigida a sua presença (art. 17.º da Lei da Nacionalidade).',
     docs: [
       'Certidão de nascimento do filho (apostilada)',
       'Certidão de nascimento do pai/mãe português(a)',
@@ -330,7 +330,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '✅', tag: 'Alta probabilidade',
     title: 'Filho(a) maior de português(a) — direito direto',
-    desc: 'Como filho(a) maior de cidadão(ã) português(a), você tem direito direto à nationalidade. Prazo estimado: {{prazo:filhos-maiores-inscricao}} por inscrição, conforme o serviço do IRN que analisa o pedido. Pode ser feito 100% do Brasil, sem viagem a Portugal e sem comprovar vínculo.',
+    desc: 'Como filho(a) maior de cidadão(ã) português(a), você tem direito direto à nacionalidade. Prazo estimado: {{prazo:filhos-maiores-inscricao}} por inscrição, conforme o serviço do IRN que analisa o pedido. Não é preciso viajar a Portugal para pedir e a via de filho não exige a prova de vínculo efetivo (art. 1.º, n.º 1, al. c)); confirme com o serviço o canal e se é exigida a sua presença (art. 17.º).',
     docs: [
       'Certidão de nascimento do requerente (apostilada)',
       'Certidão de nascimento do pai/mãe português(a)',
