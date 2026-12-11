@@ -151,3 +151,7 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 ## 29. cidadania-portuguesa-para-quem-mora-em-portugal (11/12/2026)
 - Lido na íntegra. Conferido: Lei arts. 1.º n.º 1 c), d), f), n.º 3; 3.º n.os 1, 3, 4 (união de facto: decisão judicial de reconhecimento); 6.º n.os 1 b), 2, 8; 15.º n.os 1 e 3; 17.º; LO 1/2026 art. 7.º; Justiça «Pedido de nacionalidade por correio» (envio por correio registado a um Balcão da Nacionalidade) e «Submeter pedido de nacionalidade» (online só para advogados e solicitadores, obrigatório desde 1/12/2023); FAQ (frontmatter) igual à visível.
 - Edições: rótulo da tabela («Filhos de português, nascidos no estrangeiro»); descrição dos canais (online só para mandatários; sem mandatário, correio registado).
+
+## 30. cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa (11/12/2026)
+- Lido na íntegra. Conferido: Lei arts. 1.º n.º 1 c) e d), n.º 3; 6.º n.os 6 e 8; 30.º e 31.º (texto consolidado: aquisição por declaração ou sem registo definitivo da perda); DL 308-A/75 no DR (sumário; estado «Revogado»); FAQ (frontmatter) igual à visível.
+- Edição: o DL 308-A/75 era descrito no presente como se estivesse em vigor; passa a constar como revogado e dirigido a território ultramarino tornado independente, com aviso para não o aplicar a Macau/Goa sem confirmação.
