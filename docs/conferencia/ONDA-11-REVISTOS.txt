@@ -15,3 +15,4 @@ inscricao-consular-portuguesa-no-brasil 81e95eb9078eff5a8fa58704ba225eba7ecae9b3
 mudanca-nome-documentos-portugueses-depois-cidadania fb55223818732516fd749499b3c7eb7329448578
 o-que-fazer-apos-a-aprovacao-da-cidadania-portuguesa 00b1660d9921b743c3a740b688cb65d0a95e8aa9
 mudar-para-portugal-depois-da-cidadania cbd930d59a3918b3b4b292ed39cf319c59ddc463
+passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania d98abec
