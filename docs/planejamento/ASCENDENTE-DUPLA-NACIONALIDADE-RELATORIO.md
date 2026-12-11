@@ -1,0 +1,8 @@
+# O2 · Ascendente português com outra nacionalidade
+
+Meta de 1500 palavras. A rota partilhada com M12 tem 2068 palavras no HTML. O novo bloco responde à aquisição estrangeira pelo ascendente e encaminha para perda e reaquisição. O guia distingue o reconhecimento do vínculo, a naturalização estrangeira, o registo da perda, a reaquisição e a data de efeitos. Conferência com os arts. 1.º, 8.º, 11.º, 12.º e 31.º da republicação da Lei da Nacionalidade, incluindo o PDF publicado no portal. [Lei da Nacionalidade](https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975).
+
+- **SIM 1.** A Cidadania e Visto orienta sobre perda e transmissão. A Martins Castro expõe a via de netos. A rota da ViannaLegal acrescenta as bifurcações de prova para o leitor que já localizou uma naturalização estrangeira e explica a diferença feita pelo registo definitivo da perda. [Cidadania e Visto](https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada) · [Martins Castro](https://martinscastro.pt/service/nacionalidade-portuguesa-para-netos-brasil/).
+- **SIM 2.** A resposta imediata e a tabela permitem recuperar cada condição junto da referência legal, incluindo o limite temporal e a ressalva do n.º 3 do art. 31.º. O exemplo identifica a próxima certidão e o que fazer se nela houver indicação de perda ou de reaquisição.
+
+Build de produção e cotejo estrito sem falhas com os três ficheiros de prefixo `ASCENDENTE-DUPLA-NACIONALIDADE`. Playwright em computador e iPhone 13 para a rota de dupla nacionalidade e a de reaquisição. Aguardam integração com o próximo bloco.
