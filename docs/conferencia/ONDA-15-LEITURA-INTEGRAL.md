@@ -79,3 +79,9 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Edição: acrescentada a exceção do art. 25.º parágrafo único (RG antigo com 60+ anos: validade indeterminada) com ligação ao Decreto.
 - Rotas internas e slugs conferidos (todos existem; /cidadania-portuguesa/bisnetos e /transcricao-casamento vêm de vias-data.ts).
 - PENDENTE de reconferência (fonte indisponível hoje): página Justiça «filho de português» (falha do servidor; afirmações: sem criminal, dispensa do assento, fotocópia, assinatura) e CNJ (apostila-da-haia, perguntas-frequentes-5), página agenciagov da CIN (pedido de aprovação sem resposta). Reconferir no fecho.
+
+## 14. lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou (11/12/2026)
+- Lido na íntegra (184 linhas) e conferido linha a linha com o texto republicado: art. 1.º n.º 1 d)/f) e n.º 3; art. 3.º n.os 1, 3, 4; art. 5.º; art. 6.º n.os 1 (a–i, 7/10 anos, pena efetiva superior a 3 anos), 2, 3 (4 anos), 6, 8, 9, 10, 11, 12; art. 9.º n.os 1 a) e 2; art. 10.º (2 anos); art. 15.º n.º 3 (6/9/12 anos) e n.º 4 revogado; LO art. 4.º (90 dias), 5.º, 7.º, 8.º; Retificação 17/2026 (2 anos → efetiva superior a 3 anos). RN art. 14.º n.º 2 conferido no DR (reconhecimento judicial prévio). Comunicado CM 29/10/2026, ponto 2: confere; sem taxas/prazos/data/publicação.
+- Edição: lista de hipóteses do art. 6.º passou a incluir o n.º 4 (menores acolhidos, discricionário), e «Nos n.os 4, 6, 8 e 9» (todos com «pode»).
+- FAQ: frontmatter vazio, schema vem do corpo (faqFromBody), padrão do site (120 artigos): sem divergência.
+- Não reconferido hoje: descrição do conteúdo do antigo art. 15.º n.º 4 (igual à de como-contar-residencia-legal; revogação confirmada na norma revogatória).
