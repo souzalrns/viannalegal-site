@@ -885,6 +885,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home .step-icon { width: clamp(3.55rem, 4.65vw, 4.45rem); height: clamp(3.55rem, 4.65vw, 4.45rem); background: #f2e7d2; border-color: #e7d6b1; color: #79500f; }
 .home .step-icon svg { width: clamp(2.1rem, 2.9vw, 2.75rem); height: clamp(2.1rem, 2.9vw, 2.75rem); stroke-width: 1.9; }
 .home .step-title { font-size: clamp(1.04rem, 1.53vw, 1.46rem); line-height: 1.2; font-weight: 750; }
+.home .step-description { max-width: 24ch; font-size: clamp(.9rem, 1.16vw, 1.12rem); line-height: 1.28; }
 .home .why { padding-block: clamp(1.1rem, 2vw, 2rem); }
 .home .why .section-head { max-width: none; }
 .home .why .section-head h2 { margin: 0; font-size: clamp(1.5rem, 2.49vw, 2.4rem); }
@@ -894,6 +895,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home .why-item span { font-size: clamp(.9rem, 1.09vw, 1.045rem); line-height: 1.33; }
 .home .home-resources, .home .home-prose { background: #f8f2eb; }
 .home-resources-heading h2 { font-size: clamp(1.45rem, 2.28vw, 2.2rem); }
+.home-resources-heading p { margin: .28rem 0 0; font-size: clamp(.84rem, 1.02vw, .98rem); }
 .home-resources-heading > a {
   border: 1px solid #aa8748;
   border-radius: .4rem;
@@ -926,6 +928,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home-contact .container-width { max-width: var(--container); }
 .home-contact h2 { font-size: clamp(1.65rem, 2.55vw, 2.45rem); margin-bottom: .8rem; }
 .home-contact .btn { font-size: clamp(1rem, 1.16vw, 1.1rem); }
+.home-contact p { max-width: 49ch; font-size: clamp(.97rem, 1.18vw, 1.13rem); line-height: 1.35; }
 @media (min-width: 900px) {
   .home .home-story .story-copy { padding: 1.3rem 3rem 1.3rem 9vw; max-width: 48rem; }
   .home .home-story .story-media img { height: 100%; }

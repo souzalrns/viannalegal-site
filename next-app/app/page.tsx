@@ -38,10 +38,10 @@ const TRUST: { icon: IconName; figure: string; label: string; description: strin
 ];
 
 const WHY: { icon: IconName; title: string; detail: string }[] = [
-  { icon: "seguranca", title: "Advogada inscrita", detail: "na Ordem dos Advogados de Portugal" },
-  { icon: "residencia", title: "Atuação presencial", detail: "nas Conservatórias portuguesas" },
-  { icon: "processo", title: "Acompanhamento", detail: "do processo nas quatro fases do portal da Justiça (Submetido, Em análise, Para decisão, Concluído) e das notificações" },
-  { icon: "legislacao", title: "Atualizada", detail: "com a Lei Orgânica 1/2026" },
+  { icon: "seguranca", title: "Segurança jurídica", detail: "Atuação ética e em conformidade com a legislação portuguesa." },
+  { icon: "pesquisa", title: "Estratégia personalizada", detail: "Análise individual e orientação adequada à sua realidade." },
+  { icon: "filhos", title: "Acompanhamento próximo", detail: "Comunicação clara e suporte durante todo o processo." },
+  { icon: "legislacao", title: "Experiência comprovada", detail: "Mais de 20 anos de advocacia entre o Brasil e Portugal." },
 ];
 
 const VIAS: { title: string; icon: HomeViaIconName; href: string; description: string }[] = [
@@ -52,17 +52,32 @@ const VIAS: { title: string; icon: HomeViaIconName; href: string; description: s
   { title: "Documentos", icon: "documentos", href: "/documentos", description: "Certidões, transcrições e averbações" },
 ];
 
-const FASES: [string, IconName][] = [
-  ["Submetido", "documentos"],
-  ["Em análise", "pesquisa"],
-  ["Para decisão", "legislacao"],
-  ["Concluído", "processo"],
+const ETAPAS: { title: string; description: string; icon: IconName }[] = [
+  { title: "Análise inicial", description: "Avaliação do seu caso e definição da estratégia.", icon: "pesquisa" },
+  { title: "Documentação", description: "Orientação e preparação de todos os documentos.", icon: "documentos" },
+  { title: "Processo", description: "Acompanhamento jurídico junto às autoridades competentes.", icon: "legislacao" },
+  { title: "Conclusão", description: "Suporte até à decisão final e próximos passos.", icon: "processo" },
 ];
 
 const RECURSOS = [
-  { entry: getBlogPost("como-tirar-cidadania-portuguesa"), image: "guia-arcadas", action: "Consultar o guia" },
-  { entry: getPage("quanto-custa"), image: "guia-certidoes", action: "Ver custos" },
-  { entry: getBlogPost("como-acompanhar-processo-cidadania-portuguesa"), image: "guia-portugal", action: "Como acompanhar" },
+  {
+    entry: getBlogPost("como-tirar-cidadania-portuguesa"),
+    title: "Como tirar a cidadania portuguesa: guia completo",
+    image: "guia-arcadas",
+    action: "Guia prático",
+  },
+  {
+    entry: getPage("quanto-custa"),
+    title: "Custos da cidadania portuguesa: taxas e emolumentos",
+    image: "guia-certidoes",
+    action: "Leia mais",
+  },
+  {
+    entry: getPage("prazos-e-acompanhamento"),
+    title: "Prazos da cidadania portuguesa: o que esperar",
+    image: "guia-portugal",
+    action: "Leia mais",
+  },
 ];
 const documents = getPage("documentos");
 
@@ -155,7 +170,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="home-story" aria-label="Biblioteca jurídica">
+      <section className="home-story" aria-labelledby="historia-titulo">
         <div className="container-width">
           <div className="story">
             <div className="story-media">
@@ -163,11 +178,10 @@ export default function HomePage() {
             </div>
             <div className="story-copy">
               <p className="home-story-kicker">Mais do que um processo</p>
-              <h2>Guia de cidadania portuguesa</h2>
-              <p>Conheça as vias de nacionalidade, os documentos e as etapas do pedido.</p>
+              <h2 id="historia-titulo">A cidadania é também uma história de família.</h2>
+              <p>Recuperar a nacionalidade portuguesa é preservar origens, reforçar laços e abrir novas oportunidades para as próximas gerações.</p>
               <div className="home-story-links">
-                <a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo <span aria-hidden="true">→</span></a>
-                <a href="/blog">Biblioteca jurídica</a>
+                <a href="/quem-somos">Conheça a nossa abordagem <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
@@ -177,14 +191,14 @@ export default function HomePage() {
       <section className="section home-stages" aria-labelledby="fases-titulo">
         <div className="container-width">
           <div className="section-head">
-            <h2 id="fases-titulo">Acompanhe o pedido no portal da Justiça</h2>
-            <p>São as quatro fases que o portal mostra. <a href="/blog/como-acompanhar-processo-cidadania-portuguesa">Como acompanhar o processo</a></p>
+            <h2 id="fases-titulo">Como funciona o acompanhamento jurídico</h2>
           </div>
           <ol className="steps">
-            {FASES.map(([f, icon], i) => (
-              <li key={f}>
+            {ETAPAS.map(({ title, description, icon }, i) => (
+              <li key={title}>
                 <span className="step-icon"><Icon name={icon} size={32} /></span>
-                <span className="step-title">{i + 1}. {f}</span>
+                <span className="step-title">{i + 1}. {title}</span>
+                <span className="step-description">{description}</span>
               </li>
             ))}
           </ol>
@@ -194,8 +208,8 @@ export default function HomePage() {
       <section className="section why" aria-labelledby="why-titulo">
         <div className="container-width">
           <div className="section-head">
-            <h2 id="why-titulo">Por que a ViannaLegal</h2>
-            <p>Atuação presencial em Portugal</p>
+            <h2 id="why-titulo">Por que escolher a ViannaLegal?</h2>
+            <p>União de experiência, rigor jurídico e atendimento personalizado em Portugal.</p>
           </div>
           <ul className="why-grid">
             {WHY.map(({ icon, title, detail }) => (
@@ -211,16 +225,19 @@ export default function HomePage() {
       <section className="section home-resources" aria-labelledby="home-resources-title">
         <div className="container-width">
           <div className="home-resources-heading">
-            <h2 id="home-resources-title">Conteúdo para decidir com segurança</h2>
+            <div>
+              <h2 id="home-resources-title">Conteúdo para decidir com segurança</h2>
+              <p>Guias, análises e informações atualizadas sobre cidadania portuguesa.</p>
+            </div>
             <a href="/blog">Ver todos os artigos →</a>
           </div>
           <ul className="resources">
-            {RECURSOS.map(({ entry, image, action }) => (
+            {RECURSOS.map(({ entry, title, image, action }) => (
               <li key={entry.routePath}>
                 <a className="resource-card" href={entry.routePath}>
                   <img src={`/design/mockup/${image}.webp`} alt="" width={128} height={92} loading="lazy" />
                   <div className="resource-card-body">
-                    <h3>{entry.h1}</h3>
+                    <h3>{title}</h3>
                     <span className="home-resource-link">{action} <span aria-hidden="true">→</span></span>
                   </div>
                 </a>
@@ -239,6 +256,7 @@ export default function HomePage() {
             {TRUST.map(({ description }) => <p key={description}>{description}</p>)}
           </div>
           <div className="answer-block">{content.answerBlock}</div>
+          <p>O portal da Justiça mostra quatro fases do pedido: Submetido, Em análise, Para decisão e Concluído. <a href="/blog/como-acompanhar-processo-cidadania-portuguesa">Como acompanhar o processo</a></p>
           <ul className="home-resource-summaries">
             {[...RECURSOS.map(({ entry }) => entry), documents].map(entry => (
               <li key={entry.routePath}><a href={entry.routePath}>{entry.h1}</a> · {entry.description}</li>

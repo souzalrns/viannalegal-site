@@ -56,3 +56,7 @@ A base editorial desta rodada é `47c7452800a20acc715cc191859dfae1b5ac0e27` (#21
 ## Escala tipográfica e de ícones nas secções inferiores
 
 Os títulos de etapas, credenciais, recursos e contacto passaram a escalas próprias, tomando como referência a hierarquia de `01-home-completa.webp`. O texto corrido e as ligações da história aumentaram de tamanho. As etapas e a faixa verde ganharam ícones maiores e os títulos dos cartões de recursos usam serifada em negrito com entrelinha compacta. O primeiro ecrã desktop, incluindo o hero e a grelha aprovada, manteve a mesma captura pixel a pixel. Comparação e capturas em `/workspace/vianna-home-tipografia`.
+
+## Texto aprovado das secções inferiores
+
+Os títulos, as descrições e as chamadas da história, do acompanhamento, das credenciais, dos recursos e do contacto seguem `01-home-completa.webp`, por autorização do proprietário. As quatro etapas do trabalho do escritório são apresentadas separadamente das quatro fases oficiais do pedido, que permanecem no bloco informativo. Os cartões de custos e prazos ligam às páginas atuais sem repetir o ano de 2025 da maquete. A experiência usa os 20 anos de advocacia publicados e conserva a referência de 10 anos dedicados à nacionalidade. Os caminhos editoriais protegidos permanecem intactos.
