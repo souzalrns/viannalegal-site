@@ -36,3 +36,9 @@ Gerar o build com `cd next-app && npm ci && npm run build` e executar `npm run s
 O proprietário pediu a reprodução da composição de cada mockup, com o retrato real da Kathia como substituição da representação profissional. A revisão `a6a1689` recupera áreas puramente fotográficas dos mockups arquivados para a cidade na home, Belém nas vias, biblioteca, Coimbra no quiz, passaporte, contacto e capa do guia. Cabeçalhos, links, formulários, resultados e conteúdo permanecem HTML funcional. Porções gráficas com texto de maquete foram excluídas.
 
 A base editorial foi avançada para `65d7032339d4fde12441505973735e7b149a05e5` (#213). O hash da árvore protegida nessa revisão é `36f1ab7a1c35b1eefa1218b737c788fa90c398bcc4f9d346418ab86637e1ea76`. O diff da árvore protegida está vazio. A área de custos utiliza a calculadora existente e os valores reais, mesmo onde a imagem de aprovação apresenta um exemplo de outra ferramenta. O contacto conserva os campos, canais e dados verificados.
+
+## Home medida à largura do mockup
+
+A página inicial foi revista à largura nativa de 1536 px da referência `01-home-hero.webp`. A faixa principal mede 511 px, o título volta a duas linhas, o retrato real sobrepõe-se à fotografia aprovada do Porto e a grelha tem seis cartões, com os dois destinos de filiação agrupados em Filhos. A adaptação móvel segue o cabeçalho claro e a fotografia em formato retangular da referência móvel. O texto jurídico, os links de destino existentes e o monograma real são preservados.
+
+A base editorial desta revisão é `9a1778a1c97a69f9b45b5d1090a231685a85c36f` (#215). A árvore de conteúdos, bibliotecas e planeamento protegidos coincide com a base, com SHA-256 `17ded032b9bab50bb59451221c00208a5a3ad72cb39369083d0c3441c398ccdb`. As capturas e as medidas a 1536 px, 768 px e 390 px foram registadas no Cloud em `/workspace/vianna-home-referencia`.
