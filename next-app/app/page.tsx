@@ -221,7 +221,6 @@ export default function HomePage() {
                   <img src={`/design/mockup/${image}.webp`} alt="" width={128} height={92} loading="lazy" />
                   <div className="resource-card-body">
                     <h3>{entry.h1}</h3>
-                    <p>{entry.description}</p>
                     <span className="home-resource-link">{action} <span aria-hidden="true">→</span></span>
                   </div>
                 </a>
@@ -240,7 +239,11 @@ export default function HomePage() {
             {TRUST.map(({ description }) => <p key={description}>{description}</p>)}
           </div>
           <div className="answer-block">{content.answerBlock}</div>
-          <p><a href={documents.routePath}>{documents.h1}</a> · {documents.description}</p>
+          <ul className="home-resource-summaries">
+            {[...RECURSOS.map(({ entry }) => entry), documents].map(entry => (
+              <li key={entry.routePath}><a href={entry.routePath}>{entry.h1}</a> · {entry.description}</li>
+            ))}
+          </ul>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </div>
 
