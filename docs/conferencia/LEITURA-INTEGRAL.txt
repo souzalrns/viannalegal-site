@@ -117,3 +117,4 @@ perda-nacionalidade-portuguesa-casos-previstos
 perde-nacionalidade-brasileira-ao-obter-portuguesa
 votar-com-nacionalidade-portuguesa-no-brasil
 renovar-documentos-portugueses-no-brasil
+recolha-dados-biometricos-nacionalidade-portuguesa
