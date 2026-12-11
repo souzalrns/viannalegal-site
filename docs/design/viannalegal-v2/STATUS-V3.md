@@ -30,3 +30,9 @@ O cotejo de 157 ficheiros HTML gerados conferiu artigos, respostas diretas, H1, 
 ## Continuidade
 
 Gerar o build com `cd next-app && npm ci && npm run build` e executar `npm run start -- --hostname 0.0.0.0 --port 3000`. Na revisão do [PR #212](https://github.com/souzalrns/viannalegal-site/pull/212), conferir o preview do commit proposto, o pacote de capturas e a eventual atualização de `main`. Se a base editorial avançar, voltar a integrar a base na branch visual e repetir o diff protegido e a auditoria HTML. A aprovação do proprietário antecede o merge e a publicação.
+
+## Revisão de fidelidade ao mockup
+
+O proprietário pediu a reprodução da composição de cada mockup, com o retrato real da Kathia como substituição da representação profissional. A revisão `a6a1689` recupera áreas puramente fotográficas dos mockups arquivados para a cidade na home, Belém nas vias, biblioteca, Coimbra no quiz, passaporte, contacto e capa do guia. Cabeçalhos, links, formulários, resultados e conteúdo permanecem HTML funcional. Porções gráficas com texto de maquete foram excluídas.
+
+A base editorial foi avançada para `65d7032339d4fde12441505973735e7b149a05e5` (#213). O hash da árvore protegida nessa revisão é `36f1ab7a1c35b1eefa1218b737c788fa90c398bcc4f9d346418ab86637e1ea76`. O diff da árvore protegida está vazio. A área de custos utiliza a calculadora existente e os valores reais, mesmo onde a imagem de aprovação apresenta um exemplo de outra ferramenta. O contacto conserva os campos, canais e dados verificados.
