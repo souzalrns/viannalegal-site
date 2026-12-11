@@ -48,3 +48,8 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Acórdãos do Tribunal Constitucional (DRE): n.º 1134/2025 (Decreto da AR n.º 18/XVII) e n.º 409/2026 (Decreto n.º 49/XVII): ambos em fiscalização preventiva, pronunciam-se pela inconstitucionalidade de normas do art. 69.º-D do Código Penal (pena acessória de perda da nacionalidade). Conferem.
 - EC 131/2023 (Planalto) e página da Justiça de certidão de nascimento: conferem. Ligações internas existem.
 - Sem alterações ao texto.
+
+## 8. perde-nacionalidade-brasileira-ao-obter-portuguesa (11/12/2026)
+- EC 131/2023 (Planalto): art. 12 §4.º I (cancelamento da naturalização por sentença) e II (pedido expresso, sem apatridia); §5.º (reaquisição). Confere.
+- Ministério da Justiça (gov.br): página «perda da nacionalidade brasileira» (EC 131 de 3/10/2023, a simples aquisição já não gera perda), «reaquisição» (art. 76 da Lei 13.445/2017; documentos) e «reaquisição e revogação» (Portaria MJSP 623/2020, dois requerimentos). Conferem. Ligação do DOU (in.gov.br/consulta) abre e redireciona à Imprensa Nacional com «Busca DOU».
+- Acrescentada a lista de documentos da reaquisição, com a fonte. Ligações internas existem.

@@ -114,3 +114,4 @@ quando-pedido-nacionalidade-portuguesa-gratuito
 renunciar-nacionalidade-portuguesa-declaracao
 readquirir-nacionalidade-portuguesa-perda
 perda-nacionalidade-portuguesa-casos-previstos
+perde-nacionalidade-brasileira-ao-obter-portuguesa
