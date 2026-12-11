@@ -271,19 +271,22 @@ main.profile-page { max-width: 64rem; }
 .library-page { max-width: var(--container); }
 .library-feature { background: var(--brand); color: #fff; padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--radius-lg); }
 .library-feature h2 { color: #fff; margin-top: 0; }
-.library-feature a { color: var(--gold); }
+.library-feature a:not(.btn) { color: var(--gold); }
+.library-feature .btn { color: var(--brand); }
 .library-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: var(--s4); list-style: none; padding: 0; }
 .library-grid li { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--s6); box-shadow: var(--shadow); transition: box-shadow 0.2s; }
 .library-grid li:hover { box-shadow: var(--shadow-hover); }
 .library-grid h3 { margin: 0; }
-.library-grid a { font-family: var(--font-display); font-size: 1.1875rem; font-weight: 600; }
+.library-grid a { font-family: var(--font-display); font-size: 1.1875rem; font-weight: 600; text-decoration: none; color: var(--brand); }
+.library-grid a:hover { color: var(--gold-ink); text-decoration: underline; }
+.library-grid li { display: flex; flex-direction: column; gap: var(--s2); }
 .library-grid p { font-size: 0.9375rem; color: var(--ink-soft); }
 .library-search { display: grid; gap: 0.35rem; max-width: 48rem; margin-bottom: var(--s6); }
 .library-search label { font-weight: 600; }
 .library-filter-fields { display: grid; gap: var(--s3); }
 @media (min-width: 640px) { .library-filter-fields { grid-template-columns: 3fr 2fr; } }
 .library-search p { margin: 0; color: var(--ink-soft); font-size: 0.9375rem; }
-.library-topic-label { display: block; margin-bottom: 0.4rem; color: var(--ink-soft); font-size: 0.8125rem; }
+.library-topic-label { display: block; margin-bottom: 0.4rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-ink); }
 
 /* ===== 9. Artigos e serviços ===== */
 .editorial-article { max-width: var(--reading); margin-inline: auto; }
