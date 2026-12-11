@@ -94,3 +94,6 @@ O main recebeu entretanto reescritas paralelas (PR #212, #215, #219) de três ar
 ## Verificação final (11/12/2026, após fusão do PR #216)
 
 Os 5 artigos ALTERADOS (bisnetos, transcrever-casamento, onde-pedir, estudar-na-ue, o-que-fazer-apos) foram relidos nos diffs contra o commit revisto: ligações eportugal→gov.pt (minhas) e texto novo do main (maior acompanhado, residência noutro país, subsistência art. 6.º n.º 1 i), conferida em docs/fontes). Registo reapontado para c0f589e46927e7eb371d0a35ad52e5d740def2f6. Resultado: 0 ALTERADOS por reler. Limite de fonte mantido: 19 ligações do DR por abrir num navegador (Chrome indisponível).
+## Fecho do limite de fonte do DR (11/12/2026, 19:50)
+
+Com o Chrome ligado, abertas as 19 ligações distintas do Diário da República usadas nos 23 artigos da Onda 11 (mais a Lei 37/81): todas abrem com o ato esperado (Declaração de Retificação 17/2026; DL 322/82 original da nacionalidade; DL 51/2021; Despacho 14284/2024; LO 1/2026 e consolidada; Lei 47/2018; Portaria 344/2023; consolidadas CRC (DL 131/95), DL 83/2000, DL 322-A/2001 e Regulamento da Nacionalidade (DL 237-A/2006), DL 66/2018, Lei 41/2013, Portarias 291/2017 e 229/2021). Também aberta a página de Maputo (Nacionalidade) citada no artigo do consulado. Resta só a dúvida 175/250.
