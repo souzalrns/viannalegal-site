@@ -20,3 +20,4 @@ inscricao-e-transcricao-de-nascimento-filhos-de-portugueses 08f5e40+
 filhos-nascidos-em-portugal-nova-lei-2026 18183cd+
 dupla-cidadania-brasil-portugal-vantagens 44c779d+
 divergencias-de-nome-na-cidadania-portuguesa f2b5d60
+cidadania-portuguesa-para-quem-mora-em-portugal ac5ec5f+
