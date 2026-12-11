@@ -42,3 +42,9 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - IRN impressos: Modelos 4, 6.4, 30, 31 conferem, mas a página da Justiça «Já foi português» não os nomeia; ligação ao IRN acrescentada como fonte.
 - Justiça: ficha «nunca adquiriu outra» = 250 €; ficha «optou por nacionalidade estrangeira» = gratuita, perda por aquisição antes de 3/10/1981 com perda registada. Acrescentados, com a fonte.
 - Citado o art. 15.º no parágrafo da incapacidade; corrigido «..». Ligações internas existem.
+
+## 7. perda-nacionalidade-portuguesa-casos-previstos (11/12/2026)
+- Lei (docs/fontes): arts. 4.º, 8.º, 12.º, 12.º-A, 16.º a 19.º, 30.º, 31.º conferem. Regulamento (DRE): art. 59.º n.º 2 (cancelamento do registo na oposição procedente) e art. 63.º conferem.
+- Acórdãos do Tribunal Constitucional (DRE): n.º 1134/2025 (Decreto da AR n.º 18/XVII) e n.º 409/2026 (Decreto n.º 49/XVII): ambos em fiscalização preventiva, pronunciam-se pela inconstitucionalidade de normas do art. 69.º-D do Código Penal (pena acessória de perda da nacionalidade). Conferem.
+- EC 131/2023 (Planalto) e página da Justiça de certidão de nascimento: conferem. Ligações internas existem.
+- Sem alterações ao texto.

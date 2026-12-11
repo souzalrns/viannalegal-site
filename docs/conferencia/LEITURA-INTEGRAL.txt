@@ -113,3 +113,4 @@ como-pagar-taxa-pedido-nacionalidade-portuguesa
 quando-pedido-nacionalidade-portuguesa-gratuito
 renunciar-nacionalidade-portuguesa-declaracao
 readquirir-nacionalidade-portuguesa-perda
+perda-nacionalidade-portuguesa-casos-previstos
