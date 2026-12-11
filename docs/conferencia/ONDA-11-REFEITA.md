@@ -86,3 +86,7 @@ Critério de fecho: 23 de 23 lidos, pendências fechadas ou declaradas como limi
 6. Limite de fonte: as 19 ligações distintas do DR dos 23 artigos só abrem num navegador com JavaScript; o Chrome não estava ligado nesta sessão. As leis citadas foram lidas no DR nas leituras anteriores; reabrir as 19 ligações fica para quando o Chrome estiver disponível.
 8. Não feita (opcional): Deliberação DGES n.º 1068/2019.
 9. Fechada: Portal das Matrículas (Despacho Normativo 5/2020 e gov.pt), Portal das Comunidades (lista de postos no Brasil), Justiça CC, Segurança Social (seg-social.pt) e AIMA familiares (30 dias após 3 meses da entrada) confirmados. DigitArq `/help` aberta (ajuda de pesquisa; confere).
+
+## Conciliação com o main (11/12/2026)
+
+O main recebeu entretanto reescritas paralelas (PR #212, #215, #219) de três artigos: `cidadania-portuguesa-mitos-e-verdades`, `cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa`, `como-escolher-um-advogado-de-cidadania-portuguesa`. Na fusão ficou a versão do main nos três, com estas correções com fonte: ligação da Lei 174/99 no DR trocada para a verificada (`lei/174-1999-558204`); removida a ligação `ddn.dgrdn.gov.pt` (não verificável); no artigo do advogado mantida a frase com a deliberação do IRN de 20/05/2026 (RERN sem taxa de urgência). Estes três artigos contam como ALTERADOS e têm de ser relidos na verificação final.
