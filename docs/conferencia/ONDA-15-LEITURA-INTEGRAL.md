@@ -138,3 +138,8 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Lido na íntegra. Conferido: Lei art. 8.º (perda só por declaração de quem seja nacional de outro Estado), art. 6.º n.os 1 b) e 8 (bisnetos: residência legal ≥ 5 anos, dispensa só da alínea b)), art. 1.º n.º 1 a) e c), art. 12.º-A (nulidade); gov.pt «Alterar a morada do Cartão de Cidadão» (60 dias; confirmação por carta).
 - Edições: acrescentada a nulidade (art. 12.º-A) para não dar a ideia de que nada pode afetar a nacionalidade; prazo de 60 dias e confirmação da morada do CC.
 - Por conferir (pedido de permissão sem resposta; não repetir até o Luiz escrever): Portal das Finanças CIRS art. 16.º (texto genérico «presença» e «habitação» mantido), gov.br CDAM (erro do servidor), Portal das Matrículas (página exige JavaScript).
+
+## 27. cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa (11/12/2026)
+- Lido na íntegra. Conferido: Lei arts. 1.º n.os 1 d) e 3, 6.º n.os 1 e 11, 8.º, 27.º, 28.º (texto consolidado); EC 131/2023 no Planalto (fim da perda por aquisição de outra nacionalidade; perda por pedido expresso salvo apatridia; cancelamento judicial da naturalização; §5.º readquirir); FAQ (frontmatter) idêntica à visível.
+- Edição: indicação dos países dos certificados criminais passa a seguir o texto do art. 6.º n.º 11 em vez de remeter só para os modelos do IRN.
+- Não verificado: links MRE Londres e MJ «perda da nacionalidade brasileira» na secção Fontes (não usados no corpo).
