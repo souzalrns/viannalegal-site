@@ -6,7 +6,7 @@ Método: ler o artigo inteiro; extrair cada remissão legal, prazo, valor e atri
 
 Lista de partida: os 138 `.mdx` do blog na `main` (b0e3f4a) cruzados com as tabelas das Ondas 1 a 10 e 13. Ficaram 23 artigos que nenhuma onda cita.
 
-## Estado: 19 de 23 lidos e conferidos; 4 por ler
+## Estado: 20 de 23 lidos e conferidos; 3 por ler
 
 | # | Artigo | Resultado |
 |---|---|---|
@@ -29,10 +29,11 @@ Lista de partida: os 138 `.mdx` do blog na `main` (b0e3f4a) cruzados com as tabe
 | 17 | mudar-para-portugal-depois-da-cidadania | Lei 37/2006 art. 15.º n.os 1 e 2 (DRE, Chrome: familiar nacional de Estado terceiro, pedido à AIMA no prazo de 30 dias após três meses da entrada) e art. 1.º n.º 2 (abrange familiares de cidadãos nacionais); AIMA «Familiares de Cidadãos Portugueses» (formulário «ao abrigo do artigo 15», com cópia do Cartão de Cidadão) e página do cartão de residência; gov.pt «Trocar carta de condução» (atualizada 06/03/2026), gov.pt «Inscrever-se no centro de saúde». **2 correções:** (a) as duas ligações da DGES (`/pt/pagina/reconhecimento`, não abre) passaram para a página gov.pt do reconhecimento de graus; (b) a frase da carta de condução («idade do condutor, tempo desde a emissão») não tinha fonte; passou a dizer o que o IMT diz (185 dias como não residente nos países com acordo bilateral; 2 anos para trocar quem fixa residência). **Por confirmar:** Portal das Matrículas (só abre com JavaScript), Portal das Finanças, Segurança Social, Portal da Justiça CC, Portal das Comunidades |
 | 18 | passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania | Tabela de preços e prazos da Justiça (normal/expresso/urgente/envio, Portugal e resto do mundo, entrega no próprio dia) ✓; DL 83/2000 arts. 16.º, 18.º, 24.º (cinco anos, n.º 2 revogado), 25.º (n.os 5 e 6, pedido online no estrangeiro) no DRE consolidado ✓; Despacho 14284/2024 (objetivo dos 10 anos; sem entrada em vigor) ✓; gov.pt passaporte no estrangeiro (comparência do menor) ✓; IRN Tipos de Passaporte e Cartão de Cidadão (lista UE/Schengen) ✓; Polícia Federal já verificada. Alteração: ligação eportugal.gov.pt substituída por www.gov.pt/servicos (mesma página). Por confirmar: PDF de preços do Portal das Comunidades, rede consular de outubro de 2025. |
 | 19 | primeiro-cartao-de-cidadao-portugues-brasil-portugal | Justiça Cartão de Cidadão (preços Portugal/estrangeiro normal e urgente, validade 5/10 anos, bebé gratuito, Estatuto de Igualdade, consulados) ✓; gov.pt primeiro cartão (NIC, NIF, NISS, utente SNS) ✓; IRN carta PIN (2.ª via só antes do levantamento) ✓; IRN entrega em casa (só renovações, residentes em Portugal; texto corrigido); IRN registo de nascimento online + primeiro CC bebé <1 ano (Brasil incluído) ✓; Justiça agendar (inclui primeiro pedido, Siga) ✓. Alterações: serviço externo e levantamento por terceiros passaram a citar as páginas gov.pt próprias. Por confirmar: separador «Como e onde» do gov.pt primeiro cartão (não legível), Portaria 291/2017 art. 1.º, art. 104.º do CRC. |
+| 20 | sns-portugal-cartao-europeu-seguro-doenca | gov.pt guia CESD (emissor Segurança Social, gratuito, validade 3 anos, CPS) ✓; gov.pt serviço «Pedir o CESD» (CPS enviado à unidade de saúde onde a pessoa se encontra) ✓; Comissão Europeia CESD (cuidados públicos clinicamente necessários, não cobre privado nem repatriamento, não é seguro de viagem, S1 na mudança de residência) ✓; gov.br CDAM/PB4/PT-BR/13 (acordo Brasil com Portugal, Cabo Verde e Itália) ✓; gov.pt centro de saúde já verificada. Alteração: duas ligações corrigidas (gov.br CDAM, gov.pt CESD). Por confirmar: Your Europe subpáginas (S2, cuidados não programados), página ACSS. |
 
-## Por ler (4)
+## Por ler (3)
 
-pesquisa-genealogica-em-portugal, sns-portugal-cartao-europeu-seguro-doenca, trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade, viver-trabalhar-uniao-europeia-cidadao-portugues.
+pesquisa-genealogica-em-portugal, trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade, viver-trabalhar-uniao-europeia-cidadao-portugues.
 
 ## Observações para a retoma
 - Os artigos de netos citam a pesquisa de 03/12/2026 sobre o decreto-lei do Conselho de Ministros de 29/10/2026 («não foi localizado o texto publicado»). Repetir a pesquisa no DR antes da troca de domínio (dúvida 131).
