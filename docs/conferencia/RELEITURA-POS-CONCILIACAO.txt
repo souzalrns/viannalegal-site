@@ -1,0 +1,3 @@
+# Releitura integral pós-conciliação (PRs #208-#219). Formato: slug <commit lido> — só entra com leitura integral e fontes conferidas.
+# Base: 8027b4f. Pendentes: 26.
+cidadania-portuguesa-mitos-e-verdades 8027b4f
