@@ -14,3 +14,4 @@ regulamentacao-da-lei-da-nacionalidade-1-2026 0300c53+
 readquirir-nacionalidade-portuguesa-perda defc694
 presuncao-criminal-nacionalidade-ministerio-publico b44b9ba
 por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer 7acced4+
+pedido-online-nacionalidade-portuguesa-advogado 415d3a5+
