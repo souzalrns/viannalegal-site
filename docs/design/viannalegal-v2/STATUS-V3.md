@@ -46,3 +46,9 @@ A base editorial desta revisão é `9a1778a1c97a69f9b45b5d1090a231685a85c36f` (#
 ## Acabamento da grelha de modalidades
 
 O fundo e as superfícies dos cartões foram calibrados a partir de amostras do mockup `01-home-hero.webp`. O fundo usa marfim quente, os cartões são ligeiramente mais claros e a borda é bege. A grelha usa ícones SVG em ocre, desenhados segundo as formas aprovadas, títulos em Playfair Display 750 e descrições em Inter 400. Os dois destinos de filiação mantêm ligações independentes. Material de revisão no Cloud em `/workspace/vianna-vias`.
+
+## Composição abaixo da grelha aprovada
+
+A área de história, a sequência de etapas, a faixa verde, os recursos e o contacto da home foram cotejados com `01-home-completa.webp`. As imagens dos cartões e da faixa final são recortes ilustrativos desse mockup. Os textos jurídicos continuam em HTML e o bloco editorial completo permanece disponível após a faixa de contacto, antes do rodapé. O hero e a grelha já aprovados conservam os seus estilos.
+
+A base editorial desta rodada é `47c7452800a20acc715cc191859dfae1b5ac0e27` (#218). A árvore protegida coincide com a base, com SHA-256 `d6dbfadc95f8fe44fe928a247cfa457355165e0934cbd669cd50401633e3edf9`. A comparação e as capturas das cinco secções em três larguras estão no Cloud em `/workspace/vianna-home-secoes`.
