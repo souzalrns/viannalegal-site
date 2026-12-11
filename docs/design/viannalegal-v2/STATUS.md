@@ -16,3 +16,10 @@ Refino fino de artigo (índice lateral), biblioteca (cards com imagem), calculad
 
 ## Próximo comando
 `cd next-app && npx next build && npx next start -p 3111 && python3 /tmp/shot.py 390 /quem-somos`
+
+## Atualização 11/12/2026
+- Biblioteca: botão do guia visível, rótulos de tema, cartões sem sublinhado.
+- Home: cartões de recursos com proporção 16:9 correta.
+- Medição de laboratório (servidor local, sem CDN; mobile 390 px, CPU 4x, rede 1,6 Mbps): home LCP 0,78 s, CLS 0,014; desktop LCP 0,22 s, CLS 0,032. Não são dados de campo.
+- PR #207 passado de rascunho a pronto para revisão.
+- Limitação: a imagem do bloco do guia pode surgir em branco em capturas de página inteira (carregamento diferido); em captura do elemento aparece normal.
