@@ -53,3 +53,8 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - EC 131/2023 (Planalto): art. 12 §4.º I (cancelamento da naturalização por sentença) e II (pedido expresso, sem apatridia); §5.º (reaquisição). Confere.
 - Ministério da Justiça (gov.br): página «perda da nacionalidade brasileira» (EC 131 de 3/10/2023, a simples aquisição já não gera perda), «reaquisição» (art. 76 da Lei 13.445/2017; documentos) e «reaquisição e revogação» (Portaria MJSP 623/2020, dois requerimentos). Conferem. Ligação do DOU (in.gov.br/consulta) abre e redireciona à Imprensa Nacional com «Busca DOU».
 - Acrescentada a lista de documentos da reaquisição, com a fonte. Ligações internas existem.
+
+## 9. votar-com-nacionalidade-portuguesa-no-brasil (11/12/2026)
+- CNE (FAQ 116/3, 113/2, 113/3, 113/6, 95/8, página de agosto de 2018), Gov.pt «Votar» e Parlamento Europeu: recenseamento voluntário e automático com CC, BI no consulado, suspensão desde o 60.º dia (quem atualiza o CC na suspensão vota na morada anterior), exposição dos cadernos 39.º–34.º dia, voto postal/presencial nas legislativas (sem escolha = correio; sem alternativa se não receber), presidenciais só presenciais, europeias presenciais. Conferem.
+- Corrigida a resposta da FAQ «Posso usar voto postal para qualquer eleição?» (agora «Não», com fonte), na frontmatter e no corpo. Acrescentados: regras da opção de voto, envelopes, voto presencial nas presidenciais, suspensão, prazos de reclamação e inatividade do recenseamento aos 24 meses.
+- Não verificado: texto da Lei 13/99 republicada (Lei 47/2018) para o limite dos 17 anos; já conferido na Onda 11 (o-que-fazer-apos). O Parlamento Europeu «como votar» é página de 2024, citada só como exemplo de instrução datada.
