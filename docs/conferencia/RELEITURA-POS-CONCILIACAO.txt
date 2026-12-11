@@ -18,3 +18,4 @@ pedido-online-nacionalidade-portuguesa-advogado 415d3a5+
 lei-da-nacionalidade-anotada-artigos-principais 1d4ff4d+
 inscricao-e-transcricao-de-nascimento-filhos-de-portugueses 08f5e40+
 filhos-nascidos-em-portugal-nova-lei-2026 18183cd+
+dupla-cidadania-brasil-portugal-vantagens 44c779d+
