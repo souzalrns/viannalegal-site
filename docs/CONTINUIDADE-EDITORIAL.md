@@ -187,9 +187,13 @@ Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e 
 
 O [PR #208](https://github.com/souzalrns/viannalegal-site/pull/208) foi integrado na main em `b0e3f4a17c574a92076515655210d74c97c86749`, com os três checks aprovados. Validação fechada em B2, B3, B4, B5, B6, B8, B9, B11 e B12. B9 reaproveita a cobertura de L5. M8 e M9, já validados, integram o mesmo lote. O [relatório conjunto](planejamento/FILIACAO-REPRESENTACAO-RELATORIO.md) liga a evidência por intenção, as rotas e os comandos.
 
+## C10, C11 e O9 · Certidões e grafias dos ascendentes
+
+Cobertura de C10 confirmada em H8. C11 e O9 validados em H12, incluindo o exemplo António e Antônio. O [relatório](planejamento/REGISTOS-ASCENDENTES-RELATORIO.md) conserva os cotejos e a validação de três páginas.
+
 ## Próximo bloco exato
 
-Priorizar **C7, C10, C11, O1 e O9** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7/O1 e C11/O9 podem usar o mesmo destino em cada par com avaliação individual. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
+Fechar **C7 e O1** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7 e O1 partilham a rota de Macau e Goa. Há um [rascunho](planejamento/rascunhos/C7-O1-MACAU-GOA.md). Confirmar a legislação histórica por território antes de enviar o lote conjunto. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
 
 ### Fontes e pendências jurídicas
 
