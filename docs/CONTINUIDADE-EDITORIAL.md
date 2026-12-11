@@ -185,7 +185,7 @@ Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e 
 
 ## Lote de filiação · B2–B9 na lista e B11–B12
 
-Validação local fechada em B2, B3, B4, B5, B6, B8, B9, B11 e B12. B9 reaproveita a cobertura de L5. M8 e M9, já validados, integram o mesmo lote. O [relatório conjunto](planejamento/FILIACAO-REPRESENTACAO-RELATORIO.md) liga a evidência por intenção, as rotas e os comandos.
+O [PR #208](https://github.com/souzalrns/viannalegal-site/pull/208) foi integrado na main em `b0e3f4a17c574a92076515655210d74c97c86749`, com os três checks aprovados. Validação fechada em B2, B3, B4, B5, B6, B8, B9, B11 e B12. B9 reaproveita a cobertura de L5. M8 e M9, já validados, integram o mesmo lote. O [relatório conjunto](planejamento/FILIACAO-REPRESENTACAO-RELATORIO.md) liga a evidência por intenção, as rotas e os comandos.
 
 ## Próximo bloco exato
 
