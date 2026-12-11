@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { NAV_ITEMS, WHATSAPP_NUMBER, whatsappUrl } from "@/lib/site-config";
+import { NAV_ITEMS, whatsappUrl } from "@/lib/site-config";
 
 const modalities = [
   ["Filhos menores", "filhos-menores"],
@@ -53,7 +53,7 @@ export function SiteHeader() {
           <a href="/quem-somos">Advocacia em Portugal</a>
           <a href="/cidadania-portuguesa">Cidadania portuguesa</a>
           <a href="/cidadania-portuguesa/residencia">Residência</a>
-          <a href={whatsappUrl()} aria-label={`WhatsApp +${WHATSAPP_NUMBER}`}>WhatsApp · +351 913 134 260</a>
+          <a href={whatsappUrl()}>WhatsApp · +351 913 134 260</a>
         </div>
       </div>
       <nav aria-label="Navegação principal" className="nav-bar container-width">
