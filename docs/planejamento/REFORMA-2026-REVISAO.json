@@ -1,0 +1,159 @@
+[
+  {
+    "artigo": "next-app/content/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/nova-lei-nacionalidade-portuguesa-2026",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Prazos, mudança de lei e perguntas sobre pedidos pendentes."
+    },
+    "pontos": [
+      {
+        "id": "p1-p4-p5-1",
+        "pergunta": "Como saber qual redação se aplica à minha modalidade?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "corpo",
+        "comparacao": "Associa o antes e depois à condição transitória.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou",
+        "secao": "Lei anterior e lei atual: comparação por situação",
+        "resposta": "A coluna anterior continua relevante para os procedimentos administrativos abrangidos",
+        "condicao": "Antes de escolher uma coluna",
+        "passo": "confirme qual é o procedimento e se já estava pendente",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º"
+        },
+        "resultado": "supera",
+        "ganho": "Associa o antes e depois à condição transitória.",
+        "diferencial": "A mudança numa condição pode alterar quais certidões ou provas fazem falta"
+      },
+      {
+        "id": "p1-p4-p5-2",
+        "pergunta": "O que comparar se já apresentei o pedido?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "corpo",
+        "comparacao": "Distingue os comprovativos de apresentação por canal.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou",
+        "secao": "Se já tinha apresentado um pedido: que prova deve procurar?",
+        "resposta": "Comece pelo comprovativo que identifica o procedimento de nacionalidade e a sua data",
+        "condicao": "Se apresentou pela plataforma profissional",
+        "passo": "reúna o comprovativo eletrónico de submissão",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei Orgânica n.º 1/2026, art. 7.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue os comprovativos de apresentação por canal.",
+        "diferencial": "Um pedido de residência e um pedido de nacionalidade têm referências e provas diferentes"
+      },
+      {
+        "id": "p1-p4-p5-3",
+        "pergunta": "Que datas devo comparar se a dúvida envolve filiação e a reforma?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "corpo",
+        "comparacao": "Distingue datas de nascimento, apresentação e eficácia.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou",
+        "secao": "Três datas que podem mudar a resposta",
+        "resposta": "ordene o nascimento do requerente, a data em que a filiação foi estabelecida",
+        "condicao": "Se pede por filiação",
+        "passo": "verifique a data e o fundamento da decisão antes de usar um documento",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, arts. 11.º, 12.º e 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue a data da emissão dos efeitos jurídicos do ato.",
+        "diferencial": "uma atribuição de origem e uma aquisição podem ter efeitos temporais distintos"
+      },
+      {
+        "id": "p1-p4-p5-q1",
+        "pergunta": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "secao_concorrente": "Processos em andamento antes da nova lei da nacionalidade portuguesa: você está protegido?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p1-p4-p5-q2",
+        "pergunta": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "secao_concorrente": "A nova lei da nacionalidade portuguesa 2026 afeta quem já tem processo em andamento?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a J5.",
+        "motivo": "O guia de transição explica como comprovar a pendência."
+      },
+      {
+        "id": "p1-p4-p5-q3",
+        "pergunta": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "secao_concorrente": "Neto de português ainda pode pedir cidadania morando no Brasil?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p1-p4-p5-q4",
+        "pergunta": "O prazo de residência para naturalização mudou para brasileiros?",
+        "secao_concorrente": "O prazo de residência para naturalização mudou para brasileiros?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a G2.",
+        "motivo": "A contagem da residência está no guia de naturalização."
+      },
+      {
+        "id": "p1-p4-p5-q5",
+        "pergunta": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "secao_concorrente": "Bisneto de português pode pedir cidadania com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a C1.",
+        "motivo": "Os requisitos da via de netos têm guia próprio."
+      },
+      {
+        "id": "p1-p4-p5-q6",
+        "pergunta": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "secao_concorrente": "O que aconteceu com a cidadania para descendentes de judeus sefarditas?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a F1.",
+        "motivo": "O âmbito histórico e temporal da via tem tratamento próprio."
+      },
+      {
+        "id": "p1-p4-p5-q7",
+        "pergunta": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "secao_concorrente": "Quanto tempo de casamento o cônjuge de português precisa ter com a nova lei?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a E1.",
+        "motivo": "O prazo e a oposição são explicados no guia de casamento."
+      },
+      {
+        "id": "p1-p4-p5-q8",
+        "pergunta": "Filho de brasileiros nascido em Portugal é português?",
+        "secao_concorrente": "Filho de brasileiros nascido em Portugal é português?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A5.",
+        "motivo": "O guia de nascidos em Portugal explica as condições."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "Lei Orgânica 1/2026 nacionalidade o que mudou tabela antes depois dúvidas pendência",
+      "url_alternativa": "https://examenacionalidade.pt/br/guia/nova-lei-da-nacionalidade-2026",
+      "comparacao_final": "Os comparadores apresentam as alterações. A página separa modalidade, prazo, prova e efeito temporal, com uma tabela antes e depois e passos quando já existe um procedimento.",
+      "ganhos": [
+        "p1-p4-p5-1",
+        "p1-p4-p5-2",
+        "p1-p4-p5-3"
+      ]
+    }
+  }
+]
