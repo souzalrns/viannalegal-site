@@ -23,3 +23,8 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Portaria 344/2023 (DRE): art. 3.º (formulários, assinatura eletrónica profissional), art. 4.º (pagamento em cinco dias, sob pena de inutilização). Confere. IRN nacionalidade online FAQ 22: estados «Em Pagamento» e «Submetido» (pago). Confere com a frase do artigo.
 - RERN e Tabela de Emolumentos Consulares (Portaria 229/2021, alterada em 2023 e 2025): ligações abrem e correspondem. Ligações internas existem.
 - Corrigidos dois erros de pontuação («..» e um «·» solto). Sem alteração de sentido.
+
+## 4. quando-pedido-nacionalidade-portuguesa-gratuito (11/12/2026)
+- RERN art. 10.º (docs/fontes): als. f), g), h), i), j), t) conferem. Faltavam hipóteses do mesmo artigo: n.º 1 al. ac) (identificado como português por erro da administração), n.º 3 (insuficiência económica, com prova por documento da autoridade administrativa ou declaração de instituição de assistência) e n.º 4 (metade do emolumento ao outro requerente). Acrescentadas, com citação do artigo. Não acrescentado o n.º 2 (estatuto de igualdade luso-brasileiro), por tratar de outro procedimento.
+- Lei da Nacionalidade art. 6.º n.º 12 (gratuito para os n.os 2, 3 e 4) e n.º 3 (apátrida, 4 anos): conferem. Item 2.2.1 do anexo (250 €): confere.
+- Ligações internas existem. Corrigido «..» no final de um parágrafo. al. t) reescrita para o texto da norma.
