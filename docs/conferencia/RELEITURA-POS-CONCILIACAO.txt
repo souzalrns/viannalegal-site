@@ -25,3 +25,4 @@ cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento 5996dc7
 cidadania-portuguesa-para-filhos-de-pais-separados 15cd474
 cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa 0b02d99
 cidadania-portuguesa-para-adotados-por-portugueses 3cb748b
+cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal 492e476+
