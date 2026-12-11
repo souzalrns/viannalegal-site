@@ -38,3 +38,9 @@ Base consultada: `3b48af4`. As linhas identificam o destino a verificar e o trab
 | P8 | Cronologia legislativa da nacionalidade portuguesa | [lei-da-nacionalidade-anotada-artigos-principais](../../next-app/content/blog/lei-da-nacionalidade-anotada-artigos-principais.mdx) | Conferir datas de publicação, entrada em vigor e retificações na lei anotada. |
 | P9 | Estatísticas de pedidos de nacionalidade por país | [quantos-pedidos-nacionalidade-pendentes-irn](../../next-app/content/blog/quantos-pedidos-nacionalidade-pendentes-irn.mdx) | O número geral de pedidos não resolve a série por país. Procurar desagregação oficial. |
 | P10 | Retificações e alterações do Diário da República, com data | [lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou](../../next-app/content/blog/lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou.mdx) | Verificar datas e efeitos das retificações nas fontes primárias. |
+
+## Resultado da conferência de B9
+
+B9 está coberto pela página de transmissão a filhos, integrada pelo PR #154 como L5. A secção «Filho nascido antes ou depois da aquisição do progenitor» indica como identificar o registo da naturalização e distingue a via de atribuição da aquisição por declaração. O cotejo estrito voltou a passar no HTML atual após alinhar a evidência com a versão consolidada da Lei da Nacionalidade e com o trecho atual do guia. O Playwright aprovou a rota em computador e iPhone. Os dois pareceres favoráveis e as comparações originais constam do [relatório L5](DOCUMENTOS-POS-APROVACAO-RELATORIO.md).
+
+B11 e B12 foram ampliados nas rotas existentes, com instruções para reunir a decisão de adoção brasileira e para verificar a posição do filho conforme a cronologia da perda e da recuperação. Build e Playwright aprovados. O fecho individual ainda depende do cotejo de ambas as intenções e da meta de B11.
