@@ -41,3 +41,14 @@ O servidor antigo `www2.gov.pt` devolve 404 nos serviços testados (transcriçã
 
 ## Como verificar alterações posteriores à revisão
 `ONDA-11-REVISTOS.txt` guarda, para cada artigo revisto, o commit em que foi lido. `sh docs/conferencia/verificar-revisoes.sh origin/main` diz quais mudaram desde então (OK ou ALTERADO) e dá o comando para ver o texto alterado. Cada artigo novo revisto entra na lista com o commit da sua revisão. Antes da publicação, correr com o `main` final e reler só os ALTERADOS.
+
+## Pendências a fechar antes de terminar (registadas em 11/12/2026)
+
+1. Ligações `eportugal.gov.pt/servicos/...` de registo de óbito no estrangeiro e de passaporte eletrónico no estrangeiro: slugs não abertos (certificado recusado pelo Chrome; WebFetch sem acesso).
+2. `www2.gov.pt/guias/votar` em dupla-cidadania-brasil-portugal-vantagens: não testada nem corrigida.
+3. DGES «acesso ao ensino superior» (ENEM): conteúdo não lido.
+4. mudança de nome: frase sobre renovação do Cartão de Cidadão (Justiça) não confirmada.
+5. o-que-fazer-apos-a-aprovacao: passaporte no estrangeiro (ePortugal), Receita Federal (saída definitiva), AT (representação fiscal), Banco de Portugal (abertura de conta) e ligações gov.pt do 1.º Cartão por abrir.
+6. DUVIDAS 91: ligações do DRE de 5 artigos não abertas uma a uma.
+7. Depois do merge do PR #216: reapontar `ONDA-11-REVISTOS.txt` para o commit do squash e correr `verificar-revisoes.sh origin/main`.
+8. Opcional: Deliberação DGES n.º 1068/2019 no artigo de estudar na UE.
