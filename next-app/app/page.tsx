@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getPage, getBlogPost } from "@/lib/content";
 import { Icon, type IconName } from "@/components/icons";
+import { HomeViaIcon, type HomeViaIconName } from "@/components/home-via-icon";
 import { EditorialImage, type ImageId } from "@/components/responsive-image";
 import { buildMetadata } from "@/lib/seo";
 import { organizationSchema, jsonLd } from "@/lib/schema";
@@ -43,7 +44,7 @@ const WHY: [IconName, string][] = [
   ["legislacao", "Atualizada com a Lei Orgânica 1/2026"],
 ];
 
-const VIAS: { title: string; icon: IconName; href: string; description: string }[] = [
+const VIAS: { title: string; icon: HomeViaIconName; href: string; description: string }[] = [
   { title: "Netos", icon: "netos", href: "/cidadania-portuguesa/netos", description: "Cidadania por origem familiar" },
   { title: "Bisnetos", icon: "descendencia", href: "/cidadania-portuguesa/bisnetos", description: "Regime de descendência" },
   { title: "Casamento e união estável", icon: "casamento", href: "/cidadania-portuguesa/conjuges", description: "Cidadania por vínculo familiar" },
@@ -133,7 +134,7 @@ export default function HomePage() {
           <ul className="vias-grid">
             <li className="via-family">
               <div className="via-card">
-                <span className="via-icon"><Icon name="filhos" size={40} /></span>
+                <span className="via-icon"><HomeViaIcon name="filhos" /></span>
                 <span className="via-label">Filhos</span>
                 <div className="via-options">
                   <a href="/cidadania-portuguesa/filhos-menores">Filhos menores</a>
@@ -144,10 +145,12 @@ export default function HomePage() {
             {VIAS.map(({ title, href, icon, description }) => (
               <li key={href}>
                 <a href={href} className="via-card">
-                  <span className="via-icon"><Icon name={icon} size={40} /></span>
+                  <span className="via-icon"><HomeViaIcon name={icon} /></span>
                   <span className="via-label">{title}</span>
                   <span className="via-description">{description}</span>
-                  <span className="via-go" aria-hidden="true">→</span>
+                  <span className="via-go" aria-hidden="true">
+                    <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" focusable="false"><path d="M2 7h15m-4.5-4.5L17 7l-4.5 4.5" /></svg>
+                  </span>
                 </a>
               </li>
             ))}

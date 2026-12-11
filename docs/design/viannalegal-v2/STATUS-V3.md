@@ -42,3 +42,7 @@ A base editorial foi avançada para `65d7032339d4fde12441505973735e7b149a05e5` (
 A página inicial foi revista à largura nativa de 1536 px da referência `01-home-hero.webp`. A faixa principal mede 511 px, o título volta a duas linhas, o retrato real sobrepõe-se à fotografia aprovada do Porto e a grelha tem seis cartões, com os dois destinos de filiação agrupados em Filhos. A adaptação móvel segue o cabeçalho claro e a fotografia em formato retangular da referência móvel. O texto jurídico, os links de destino existentes e o monograma real são preservados.
 
 A base editorial desta revisão é `9a1778a1c97a69f9b45b5d1090a231685a85c36f` (#215). A árvore de conteúdos, bibliotecas e planeamento protegidos coincide com a base, com SHA-256 `17ded032b9bab50bb59451221c00208a5a3ad72cb39369083d0c3441c398ccdb`. As capturas e as medidas a 1536 px, 768 px e 390 px foram registadas no Cloud em `/workspace/vianna-home-referencia`.
+
+## Acabamento da grelha de modalidades
+
+O fundo e as superfícies dos cartões foram calibrados a partir de amostras do mockup `01-home-hero.webp`. O fundo usa marfim quente, os cartões são ligeiramente mais claros e a borda é bege. A grelha usa ícones SVG em ocre, desenhados segundo as formas aprovadas, títulos em Playfair Display 750 e descrições em Inter 400. Os dois destinos de filiação mantêm ligações independentes. Material de revisão no Cloud em `/workspace/vianna-vias`.
