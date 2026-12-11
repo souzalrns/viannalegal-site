@@ -1,0 +1,116 @@
+import type { ReactNode } from "react";
+import { EditorialImage, type ImageId } from "@/components/responsive-image";
+import { Icon, type IconName } from "@/components/icons";
+
+export type Crumb = { label: string; href?: string };
+
+/** Faixa de abertura das páginas internas (mockups 02, 03, 04, 09): trilho, rótulo, título, resposta curta, imagem. */
+export function PageHero({
+  eyebrow,
+  title,
+  lead,
+  crumbs,
+  image,
+  children,
+}: {
+  eyebrow: string;
+  title: string;
+  lead?: ReactNode;
+  crumbs?: Crumb[];
+  image?: ImageId;
+  children?: ReactNode;
+}) {
+  return (
+    <header className="page-hero">
+      {image && (
+        <div className="page-hero-media" aria-hidden="true">
+          <EditorialImage id={image} sizes="50vw" priority />
+        </div>
+      )}
+      <div className="container-width page-hero-inner">
+        {crumbs && (
+          <nav className="page-hero-crumbs" aria-label="Localização">
+            {crumbs.map((c, i) => (
+              <span key={c.label}>
+                {c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+                {i < crumbs.length - 1 && " / "}
+              </span>
+            ))}
+          </nav>
+        )}
+        <p className="eyebrow">{eyebrow}</p>
+        <h1>{title}</h1>
+        {lead && <div className="answer-block">{lead}</div>}
+        {children}
+      </div>
+    </header>
+  );
+}
+
+const FACTS: [IconName, string, string][] = [
+  ["prazos", "20+", "anos de advocacia entre o Brasil e Portugal"],
+  ["processo", "800+", "processos acompanhados"],
+  ["seguranca", "OA 56666p", "Inscrita na Ordem dos Advogados de Portugal"],
+  ["residencia", "Em Portugal", "Atuação presencial em Portugal"],
+];
+
+/** Faixa de credenciais (mockups 01 e 02), só com factos já publicados no site. */
+export function CredentialStrip() {
+  return (
+    <section className="cred-strip" aria-label="Credenciais da advogada">
+      <ul className="container-width">
+        {FACTS.map(([icon, big, small]) => (
+          <li key={big}>
+            <Icon name={icon} size={32} />
+            <span>
+              <strong>{big}</strong>
+              <small>{small}</small>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+const ITEMS: [string, IconName, string][] = [
+  ["requisitos", "legislacao", "Requisitos"],
+  ["documentos", "documentos", "Documentos"],
+  ["etapas", "processo", "Etapas e prazos"],
+  ["perguntas", "consulta", "Perguntas frequentes"],
+];
+
+/** Faixa de atalhos com ícone (mockup 03) sobre as âncoras que já existem nas páginas de via. */
+export function ServiceStrip() {
+  return (
+    <nav className="cred-strip service-strip" aria-label="Nesta página">
+      <ul className="container-width">
+        {ITEMS.map(([id, icon, label]) => (
+          <li key={id}>
+            <a href={`#${id}`}>
+              <Icon name={icon} size={32} />
+              <strong>{label}</strong>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+export function CtaBand({ whatsapp }: { whatsapp: string }) {
+  return (
+    <section className="cta-final cta-band">
+      <div className="band-media" aria-hidden="true">
+        <EditorialImage id="patrimonio-urbano" sizes="100vw" />
+      </div>
+      <div className="container-width">
+        <h2>Falar com a Kathia</h2>
+        <div className="hero-ctas" style={{ justifyContent: "center" }}>
+          <a className="btn btn-gold" href={whatsapp} target="_blank" rel="noopener noreferrer">Falar com a Kathia</a>
+          <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
+        </div>
+      </div>
+    </section>
+  );
+}

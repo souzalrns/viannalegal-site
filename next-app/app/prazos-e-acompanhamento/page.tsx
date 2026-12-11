@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { webPageSchema, faqSchema, jsonLd } from "@/lib/schema";
+import { PageHero } from "@/components/page-hero";
 
 const content = getPage("prazos-e-acompanhamento");
 const faq = content.faqFromBody.length > 0 ? content.faqFromBody : content.faq;
@@ -23,17 +24,16 @@ export default function PrazosEAcompanhamentoPage() {
   });
 
   return (
+    <>
+    <PageHero eyebrow="Prazos e acompanhamento" title={content.h1} lead={content.answerBlock} image="organizacao-processos" crumbs={[{label:"Início",href:"/"},{label:"Prazos e acompanhamento"}]}>
+      <p className="meta-line">Por {content.author ?? "ViannaLegal"} · Actualizado em {content.dateModified ?? content.datePublished}</p>
+    </PageHero>
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       {faq.length > 0 && (
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(faq))} />
       )}
 
-      <h1>{content.h1}</h1>
-      <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Actualizado em {content.dateModified ?? content.datePublished}
-      </p>
-      <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
       {content.faqFromBody.length === 0 && content.faq.length > 0 && (
@@ -48,5 +48,6 @@ export default function PrazosEAcompanhamentoPage() {
         </section>
       )}
     </main>
+    </>
   );
 }

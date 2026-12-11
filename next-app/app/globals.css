@@ -258,14 +258,55 @@ th { background: var(--ivory); color: var(--brand); font-weight: 600; }
 
 .home-prose { max-width: 50rem; margin: 0 auto; padding: var(--s12) var(--gutter) 0; }
 
-/* ===== Página da advogada ===== */
-main.profile-page { max-width: 64rem; }
-.profile-head { display: grid; gap: var(--s6); grid-template-columns: 1fr; align-items: start; margin-bottom: var(--s8); }
-@media (min-width: 800px) { .profile-head { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: var(--s12); } }
-.profile-photo { margin: 0; max-width: 17rem; }
-.profile-photo img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 873; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid var(--gold); box-shadow: var(--shadow-hover); }
+/* ===== Faixa hero das páginas internas (mockups 02, 03, 04, 09) ===== */
+.page-hero { position: relative; overflow: hidden; background: var(--brand); color: #fff; }
+.page-hero-media { display: none; }
+@media (min-width: 900px) {
+  .page-hero-media { display: block; position: absolute; inset: 0 0 0 48%; }
+  .page-hero-media img { width: 100%; height: 100%; object-fit: cover; opacity: 0.9; }
+  .page-hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--brand) 0%, rgba(15, 45, 35, 0.6) 35%, rgba(15, 45, 35, 0.05) 100%); }
+}
+.page-hero-inner { position: relative; padding-block: var(--s12) var(--s12); }
+@media (min-width: 900px) { .page-hero-inner { padding-block: var(--s16); } .page-hero-inner > *:not(.profile-photo):not(div) { max-width: 40rem; } .page-hero-inner > .answer-block { max-width: 40rem; } }
+.page-hero h1 { color: #fff; max-width: 40rem; margin-bottom: var(--s4); }
+.page-hero .eyebrow { color: var(--gold); }
+.page-hero .answer-block { background: none; border: 0; padding: 0; margin: 0 0 var(--s6); color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; max-width: 40rem; }
+.page-hero .answer-block a { color: var(--gold); }
+.page-hero .meta-line { color: rgba(255, 255, 255, 0.75); }
+.hero-note { display: block; margin-top: var(--s2); font-size: 0.875rem; opacity: 0.8; }
+.page-hero-crumbs { margin-bottom: var(--s6); font-size: 0.8125rem; color: rgba(255, 255, 255, 0.75); }
+.page-hero-crumbs a { color: rgba(255, 255, 255, 0.85); }
+.page-hero-crumbs a:hover { color: var(--gold); }
+.profile-hero .profile-head { display: grid; gap: var(--s6); grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 800px) { .profile-hero .profile-head { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: var(--s16); } }
+.profile-photo { margin: 0; max-width: 18rem; }
+.profile-photo img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 873; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid var(--gold); box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35); }
 @media (max-width: 799px) { .profile-photo { max-width: 11rem; } }
-.profile-page article { max-width: var(--reading); }
+main.profile-page { max-width: var(--reading); }
+
+/* Faixas de credenciais / atalhos */
+.cred-strip { background: var(--ivory); border-bottom: 1px solid var(--border); }
+.cred-strip ul { list-style: none; margin: 0 auto; padding-block: var(--s6); display: grid; gap: var(--s4) var(--s6); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 900px) { .cred-strip ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } .cred-strip li + li { border-left: 1px solid var(--border); padding-left: var(--s6); } }
+.cred-strip li { display: flex; align-items: center; gap: var(--s3); color: var(--gold-ink); }
+.cred-strip li strong { display: block; font-family: var(--font-display); font-size: 1.375rem; line-height: 1.1; color: var(--brand); }
+.cred-strip li small { display: block; margin-top: 2px; font-size: 0.8125rem; line-height: 1.35; color: var(--ink-soft); }
+.service-strip li a { display: flex; align-items: center; gap: var(--s3); min-height: 44px; text-decoration: none; color: var(--gold-ink); }
+.service-strip li a strong { font-family: var(--font-body); font-size: 0.9375rem; font-weight: 600; color: var(--brand); }
+.service-strip li a:hover strong { text-decoration: underline; }
+
+/* Banda final com imagem (mockups) */
+.cta-band { isolation: isolate; }
+.band-media { position: absolute; inset: 0; z-index: -1; }
+.band-media img { width: 100%; height: 100%; object-fit: cover; opacity: 0.28; }
+
+/* Home: lista de confiança com ícones */
+.hero-trust { grid-template-columns: 1fr; }
+@media (min-width: 640px) { .hero-trust { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hero-trust li::before { content: none; }
+.hero-trust li { align-items: flex-start; }
+.hero-trust li svg { flex: none; color: var(--gold); margin-top: 2px; }
+.why-item strong { font-size: 1.0625rem; line-height: 1.35; }
 
 /* ===== 8. Biblioteca jurídica ===== */
 .library-page { max-width: var(--container); }

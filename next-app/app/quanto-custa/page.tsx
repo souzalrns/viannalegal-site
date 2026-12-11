@@ -3,6 +3,7 @@ import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { CalculadoraDocumentos } from "@/components/calculadora-documentos";
 import { faqSchema, jsonLd } from "@/lib/schema";
+import { PageHero } from "@/components/page-hero";
 
 const content = getPage("quanto-custa");
 const faq = content.faqFromBody.length > 0 ? content.faqFromBody : content.faq;
@@ -16,6 +17,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function QuantoCustaPage() {
   return (
+    <>
+    <PageHero eyebrow="Custos e taxas" title={content.h1} lead={content.answerBlock} image="materiais-juridicos" crumbs={[{label:"Início",href:"/"},{label:"Quanto custa"}]} />
     <main>
       {faq.length > 0 && (
         <script
@@ -23,8 +26,6 @@ export default function QuantoCustaPage() {
           dangerouslySetInnerHTML={jsonLd(faqSchema(faq))}
         />
       )}
-      <h1>{content.h1}</h1>
-      <div className="answer-block">{content.answerBlock}</div>
       <CalculadoraDocumentos />
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
@@ -39,5 +40,6 @@ export default function QuantoCustaPage() {
         </section>
       )}
     </main>
+    </>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { jsonLd } from "@/lib/schema";
 import { QuizApp } from "@/components/quiz-app";
+import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = buildMetadata({
   path: "/quiz-elegibilidade",
@@ -22,15 +23,12 @@ export default function QuizPage() {
   };
 
   return (
+    <>
+    <PageHero eyebrow="Teste de elegibilidade" title="Você tem direito à cidadania portuguesa?" image="heranca-chave" crumbs={[{label:"Início",href:"/"},{label:"Elegibilidade"}]} lead={<>Responda algumas perguntas e descubra qual é o caminho mais adequado para o seu caso — leva cerca de 2 minutos. O resultado é indicativo; a Kathia Vianna confirma o seu caso específico depois.</>} />
     <main style={{ maxWidth: "640px" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
-      <h1>Você tem direito à cidadania portuguesa?</h1>
-      <div className="answer-block">
-        Responda algumas perguntas e descubra qual é o caminho mais adequado para o seu caso —
-        leva cerca de 2 minutos. O resultado é indicativo; a Kathia Vianna confirma o seu caso
-        específico depois.
-      </div>
       <QuizApp />
     </main>
+    </>
   );
 }

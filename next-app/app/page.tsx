@@ -22,6 +22,13 @@ const TRUST = [
   "Atuação presencial em Portugal",
 ];
 
+const WHY: [IconName, string][] = [
+  ["seguranca", "Advogada inscrita na Ordem dos Advogados de Portugal"],
+  ["residencia", "Atuação presencial nas Conservatórias portuguesas"],
+  ["processo", "Acompanhamento do processo nas quatro fases do portal da Justiça (Submetido, Em análise, Para decisão, Concluído) e das notificações"],
+  ["legislacao", "Atualizada com a Lei Orgânica 1/2026"],
+];
+
 const VIAS: [string, string, IconName][] = [
   ["Filhos menores", "/cidadania-portuguesa/filhos-menores", "filhos"],
   ["Filhos maiores", "/cidadania-portuguesa/filhos-maiores", "genealogia"],
@@ -64,8 +71,11 @@ export default function HomePage() {
               A dupla cidadania é o presente que você deixa para os filhos, passando de geração em geração.
             </p>
             <ul className="hero-trust">
-              {TRUST.map((t) => (
-                <li key={t}>{t}</li>
+              {TRUST.map((t, i) => (
+                <li key={t}>
+                  <Icon name={(["seguranca", "prazos", "processo", "residencia"] as IconName[])[i]} size={28} />
+                  <span>{t}</span>
+                </li>
               ))}
             </ul>
             <div className="hero-ctas">
@@ -151,6 +161,22 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section why" aria-labelledby="why-titulo">
+        <div className="container-width">
+          <div className="section-head">
+            <h2 id="why-titulo">Por que a ViannaLegal</h2>
+          </div>
+          <ul className="why-grid">
+            {WHY.map(([icon, text]) => (
+              <li className="why-item" key={text}>
+                <Icon name={icon} size={36} />
+                <strong>{text}</strong>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="section" aria-label="Conteúdo para decidir">
         <div className="container-width">
           <div className="answer-block">{content.answerBlock}</div>
@@ -174,15 +200,6 @@ export default function HomePage() {
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </div>
 
-      <section className="section cta-final">
-        <div className="container-width">
-          <h2>Falar com a Kathia</h2>
-          <div className="hero-ctas" style={{ justifyContent: "center" }}>
-            <a className="btn btn-gold" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Falar com a Kathia</a>
-            <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
-          </div>
-        </div>
-      </section>
       </main>
     </>
   );

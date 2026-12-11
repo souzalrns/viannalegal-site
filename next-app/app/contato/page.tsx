@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { webPageSchema, jsonLd } from "@/lib/schema";
 import { ContactForm } from "@/components/contact-form";
+import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = buildMetadata({
   path: "/contato",
@@ -13,6 +14,8 @@ export const metadata: Metadata = buildMetadata({
 
 export default function ContatoPage() {
   return (
+    <>
+    <PageHero eyebrow="Contacto" title="Entre em contato" image="pesquisa-juridica" crumbs={[{label:"Início",href:"/"},{label:"Contato"}]} lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.</>} />
     <main>
       <script
         type="application/ld+json"
@@ -25,11 +28,6 @@ export default function ContatoPage() {
           })
         )}
       />
-      <h1>Entre em contato</h1>
-      <div className="answer-block">
-        Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia
-        Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.
-      </div>
 
       <h2>WhatsApp</h2>
       <p>
@@ -42,5 +40,6 @@ export default function ContatoPage() {
       <h2>Formulário</h2>
       <ContactForm />
     </main>
+    </>
   );
 }

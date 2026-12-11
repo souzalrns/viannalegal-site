@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { buildMetadata, SITE_URL } from "@/lib/seo";
 import { faqSchema, jsonLd } from "@/lib/schema";
 import { servicesContent, serviceSlugs } from "@/content/vias-data";
+import { PageHero, ServiceStrip } from "@/components/page-hero";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -72,31 +73,22 @@ export default async function ViaPage({ params }: Props) {
   ];
 
   return (
+    <>
+    <PageHero
+      eyebrow="Cidadania portuguesa"
+      title={content.heroTitle}
+      image="patrimonio-urbano"
+      crumbs={[{ label: "Início", href: "/" }, { label: "Cidadania portuguesa", href: "/cidadania-portuguesa" }, { label: content.breadcrumbLabel }]}
+      lead={<>{content.heroSubtitle}{content.heroDurationNote && <small className="hero-note">{content.heroDurationNote}</small>}</>}
+    >
+      {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
+    </PageHero>
+    <ServiceStrip />
     <main className="service-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(serviceSchema)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(content.faqs.map((f) => ({ q: f.question, a: f.answer }))))} />
 
-      <nav className="meta-line" aria-label="Localização">
-        <a href="/">Início</a> / <a href="/cidadania-portuguesa">Cidadania portuguesa</a> /{" "}
-        <span aria-current="page">{content.breadcrumbLabel}</span>
-      </nav>
-      <h1>{content.heroTitle}</h1>
-      {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
-      <div className="answer-block">
-        {content.heroSubtitle}
-        {content.heroDurationNote && (
-          <p style={{ marginTop: "0.5rem", fontSize: "0.85rem", opacity: 0.75 }}>
-            {content.heroDurationNote}
-          </p>
-        )}
-      </div>
-
-      <nav className="service-index" aria-label="Nesta página">
-        <ul>
-          {sections.map(({ id, label }) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}
-        </ul>
-      </nav>
 
       <p className="service-duration"><strong>Prazo estimado</strong> {content.heroDuration}</p>
 
@@ -209,5 +201,6 @@ export default async function ViaPage({ params }: Props) {
         </p>
       )}
     </main>
+    </>
   );
 }
