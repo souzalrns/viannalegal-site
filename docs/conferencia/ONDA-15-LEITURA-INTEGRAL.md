@@ -30,3 +30,9 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - RERN art. 10.º (docs/fontes): als. f), g), h), i), j), t) conferem. Faltavam hipóteses do mesmo artigo: n.º 1 al. ac) (identificado como português por erro da administração), n.º 3 (insuficiência económica, com prova por documento da autoridade administrativa ou declaração de instituição de assistência) e n.º 4 (metade do emolumento ao outro requerente). Acrescentadas, com citação do artigo. Não acrescentado o n.º 2 (estatuto de igualdade luso-brasileiro), por tratar de outro procedimento.
 - Lei da Nacionalidade art. 6.º n.º 12 (gratuito para os n.os 2, 3 e 4) e n.º 3 (apátrida, 4 anos): conferem. Item 2.2.1 do anexo (250 €): confere.
 - Ligações internas existem. Corrigido «..» no final de um parágrafo. al. t) reescrita para o texto da norma.
+
+## 5. renunciar-nacionalidade-portuguesa-declaracao (11/12/2026)
+- Lei (docs/fontes): arts. 8.º, 12.º, 16.º, 17.º, 18.º conferem. RERN 2.3.1 = 150 €. Confere.
+- Justiça («Pedir para deixar de ter nacionalidade portuguesa»): 150 €, cartão/cheque por correio, canais (online só com mandatário; balcões, consulado; correio para a Conservatória dos Registos Centrais), documentos (declaração, certidão dispensável com conservatória/ano/número, prova da outra nacionalidade com tradução certificada). Confere. A página não fala de legalização: o artigo já só manda confirmar com o serviço.
+- Regulamento da Nacionalidade (DRE): art. 29.º é a regra de perda; a exigência de documento comprovativo da nacionalidade estrangeira está no art. 30.º n.º 3. Corrigida a citação («arts. 29.º e 30.º»).
+- Ligações internas existem.
