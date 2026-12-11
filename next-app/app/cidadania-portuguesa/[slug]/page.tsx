@@ -77,7 +77,7 @@ export default async function ViaPage({ params }: Props) {
   };
 
   return (
-    <>
+    <div className={slug === "netos" ? "service-layout service-netos" : "service-layout"}>
     <PageHero
       eyebrow="Cidadania portuguesa"
       title={content.heroTitle}
@@ -85,6 +85,7 @@ export default async function ViaPage({ params }: Props) {
       crumbs={[{ label: "Início", href: "/" }, { label: "Cidadania portuguesa", href: "/cidadania-portuguesa" }, { label: content.breadcrumbLabel }]}
       lead={<>{content.heroSubtitle}{content.heroDurationNote && <small className="hero-note">{content.heroDurationNote}</small>}</>}
     >
+      <a className="btn btn-gold" href="/quiz-elegibilidade">Veja se tem direito</a>
       {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
     </PageHero>
     <ServiceStrip />
@@ -94,12 +95,17 @@ export default async function ViaPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(content.faqs.map((f) => ({ q: f.question, a: f.answer }))))} />
 
 
+      <div className="service-summary">
       <p className="service-duration"><strong>Prazo estimado</strong> {content.heroDuration}</p>
 
+      <div className="service-intro">
       {content.intro.map((p, i) => (
         <p key={i}>{p}</p>
       ))}
 
+      </div>
+      </div>
+      <section className="service-requirements">
       <h2 id="requisitos">{content.whoQualifiesIntro}</h2>
       <ul>
         {content.whoQualifies.map((item, i) => (
@@ -119,6 +125,8 @@ export default async function ViaPage({ params }: Props) {
         </>
       )}
 
+      </section>
+      <section className="service-documents">
       <h2 id="documentos">Documentos necessários</h2>
       <table>
         <thead>
@@ -137,6 +145,8 @@ export default async function ViaPage({ params }: Props) {
         </tbody>
       </table>
 
+      </section>
+      <section className="service-timeline">
       <h2 id="etapas">Linha do tempo do processo</h2>
       <table>
         <thead>
@@ -155,6 +165,8 @@ export default async function ViaPage({ params }: Props) {
         </tbody>
       </table>
 
+      </section>
+      <section className="service-mistakes">
       <h2>Erros comuns a evitar</h2>
       <ul>
         {content.commonMistakes.map((m, i) => (
@@ -162,14 +174,17 @@ export default async function ViaPage({ params }: Props) {
         ))}
       </ul>
 
+      </section>
+      <section className="service-faq">
       <h2 id="perguntas">Perguntas frequentes</h2>
       {content.faqs.map((f, i) => (
-        <div className="faq-item" key={i}>
-          <h3>{f.question}</h3>
+        <details className="faq-item" key={i}>
+          <summary><h3>{f.question}</h3></summary>
           <p dangerouslySetInnerHTML={{ __html: f.answer }} />
-        </div>
+        </details>
       ))}
 
+      </section>
       {content.relatedServices.length > 0 && (
         <>
           <h2>Vias relacionadas</h2>
@@ -205,6 +220,6 @@ export default async function ViaPage({ params }: Props) {
         </p>
       )}
     </main>
-    </>
+    </div>
   );
 }

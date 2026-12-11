@@ -81,7 +81,7 @@ export default async function BlogPostPage({ params }: Props) {
   });
 
   return (
-    <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
+    <main className="article-layout">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       <script
         type="application/ld+json"
@@ -101,6 +101,8 @@ export default async function BlogPostPage({ params }: Props) {
       )}
 
       {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
+      <header className="article-cover">
+      <div className="container-width">
       <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
       <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
@@ -109,6 +111,9 @@ export default async function BlogPostPage({ params }: Props) {
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
+      </div>
+      </header>
+      <div className="article-reading">
       <div className="answer-block">{content.answerBlock}</div>
 
       {headings.length >= 3 && (
@@ -156,6 +161,7 @@ export default async function BlogPostPage({ params }: Props) {
         </ul>
       </aside>
       <p className="meta-line">Conteúdo informativo — não substitui a análise jurídica individual.</p>
+      </div>
       </div>}
     </main>
   );

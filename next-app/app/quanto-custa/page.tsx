@@ -17,7 +17,7 @@ export const metadata: Metadata = buildMetadata({
 
 export default function QuantoCustaPage() {
   return (
-    <>
+    <div className="cost-layout">
     <PageHero eyebrow="Custos e taxas" title={content.h1} lead={content.answerBlock} image="materiais-juridicos" crumbs={[{label:"Início",href:"/"},{label:"Quanto custa"}]}>
       <a className="btn btn-gold" href="#calculadora-documentos">Abrir a calculadora</a>
     </PageHero>
@@ -28,7 +28,16 @@ export default function QuantoCustaPage() {
           dangerouslySetInnerHTML={jsonLd(faqSchema(faq))}
         />
       )}
-      <CalculadoraDocumentos />
+      <div className="cost-tools">
+        <nav className="cost-nav" aria-label="Ferramentas">
+          <h2>Ferramentas</h2>
+          <a aria-current="location" href="#calculadora-documentos">Calculadora de certidões e apostilas</a>
+          <a href="/prazos-e-acompanhamento">Prazos e acompanhamento</a>
+          <a href="/quiz-elegibilidade">Quiz de elegibilidade</a>
+          <a href="/documentos">Documentos necessários</a>
+        </nav>
+        <CalculadoraDocumentos />
+      </div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
 
       {content.faqFromBody.length === 0 && content.faq.length > 0 && (
@@ -42,6 +51,6 @@ export default function QuantoCustaPage() {
         </section>
       )}
     </main>
-    </>
+    </div>
   );
 }

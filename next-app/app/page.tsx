@@ -61,7 +61,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(organizationSchema())} />
       <main className="home">
-      <section className="hero">
+      <section className="hero hero-mockup">
         <div className="container-width hero-grid">
           <div>
             <span className="hero-badge">Atualizado com a Lei Orgânica 1/2026</span>
@@ -108,7 +108,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section section-ivory" aria-labelledby="vias-titulo">
+      <section className="section section-ivory home-vias" aria-labelledby="vias-titulo">
         <div className="container-width">
           <div className="section-head">
             <h2 id="vias-titulo">Qual é a sua via?</h2>
@@ -133,7 +133,7 @@ export default function HomePage() {
         <div className="container-width">
           <div className="story">
             <div className="story-media">
-              <EditorialImage id="heranca-chave" sizes="(min-width: 900px) 50vw, 100vw" />
+              <img src="/design/mockup/heranca.webp" alt="" width={468} height={190} loading="lazy" />
             </div>
             <div className="story-copy">
               <h2>Guia de cidadania portuguesa</h2>

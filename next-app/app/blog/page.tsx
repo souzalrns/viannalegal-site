@@ -1,4 +1,4 @@
-import { EditorialImage } from "@/components/responsive-image";
+import { Icon, type IconName } from "@/components/icons";
 import type { Metadata } from "next";
 import { libraryTopics } from "@/content/library-topics";
 import { LibrarySearch } from "@/components/library-search";
@@ -23,9 +23,18 @@ export default function BlogIndexPage() {
     libraryTopics.flatMap(({ id, slugs }) => slugs.map((slug) => [slug, id] as const))
   );
 
+  const topicIcons: IconName[] = ["legislacao", "documentos", "prazos", "seguranca", "descendencia"];
+  const featured = [
+    { href: "/blog/como-tirar-cidadania-portuguesa", label: "Guia de referência", image: "passaporte" },
+    { href: "/cidadania-portuguesa/netos", label: "Cidadania portuguesa para netos", image: "belem" },
+    { href: "/cidadania-portuguesa/transcricao-casamento", label: "Transcrição de casamento", image: "contacto" },
+  ];
+
   return (
     <main className="library-page">
-      <header className="library-intro">
+      <LibrarySearch
+        introduction={<>
+
       <p className="library-eyebrow">Kathia Vianna — Advogada</p>
       <h1>Biblioteca jurídica de cidadania portuguesa</h1>
       <div className="answer-block">
@@ -33,17 +42,43 @@ export default function BlogIndexPage() {
         pela advogada Kathia Vianna (OA n.º 56666p) e atualizada com a Lei Orgânica 1/2026. Os
         prazos baseiam-se nos quadros do IRN de outubro de 2026.
       </div>
-      <a className="btn btn-gold" href="#library-query">Pesquisar artigos</a>
-      </header>
+        </>}
+        discovery={<>
+      <dl className="library-facts">
+        <div><Icon name="biblioteca" /><dd>{posts.length}</dd><dt>Artigos e guias</dt></div>
+        <div><Icon name="legislacao" /><dd>{libraryTopics.length}</dd><dt>Temas</dt></div>
+        <div><Icon name="prazos" /><dt>Lei Orgânica 1/2026</dt></div>
+      </dl>
       <section className="library-feature">
-        <EditorialImage id="pesquisa-origens" />
-        <div>
-        <h2>Guia de referência</h2>
-        <p>Vias de nacionalidade, documentos e etapas do pedido.</p>
-        <a className="btn btn-gold" href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia</a>
+        <div className="library-topics">
+          <h2>Explore por tema</h2>
+          <ul>
+            {libraryTopics.map(({ id, label }, index) => (
+              <li key={id}><a href={`/blog?tema=${id}#library-results-heading`}>
+                <Icon name={topicIcons[index] ?? "biblioteca"} /><strong>{label}</strong>
+              </a></li>
+            ))}
+          </ul>
+        </div>
+        <aside className="library-shortcuts" aria-label="Ferramentas">
+          <a href="/quiz-elegibilidade"><Icon name="processo" />Quiz de elegibilidade</a>
+          <a href="/quanto-custa#calculadora-documentos"><Icon name="custos" />Calculadora de certidões e apostilas</a>
+        </aside>
+        <div className="library-guides">
+          <h2>Guias em destaque</h2>
+          <p>Vias de nacionalidade, documentos e etapas do pedido.</p>
+          <ul>
+            {featured.map(({ href, label, image }) => (
+              <li key={href}><a href={href}>
+                <img src={`/design/mockup/${image}.webp`} alt="" loading="lazy" />
+                <strong>{label}</strong>
+              </a></li>
+            ))}
+          </ul>
+          <a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia</a>
         </div>
       </section>
-      <LibrarySearch
+        </>}
         topics={libraryTopics.map(({ id, label }) => ({ id, label }))}
         entries={posts.filter((post) => post.slug !== "como-tirar-cidadania-portuguesa").map((post) => ({
           href: post.routePath,

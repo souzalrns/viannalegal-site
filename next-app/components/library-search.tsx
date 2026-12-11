@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 interface LibraryEntry {
   href: string;
@@ -18,7 +18,12 @@ interface LibraryTopic {
   label: string;
 }
 
-export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; topics: LibraryTopic[] }) {
+export function LibrarySearch({ entries, topics, introduction, discovery }: {
+  entries: LibraryEntry[];
+  topics: LibraryTopic[];
+  introduction: ReactNode;
+  discovery: ReactNode;
+}) {
   const [query, setQuery] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
   useEffect(() => {
@@ -54,30 +59,32 @@ export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; to
     .filter((group) => group.entries.length > 0);
 
   return (
-    <section aria-labelledby="library-results-heading">
-      <h2 id="library-results-heading">Explore os artigos</h2>
-      <div className="library-search" role="search" aria-label="Biblioteca jurídica">
-        <div className="library-filter-fields">
-          <div>
-            <label htmlFor="library-query">Pesquisar artigos</label>
-            <input
-              id="library-query"
-              type="search"
-              placeholder="Ex.: certidões, netos, casamento"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-            />
+    <>
+      <header className="library-intro">
+        {introduction}
+        <form className="library-search" role="search" aria-label="Biblioteca jurídica" onSubmit={(event) => {
+          event.preventDefault();
+          document.getElementById("library-results-heading")?.scrollIntoView();
+        }}>
+          <label htmlFor="library-query">Pesquisar artigos</label>
+          <div className="library-query-bar">
+            <input id="library-query" type="search" placeholder="Ex.: certidões, netos, casamento"
+              value={query} onChange={(event) => setQuery(event.target.value)} />
+            <button type="submit">Pesquisar</button>
           </div>
-          <div>
-            <label htmlFor="library-topic">Tema</label>
-            <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
-              <option value="">Todos os temas</option>
-              {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
-            </select>
-          </div>
+        </form>
+      </header>
+      {discovery}
+      <section aria-labelledby="library-results-heading">
+        <h2 id="library-results-heading">Explore os artigos</h2>
+        <div className="library-search library-results-filter">
+          <label htmlFor="library-topic">Tema</label>
+          <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
+            <option value="">Todos os temas</option>
+            {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+          </select>
+          <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
         </div>
-        <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
-      </div>
       {results.length === 0 && (
         <p>Nenhum artigo encontrado. Experimente outro termo ou tema.</p>
       )}
@@ -94,6 +101,7 @@ export function LibrarySearch({ entries, topics }: { entries: LibraryEntry[]; to
           </ul>
         </details>
       ))}
-    </section>
+      </section>
+    </>
   );
 }
