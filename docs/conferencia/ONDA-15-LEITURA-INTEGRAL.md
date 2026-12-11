@@ -143,3 +143,7 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Lido na íntegra. Conferido: Lei arts. 1.º n.os 1 d) e 3, 6.º n.os 1 e 11, 8.º, 27.º, 28.º (texto consolidado); EC 131/2023 no Planalto (fim da perda por aquisição de outra nacionalidade; perda por pedido expresso salvo apatridia; cancelamento judicial da naturalização; §5.º readquirir); FAQ (frontmatter) idêntica à visível.
 - Edição: indicação dos países dos certificados criminais passa a seguir o texto do art. 6.º n.º 11 em vez de remeter só para os modelos do IRN.
 - Não verificado: links MRE Londres e MJ «perda da nacionalidade brasileira» na secção Fontes (não usados no corpo).
+
+## 28. cidadania-portuguesa-para-cidadaos-da-cplp (11/12/2026)
+- Lido na íntegra. Sem edições. Conferido: Lei art. 6.º n.º 1 b) (7 anos CPLP/UE; 10 anos outros), n.º 10 (presunção da língua), n.º 1 c) e d); art. 15.º n.os 1–3 (janela de 6/9/12 anos); LO 1/2026 art. 5.º (revoga o n.º 4 do art. 15.º) e art. 7.º; conteúdo do antigo n.º 4 confirmado no texto da LO 1/2024 (contava o tempo desde o pedido de autorização de residência temporária, se deferida); exemplo cabo-verdiano (3+1+4: 7 anos legais em 8) correto.
+- PENDENTE DE CONFERÊNCIA (domínio aima.gov.pt sem permissão respondida): afirmação «a autorização CPLP passou a ser emitida no modelo uniforme após a alteração de 2025» e as duas ligações AIMA (a segunda, /noticias/kgljg, tem URL estranho). Reconferir no fecho; se não confirmar, retirar a frase e as ligações.
