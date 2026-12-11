@@ -10,3 +10,10 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - EC 131/2023: aquisição de outra nacionalidade deixou de ser causa de perda. Confere.
 - Prazos: marcadores existem em prazos-data.ts; «outubro de 2026» consta da página de prazos. Ligações internas (blog e rotas) todas existem.
 - Corrigido: tombo.pt (a página não diz «civis» nem «digitalizado»): reescrito para o que a página mostra.
+
+## 2. etapas-processo-nacionalidade-portuguesa (11/12/2026)
+- Justiça (consulta de estado): quatro fases e correspondência com as sete antigas conferem; «Concluído» = deferimento com registo ou recusa e arquivo. IRN nacionalidade online FAQ 22: «Finalizado» = pedido validado e processo criado (SITPRO). Ligação de correio (n minúsculo) abre.
+- Lei (docs/fontes): arts. 11.º, 12.º, 21.º, 22.º e LO art. 7.º conferem.
+- Regulamento da Nacionalidade (DRE): art. 27.º (tramitação da naturalização), art. 41.º n.os 1, 3, 4 (suprir deficiências, notificação dos fundamentos de indeferimento, 30 dias para pronúncia, decisão fundamentada). Confere.
+- Portaria 344/2023 (DRE): art. 4.º (pagamento em cinco dias), art. 7.º (projeto de assento). Confere.
+- Sem alterações ao texto.
