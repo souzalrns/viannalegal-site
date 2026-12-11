@@ -1,6 +1,6 @@
 # ViannaLegal · estado da implementação visual V3
 
-Branch `design/chatgpt-visual-v3`. Referência editorial `c364b8214c24535c58498c7415bd9549bb445540`, que contém os PRs #208 e #209. A integração na branch visual está em `27fadab`. O ponto de partida visual foi `4fed8cc`, precedido por `c2d2c50` e `a952311`. A referência anterior é o PR #207 em `4c55b86`.
+Branch `design/chatgpt-visual-v3`. Referência editorial `0da5d35663fd3e30612b4f117a6847df56bf7ade`, que contém os PRs #208, #209 e #211. A integração na branch visual passou por `27fadab` e `e2569a1`. O ponto de partida visual foi `4fed8cc`, precedido por `c2d2c50` e `a952311`. A referência anterior é o PR #207 em `4c55b86`.
 
 ## Implementado
 
@@ -13,7 +13,7 @@ Branch `design/chatgpt-visual-v3`. Referência editorial `c364b8214c24535c58498c
 
 ## Proteção editorial
 
-A árvore dos ficheiros `next-app/content`, `next-app/lib`, `docs/planejamento` e `docs/CONTINUIDADE-EDITORIAL.md` tem SHA-256 `7774e58cbebeef8caaf5bb1f4d91a38e564ec6e574eec4439c49f03f0fdb5259` na referência editorial e na branch visual. A verificação é reproduzível com `git ls-tree -r <ref> -- next-app/content next-app/lib docs/planejamento docs/CONTINUIDADE-EDITORIAL.md | sha256sum`. O diff desses caminhos está vazio.
+A árvore dos ficheiros `next-app/content`, `next-app/lib`, `docs/planejamento` e `docs/CONTINUIDADE-EDITORIAL.md` tem SHA-256 `c5082777221a1f195c2907c4d9e2a0d3d4af807515d5bd7c044477deecfa2cde` na referência editorial e na branch visual. A verificação é reproduzível com `git ls-tree -r <ref> -- next-app/content next-app/lib docs/planejamento docs/CONTINUIDADE-EDITORIAL.md | sha256sum`. O diff desses caminhos está vazio.
 
 O cotejo de 157 ficheiros HTML gerados conferiu artigos, respostas diretas, H1, títulos, descrições, canonicals, robots, JSON-LD, links no corpo dos artigos e IDs já publicados. As fórmulas, valores, dados do quiz e editoriais continuam na implementação existente. O formulário foi exercitado com resposta HTTP simulada para evitar envio de dados ao escritório.
 
@@ -21,6 +21,7 @@ O cotejo de 157 ficheiros HTML gerados conferiu artigos, respostas diretas, H1, 
 
 - Build Next.js, TypeScript, dez testes do cotejo editorial. O lint Vite da raiz também foi executado e acusa regras aplicadas a artefactos `.next` e problemas do código legado. A compilação Next.js passa com avisos da regra de Fast Refresh para exports oficiais do framework.
 - Playwright Chromium em 320, 375, 390, 430, 768, 1024 e 1440 px. Matriz de 105 vistas e 156 URLs do sitemap. Fluxos cobertos incluem navegação por teclado, pesquisa e filtro, primeira etapa e resultado do quiz, cálculo e erro, validação e submissão simulada do formulário.
+- WebKit 26.5 com perfil iPhone 13 em sete páginas e avanço da primeira pergunta do quiz.
 - axe-core em seis páginas a 390 e 1440 px. A rodada após a correção do nome acessível da marca não indicou violações WCAG A/AA nos estados avaliados.
 - Comparação com os mockups, o build do PR #207 e capturas de Cidadania e Visto, Nacionalidade Portuguesa e Atlantic Bridge. A Cidadania e Visto mostra duas ações claras e apresenta a consulta de elegibilidade cedo. A Nacionalidade Portuguesa divide a entrada por objetivo. A Atlantic Bridge dá prioridade ao contacto e remete os detalhes para secções posteriores. Na ViannaLegal, as ações, vias e ferramentas receberam posições próprias, e a leitura jurídica mantém largura controlada e índice.
 - Capturas do Cloud em `/workspace/vianna-evidencias`, incluindo primeiras dobras, páginas completas, menus, resultado da calculadora e resultado do quiz. Os ficheiros de QA estão fora da árvore do projeto.
@@ -28,4 +29,4 @@ O cotejo de 157 ficheiros HTML gerados conferiu artigos, respostas diretas, H1, 
 
 ## Continuidade
 
-Gerar o build com `cd next-app && npm ci && npm run build` e executar `npm run start -- --hostname 0.0.0.0 --port 3000`. Na revisão, conferir o preview do commit proposto, o pacote de capturas e a eventual atualização de `main`. Se a base editorial avançar, voltar a integrar a base na branch visual e repetir o diff protegido e a auditoria HTML. A aprovação do proprietário antecede o merge e a publicação.
+Gerar o build com `cd next-app && npm ci && npm run build` e executar `npm run start -- --hostname 0.0.0.0 --port 3000`. Na revisão do [PR #212](https://github.com/souzalrns/viannalegal-site/pull/212), conferir o preview do commit proposto, o pacote de capturas e a eventual atualização de `main`. Se a base editorial avançar, voltar a integrar a base na branch visual e repetir o diff protegido e a auditoria HTML. A aprovação do proprietário antecede o merge e a publicação.
