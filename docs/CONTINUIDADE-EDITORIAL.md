@@ -173,10 +173,23 @@ Concluído e validado localmente na rota existente com 2007 de 2000 palavras. Bu
 ## M5–M6 · Herança e deveres militares
 
 Guias completos nas rotas existentes, com 1800 de 1800 e 1500 de 1500 palavras. M5 distingue a competência e lei sucessórias, o Imposto do Selo e a nacionalidade por descendência. M6 distingue o Dia da Defesa Nacional do serviço em tempo de paz e do alistamento brasileiro. [Relatório conjunto M3–M6 e M12](planejamento/HERANCA-DEVERES-RELATORIO.md).
+ O lote M3–M6 e M12 foi integrado no [PR #192](https://github.com/souzalrns/viannalegal-site/pull/192), commit `d912dbcf2dffcafbf2da3fd5bdf98b3bd3cb643a`, com as três verificações remotas aprovadas.
+
+## M9 · Viver entre Brasil e Portugal
+
+Concluído e validado localmente na rota existente com 1600 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M9](planejamento/VIDA-ENTRE-PAISES-RELATORIO.md).
+
+## M8 · Trabalho, estudo e naturalização portuguesa
+
+Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M8](planejamento/TRABALHO-ESTUDO-NACIONALIDADE-RELATORIO.md).
+
+## Lote de filiação · B2–B9 na lista e B11–B12
+
+Validação local fechada em B2, B3, B4, B5, B6, B8, B9, B11 e B12. B9 reaproveita a cobertura de L5. M8 e M9, já validados, integram o mesmo lote. O [relatório conjunto](planejamento/FILIACAO-REPRESENTACAO-RELATORIO.md) liga a evidência por intenção, as rotas e os comandos.
 
 ## Próximo bloco exato
 
-Concluir **M7–M11** com o mesmo método e um único PR para o lote. Conciliar M7 e M8 com as rotas existentes de investimento e naturalização. M9 trata da manutenção de vínculos entre os países, em complemento a M1 e ao roteiro de instalação. M10 é o guia de direitos e deveres. M11 é o guia de mitos e deve encaminhar as dúvidas especializadas para os destinos canónicos. Conferir os candidatos antes de decidir criar uma página.
+Priorizar **C7, C10, C11, O1 e O9** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7/O1 e C11/O9 podem usar o mesmo destino em cada par com avaliação individual. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
 
 ### Fontes e pendências jurídicas
 
