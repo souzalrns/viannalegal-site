@@ -18,3 +18,4 @@ mudar-para-portugal-depois-da-cidadania cbd930d59a3918b3b4b292ed39cf319c59ddc463
 passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania d98abec
 primeiro-cartao-de-cidadao-portugues-brasil-portugal 53466903f2af787762647428cd04cbce052eaa63
 sns-portugal-cartao-europeu-seguro-doenca e718f8b923bddb63f7e22a01fec52774c589a614
+pesquisa-genealogica-em-portugal 37933db92383b94db873b4c416e295db173229f9
