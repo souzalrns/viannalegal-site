@@ -18,11 +18,13 @@ interface LibraryTopic {
   label: string;
 }
 
-export function LibrarySearch({ entries, topics, introduction, discovery }: {
+export function LibrarySearch({ entries, topics, introduction, facts, discovery, shortcuts }: {
   entries: LibraryEntry[];
   topics: LibraryTopic[];
   introduction: ReactNode;
+  facts: ReactNode;
   discovery: ReactNode;
+  shortcuts: ReactNode;
 }) {
   const [query, setQuery] = useState("");
   const [selectedTopic, setSelectedTopic] = useState("");
@@ -74,17 +76,24 @@ export function LibrarySearch({ entries, topics, introduction, discovery }: {
           </div>
         </form>
       </header>
-      {discovery}
+      {facts}
+      <div className="library-feature">
+        <div className="library-discovery">{discovery}</div>
+        <div className="library-aside">
+          <div className="library-search library-results-filter">
+            <h2>Encontre o conteúdo certo</h2>
+            <label htmlFor="library-topic">Tema</label>
+            <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
+              <option value="">Todos os temas</option>
+              {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
+            </select>
+            <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
+          </div>
+          {shortcuts}
+        </div>
+      </div>
       <section aria-labelledby="library-results-heading">
         <h2 id="library-results-heading">Explore os artigos</h2>
-        <div className="library-search library-results-filter">
-          <label htmlFor="library-topic">Tema</label>
-          <select id="library-topic" value={selectedTopic} onChange={(event) => selectTopic(event.target.value)}>
-            <option value="">Todos os temas</option>
-            {topics.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
-          </select>
-          <p role="status">{results.length === 1 ? "1 artigo" : `${results.length} artigos`}</p>
-        </div>
       {results.length === 0 && (
         <p>Nenhum artigo encontrado. Experimente outro termo ou tema.</p>
       )}

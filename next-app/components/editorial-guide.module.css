@@ -48,3 +48,13 @@
  .reading { max-width: none; }
  .context { grid-column: 2; position: static; max-height: none; }
 }
+.meta { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+.meta img { border-radius: 50%; object-fit: cover; object-position: center 25%; border: 1px solid var(--gold); }
+.grid { background: #f8f2eb; }
+.index { background: #faf6ef; border-color: #ded3c1; }
+.index > ol > li { border-top: 1px solid #ded3c1; }
+.index > ol > li:first-child > a { background: #f0dfb8; padding-inline: .5rem; border-radius: .25rem; }
+.index > ol > li > a { font-weight: 650; }
+@media (min-width: 900px) {
+ .cover { padding-block: clamp(1.8rem, 3.4vw, 3.4rem); }
+}

@@ -60,3 +60,9 @@ Os títulos de etapas, credenciais, recursos e contacto passaram a escalas próp
 ## Texto aprovado das secções inferiores
 
 Os títulos, as descrições e as chamadas da história, do acompanhamento, das credenciais, dos recursos e do contacto seguem `01-home-completa.webp`, por autorização do proprietário. As quatro etapas do trabalho do escritório são apresentadas separadamente das quatro fases oficiais do pedido, que permanecem no bloco informativo. Os cartões de custos e prazos ligam às páginas atuais sem repetir o ano de 2025 da maquete. A experiência usa os 20 anos de advocacia publicados e conserva a referência de 10 anos dedicados à nacionalidade. Os caminhos editoriais protegidos permanecem intactos.
+
+## Rodada conjunta das páginas internas
+
+Perfil, serviços, biblioteca, guia, quiz, custos e contacto foram ajustados em conjunto. O cabeçalho interno ficou com a altura da referência, os painéis usam o marfim aprovado e os títulos e ícones aplicam a hierarquia já validada na home. A biblioteca ganhou filtro junto dos temas, os serviços apresentam primeiro o resumo e a linha do tempo, e o guia usa uma assinatura com a fotografia real. As regras do quiz, o cálculo, os campos do formulário, os textos jurídicos, os canonicals e os dados estruturados permanecem os mesmos.
+
+A comparação e as capturas deste lote estão em `/workspace/vianna-lote-interno`. A validação inclui 105 combinações de página e largura, 156 URLs do sitemap e o cotejo de 157 ficheiros HTML com a base `47c7452`.

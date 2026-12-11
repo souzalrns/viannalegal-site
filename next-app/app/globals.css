@@ -953,3 +953,110 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 @media (max-width: 899px) {
   .home-contact .band-media { background-size: 100% auto; opacity: .35; }
 }
+
+/* Páginas internas · a mesma escala e os mesmos acabamentos da home aprovada */
+:where(.library-page, .profile-page, .service-page, .cost-layout, .contact-layout, .article-layout) {
+  --interior-paper: #f8f2eb;
+  --interior-panel: #faf6ef;
+  --interior-line: #ded3c1;
+  --interior-ochre: #79500f;
+}
+:where(.library-page, .profile-page, .service-page, .article-layout) h2 {
+  font-weight: 750;
+  letter-spacing: -.025em;
+}
+body:not(:has(main.home)) .masthead-utility { display: none; }
+:where(.service-strip, .cred-strip) svg { stroke-width: 1.8; }
+:where(.service-strip, .cred-strip) { background: #f8f2eb; }
+.profile-timeline { background: #faf6ef; }
+.profile-timeline .timeline strong { color: #79500f; }
+.profile-timeline h2, .profile-page article h2 { font-weight: 750; margin-top: 0; }
+.profile-page { background: var(--interior-panel); }
+
+.service-page { background-color: var(--interior-paper); }
+.service-intro { background: var(--interior-panel); }
+.service-duration {
+  background: var(--interior-panel);
+  border: 1px solid var(--interior-line);
+  border-radius: .55rem;
+}
+.service-netos .service-duration::after {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  margin-top: 1rem;
+  border-radius: .4rem;
+  background: url("/design/mockup/passaporte.webp") center / cover no-repeat;
+}
+.service-page .service-timeline th { color: var(--interior-ochre); }
+
+.library-page { background: var(--interior-paper); }
+.library-aside { display: grid; align-content: start; gap: .9rem; }
+.library-aside > .library-shortcuts { grid-area: auto; }
+.library-aside .library-results-filter {
+  max-width: none;
+  margin: 0;
+  padding: 1rem;
+  background: var(--interior-panel);
+  border: 1px solid var(--interior-line);
+  border-radius: .55rem;
+}
+.library-results-filter h2 { margin: 0 0 .4rem; font-size: 1.3rem; }
+.library-discovery > div + div { margin-top: 1.4rem; }
+.library-discovery h2 { margin: 0 0 .7rem; }
+.library-discovery li a, .library-shortcuts a { background: var(--interior-panel); border-color: var(--interior-line); }
+.library-topics svg, .library-shortcuts svg { stroke-width: 1.85; color: var(--interior-ochre); }
+.library-topics li a strong, .library-guides strong {
+  font-family: var(--font-display);
+  font-weight: 750;
+}
+
+.quiz-panel { background: #faf6ef; border-color: #ded3c1; }
+.quiz-panel .quiz-option-button { background: #fffaf3; border-color: #cbbda3; }
+.quiz-panel .quiz-option-button:hover, .quiz-panel .quiz-option-button:focus-visible { background: #f2eadc; }
+.quiz-panel .quiz-category { color: #79500f; font-weight: 700; }
+.quiz-panel .quiz-card h2 { font-weight: 750; }
+
+.cost-nav, .contact-channel { background: var(--interior-panel); border: 1px solid var(--interior-line); border-radius: .55rem; }
+.cost-nav a { min-height: 44px; align-content: center; }
+.contact-panel { background: var(--interior-panel); border-color: var(--interior-line); }
+.contact-panel h2 { font-size: clamp(1.7rem, 3.2vw, 2.8rem); font-weight: 750; }
+.contact-panel input, .contact-panel textarea { border-color: #a48d6a; }
+
+@media (min-width: 900px) {
+  .profile-hero .profile-head { max-width: var(--container); grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.4rem, 4vw, 4rem); }
+  .profile-hero .profile-photo img { height: min(36vw, 30rem); object-position: center 26%; }
+  .profile-hero .profile-head > div { padding-block: 1.35rem; }
+  .profile-timeline { padding-block: clamp(1.4rem, 3vw, 2.6rem); }
+  .profile-timeline-grid { align-items: start; }
+  .profile-timeline-grid .pullquote img { aspect-ratio: 2.7 / 1; }
+
+  .service-layout .page-hero-inner { padding-block: clamp(1.65rem, 3vw, 2.85rem); }
+  .service-page .service-timeline { grid-row: 2; }
+  .service-summary { grid-row: 1; grid-template-columns: 1fr .75fr; align-items: start; }
+  .service-netos .service-duration::after { aspect-ratio: 2.3 / 1; }
+
+  .library-intro { padding-block: clamp(1.4rem, 2.8vw, 2.6rem); }
+  .library-intro h1 { font-size: clamp(2.4rem, 3.75vw, 3.55rem); }
+  .library-feature { grid-template-columns: minmax(0, 2.1fr) minmax(16rem, 1fr); gap: 1.5rem; }
+
+  .quiz-layout {
+    grid-template-columns: minmax(0,.92fr) minmax(0,1.52fr);
+    background-image: linear-gradient(180deg,var(--brand) 0%, #0f2d2300 53%), url("/design/mockup/coimbra.webp");
+    background-size: 100% 100%, min(36vw,32rem) auto;
+    background-position: center, left bottom;
+  }
+  .quiz-layout .page-hero h1 { font-size: clamp(2.35rem,3.8vw,4rem); }
+  .quiz-layout .page-hero-inner { padding-top: 1rem; }
+  .quiz-panel { min-height: 26rem; padding: 1.65rem; }
+
+  .cost-layout .page-hero-inner { padding-block: clamp(1.15rem, 2vw, 2rem); }
+  .cost-layout .page-hero h1 { font-size: clamp(2.3rem, 3.6vw, 3.5rem); margin-bottom: .65rem; }
+  .cost-layout .page-hero-crumbs { margin-bottom: .75rem; }
+  .cost-layout .page-hero .answer-block { margin-bottom: .8rem; font-size: 1rem; }
+  .cost-layout .page-hero-media { inset-inline-start: 52%; }
+  .contact-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .contact-layout > .page-hero h1 { font-size: clamp(2.65rem, 4.1vw, 4rem); }
+  .contact-panel { padding: clamp(1.25rem, 3.1vw, 2.75rem); }
+}

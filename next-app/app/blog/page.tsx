@@ -43,13 +43,14 @@ export default function BlogIndexPage() {
         prazos baseiam-se nos quadros do IRN de outubro de 2026.
       </div>
         </>}
-        discovery={<>
+        facts={
       <dl className="library-facts">
         <div><Icon name="biblioteca" /><dd>{posts.length}</dd><dt>Artigos e guias</dt></div>
         <div><Icon name="legislacao" /><dd>{libraryTopics.length}</dd><dt>Temas</dt></div>
         <div><Icon name="prazos" /><dt>Lei Orgânica 1/2026</dt></div>
       </dl>
-      <section className="library-feature">
+        }
+        discovery={<>
         <div className="library-topics">
           <h2>Explore por tema</h2>
           <ul>
@@ -60,10 +61,6 @@ export default function BlogIndexPage() {
             ))}
           </ul>
         </div>
-        <aside className="library-shortcuts" aria-label="Ferramentas">
-          <a href="/quiz-elegibilidade"><Icon name="processo" />Quiz de elegibilidade</a>
-          <a href="/quanto-custa#calculadora-documentos"><Icon name="custos" />Calculadora de certidões e apostilas</a>
-        </aside>
         <div className="library-guides">
           <h2>Guias em destaque</h2>
           <p>Vias de nacionalidade, documentos e etapas do pedido.</p>
@@ -77,8 +74,13 @@ export default function BlogIndexPage() {
           </ul>
           <a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia</a>
         </div>
-      </section>
         </>}
+        shortcuts={
+        <aside className="library-shortcuts" aria-label="Ferramentas">
+          <a href="/quiz-elegibilidade"><Icon name="processo" />Quiz de elegibilidade</a>
+          <a href="/quanto-custa#calculadora-documentos"><Icon name="custos" />Calculadora de certidões e apostilas</a>
+        </aside>
+        }
         topics={libraryTopics.map(({ id, label }) => ({ id, label }))}
         entries={posts.filter((post) => post.slug !== "como-tirar-cidadania-portuguesa").map((post) => ({
           href: post.routePath,
