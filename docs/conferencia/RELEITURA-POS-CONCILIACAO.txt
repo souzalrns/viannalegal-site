@@ -8,3 +8,4 @@ cidadania-portuguesa-para-bisnetos f413d57
 lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou 0bf2645+
 quantos-pedidos-nacionalidade-pendentes-irn 5dd974d
 # nota: IRN (515.334; 367.348; 124.663), Observador (690.480; 26/23/13%; 30/06), Eurostat (7.187) e Lusa 2012 (85.647) conferidos nas fontes. NÃO conferidos (PDF sem texto / domínio bloqueado): quadros 14.6 e 14.2 do Observatório das Migrações; PDF da petição 205/XVII; página Cidadania e Visto.
+cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige 35cdf8b
