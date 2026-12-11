@@ -13,3 +13,5 @@ Usar a rota existente de pedidos pendentes. A última tentativa de acesso direto
 | Quanto demora a minha via? | Prazos comparáveis da modalidade ou dados de tempo até decisão, além da informação individual |
 
 Para o recorte por país, confirme se o campo é nacionalidade, país de nascimento, residência ou posto de entrega. Uma tabela sobre concessões por nacionalidade descreve outro universo que o das entradas ou da carteira pendente. Se a fonte não publica a definição ou o período, registe o limite antes de comparar com outra publicação.
+
+Consulta de 11/12/2026: a API de dados.gov.pt não devolveu resultados para «pedidos nacionalidade». O conjunto Eurostat `migr_acq` devolveu 7.187 aquisições de cidadania em Portugal para pessoas de nacionalidade anterior brasileira em 2024, com total de idades e sexos. O indicador mede aquisições, pelo que a pesquisa do recorte de pedidos permanece em aberto. Antes de citar este número como contexto, confirmar a definição da população, a dimensão de idade e o ano de referência. [Eurostat — aquisição de cidadania](https://ec.europa.eu/eurostat/databrowser/view/migr_acq/default/table).
