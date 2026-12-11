@@ -306,6 +306,7 @@ main.profile-page { max-width: var(--reading); }
 
 /* Banda final com imagem (mockups) */
 .cta-band { isolation: isolate; }
+.cta-band .hero-ctas { justify-content: center; }
 .band-media { position: absolute; inset: 0; z-index: -1; }
 .band-media img { width: 100%; height: 100%; object-fit: cover; opacity: 0.28; }
 
@@ -840,4 +841,99 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .home .resource-card-body { padding: .8rem; }
   .home .resource-card h3 { font-size: 1.1rem; }
   .home .resource-card p { font-size: .82rem; }
+}
+
+/* Home completa · composição das secções que seguem a grelha aprovada */
+.home-story, .home-story .story { background: #f5ede1; }
+.home .story-copy h2,
+.home .home-stages h2,
+.home .why h2,
+.home-resources-heading h2 {
+  font-size: clamp(1.7rem, 3.05vw, 2.85rem);
+  font-weight: 750;
+  line-height: 1.05;
+  letter-spacing: -.025em;
+}
+.home .story-copy h2 { margin-bottom: .65rem; }
+.home .story-copy p:not(.home-story-kicker) { max-width: 39ch; color: var(--ink); }
+.home-story-kicker {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: .5rem;
+  color: #79500f;
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.home-story-kicker::before { content: ""; width: 2rem; height: 1px; background: currentColor; }
+.home-story-links { display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; font-size: .94rem; font-weight: 700; }
+.home-story-links a { color: #79500f; }
+.home-story-links a > span { display: inline-block; margin-inline-start: .2rem; }
+
+.home .home-stages { background: #f8f2eb; padding-block: clamp(1.05rem, 2vw, 2rem); }
+.home .home-stages .section-head { max-width: 60rem; margin-bottom: .8rem; }
+.home .home-stages .section-head h2 { margin-bottom: .5rem; }
+.home .home-stages .section-head p { font-size: .96rem; }
+.home .steps li { padding: .5rem .3rem; gap: .55rem; }
+.home .step-icon { width: 3.75rem; height: 3.75rem; background: #f2e7d2; border-color: #e7d6b1; color: #79500f; }
+.home .step-icon svg, .home .why-item svg { stroke-width: 1.85; }
+.home .step-title { font-weight: 750; }
+.home .why { padding-block: clamp(1.1rem, 2vw, 2rem); }
+.home .why .section-head { max-width: none; }
+.home .why .section-head h2 { margin: 0; }
+.home .why-item strong { font-family: var(--font-body); font-size: 1rem; line-height: 1.22; }
+.home .why-item span { font-size: .88rem; line-height: 1.33; }
+.home .home-resources, .home .home-prose { background: #f8f2eb; }
+.home-resources-heading > a {
+  border: 1px solid #aa8748;
+  border-radius: .4rem;
+  padding: .55rem .8rem;
+  color: #79500f;
+  text-decoration: none;
+  font-size: .89rem;
+  font-weight: 650;
+}
+.home .resource-card { background: #faf6ef; border-color: #ded3c1; }
+.home .resource-card:hover { box-shadow: none; border-color: #aa8748; }
+.home .resource-card h3 { font-weight: 750; }
+.home-resource-link { display: inline-block; margin-top: .6rem; font-size: .86rem; font-weight: 700; color: #79500f; }
+.home .home-prose {
+  max-width: none;
+  padding-block: clamp(1.5rem, 3vw, 3rem);
+}
+.home .home-prose > * { max-width: var(--reading); margin-inline: auto; }
+
+
+#conteudo:has(> main.home) + .cta-band { display: none; }
+.home-contact {
+  background: #0f2d23;
+  padding-block: clamp(1.35rem, 3vw, 3.2rem);
+}
+.home-contact .band-media {
+  background: linear-gradient(90deg, transparent 22%, #0f2d23 48%), url("/design/mockup/margem-porto.webp") left center / 49% auto no-repeat;
+}
+.home-contact .container-width { max-width: var(--container); }
+#conteudo:has(> main.home) + .cta-band h2 { font-weight: 750; }
+@media (min-width: 900px) {
+  .home .home-story .story-copy { padding: 1.3rem clamp(2rem, 5vw, 5.3rem); max-width: 42rem; }
+  .home .home-story .story-media img { height: 100%; }
+  .home .steps li:not(:last-child)::after {
+    content: "→";
+    top: 1.25rem;
+    right: -.9rem;
+    width: 1.8rem;
+    height: auto;
+    font: 600 1.25rem/1.35 var(--font-body);
+    color: #79500f;
+    background: none;
+  }
+  .home .why .section-head { display: flex; align-items: center; gap: clamp(1rem, 4vw, 4rem); }
+  .home .why .section-head p { border-left: 1px solid #c3a46a; margin: 0; padding-inline-start: 1.2rem; }
+  .home-contact .container-width { padding-inline-start: 48%; text-align: left; }
+  .home-contact .hero-ctas { justify-content: flex-start; }
+}
+@media (max-width: 899px) {
+  .home-contact .band-media { background-size: 100% auto; opacity: .35; }
 }

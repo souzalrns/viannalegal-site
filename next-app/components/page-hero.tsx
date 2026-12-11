@@ -98,15 +98,15 @@ export function ServiceStrip() {
   );
 }
 
-export function CtaBand({ whatsapp }: { whatsapp: string }) {
+export function CtaBand({ whatsapp, home = false }: { whatsapp: string; home?: boolean }) {
   return (
-    <section className="cta-final cta-band">
+    <section className={home ? "cta-final cta-band home-contact" : "cta-final cta-band"}>
       <div className="band-media" aria-hidden="true">
-        <EditorialImage id="patrimonio-urbano" sizes="100vw" />
+        {!home && <EditorialImage id="patrimonio-urbano" sizes="100vw" />}
       </div>
       <div className="container-width">
-        <h2>Falar com a Kathia</h2>
-        <div className="hero-ctas" style={{ justifyContent: "center" }}>
+        <h2>{home ? "Vamos conhecer a sua história?" : "Falar com a Kathia"}</h2>
+        <div className="hero-ctas">
           <a className="btn btn-gold" href={whatsapp} target="_blank" rel="noopener noreferrer">Falar com a Kathia</a>
           <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
         </div>

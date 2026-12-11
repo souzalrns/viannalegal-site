@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getPage, getBlogPost } from "@/lib/content";
 import { Icon, type IconName } from "@/components/icons";
 import { HomeViaIcon, type HomeViaIconName } from "@/components/home-via-icon";
-import { EditorialImage, type ImageId } from "@/components/responsive-image";
+import { CtaBand } from "@/components/page-hero";
 import { buildMetadata } from "@/lib/seo";
 import { organizationSchema, jsonLd } from "@/lib/schema";
 import { whatsappUrl } from "@/lib/site-config";
@@ -37,11 +37,11 @@ const TRUST: { icon: IconName; figure: string; label: string; description: strin
   },
 ];
 
-const WHY: [IconName, string][] = [
-  ["seguranca", "Advogada inscrita na Ordem dos Advogados de Portugal"],
-  ["residencia", "Atuação presencial nas Conservatórias portuguesas"],
-  ["processo", "Acompanhamento do processo nas quatro fases do portal da Justiça (Submetido, Em análise, Para decisão, Concluído) e das notificações"],
-  ["legislacao", "Atualizada com a Lei Orgânica 1/2026"],
+const WHY: { icon: IconName; title: string; detail: string }[] = [
+  { icon: "seguranca", title: "Advogada inscrita", detail: "na Ordem dos Advogados de Portugal" },
+  { icon: "residencia", title: "Atuação presencial", detail: "nas Conservatórias portuguesas" },
+  { icon: "processo", title: "Acompanhamento", detail: "do processo nas quatro fases do portal da Justiça (Submetido, Em análise, Para decisão, Concluído) e das notificações" },
+  { icon: "legislacao", title: "Atualizada", detail: "com a Lei Orgânica 1/2026" },
 ];
 
 const VIAS: { title: string; icon: HomeViaIconName; href: string; description: string }[] = [
@@ -59,16 +59,12 @@ const FASES: [string, IconName][] = [
   ["Concluído", "processo"],
 ];
 
-const RECURSOS: { href: string; title: string; text: string; img: ImageId }[] = [
-  ...["como-tirar-cidadania-portuguesa", "como-acompanhar-processo-cidadania-portuguesa"].map((slug, i) => {
-    const post = getBlogPost(slug);
-    return { href: post.routePath, title: post.h1, text: post.description, img: (["pesquisa-origens", "organizacao-processos"] as ImageId[])[i] };
-  }),
-  (() => {
-    const page = getPage("documentos");
-    return { href: page.routePath, title: page.h1, text: page.description, img: "materiais-juridicos" as ImageId };
-  })(),
+const RECURSOS = [
+  { entry: getBlogPost("como-tirar-cidadania-portuguesa"), image: "guia-arcadas", action: "Consultar o guia" },
+  { entry: getPage("quanto-custa"), image: "guia-certidoes", action: "Ver custos" },
+  { entry: getBlogPost("como-acompanhar-processo-cidadania-portuguesa"), image: "guia-portugal", action: "Como acompanhar" },
 ];
+const documents = getPage("documentos");
 
 export default function HomePage() {
   return (
@@ -166,10 +162,13 @@ export default function HomePage() {
               <img src="/design/mockup/heranca.webp" alt="" width={468} height={190} loading="lazy" />
             </div>
             <div className="story-copy">
+              <p className="home-story-kicker">Mais do que um processo</p>
               <h2>Guia de cidadania portuguesa</h2>
               <p>Conheça as vias de nacionalidade, os documentos e as etapas do pedido.</p>
-              <p><a className="btn btn-gold" href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo</a></p>
-              <p><a href="/blog">Biblioteca jurídica</a></p>
+              <div className="home-story-links">
+                <a href="/blog/como-tirar-cidadania-portuguesa">Consultar o guia completo <span aria-hidden="true">→</span></a>
+                <a href="/blog">Biblioteca jurídica</a>
+              </div>
             </div>
           </div>
         </div>
@@ -185,8 +184,7 @@ export default function HomePage() {
             {FASES.map(([f, icon], i) => (
               <li key={f}>
                 <span className="step-icon"><Icon name={icon} size={32} /></span>
-                <span className="step-n">Fase {i + 1}</span>
-                <span className="step-title">{f}</span>
+                <span className="step-title">{i + 1}. {f}</span>
               </li>
             ))}
           </ol>
@@ -197,12 +195,13 @@ export default function HomePage() {
         <div className="container-width">
           <div className="section-head">
             <h2 id="why-titulo">Por que a ViannaLegal</h2>
+            <p>Atuação presencial em Portugal</p>
           </div>
           <ul className="why-grid">
-            {WHY.map(([icon, text]) => (
-              <li className="why-item" key={text}>
+            {WHY.map(({ icon, title, detail }) => (
+              <li className="why-item" key={title}>
                 <Icon name={icon} size={36} />
-                <strong>{text}</strong>
+                <span><strong>{title}</strong> {detail}</span>
               </li>
             ))}
           </ul>
@@ -216,13 +215,14 @@ export default function HomePage() {
             <a href="/blog">Ver todos os artigos →</a>
           </div>
           <ul className="resources">
-            {RECURSOS.map((r) => (
-              <li key={r.href}>
-                <a className="resource-card" href={r.href}>
-                  <EditorialImage id={r.img} sizes="(min-width: 768px) 33vw, 100vw" />
+            {RECURSOS.map(({ entry, image, action }) => (
+              <li key={entry.routePath}>
+                <a className="resource-card" href={entry.routePath}>
+                  <img src={`/design/mockup/${image}.webp`} alt="" width={128} height={92} loading="lazy" />
                   <div className="resource-card-body">
-                    <h3>{r.title}</h3>
-                    <p>{r.text}</p>
+                    <h3>{entry.h1}</h3>
+                    <p>{entry.description}</p>
+                    <span className="home-resource-link">{action} <span aria-hidden="true">→</span></span>
                   </div>
                 </a>
               </li>
@@ -231,14 +231,16 @@ export default function HomePage() {
         </div>
       </section>
 
+      <CtaBand whatsapp={whatsappUrl()} home />
+
       <div className="home-prose">
           <div className="home-editorial-notes">
             <p>Atualizado com a Lei Orgânica 1/2026</p>
             <p>Cidadania Portuguesa — a herança que nenhum inventário divide.</p>
-            <p>Atuação presencial em Portugal</p>
             {TRUST.map(({ description }) => <p key={description}>{description}</p>)}
           </div>
           <div className="answer-block">{content.answerBlock}</div>
+          <p><a href={documents.routePath}>{documents.h1}</a> · {documents.description}</p>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </div>
 
