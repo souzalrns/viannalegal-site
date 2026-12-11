@@ -32,3 +32,6 @@ divergencias-de-nome-na-cidadania-portuguesa, erros-comuns-na-arvore-genealogica
 
 ## Ligações mortas corrigidas em todo o blog (11/12/2026)
 O servidor antigo `www2.gov.pt` devolve 404 nos serviços testados (transcrição de casamento, registo de óbito no estrangeiro, passaporte no estrangeiro, cartão europeu de seguro de doença). Passaram a `eportugal.gov.pt/servicos/<mesmo nome>` em 8 artigos (certidão de óbito, pai falecido, transcrição de casamento ×2, o que fazer após a aprovação, passaporte, SNS). A página de transcrição e a do cartão europeu abrem no ePortugal (confirmado por pesquisa). As do registo de óbito e do passaporte no estrangeiro seguem o mesmo padrão de endereço, mas **não foram abertas** (o Chrome recusou o certificado do ePortugal e não o contornei): conferir. Fica por corrigir `www2.gov.pt/guias/votar` em dupla-cidadania-brasil-portugal-vantagens (a consulta não deu 404, deu erro de rede; por testar).
+
+## Como verificar alterações posteriores à revisão
+`ONDA-11-REVISTOS.txt` guarda, para cada artigo revisto, o commit em que foi lido. `sh docs/conferencia/verificar-revisoes.sh origin/main` diz quais mudaram desde então (OK ou ALTERADO) e dá o comando para ver o texto alterado. Cada artigo novo revisto entra na lista com o commit da sua revisão. Antes da publicação, correr com o `main` final e reler só os ALTERADOS.
