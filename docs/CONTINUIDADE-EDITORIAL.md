@@ -193,9 +193,11 @@ Cobertura de C10 confirmada em H8. C11 e O9 validados em H12, incluindo o exempl
 
 ## N2, N5 e N6 · Canais e representação
 
-Validação local fechada em N2, N5 e N6, nas rotas de pedido online e de canais. O [relatório](planejamento/CANAIS-REPRESENTACAO-CONCILIACAO.md) conserva as decisões e os comandos. Estas intenções seguem com C10, C11 e O9 no mesmo PR.
+Validação local fechada em N2, N5 e N6, nas rotas de pedido online e de canais. O [relatório](planejamento/CANAIS-REPRESENTACAO-CONCILIACAO.md) conserva as decisões e os comandos. Estas intenções e C10, C11 e O9 foram integradas no [PR #209](https://github.com/souzalrns/viannalegal-site/pull/209), commit `c364b8214c24535c58498c7415bd9549bb445540`, com os três checks remotos aprovados.
 
 ## Próximo bloco exato
+
+Em paralelo com Macau e Goa, retomar as intenções legislativas P1–P5 e P8–P10 nas páginas existentes. P10 ganhou uma secção sobre a retificação de 18 de maio, a partir da declaração guardada em `next-app/public/leis`. P8 ganhou cronologia no guia anotado. P8 e P10 validados localmente com build, cotejo e Playwright. [Relatório da cronologia e retificação](planejamento/CRONOLOGIA-RETIFICACAO-RELATORIO.md). P1, P4 e P5 foram validados na rota partilhada com 3505 palavras. Ver [relatório do lote da reforma](planejamento/REFORMA-2026-RELATORIO.md). Fechar P2, P3 e P9 separadamente, confirmando a publicação regulamentar e as séries estatísticas oficiais.
 
 Fechar **C7 e O1** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7 e O1 partilham a rota de Macau e Goa. Há um [rascunho](planejamento/rascunhos/C7-O1-MACAU-GOA.md). Confirmar a legislação histórica por território antes de enviar o lote conjunto. O Arquivo de Macau e o portal Goa Online foram consultados. O Diário da República devolveu uma página sem o texto do Decreto-Lei n.º 308-A/75. Em paralelo, N3 ganhou um roteiro de pesquisa por cédula, nome e conselho regional, a partir da pesquisa oficial da Ordem dos Advogados. Cotejar esse roteiro com N1 antes de fechar. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
 
