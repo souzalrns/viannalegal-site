@@ -52,3 +52,7 @@ O fundo e as superfícies dos cartões foram calibrados a partir de amostras do 
 A área de história, a sequência de etapas, a faixa verde, os recursos e o contacto da home foram cotejados com `01-home-completa.webp`. As imagens dos cartões e da faixa final são recortes ilustrativos desse mockup. Os textos jurídicos continuam em HTML e o bloco editorial completo permanece disponível após a faixa de contacto, antes do rodapé. O hero e a grelha já aprovados conservam os seus estilos.
 
 A base editorial desta rodada é `47c7452800a20acc715cc191859dfae1b5ac0e27` (#218). A árvore protegida coincide com a base, com SHA-256 `d6dbfadc95f8fe44fe928a247cfa457355165e0934cbd669cd50401633e3edf9`. A comparação e as capturas das cinco secções em três larguras estão no Cloud em `/workspace/vianna-home-secoes`.
+
+## Escala tipográfica e de ícones nas secções inferiores
+
+Os títulos de etapas, credenciais, recursos e contacto passaram a escalas próprias, tomando como referência a hierarquia de `01-home-completa.webp`. O texto corrido e as ligações da história aumentaram de tamanho. As etapas e a faixa verde ganharam ícones maiores e os títulos dos cartões de recursos usam serifada em negrito com entrelinha compacta. O primeiro ecrã desktop, incluindo o hero e a grelha aprovada, manteve a mesma captura pixel a pixel. Comparação e capturas em `/workspace/vianna-home-tipografia`.
