@@ -15,3 +15,4 @@ readquirir-nacionalidade-portuguesa-perda defc694
 presuncao-criminal-nacionalidade-ministerio-publico b44b9ba
 por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer 7acced4+
 pedido-online-nacionalidade-portuguesa-advogado 415d3a5+
+lei-da-nacionalidade-anotada-artigos-principais 1d4ff4d+
