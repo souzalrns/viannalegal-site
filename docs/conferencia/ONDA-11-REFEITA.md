@@ -75,3 +75,14 @@ Depois: fechar as pendências 1 a 6, 8 e 9 da lista acima; fundir o PR #216 (aut
 Critério de fecho: 23 de 23 lidos, pendências fechadas ou declaradas como limite de fonte, verificação final sem ALTERADOS por reler.
 
 - Pendência adicional (11/12/2026): ligação DigitArq `digitarq.arquivos.pt/help` do artigo pesquisa-genealogica-em-portugal por abrir; abrir antes do fecho.
+
+## Fecho das pendências (11/12/2026)
+
+1. Fechada: ligações `eportugal.gov.pt` (óbito no estrangeiro, certidão de nascimento, transcrição de casamento, passaporte no estrangeiro) abertas em www.gov.pt e trocadas em todos os artigos; passaporte no estrangeiro confere (postos consulares; CC ou BI válido; normal 105 €, expresso 110 €, urgente 120 €).
+2. Fechada: já não existe `www2.gov.pt/guias/votar` em nenhum artigo (todas usam www.gov.pt/guias/votar).
+3. Fechada com limite de fonte: página DGES recusa leitura automática (robots). Ligação não verificada substituída pelo serviço gov.pt «informações sobre o acesso ao ensino superior para emigrantes» (e-mail acesso@dges.gov.pt); o texto sobre ENEM mantém-se como remissão ao edital, sem afirmar regras.
+4. Fechada: Justiça confirma renovação do CC quando os dados de identificação (nome) ficam desatualizados; a frase do artigo confere.
+5. Fechada: Receita Federal (saída definitiva: quem deixa o Brasil com ânimo definitivo; comunicar, declarar e pagar imposto), Banco de Portugal (documento, NIF e morada; abertura presencial ou à distância), gov.pt centro de saúde (nacionais e estrangeiros com residência; n.º de utente) e gov.pt viajar para Portugal conferem com o texto.
+6. Limite de fonte: as 19 ligações distintas do DR dos 23 artigos só abrem num navegador com JavaScript; o Chrome não estava ligado nesta sessão. As leis citadas foram lidas no DR nas leituras anteriores; reabrir as 19 ligações fica para quando o Chrome estiver disponível.
+8. Não feita (opcional): Deliberação DGES n.º 1068/2019.
+9. Fechada: Portal das Matrículas (Despacho Normativo 5/2020 e gov.pt), Portal das Comunidades (lista de postos no Brasil), Justiça CC, Segurança Social (seg-social.pt) e AIMA familiares (30 dias após 3 meses da entrada) confirmados. DigitArq `/help` aberta (ajuda de pesquisa; confere).
