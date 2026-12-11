@@ -1,0 +1,133 @@
+[
+  {
+    "artigo": "next-app/content/blog/inscricao-e-transcricao-de-nascimento-filhos-de-portugueses.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Documentos e atos após a aprovação."
+    },
+    "pontos": [
+      {
+        "id": "b2-1",
+        "pergunta": "Como confirmar se devo usar inscrição ou transcrição de nascimento?",
+        "secao_concorrente": "Passo 1: certidão de nascimento portuguesa atualizada",
+        "origem": "corpo",
+        "comparacao": "Relaciona a forma de registo com a existência de assento e a disponibilidade de certidão.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/inscricao-e-transcricao-de-nascimento-filhos-de-portugueses",
+        "secao": "Como identificar o ato antes de marcar atendimento",
+        "resposta": "Comece por saber se o nascimento já consta do registo civil português",
+        "condicao": "Se ainda não consta e tem certidão de nascimento estrangeira",
+        "passo": "mostre-a ao serviço e confirme o procedimento previsto",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+          "referencia": "Regulamento da Nacionalidade, art. 50.º"
+        },
+        "resultado": "supera",
+        "ganho": "Relaciona a forma de registo com a existência de assento e a disponibilidade de certidão.",
+        "diferencial": "pergunte se pode usar a inscrição por declaração nas condições do art. 50.º"
+      },
+      {
+        "id": "b2-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "b2-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "b2-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "b2-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "b2-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "b2-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "b2-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "b2-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "b2-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "b2-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "inscrição ou transcrição de nascimento filho português Brasil certidão",
+      "url_alternativa": "https://portaldascomunidades.mne.gov.pt/pt/atendimento/no-estrangeiro/servicos-consulares/registo-civil/nascimento",
+      "comparacao_final": "Cidadania e Visto aborda o assento e a transcrição do casamento. O Portal das Comunidades descreve as formas de registo do nascimento. O guia distingue o ato de estado civil e o registo do nascimento e orienta a escolha pelos documentos disponíveis.",
+      "ganhos": [
+        "b2-1"
+      ]
+    }
+  }
+]
