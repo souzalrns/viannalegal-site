@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { webPageSchema, jsonLd } from "@/lib/schema";
 import { ContactForm } from "@/components/contact-form";
+import { Icon } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = buildMetadata({
@@ -21,7 +22,13 @@ export default function ContatoPage() {
         image="pesquisa-juridica"
         crumbs={[{ label: "Início", href: "/" }, { label: "Contato" }]}
         lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.</>}
-      />
+      >
+        <ul className="contact-hero-points" aria-label="Canais e atendimento">
+          <li><Icon name="consulta" /><a href="#formulario-contacto">Avaliação do seu caso</a></li>
+          <li><Icon name="seguranca" /><a href="/quem-somos">Kathia Vianna · OA n.º 56666p</a></li>
+          <li><Icon name="contacto" /><a href="#whatsapp-contacto">Atendimento por WhatsApp</a></li>
+        </ul>
+      </PageHero>
 
       <script
         type="application/ld+json"
@@ -35,12 +42,12 @@ export default function ContatoPage() {
         )}
       />
 
-      <section className="contact-panel">
-        <h2>Formulário</h2>
+      <section className="contact-panel" id="formulario-contacto" aria-labelledby="formulario-contacto-titulo">
+        <h2 id="formulario-contacto-titulo"><Icon name="processo" /> Formulário</h2>
         <ContactForm />
       </section>
-      <aside className="contact-channel">
-        <h2>WhatsApp</h2>
+      <aside className="contact-channel" id="whatsapp-contacto">
+        <h2><Icon name="consulta" /> WhatsApp</h2>
         <p>
           <a href="https://wa.me/351913134260" target="_blank" rel="noopener noreferrer">
             +351 913 134 260

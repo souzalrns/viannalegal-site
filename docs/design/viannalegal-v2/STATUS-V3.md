@@ -66,3 +66,9 @@ Os títulos, as descrições e as chamadas da história, do acompanhamento, das 
 Perfil, serviços, biblioteca, guia, quiz, custos e contacto foram ajustados em conjunto. O cabeçalho interno ficou com a altura da referência, os painéis usam o marfim aprovado e os títulos e ícones aplicam a hierarquia já validada na home. A biblioteca ganhou filtro junto dos temas, os serviços apresentam primeiro o resumo e a linha do tempo, e o guia usa uma assinatura com a fotografia real. As regras do quiz, o cálculo, os campos do formulário, os textos jurídicos, os canonicals e os dados estruturados permanecem os mesmos.
 
 A comparação e as capturas deste lote estão em `/workspace/vianna-lote-interno`. A validação inclui 105 combinações de página e largura, 156 URLs do sitemap e o cotejo de 157 ficheiros HTML com a base `47c7452`.
+
+## Detalhes da comparação das páginas internas
+
+O segundo cotejo detalhou o trilho e o quadro de acompanhamento no perfil, o painel de resumo nas vias, a barra de progresso e as orientações no quiz, os ícones da navegação e o subtotal na calculadora, e as três ações e o cabeçalho do formulário na página de contacto. Os textos jurídicos, campos operacionais, datas, fórmulas e condições continuam na implementação existente. Os dados exemplificativos dos mockups não integram a interface.
+
+A prancha e as capturas deste cotejo foram guardadas em `/workspace/vianna-detalhes-internos`.

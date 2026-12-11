@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { CalculadoraDocumentos } from "@/components/calculadora-documentos";
+import { Icon } from "@/components/icons";
 import { faqSchema, jsonLd } from "@/lib/schema";
 import { PageHero } from "@/components/page-hero";
 
@@ -30,11 +31,11 @@ export default function QuantoCustaPage() {
       )}
       <div className="cost-tools">
         <nav className="cost-nav" aria-label="Ferramentas">
-          <h2>Ferramentas</h2>
-          <a aria-current="location" href="#calculadora-documentos">Calculadora de certidões e apostilas</a>
-          <a href="/prazos-e-acompanhamento">Prazos e acompanhamento</a>
-          <a href="/quiz-elegibilidade">Quiz de elegibilidade</a>
-          <a href="/documentos">Documentos necessários</a>
+          <h2><Icon name="custos" /> Ferramentas</h2>
+          <a aria-current="location" href="#calculadora-documentos"><Icon name="custos" size={23} /> Calculadora de certidões e apostilas</a>
+          <a href="/prazos-e-acompanhamento"><Icon name="prazos" size={23} /> Prazos e acompanhamento</a>
+          <a href="/quiz-elegibilidade"><Icon name="processo" size={23} /> Quiz de elegibilidade</a>
+          <a href="/documentos"><Icon name="documentos" size={23} /> Documentos necessários</a>
         </nav>
         <CalculadoraDocumentos />
       </div>

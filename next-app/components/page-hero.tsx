@@ -140,7 +140,8 @@ export function ProfileTimeline() {
           </ol>
         </div>
         <figure className="pullquote">
-          <EditorialImage id="pesquisa-juridica" sizes="(min-width: 900px) 40vw, 100vw" />
+          <div className="profile-quote-image" aria-hidden="true" />
+          <blockquote>Acompanha cada família do primeiro contato até à certidão de nascimento portuguesa.</blockquote>
         </figure>
       </div>
     </section>

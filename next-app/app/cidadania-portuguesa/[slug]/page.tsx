@@ -99,6 +99,7 @@ export default async function ViaPage({ params }: Props) {
       <p className="service-duration"><strong>Prazo estimado</strong> {content.heroDuration}</p>
 
       <div className="service-intro">
+      <h2>Em resumo</h2>
       {content.intro.map((p, i) => (
         <p key={i}>{p}</p>
       ))}

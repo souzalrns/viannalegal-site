@@ -32,6 +32,9 @@ export default function QuemSomosPage() {
             </picture>
           </figure>
           <div>
+            <nav className="page-hero-crumbs" aria-label="Localização">
+              <a href="/">Início</a> / <span aria-current="page">{content.h1}</span>
+            </nav>
             <p className="eyebrow">Sobre a advogada</p>
             <h1>{content.h1}</h1>
             <div className="answer-block">{content.answerBlock}</div>

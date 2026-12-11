@@ -99,12 +99,10 @@ export function QuizApp() {
   return (
     <div ref={questionPanel} tabIndex={-1} className="quiz-interaction">
       {!isResult && (
-        <div style={{ marginBottom: "1.5rem" }}>
-          <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.8rem", color: "#666", marginBottom: "0.25rem" }}>
-            <span>Progresso</span>
-            <span>{progress}%</span>
-          </div>
+        <div className="quiz-progress-row">
+          <span>Progresso</span>
           <progress className="quiz-progress" value={progress} max={100} aria-label="Progresso" />
+          <span>{progress}%</span>
         </div>
       )}
 

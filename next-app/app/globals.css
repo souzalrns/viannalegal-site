@@ -418,7 +418,38 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .timeline li::before { content: ""; position: absolute; left: calc(-1 * var(--s6) - 5px); top: 0.55rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
 .timeline strong { font-family: var(--font-display); font-size: 1.375rem; color: var(--brand); }
 .pullquote { margin: 0; }
-.pullquote img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--radius); }
+.profile-timeline .pullquote {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: #f5ede1;
+  min-height: 12rem;
+  display: grid;
+  align-items: center;
+}
+.profile-quote-image {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #f5ede1 42%, #f5ede100 80%), url("/design/mockup/belem.webp") right center / auto 100% no-repeat;
+}
+.profile-timeline .pullquote blockquote {
+  margin: 0;
+  padding: clamp(1.25rem,3vw,2.4rem);
+  border: 0;
+  max-width: 24ch;
+  font: italic 650 clamp(1.3rem,2vw,2rem)/1.2 var(--font-display);
+  color: var(--brand);
+}
+.profile-timeline .pullquote blockquote::before {
+  content: "“";
+  display: block;
+  line-height: .65;
+  font-size: 2.8rem;
+  color: #79500f;
+}
+.service-intro h2 { margin: 0 0 .65rem; font-size: clamp(1.35rem, 2.2vw, 2rem); }
 .areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 900px) { .areas-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
@@ -1030,7 +1061,6 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   .profile-hero .profile-head > div { padding-block: 1.35rem; }
   .profile-timeline { padding-block: clamp(1.4rem, 3vw, 2.6rem); }
   .profile-timeline-grid { align-items: start; }
-  .profile-timeline-grid .pullquote img { aspect-ratio: 2.7 / 1; }
 
   .service-layout .page-hero-inner { padding-block: clamp(1.65rem, 3vw, 2.85rem); }
   .service-page .service-timeline { grid-row: 2; }
@@ -1059,4 +1089,66 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   .contact-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
   .contact-layout > .page-hero h1 { font-size: clamp(2.65rem, 4.1vw, 4rem); }
   .contact-panel { padding: clamp(1.25rem, 3.1vw, 2.75rem); }
+}
+
+/* Controles e relações entre as áreas dos mockups internos. */
+.contact-hero-points, .quiz-hero-points {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: .6rem;
+  margin: 1.15rem 0 0;
+}
+.contact-hero-points li, .quiz-hero-points li { display: flex; align-items: center; gap: .7rem; }
+.contact-hero-points svg, .quiz-hero-points svg { color: var(--gold); flex: none; stroke-width: 1.8; }
+.contact-hero-points a { color: var(--ivory); text-decoration-color: #c3a46a86; }
+.quiz-hero-points li { align-items: flex-start; font-size: .9rem; line-height: 1.35; }
+.quiz-hero-points strong { display: block; font-family: var(--font-display); color: var(--paper); font-size: 1.08rem; margin-bottom: .12rem; }
+.quiz-progress-row {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .85rem;
+  margin-bottom: 1.3rem;
+  font-size: .85rem;
+  color: #4b473d;
+}
+.quiz-progress-row .quiz-progress { display: block; width: 100%; }
+.contact-panel h2, .contact-channel h2, .cost-nav h2, .cost-nav a {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+.contact-panel h2 svg, .contact-channel h2 svg, .cost-nav svg {
+  flex: none;
+  color: #79500f;
+  stroke-width: 1.8;
+}
+.contact-panel, .contact-channel { scroll-margin-top: 6rem; }
+.service-strip li a > svg { width: 2.45rem; height: 2.45rem; flex: none; }
+.service-strip a strong { font-family: var(--font-display); font-size: 1.08rem; font-weight: 750; }
+.library-aside .library-results-filter { padding: clamp(.85rem, 2vw, 1.4rem); }
+.library-aside .library-results-filter h2 { font-size: clamp(1.2rem, 1.7vw, 1.55rem); }
+.library-discovery .library-topics li a { min-height: 6.7rem; }
+.library-discovery .library-topics li svg { width: 2.4rem; height: 2.4rem; }
+.profile-timeline .timeline li { grid-template-columns: 4.75rem minmax(0,1fr); gap: .65rem; }
+.profile-timeline .timeline li strong { font-weight: 750; }
+.profile-hero .profile-head .page-hero-crumbs { margin-bottom: 1rem; }
+@media (min-width: 900px) {
+  .quiz-layout {
+    background-image: linear-gradient(180deg,var(--brand) 0%, var(--brand) 48%, #0f2d2300 87%),
+      url("/design/mockup/coimbra.webp");
+    min-height: min(41vw, 39rem);
+    padding-inline: clamp(1.5rem, 3.8vw, 4rem);
+  }
+  .quiz-layout .page-hero-inner { padding-bottom: 10rem; }
+  .quiz-layout .quiz-panel { min-height: 100%; }
+  .contact-layout > .page-hero { background-image: linear-gradient(90deg, var(--brand) 30%, #0f2d2380 65%, transparent 92%), url("/design/mockup/contacto.webp"); }
+  .contact-layout .page-hero-inner { padding-top: 1.5rem; }
+  .contact-hero-points { margin-top: 1.35rem; }
+  .contact-panel h2 { font-size: clamp(1.6rem, 2.9vw, 2.5rem); }
+  .service-layout .page-hero-inner > .answer-block { max-width: 39rem; line-height: 1.48; }
+  .service-netos .page-hero-media::after { background: linear-gradient(90deg,var(--brand), #0f2d2300 63%); }
+  .cost-layout .page-hero h1 { max-width: 48rem; }
+  .cost-layout .page-hero .answer-block { max-width: 45rem; line-height: 1.4; }
 }
