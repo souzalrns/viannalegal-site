@@ -209,7 +209,7 @@ O10, C7 e O1 foram integrados na main pelo [PR #217](https://github.com/souzalrn
 
 B10, O3 e N4 também foram integrados no PR #217. B10 distingue a alínea b) no nascimento no estrangeiro e O3 examina a condição da alínea f) para filho de estrangeiros nascido em Portugal. N4 acrescenta instruções para verificar a identidade e cobranças. [Relatório de serviço ao Estado e prevenção de golpes](planejamento/SERVICO-ESTADO-GOLPES-RELATORIO.md).
 
-P6, P7, O7, O8, D3, M7 e P3 passaram no build e no cotejo estrito. D3 preserva as decisões 30 e 31. M7 foi conferido na redação da Lei n.º 23/2007 disponível na PGDL. P3 contém a atualização de dezembro com as origens e datas discriminadas. [Relatório do lote](planejamento/CANAIS-JURISPRUDENCIA-RELATORIO.md).
+P6, P7, O7, O8, D3, M7 e P3 foram integrados na main pelo [PR #218](https://github.com/souzalrns/viannalegal-site/pull/218), commit `47c7452800a20acc715cc191859dfae1b5ac0e27`, com os três checks remotos aprovados. O inventário conferido nesse commit tem 189 de 190 intenções com cobertura integrada ou cotejo aprovado, incluindo 33 das 34 prioritárias. D3 preserva as decisões 30 e 31. M7 foi conferido na redação da Lei n.º 23/2007 disponível na PGDL. P3 contém a atualização de dezembro com as origens e datas discriminadas. [Relatório do lote](planejamento/CANAIS-JURISPRUDENCIA-RELATORIO.md).
 
 P9 permanece pendente de uma distribuição de entradas por nacionalidade de requerente com datas e definição de contagem. A rota de pendências documenta a diferença entre este recorte, o balanço do IRN por fundamento e as aquisições do Eurostat. Consultar o [rascunho e trilha de pesquisa](planejamento/rascunhos/P3-P9-ESTATISTICAS-IRN.md).
 
