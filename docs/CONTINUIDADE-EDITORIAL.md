@@ -183,13 +183,13 @@ Concluído e validado localmente na rota existente com 1600 palavras. Build, dez
 
 Concluído e validado localmente com 1501 palavras. Build, dez testes, cotejo e Playwright em computador e iPhone aprovados. [Relatório M8](planejamento/TRABALHO-ESTUDO-NACIONALIDADE-RELATORIO.md).
 
+## Lote de filiação · B2–B9 na lista e B11–B12
+
+Validação local fechada em B2, B3, B4, B5, B6, B8, B9, B11 e B12. B9 reaproveita a cobertura de L5. M8 e M9, já validados, integram o mesmo lote. O [relatório conjunto](planejamento/FILIACAO-REPRESENTACAO-RELATORIO.md) liga a evidência por intenção, as rotas e os comandos.
+
 ## Próximo bloco exato
 
-Prioridade acordada em 11/12/2026: trabalhar as [34 intenções com página candidata](planejamento/CONCILIACAO-34-INTENCOES.md) por grupos de páginas. Começar por B2–B9 na lista, aproveitando a auditoria de filiação e a revisão do PR que a integrou. B3 e B4 já têm passos próprios no guia comum. B8 foi ampliado na rota de filhos nascidos fora do casamento, com instruções para ausência de registo, falta de filiação no assento e decisão judicial. Estas alterações aguardam cotejo e fecho do grupo. B9 foi confirmado na rota de L5 com cotejo estrito e Playwright. B11 e B12 atingiram as metas e passaram no build, no cotejo e no Playwright. Ver [relatório B11–B12](planejamento/ADOTADOS-PERDA-FILIACAO-RELATORIO.md). B2 atingiu 1805 palavras e passou no cotejo e Playwright. [Relatório B2](planejamento/REGISTO-NASCIMENTO-RELATORIO.md). Fechar B5, B6 e B8 para completar o grupo de filiação. Registar o que está coberto e o que necessita de redação, com cotejo, dois SIM e validação. Preservar a fila de PRs agrupados.
-
-### Lote M7–M11 já iniciado
-
-Concluir **M7, M10 e M11** e agrupar com M8 e M9 num único PR. M7 tem [rascunho de investimento e nacionalidade](planejamento/rascunhos/M7-INVESTIMENTO-E-NACIONALIDADE.md). A página pública da AIMA devolveu 503, o Diário da República retornou HTML em vez do PDF e o portal de pedidos ARI abriu. Confirmar as modalidades em fonte normativa antes de publicar. M10 é o guia de direitos e deveres e deve complementar M1. M11 reaproveita `cidadania-portuguesa-mitos-e-verdades` e encaminha dúvidas especializadas para destinos canónicos.
+Priorizar **C7, C10, C11, O1 e O9** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7/O1 e C11/O9 podem usar o mesmo destino em cada par com avaliação individual. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
 
 ### Fontes e pendências jurídicas
 

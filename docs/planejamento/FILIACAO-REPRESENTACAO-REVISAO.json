@@ -1,0 +1,264 @@
+[
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Filiação e transmissão a filhos."
+    },
+    "pontos": [
+      {
+        "id": "b5-b8-1",
+        "pergunta": "Como confirmar a data em que a filiação foi estabelecida?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "corpo",
+        "comparacao": "Separa a emissão da certidão da data do ato.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento",
+        "secao": "Como saber quando a filiação foi estabelecida",
+        "resposta": "compare a data do nascimento com a data do registo e a de eventual averbação",
+        "condicao": "Se a certidão apenas apresenta os dados atuais",
+        "passo": "pergunte ao cartório que documento permite identificar o ato",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+          "referencia": "Lei da Nacionalidade, art. 14.º"
+        },
+        "resultado": "supera",
+        "ganho": "Separa a emissão da certidão da data do ato.",
+        "diferencial": "data em que a filiação foi estabelecida"
+      },
+      {
+        "id": "b5-b8-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "b5-b8-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "b5-b8-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "b5-b8-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "b5-b8-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "b5-b8-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "b5-b8-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "b5-b8-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "b5-b8-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "b5-b8-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "filho fora do casamento pai português nunca registou filiação",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975",
+      "comparacao_final": "O roteiro da Cidadania e Visto aponta vias para filhos. O guia distingue falta de registo, ausência de filiação e ato posterior, com exemplos na menoridade e na maioridade.",
+      "ganhos": [
+        "b5-b8-1"
+      ]
+    }
+  },
+  {
+    "artigo": "next-app/content/blog/cidadania-portuguesa-para-filhos-de-pais-separados.mdx",
+    "url": "https://www.cidadaniaevisto.com.br/blog/o-que-fazer-depois-da-cidadania-portuguesa-aprovada",
+    "leitura": {
+      "data": "2026-12-05",
+      "secao": "Filiação e transmissão a filhos."
+    },
+    "pontos": [
+      {
+        "id": "b6-1",
+        "pergunta": "O que verificar na decisão de responsabilidades parentais?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "corpo",
+        "comparacao": "Distingue residência do menor e representação para a declaração.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/cidadania-portuguesa-para-filhos-de-pais-separados",
+        "secao": "Se existe decisão sobre responsabilidades parentais",
+        "resposta": "verifique quem representa o menor no ato concreto",
+        "condicao": "Se a decisão regula apenas a residência da criança",
+        "passo": "confirme com o serviço que recebe o pedido",
+        "fonte": {
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+          "referencia": "Regulamento da Nacionalidade, art. 31.º"
+        },
+        "resultado": "supera",
+        "ganho": "Distingue residência do menor e representação para a declaração.",
+        "diferencial": "quais documentos demonstram os poderes para prestar a declaração"
+      },
+      {
+        "id": "b6-q1",
+        "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
+        "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6–L9.",
+        "motivo": "O artigo de inscrição trata o atendimento, com direitos nos guias específicos."
+      },
+      {
+        "id": "b6-q2",
+        "pergunta": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "secao_concorrente": "Posso perder a cidadania portuguesa depois de conquistá-la?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "As hipóteses de perda são tratadas no K7."
+      },
+      {
+        "id": "b6-q3",
+        "pergunta": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "secao_concorrente": "Qual é o primeiro documento que devo tirar após a aprovação da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a A12/L2.",
+        "motivo": "A sequência global é tratada no A12 e o primeiro cartão no L2."
+      },
+      {
+        "id": "b6-q4",
+        "pergunta": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "secao_concorrente": "Preciso transcrever meu casamento ou homologar meu divórcio antes do Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L4/E2.",
+        "motivo": "O estado civil antes da emissão é tratado no guia L4 e no guia de transcrição."
+      },
+      {
+        "id": "b6-q5",
+        "pergunta": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "secao_concorrente": "Posso solicitar o passaporte português sem ter o Cartão de Cidadão?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1.",
+        "motivo": "O pedido e a validade do passaporte são tratados no L1."
+      },
+      {
+        "id": "b6-q6",
+        "pergunta": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "secao_concorrente": "Brasileiro com cidadania portuguesa pode votar em Portugal?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L6.",
+        "motivo": "O direito de voto é tratado no L6."
+      },
+      {
+        "id": "b6-q7",
+        "pergunta": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "secao_concorrente": "Vou perder a cidadania brasileira ao obter a portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a K7.",
+        "motivo": "A questão de dupla nacionalidade é tratada no K7."
+      },
+      {
+        "id": "b6-q8",
+        "pergunta": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "secao_concorrente": "Preciso morar em Portugal para usar os benefícios da cidadania portuguesa?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L7.",
+        "motivo": "Condições de residência estão no guia de mobilidade."
+      },
+      {
+        "id": "b6-q9",
+        "pergunta": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "secao_concorrente": "Qual o prazo para tirar o Cartão de Cidadão e o passaporte no consulado?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L1/L2.",
+        "motivo": "Cada documento tem prazos próprios no seu guia."
+      },
+      {
+        "id": "b6-q10",
+        "pergunta": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "secao_concorrente": "Posso fazer a cidadania portuguesa dos meus filhos depois que a minha for aprovada?",
+        "origem": "csv",
+        "estado": "excluido",
+        "comparacao": "Intenção principal marcadamente ligada a L5.",
+        "motivo": "As vias e os efeitos em descendentes pertencem ao L5."
+      }
+    ],
+    "decisao_final": {
+      "melhor_entre_consultados": true,
+      "recomendaria": true,
+      "consulta": "nacionalidade filho menor pais separados representação guarda",
+      "url_alternativa": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
+      "comparacao_final": "O roteiro da Cidadania e Visto aborda as vias para filhos. O guia esclarece como verificar os poderes de quem pretende praticar o ato em nome de um menor.",
+      "ganhos": [
+        "b6-1"
+      ]
+    }
+  }
+]
