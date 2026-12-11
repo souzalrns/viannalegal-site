@@ -85,3 +85,7 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Edição: lista de hipóteses do art. 6.º passou a incluir o n.º 4 (menores acolhidos, discricionário), e «Nos n.os 4, 6, 8 e 9» (todos com «pode»).
 - FAQ: frontmatter vazio, schema vem do corpo (faqFromBody), padrão do site (120 artigos): sem divergência.
 - Não reconferido hoje: descrição do conteúdo do antigo art. 15.º n.º 4 (igual à de como-contar-residencia-legal; revogação confirmada na norma revogatória).
+
+## 15. manter-nacionalidade-portuguesa-documentos-validade (11/12/2026)
+- Lido na íntegra (94 linhas). Conferido no texto consolidado: art. 8.º (perda por declaração de quem é nacional de outro Estado), art. 12.º-A (nulidade; falsidade; exceção da apatridia), art. 12.º-B (consolidação, boa-fé, 10 anos), arts. 12.º e 16.º a 19.º (registo), arts. 30.º e 31.º (regime transitório: mulher casada com estrangeiro; aquisição voluntária anterior de nacionalidade estrangeira), DL 83/2000 art. 24.º (conferido na Onda 11 refeita). Justiça «pedir certidão de nascimento» confere (online e papel). gov.pt votar e alterar morada conferidos neste ciclo. Ligações internas existem.
+- ERRO corrigido: a remissão «arts. 20.º e 21.º» para prova da nacionalidade: o art. 20.º está revogado («Registos gratuitos»); passa a «arts. 21.º e 22.º» (prova da nacionalidade originária; prova da aquisição e da perda).
