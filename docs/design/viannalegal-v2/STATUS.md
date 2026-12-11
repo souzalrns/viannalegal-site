@@ -7,9 +7,12 @@ Branch: `design/viannalegal-handoff-v2` (sem merge no main até aprovação visu
 - `globals.css` consolidado: tokens aprovados, sem camadas sobrepostas.
 - Componentes: `Icon` (16 SVG), `EditorialImage` (WebP 480/960/1600).
 - Home reconstruída (hero com foto real, vias com ícones SVG, fases, recursos, CTA).
+- Página da advogada com foto real; emojis do quiz ocultados (dados intactos).
+- Playwright: 12 páginas × 320/390/430/768/1024/1440 px sem scroll horizontal.
 
 ## Falta
-Quem somos, páginas de serviço (vias, quanto-custa, documentos, prazos), artigo (TOC), biblioteca, quiz, calculadoras, contacto, testes Playwright 320–1440, comparação com mockups, desempenho, PR.
+Refino fino de artigo (índice lateral), biblioteca (cards com imagem), calculadoras e contacto; comparação lado a lado com mockups; métricas de desempenho (Lighthouse); revisão visual por Luiz/ChatGPT.
+(Lista original, parcialmente feita:) 
 
 ## Próximo comando
 `cd next-app && npx next build && npx next start -p 3111 && python3 /tmp/shot.py 390 /quem-somos`

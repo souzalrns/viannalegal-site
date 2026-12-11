@@ -108,7 +108,7 @@ export function QuizApp() {
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem", marginTop: "1rem" }}>
             {currentNode.options.map((opt, i) => (
               <button key={i} onClick={() => goTo(opt.next)} className="quiz-option-button">
-                <span style={{ fontSize: "1.4rem", marginRight: "0.75rem" }}>{opt.icon}</span>
+                <span className="quiz-emoji" aria-hidden="true">{opt.icon}</span>
                 {opt.label}
               </button>
             ))}
@@ -127,7 +127,7 @@ export function QuizApp() {
             {currentNode.options.map((opt, i) => (
               <button key={i} onClick={() => goTo(opt.next)} className="quiz-comparison-button">
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "0.75rem" }}>
-                  <span style={{ fontSize: "1.4rem" }}>{opt.icon}</span>
+                  <span className="quiz-emoji" aria-hidden="true">{opt.icon}</span>
                   <strong>{opt.label}</strong>
                   <span style={{ fontSize: "0.75rem", background: "#f6f3ea", padding: "0.15rem 0.5rem", borderRadius: "999px" }}>
                     {opt.tag}
@@ -165,7 +165,7 @@ export function QuizApp() {
             <div>
               <div style={{ border: `2px solid ${colorMap[r.type]}`, borderRadius: "1rem", padding: "1.5rem" }}>
                 <div style={{ display: "flex", gap: "1rem", marginBottom: "0.75rem" }}>
-                  <span style={{ fontSize: "2rem" }}>{r.icon}</span>
+                  <span className="quiz-emoji" aria-hidden="true">{r.icon}</span>
                   <div>
                     <span style={{ fontSize: "0.75rem", fontWeight: 700, textTransform: "uppercase", opacity: 0.7 }}>
                       {r.tag}
