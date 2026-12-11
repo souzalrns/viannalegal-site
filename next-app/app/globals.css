@@ -750,10 +750,15 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .masthead-utility .container-width, .nav-bar { max-width: none; padding-inline: 4.5vw; }
   .masthead-utility .container-width { min-height: clamp(2rem,2.6vw,2.85rem); }
   .nav-bar { min-height: clamp(4.1rem,4.9vw,5.5rem); }
+  .nav-links { gap: clamp(.1rem,.5vw,.65rem); }
+  .nav-links a, .nav-group summary { padding-inline: clamp(.35rem,.65vw,.7rem); }
+  .home-vias .container-width { max-width: none; padding-inline: 4.5vw; }
+  .home-vias .section-head { margin-bottom: .85rem; }
 }
 @media (max-width: 639px) {
   body:has(main.home) .site-header { background: var(--paper); border-bottom-color: var(--border); }
   body:has(main.home) .site-header .brand-name, body:has(main.home) .site-header .menu-toggle { color: var(--brand); }
+  body:has(main.home) .site-header .brand-name small { color: var(--gold-ink); }
   body:has(main.home) .site-header .brand img { content: url("/kv-monogram-v2.svg"); }
   .hero-mockup .hero-title { font-size: clamp(2.1rem,9.3vw,2.7rem); }
   .hero-mockup .hero-photo img { object-position: center 24%; border-radius: 0; }

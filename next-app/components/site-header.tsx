@@ -64,9 +64,9 @@ export function SiteHeader() {
 
         <div className="nav-links desktop-only" ref={desktopNav}>
           {[
-            { label: "Serviços", paths: ["/cidadania-portuguesa", "/quanto-custa", "/documentos"] },
-            { label: "Guias", paths: ["/blog", "/lei"] },
-            { label: "Sobre", paths: ["/quem-somos", "/contato"] },
+            { label: "Cidadania portuguesa", paths: ["/cidadania-portuguesa"], showModalities: true },
+            { label: "Serviços", paths: ["/quanto-custa", "/documentos", "/quiz-elegibilidade"] },
+            { label: "Guias e artigos", paths: ["/blog", "/lei"] },
           ].map(group => (
             <details className="nav-group" key={group.label} onToggle={e => {
               if (e.currentTarget.open) desktopNav.current?.querySelectorAll("details[open]").forEach(d => { if (d !== e.currentTarget) d.removeAttribute("open"); });
@@ -76,13 +76,14 @@ export function SiteHeader() {
                 {NAV_ITEMS.filter(item => group.paths.includes(item.href)).map(item => (
                   <a key={item.href} href={item.href}>{item.label}</a>
                 ))}
-                {group.label === "Serviços" && modalities.map(([label, slug]) => (
+                {group.showModalities && modalities.map(([label, slug]) => (
                   <a key={slug} href={`/cidadania-portuguesa/${slug}`}>{label}</a>
                 ))}
               </div>
             </details>
           ))}
-          <a className="nav-highlight" href="/quiz-elegibilidade">Elegibilidade</a>
+          <a href="/quem-somos">Sobre a advogada</a>
+          <a href="/contato">Contacto</a>
           <a href="/blog#library-query" aria-label="Pesquisar na biblioteca jurídica" title="Pesquisar na biblioteca jurídica">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           </a>
