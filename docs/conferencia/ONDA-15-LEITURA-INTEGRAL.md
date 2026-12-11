@@ -17,3 +17,9 @@ Método: leitura do artigo inteiro; cada remissão legal, prazo, valor e ligaç�
 - Regulamento da Nacionalidade (DRE): art. 27.º (tramitação da naturalização), art. 41.º n.os 1, 3, 4 (suprir deficiências, notificação dos fundamentos de indeferimento, 30 dias para pronúncia, decisão fundamentada). Confere.
 - Portaria 344/2023 (DRE): art. 4.º (pagamento em cinco dias), art. 7.º (projeto de assento). Confere.
 - Sem alterações ao texto.
+
+## 3. como-pagar-taxa-pedido-nacionalidade-portuguesa (11/12/2026)
+- Justiça, pedido por correio: cartão pela plataforma do IRN ou cheque bancário/visado em euros de entidade com representação em Portugal, à ordem do IRN. Confere.
+- Portaria 344/2023 (DRE): art. 3.º (formulários, assinatura eletrónica profissional), art. 4.º (pagamento em cinco dias, sob pena de inutilização). Confere. IRN nacionalidade online FAQ 22: estados «Em Pagamento» e «Submetido» (pago). Confere com a frase do artigo.
+- RERN e Tabela de Emolumentos Consulares (Portaria 229/2021, alterada em 2023 e 2025): ligações abrem e correspondem. Ligações internas existem.
+- Corrigidos dois erros de pontuação («..» e um «·» solto). Sem alteração de sentido.
