@@ -1,0 +1,110 @@
+ficheiro,bytes,sha256,finalidade,estado
+assets/DESIGN-HANDOFF.md,5159,5a663b57046b17a6484b5fe48aa31e484833c4f1761e8aff9153c42b1e29733a,documentação/catálogo da entrega V2,referência
+assets/LEIA-ME.md,1533,2add5c9d2d07f2499ae210ad0fb34938c6fcbc6f6fb3f3f786abc682d718619b,documentação/catálogo da entrega V2,referência
+assets/catalogo.jpg,314637,9e92fa9b1be939dd7854dc1e459f9343566ffb6e00054ff7d49879aa2cc0c578,documentação/catálogo da entrega V2,referência
+assets/manifest.json,7078,4e4a6272a1e2e442d2bbfd4add85c2b154380f000c30487323809eedc013dc0a,documentação/catálogo da entrega V2,referência
+assets/icons/biblioteca.svg,301,dd2f5e6014bd560288b3fbb9717b12c59c0e138a7970e2fde76c80f657bf8ddb,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/casamento.svg,271,e4cde1d399a896f29b937736abf9ced745057cb3564d78931871b44269fb162c,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/consulta.svg,237,293e522d197f7dcd7c8b264a4acc8e8aeb29839e323e952d2a150e08f6fc5c92,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/contacto.svg,261,698a9048981bcc722b09ae9de8a84b1e72f0cf28df57f68f50d3a29ec40eb7e1,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/custos.svg,302,1f4a9e7bc7b4eb5f0aaab83e5f94dcb9ed73abc7c384f6e68550bd967ec477ae,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/descendencia.svg,308,aef9dca372c189e8b9b2b6b382c4c407ed017de63a99f9f88920853fd9edb11f,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/documentos.svg,249,f62847b38a304bb5175c35987ce833a3c381de6f6c80c1e9f76a397f20b3131e,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/filhos.svg,291,7c180c232a6987adf75535bfa249aef9432547ec2422c669b342eec715068c5a,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/genealogia.svg,362,1b491ec372017e645258549997656657deae0ed23ffd9259fc69e0be4f1cff44,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/legislacao.svg,290,271255d48951ed76cf981467d373800ae93736d6619cd35e61eda0cd53f2874c,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/netos.svg,302,dd20efce168644a0a716fbf6edb0d9e1453e986457e85167530401276d304fec,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/pesquisa.svg,238,722a04f36eda5c7c2657c0f9293062d27408e7f9ecfd35ee2b9d4adacf92c9af,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/prazos.svg,272,3f1fd894efbbcdf75c6cd6ff17800ebb7022ca493f6e5d901a3cca859a120213,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/processo.svg,301,e0c6c333696a02ad0d38d44a8327a16217109c8b72ff2e6c7ab499b5cf066cc8,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/residencia.svg,242,caab6a0ace3781b471e62d44c76642a1a47aa40be2d0aa76a78b9b99637d4b98,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/icons/seguranca.svg,257,22931d38273b51d38a83818ddaf721b04938bf602effddbbe33dd467ea9d7f79,ícone SVG da interface,selecionado (teste a 16/24/32/48 px pendente)
+assets/referencias/01-home-completa.webp,321142,8d1b3823506f8ed5e367bb60172d0f376e48f4a0760ac1a5a5b7e365c0b12cdb,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/01-home-hero.webp,256764,d718966a5f4551e4f04c9b7f0eb681805d673f70f328f2c937eb3875259b9d6b,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/02-perfil.webp,287590,8cb043fc2d43626e0f5471c133239aa547784dc739bb155427007528630f602e,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/03-servicos.webp,306778,d31329ae9b0c873a2b46a9cdb4a500ef07e18e1be341220071d305c3f420680c,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/04-artigo.webp,306326,6793713e0b6854f14a107bee570302acac4febc6fc8d9099e8c7b3a89070dfed,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/05-mobile-referencia.webp,308074,83cc2fa17bc2419bc9da2891c90ae083212c0c62fc8a97816ac7fb3772e29dd9,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/06-biblioteca.webp,288390,eedc0f5215ba2504bd9b227557f55203023bb368d1534b56db8e9d778d89855e,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/07-quiz.webp,236066,920dd93009c0a0839e996002c9beeaefe29362751e4302dc9b4b1f1253cfec67,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/08-calculadoras.webp,231488,af9a4a950ce1c1cd41e6ae481bec56fe223f011b878ef777afd90a63bb29583c,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/09-contacto.webp,213652,f2d219bd514052b34d89214506f7085fc31f76e7c155896f67b9bbae05e01b20,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/referencias/sistema-visual.webp,317516,1eeac22d3738e9861885ff75bc5b9bf80fd4bdf7463367172b94f7a011ae0a56,mockup de composição (referência de layout; textos e dados fictícios),referência aprovada como direção; não publicar
+assets/imagens/arquivo-historico-1600.webp,117792,00788687157af33ddc94164854f5d69427cd68a9f621287f91a269bd91a22be8,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/arquivo-historico-480.webp,22860,01cae0734ad27e697d847f4993d21329f5abd194a5c394ddea802e5311e79296,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/arquivo-historico-960.webp,60606,eb7e4fb1fab277f1d7a016d2bdbb1fbcd63ed59b85c56e823c2a9f2d41bd2f59,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/avos-netos-1600.webp,156812,7cae1ac9883ff66dcc0889935c4599a2da91c121c2dde87421c82a42cebba4a4,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/avos-netos-480.webp,29420,f01e18d7ab182d43759e6b1f6ac90609de15c1df9c27722c2ab0b84da73c2707,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/avos-netos-960.webp,81990,c810e8f896995ea10817cdacf63b567a73ae75ca4f37e9ebed434ed03a031bda,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/consulta-ilustrativa-1600.webp,75294,966887ccb1ef4dfe2d15bab0eb27c402bf87c94f7344c114d6bc46d88395ca6f,"ilustração selecionada para publicação (uso restrito: consulta encenada, não usar como prova de atendimento)",aprovado (selecionado V2)
+assets/imagens/consulta-ilustrativa-480.webp,18086,744344e43e9fdfee167cca53b5f727006d8f41efea87f29c549f5718826f0076,"ilustração selecionada para publicação (uso restrito: consulta encenada, não usar como prova de atendimento)",aprovado (selecionado V2)
+assets/imagens/consulta-ilustrativa-960.webp,40580,8d2e313ead863f9306a063f546cd99743ad0be49d7e99519cd150abde977de8e,"ilustração selecionada para publicação (uso restrito: consulta encenada, não usar como prova de atendimento)",aprovado (selecionado V2)
+assets/imagens/genealogia-digital-1600.webp,160066,10fda67845a71cbd182cec76d829f44d9df34712267b846df46c6583493114b7,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/genealogia-digital-480.webp,31420,76c9bc3094ae224fda8be56d8f6940d48390b09c8334ab02ec36a6acd0308870,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/genealogia-digital-960.webp,83288,6776b113f17ad7d4cc43c4c40232efed6fb5caa9b0c3431371eec3fee99661e9,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/geracoes-1600.webp,146188,704adb2af3bae2eb36c94ad61b71d9aeed3087c85d86a1cbb4d95b4c85d0308f,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/geracoes-480.webp,29568,8c5b950b39706e86ebd391f884c7af3856ac0e6d22981e46444d893cc9ed01e3,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/geracoes-960.webp,76374,16857550dd617622f4cc0a496763123c192fbf9ea7feaf5711042565ab7c7ba8,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/heranca-chave-1600.webp,119384,ab9c574688ac55544ec5e61b7bcca4e4ee80a08ab5fd152c39eb3d54bb9a09b0,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/heranca-chave-480.webp,24530,ec02249c4bde37e7db7b8bc0a3aafff1c6c0eaa5ee9f5fa3277a4a6be7bff727,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/heranca-chave-960.webp,62718,6dc39917b54ec835bc1578aed9279b06abc13888581bf9f629f1740cced438c3,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/materiais-juridicos-1600.webp,123038,cbb3cd05ceee1721f192823d901ff7c50ed80309573c4c4d950d9788f2644bf5,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/materiais-juridicos-480.webp,24704,0a148e5f34a2c9e589dd91561aa057668744266d9b230180c418f2728ae632cc,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/materiais-juridicos-960.webp,64746,23b19539e32e333a6a26a55e9851572fb142cc4e2e13fdd5656bb50ebb01bba1,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/memoria-familiar-1600.webp,181570,bef15ef8dcf9bef7942b1ba828908ddad78eb3add307bb2d3b0d9d6a907cf678,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/memoria-familiar-480.webp,34566,143f1d9069581fee24b3d0b51dc82bf249098ad643f9415d1e04e7e906ba264d,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/memoria-familiar-960.webp,94510,ecdecffd854e977eeb32576036456ee9a1fb74e96977b0abce90ad3ec046b693,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/organizacao-processos-1600.webp,97202,bc7d0ef9a94147d7dfb9eb70fc2f2f8d9d59c079391f08de9e1056e6d3178ab7,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/organizacao-processos-480.webp,21378,49fda9e49abe6b630c42a0724e7707e442772e615f7edce7a7167d42c7887e72,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/organizacao-processos-960.webp,50984,d6a4f411da1ff1404075828dcff336532649b97bd09ca5f3c8f25c2da841399a,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-rural-1600.webp,363242,485e442dd2d62069664f2eaca9b3e6109fd43a4c7da9d254052651e9c35c593b,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-rural-480.webp,46664,fa0c933312d5c48046561358d324dae48b044bfb2e0956eba30c7d047dff59f6,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-rural-960.webp,159216,fdc9d8a617354fac56704b49dd05850d307599f99d8fc3ab09eb265bfc25f25b,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-urbano-1600.webp,344896,b3e08e76896393098c035cbb54e362d3f93d625d29b01cb3878157968aec5285,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-urbano-480.webp,45832,d37e21e4701354080aa06ee92314c9b022b35228d441c6947b34094bf0c6dac2,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/patrimonio-urbano-960.webp,156680,fe58fe2940360fc15cf8322fe5add568cdfe0c69e65877c56b6e293abed47704,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-juridica-1600.webp,141368,6d3c7c7c5fe80ff18d58655f76c719b1ffbccab9a02b822e62e1b50478135873,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-juridica-480.webp,28088,a6f4384645ff2b12392db4c91260e01b284b77a9e3cefe5b4468c9112d538841,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-juridica-960.webp,74516,da1e9db55f98e2dee08a0ddb093255d08876ce2585d9f2cc86959bbed944dfdd,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-origens-1600.webp,137654,de061cc2ee12d152686e51e31174979efd196acd506e583b6efec4255f7df595,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-origens-480.webp,27086,74293ccb9f36aeb294da60301e7cb2427b91dcbe72ae097104fca692b4fa05d4,ilustração selecionada para publicação,aprovado (selecionado V2)
+assets/imagens/pesquisa-origens-960.webp,73116,46ab6a540eddff01e3a72b80cfa9da5ffe82f3ff8c76c39df4709f2f41887813,ilustração selecionada para publicação,aprovado (selecionado V2)
+arquivo-historico/LEIA-ME-v3.txt,394,47853ebcf5890a0fdabafa7dea70a6d7ac84669ddb1149597b46b862f7664119,versão anterior (arquivo histórico),superado; não publicar
+arquivo-historico/versoes-anteriores/ViannaLegal-iconografia-v1.zip,5184,71801fb7f970cece266b84d3323310bd50a6581162972a688663d45216a1244f,versão anterior (arquivo histórico),superado; não publicar
+arquivo-historico/versoes-anteriores/ViannaLegal-manual-tecnico-v1.zip,8223,4c71591e964db4cedca7874cd02e2732fa9e9a0df72ba664567944f04ea81cec,versão anterior (arquivo histórico),superado; não publicar
+arquivo-historico/originais-gerados/a_cinematic_warm_highly_detailed_close_up_still.png,2168891,91944fed9bfe9b003faeae70e0c0821a220ce56a45e27b69a73cf9624ceb2200,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_close_richly_lit_desktop_library_scene_a_woode.png,2166343,1cf7da44c85155a36452110d9663889289e0903d84e29023f85ddcd979ab02ff,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_close_up_professional_office_scene_a_person_ad.png,1994831,d08ab17830a56539cb265800eacd8c8d59a6783b3622b3cf1efd83d3f4fab2fa,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_close_up_warm_cinematic_still_life_scene_in_a.png,2434537,3d1a7d69cf62b162476d3611c7a0b3fab97e2b18fc5aa7990ead21f581f9deab,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_close_warm_detailed_scene_of_an_elderly_person.png,2452643,128a48ada29c5a7a505c696fc92997d6b6006ca77eccf68e7add815e268b7b32,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_close_warm_nostalgic_still_life_scene_a_perso.png,2309847,9fcf2effccd8d7f163e984cc08240c517254b484ba8493d0a526a3687facf92c,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_clean_editorial_style_mockup_collage.png,2257650,bf306c6129a43d963a9ab8d8d7ecaf0284d1c83c6eddd9ca64b6ccc7ec927042,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_close_up_archival_research_scene_a_des.png,2154170,f8282b5ad65e19541bdc8a7e036f310b429a6fa5ee058e91b5f1a36050590b76,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_cozy_office_workspace_scene_a_wooden_d.png,2236203,e9919d4828d8479aaeaa92324f8b6eb4ade23169248ec65a18103cf488194f89,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_design_system_and_refined_website_mocku.png,2139496,54e3d9d4d873652dcb6ad0091491987ffe9fc5985d531d9549faa310ebbd599d,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_editorial_office_desk_scene_a_close_w.png,2047648,98a73d838d0638b9d1a72767e9d93f6035881e9ae57ac9c8646069070e336165,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_mockup_of_an_article_page_a_full_page.png,2045194,ef72e09d59a53221aa78aae07c204e665f6c8fcb9dfa85b9b32a621b7cbbde77,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_multi_panel_website_design_proposal_scr.png,2170209,ed345a53e626dea862aa9b26583e640f668eb58d7e8f18426e703681f14f846d,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_realistic_high_resolution_architectur.png,3335849,473e7a32f4efbf2ab5427ac04a6daa3b906e30c34981f2d5164036c599639eb4,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_screenshot_like_webpage_design_for_vian.png,2061437,73f7da0b02a6ab27dd4746916f51b21855aef436e0aaae54dda18e8e5231f209,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_ui_screenshot_of_a_portuguese_legal_web.png,1915463,549721d3b9866632743b29b686ef9cb19d2468d3f91083be1818c081a9b1c3c1,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_detailed_webpage_screenshot_professional_law_fi.png,1992619,c78044925bb7f78d92ee389961f396ebe3c28d40e8f37f384c366d5386d6137b,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_full_page_website_mockup_vertical_long_homepage.png,2064676,372f3c84466ca216a10a011546082afbf4ced15bd88f16f534cbf294e4c3e087,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_full_webpage_hero_and_sections_for_viannalegal.png,2055533,67bfbff04bfb07bac1895b9198f392ac48b29da64a820dbfee06301fd0cae6a3,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_full_webpage_homepage_mockup_for_viannalegal.png,2142964,2de684a72cbe59ec762936ef6c14218c111d5c9a81e4448c5fc70b1d4c40642d,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_high_quality_website_page_mockup_for_viannalegal.png,2049489,c797f949e8a1fc94c1e4898f45477d25addb837053aacd2006be8fb3a28b7f7e,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_polished_detailed_design_presentation_composite.png,2080692,fecabdb94c97a86ecec0a40803212c31e10470809b52a58877d94db5a754e0a4,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_polished_elegant_website_contact_page_mockup_fo.png,1864097,97beeb5f258dfb7d4fa15fb9f169d553c8c8f5839e8808f7d6f0cba87d0407ef,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_professional_warm_office_consultation_scene_cl.png,1870709,21d6fa922389985f71faa97672ac64c1c3d90e047ef0a88e1a90ef0d6bb03483,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_realistic_high_detail_architectural_street_scen.png,2977309,3a016aaf1af59a1bf3d80f096e27a5905a5ce2ae4b75d0a9b258dde14bd3de67,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_realistic_office_scene_a_well_lit_elegant_law.png,2078160,9b8ff86e27ea2539a8ff24a96b8f62dce4c2ef30240cee038f2a9576f8844861,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_realistic_well_lit_office_or_study_desk_scene_f.png,2226349,f9c0a62352646dcf31cbd4c776ce9a33835cea8405fd79695a14e9966c562c7e,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_scenic_mediterranean_portuguese_village_landscap.png,3265115,2d07b1530554a2cf5ab88fa31e695d0aea9082debaf87cf70f99a15f6c5136a9,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_screenshot_of_a_polished_website_quiz_page_for_v.png,1942312,13e3b63ec4e19658003e35c1bc5690003d1a1c6c20509e0a970823d49995fe53,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_sunlit_detailed_street_scene_in_an_old_european.png,3235321,c4357ebb9b4a2e506550c45c86d535f96005e02a6b94df1f8dba76b6e7e995ef,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_close_up_shallow_depth_of_field_still_lif.png,2403226,6ef3f1c7e26323a6d380878440ac2843119707381b3a43997efe9637a0606f7a,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_detailed_indoor_scene_a_close_up_view_of.png,2246329,7fa0cd3cd91b00a8c2dc00a910815d947fc9eef32ff7f02ac50ad36654e4fc85,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_indoor_family_scene_realistic_photo_wide.png,2223993,a95f1d711150d65179badc0ca20ef3bf52728d425ff5f2ae62df224aaad89fae,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_indoor_scene_in_a_cozy_living_room_showing.png,2421573,292e3c261cedbf4a911edf4a66591eb913f02c811d8b3725f2ca5839044bb04c,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_nostalgic_still_life_scene_a_close_up_tab.png,2613522,e9cce399122aa4c89d4f647dca83e1d5187054012644004e324d4741d5ea68f0,original gerado (arquivo histórico),arquivo histórico; não publicar
+arquivo-historico/originais-gerados/a_warm_outdoor_family_gathering_scene_a_sunlit_pa.png,2354132,3383471c6a4d921603d1a042602ca13902ad6200b3591e689acfef74ae9520ae,original gerado (arquivo histórico),arquivo histórico; não publicar
