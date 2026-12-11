@@ -11,3 +11,4 @@ quantos-pedidos-nacionalidade-pendentes-irn 5dd974d
 cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige 35cdf8b
 trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade 2111845+
 regulamentacao-da-lei-da-nacionalidade-1-2026 0300c53+
+readquirir-nacionalidade-portuguesa-perda defc694
