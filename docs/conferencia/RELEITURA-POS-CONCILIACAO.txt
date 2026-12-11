@@ -23,3 +23,4 @@ divergencias-de-nome-na-cidadania-portuguesa f2b5d60
 cidadania-portuguesa-para-quem-mora-em-portugal ac5ec5f+
 cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento 5996dc7
 cidadania-portuguesa-para-filhos-de-pais-separados 15cd474
+cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa 0b02d99
