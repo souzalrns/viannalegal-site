@@ -54,3 +54,18 @@ O servidor antigo `www2.gov.pt` devolve 404 nos serviços testados (transcriçã
 7. Depois do merge do PR #216: reapontar `ONDA-11-REVISTOS.txt` para o commit do squash e correr `verificar-revisoes.sh origin/main`.
 8. Opcional: Deliberação DGES n.º 1068/2019 no artigo de estudar na UE.
 9. mudar-para-portugal: Portal das Matrículas, Finanças, Segurança Social, Justiça (Cartão de Cidadão) e Portal das Comunidades sem conteúdo lido (existência não provada pelas ferramentas).
+
+## Plano para a leitura total (registado em 11/12/2026)
+
+Ordem dos 6 artigos por ler, um de cada vez (leitura integral, cada referência, prazo, valor e ligação conferidos contra fonte oficial; texto só muda com fonte):
+
+1. `passaporte-portugues-como-solicitar-apos-aprovacao-da-cidadania`
+2. `primeiro-cartao-de-cidadao-portugues-brasil-portugal`
+3. `sns-portugal-cartao-europeu-seguro-doenca`
+4. `pesquisa-genealogica-em-portugal`
+5. `trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade`
+6. `viver-trabalhar-uniao-europeia-cidadao-portugues`
+
+Depois: fechar as pendências 1 a 6, 8 e 9 da lista acima; fundir o PR #216 (autorizado); apontar `ONDA-11-REVISTOS.txt` para o commit de fusão e correr `sh docs/conferencia/verificar-revisoes.sh origin/main`, relendo só os ALTERADOS (pendência 7).
+
+Critério de fecho: 23 de 23 lidos, pendências fechadas ou declaradas como limite de fonte, verificação final sem ALTERADOS por reler.
