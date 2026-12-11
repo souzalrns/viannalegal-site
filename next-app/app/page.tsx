@@ -181,7 +181,7 @@ export default function HomePage() {
               <h2 id="historia-titulo">A cidadania é também uma história de família.</h2>
               <p>Recuperar a nacionalidade portuguesa é preservar origens, reforçar laços e abrir novas oportunidades para as próximas gerações.</p>
               <div className="home-story-links">
-                <a href="/quem-somos">Conheça a nossa abordagem <span aria-hidden="true">→</span></a>
+                <a href="/blog/como-tirar-cidadania-portuguesa">Ler o guia de cidadania portuguesa <span aria-hidden="true">→</span></a>
               </div>
             </div>
           </div>
