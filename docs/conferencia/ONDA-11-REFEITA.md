@@ -74,4 +74,4 @@ Depois: fechar as pendências 1 a 6, 8 e 9 da lista acima; fundir o PR #216 (aut
 
 Critério de fecho: 23 de 23 lidos, pendências fechadas ou declaradas como limite de fonte, verificação final sem ALTERADOS por reler.
 
-9. Pendência (11/12/2026): ligação DigitArq `digitarq.arquivos.pt/help` do artigo pesquisa-genealogica-em-portugal por abrir; abrir antes do fecho.
+- Pendência adicional (11/12/2026): ligação DigitArq `digitarq.arquivos.pt/help` do artigo pesquisa-genealogica-em-portugal por abrir; abrir antes do fecho.
