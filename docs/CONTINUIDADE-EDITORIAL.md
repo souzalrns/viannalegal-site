@@ -193,7 +193,7 @@ Cobertura de C10 confirmada em H8. C11 e O9 validados em H12, incluindo o exempl
 
 ## Próximo bloco exato
 
-Fechar **C7 e O1** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7 e O1 partilham a rota de Macau e Goa. Há um [rascunho](planejamento/rascunhos/C7-O1-MACAU-GOA.md). Confirmar a legislação histórica por território antes de enviar o lote conjunto. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
+Fechar **C7 e O1** no [mapa das 34 intenções](planejamento/CONCILIACAO-34-INTENCOES.md), aproveitando as rotas de Macau e Goa, busca de certidões e divergências de nome. C7 e O1 partilham a rota de Macau e Goa. Há um [rascunho](planejamento/rascunhos/C7-O1-MACAU-GOA.md). Confirmar a legislação histórica por território antes de enviar o lote conjunto. O Arquivo de Macau e o portal Goa Online foram consultados. O Diário da República devolveu uma página sem o texto do Decreto-Lei n.º 308-A/75. Em paralelo, N3 ganhou um roteiro de pesquisa por cédula, nome e conselho regional, a partir da pesquisa oficial da Ordem dos Advogados. Cotejar esse roteiro com N1 antes de fechar. Depois seguir com N1–N6 presentes no mapa e os restantes códigos. M7 continua com rascunho e depende de confirmação da fonte oficial sobre ARI. M10 e M11 seguem na fila das páginas candidatas.
 
 ### Fontes e pendências jurídicas
 
