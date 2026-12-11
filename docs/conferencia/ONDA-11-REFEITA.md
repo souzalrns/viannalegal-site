@@ -90,3 +90,7 @@ Critério de fecho: 23 de 23 lidos, pendências fechadas ou declaradas como limi
 ## Conciliação com o main (11/12/2026)
 
 O main recebeu entretanto reescritas paralelas (PR #212, #215, #219) de três artigos: `cidadania-portuguesa-mitos-e-verdades`, `cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa`, `como-escolher-um-advogado-de-cidadania-portuguesa`. Na fusão ficou a versão do main nos três, com estas correções com fonte: ligação da Lei 174/99 no DR trocada para a verificada (`lei/174-1999-558204`); removida a ligação `ddn.dgrdn.gov.pt` (não verificável); no artigo do advogado mantida a frase com a deliberação do IRN de 20/05/2026 (RERN sem taxa de urgência). Estes três artigos contam como ALTERADOS e têm de ser relidos na verificação final.
+
+## Verificação final (11/12/2026, após fusão do PR #216)
+
+Os 5 artigos ALTERADOS (bisnetos, transcrever-casamento, onde-pedir, estudar-na-ue, o-que-fazer-apos) foram relidos nos diffs contra o commit revisto: ligações eportugal→gov.pt (minhas) e texto novo do main (maior acompanhado, residência noutro país, subsistência art. 6.º n.º 1 i), conferida em docs/fontes). Registo reapontado para c0f589e46927e7eb371d0a35ad52e5d740def2f6. Resultado: 0 ALTERADOS por reler. Limite de fonte mantido: 19 ligações do DR por abrir num navegador (Chrome indisponível).
