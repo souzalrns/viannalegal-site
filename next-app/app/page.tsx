@@ -118,7 +118,6 @@ export default function HomePage() {
           </div>
           <figure className="hero-photo">
             <picture>
-              <source srcSet="/kathia-vianna.webp" type="image/webp" />
               <img
                 src="/kathia-vianna.jpg"
                 alt="Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal"

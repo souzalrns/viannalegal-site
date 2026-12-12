@@ -25,7 +25,7 @@ export default function ContatoPage() {
       >
         <ul className="contact-hero-points" aria-label="Canais e atendimento">
           <li><Icon name="consulta" /><a className="icon-copy" href="#formulario-contacto"><strong>Avaliação do seu caso</strong><small>Conte a sua situação no formulário</small></a></li>
-          <li><Icon name="seguranca" /><a className="icon-copy" href="/quem-somos"><strong>Kathia Vianna</strong><small>Ordem dos Advogados · n.º 56666p</small></a></li>
+          <li><img className="contact-portrait" src="/kathia-vianna.webp" width={52} height={52} alt="" /><a className="icon-copy" href="/quem-somos"><strong>Kathia Vianna</strong><small>Ordem dos Advogados · n.º 56666p</small></a></li>
           <li><Icon name="contacto" /><a className="icon-copy" href="#whatsapp-contacto"><strong>Atendimento por WhatsApp</strong><small>Consulte o número e o horário</small></a></li>
         </ul>
       </PageHero>

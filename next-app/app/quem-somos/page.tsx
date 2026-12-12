@@ -21,7 +21,6 @@ export default function QuemSomosPage() {
         <div className="container-width page-hero-inner profile-head">
           <figure className="profile-photo">
             <picture>
-              <source srcSet="/kathia-vianna.webp" type="image/webp" />
               <img
                 src="/kathia-vianna.jpg"
                 alt="Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal"

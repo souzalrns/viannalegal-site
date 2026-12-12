@@ -605,7 +605,8 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .brand-name small { letter-spacing: .3em; }
 .hero-mockup::before { background: none; }
 .hero-mockup .hero-photo img {
-    clip-path: polygon(18% 100%, 16% 93%, 15% 80%, 15% 63%, 15% 55%, 16% 52%, 19% 50%, 27% 48%, 29% 47%, 28% 42%, 26% 36%, 26% 29%, 28% 23%, 30% 18%, 33% 12%, 37% 7%, 42% 4%, 49% 3%, 54% 3%, 58% 5%, 60% 8%, 62% 13%, 64% 19%, 64% 24%, 65% 30%, 66% 36%, 67% 43%, 67% 52%, 73% 54%, 78% 57%, 80% 65%, 83% 72%, 85% 78%, 89% 84%, 92% 91%, 95% 100%);
+  mask: url("/design/retrato-contorno.svg") center / 100% 100% no-repeat;
+  filter: contrast(1.035) saturate(.95);
 }
 .hero-mockup .hero-title { font-size: clamp(2.45rem, 3.9vw, 4.6rem); }
 .hero-mockup .hero-trust { margin: 0; padding-block: 1rem; }
@@ -620,7 +621,6 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .hero-mockup .hero-photo { justify-self: start; align-self: end; max-width: 32rem; position: relative; margin-left: -1rem; }
   .hero-mockup .hero-photo img {
     border-radius: 0;
-
   }
   .hero-mockup .hero-photo figcaption { position: absolute; right: -1rem; bottom: 1.2rem; max-width: 14rem; transform: translateX(25%); padding: .5rem .75rem; border-top: 1px solid var(--gold); background: var(--brand); }
   .hero-mockup .hero-trust { max-width: 42rem; margin-bottom: 1.5rem; }
@@ -857,8 +857,10 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
     width: clamp(8rem,14vw,14rem);
     padding: .4rem;
     transform: translateX(1%);
-    background: #102f26d9;
-    border: 0;
+    background: #102f26ed;
+    border-top: 1px solid var(--gold);
+    padding: .65rem .85rem;
+    line-height: 1.45;
   }
 }
 @media (min-width: 1280px) {
@@ -1082,7 +1084,7 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 
 @media (min-width: 900px) {
   .profile-hero .profile-head { max-width: var(--container); grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.4rem, 4vw, 4rem); }
-  .profile-hero .profile-photo img { height: min(36vw, 30rem); object-position: center 26%; }
+  .profile-hero .profile-photo img { height: min(36vw, 30rem); object-position: center 4%; }
   .profile-hero .profile-head > div { padding-block: 1.35rem; }
   .profile-timeline { padding-block: clamp(1.4rem, 3vw, 2.6rem); }
   .profile-timeline-grid { align-items: start; }
@@ -1360,4 +1362,24 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 @media (max-width: 459px) {
   .cost-nav { grid-template-columns: minmax(0,1fr); }
   .cost-nav a { padding-block: .25rem; }
+}
+
+.contact-portrait {
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  flex: none;
+}
+.contact-hero-points li:has(.contact-portrait) { align-items: center; }
+.contact-hero-points li > svg { width: 52px; padding-inline: 9px; }
+.contact-hero-points a { text-decoration: none; }
+.contact-hero-points a:is(:hover,:focus-visible) strong { text-decoration: underline; }
+@media (min-width: 600px) and (max-width: 899px) {
+  .contact-hero-points li:has(.contact-portrait) { align-items: start; }
+  .contact-hero-points li > svg { height: 52px; }
+}
+@media (max-width: 639px) {
+  .hero-mockup .hero-photo { background-size: 100% 100%, auto 100%; }
+  .hero-mockup .hero-photo figcaption strong { font-size: clamp(1.05rem,5vw,1.35rem); }
+  .hero-mockup .hero-photo figcaption { font-size: .85rem; }
 }
