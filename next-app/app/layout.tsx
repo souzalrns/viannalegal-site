@@ -8,6 +8,7 @@ import { CookieConsent } from "@/components/cookie-consent";
 import "@fontsource-variable/playfair-display";
 import "@fontsource-variable/inter";
 import "./globals.css";
+import "./editorial.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
