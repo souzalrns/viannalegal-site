@@ -102,3 +102,18 @@
     border-radius: .4rem;
   }
 }
+
+.resultado strong {
+  font: 700 clamp(1.65rem, 3vw, 2.5rem)/1.2 var(--font-display);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.campos input:focus-visible, .campos select:focus-visible {
+  outline: 2px solid var(--gold-ink);
+  outline-offset: 2px;
+}
+@media (max-width: 719px) {
+  .campos { gap: .75rem; }
+  .campos label { min-width: 0; }
+  .resultado { padding: 1rem; }
+}

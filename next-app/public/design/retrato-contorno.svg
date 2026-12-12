@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 873">
+  <!-- Contorno da fotografia original. A suavização aplica-se só à silhueta. -->
+  <defs>
+    <filter id="edge"><feGaussianBlur stdDeviation="1.8"/></filter>
+  </defs>
+  <path fill="white" filter="url(#edge)" d="M151 881
+    C140 820 120 783 127 742 Q115 720 125 655
+    Q112 630 125 602 L126 505 Q123 457 153 443
+    L197 432 239 409 Q202 364 210 310
+    C202 265 232 203 248 153 Q277 80 311 60
+    Q356 24 390 28 Q447 33 464 81
+    C509 147 511 181 509 238
+    C504 277 534 340 536 455 L594 476
+    Q610 482 619 524 Q631 534 635 560
+    Q652 579 653 606 L670 636 Q677 636 679 668
+    Q694 667 695 692 L697 714 Q728 756 729 781
+    Q750 775 746 803 L746 827 Q757 851 757 881Z"/>
+</svg>

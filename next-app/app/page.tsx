@@ -118,7 +118,6 @@ export default function HomePage() {
           </div>
           <figure className="hero-photo">
             <picture>
-              <source srcSet="/kathia-vianna.webp" type="image/webp" />
               <img
                 src="/kathia-vianna.jpg"
                 alt="Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal"
@@ -249,7 +248,8 @@ export default function HomePage() {
 
       <CtaBand whatsapp={whatsappUrl()} home />
 
-      <div className="home-prose">
+      <details className="home-prose">
+          <summary>Saiba mais</summary>
           <div className="home-editorial-notes">
             <p>Atualizado com a Lei Orgânica 1/2026</p>
             <p>Cidadania Portuguesa — a herança que nenhum inventário divide.</p>
@@ -263,7 +263,7 @@ export default function HomePage() {
             ))}
           </ul>
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
-      </div>
+      </details>
 
       </main>
     </>

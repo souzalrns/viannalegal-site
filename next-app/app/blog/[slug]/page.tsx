@@ -1,3 +1,4 @@
+import { ArticleIndex } from "@/components/article-index";
 import { libraryTopics } from "@/content/library-topics";
 import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
@@ -107,7 +108,7 @@ export default async function BlogPostPage({ params }: Props) {
       <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
+        Por {content.author === "Kathia Vianna" ? <a className="byline-profile" href="/quem-somos">{content.author}</a> : content.author ?? "ViannaLegal"} · Atualizado em{" "}
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
@@ -117,7 +118,7 @@ export default async function BlogPostPage({ params }: Props) {
       <div className="answer-block">{content.answerBlock}</div>
 
       {headings.length >= 3 && (
-        <details className="article-index">
+        <ArticleIndex>
           <summary>Índice do artigo</summary>
           <nav aria-label="Índice do artigo">
             <ol>
@@ -126,7 +127,7 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </ol>
           </nav>
-        </details>
+        </ArticleIndex>
       )}
       <article dangerouslySetInnerHTML={{ __html: articleHtml }} />
 

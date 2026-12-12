@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { SITE_URL } from "@/lib/seo";
-import { WhatsAppButton } from "@/components/whatsapp-button";
 import { CookieConsent } from "@/components/cookie-consent";
 import "@fontsource-variable/playfair-display";
 import "@fontsource-variable/inter";
@@ -26,7 +25,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div id="conteudo" tabIndex={-1}>{children}</div>
         <CtaBand whatsapp={whatsappUrl()} />
         <SiteFooter />
-        <WhatsAppButton />
         <CookieConsent />
       </body>
     </html>
