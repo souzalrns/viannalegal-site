@@ -31,3 +31,9 @@ Validação contra a V4 anterior com 157 ficheiros de conteúdo e lógica verifi
 - da4ea16 apresenta a versão tratada do print exclusivamente em /quem-somos quando VERCEL_ENV é preview. A legenda identifica o tratamento por IA. Há diferenças no sorriso, no cabelo e nas mãos. A imagem serve para avaliar o enquadramento. Antes de promover o trabalho, substituir o estudo por uma fotografia original ou retirar este commit. O build de produção foi verificado com a fotografia real anterior.
 - 68f0e72 liga o nome da autora ao perfil, inclui o guia principal nas buscas e permite refinar ou limpar a pesquisa na lista. O histórico do navegador guarda o termo na entrada da biblioteca para o regresso após abrir um resultado. A ordenação dá prioridade a palavras inteiras no título durante a pesquisa.
 - Conferidos em 390 e 1440 px os percursos artigo → perfil e pesquisa por “guia completo” → leitura → voltar → refinar para “netos” → limpar. As provas e o relatório de validação acompanham a entrega. O PR continua em rascunho e não altera main.
+
+## Fecho autorizado em 12/12/2026
+
+A instrução de manter o rascunho foi substituída pela aprovação expressa do squash na main de trabalho. Base f48a9cd, com #226 e #227. Não promover nem mudar DNS. Antes da publicação, substituir a imagem provisória do perfil pela fotografia original aprovada e retirar o estudo e a legenda. A versão de produção mantém a fotografia real anterior.
+
+A única diferença em content e lib é o bloco de registos antigos autorizado em documentos.mdx. Verificador aprovado, TypeScript e builds de prévia e produção concluídos. Comparação de 157 HTML com a base, FAQ de 123 páginas (449 pares), testes de navegação, 105 combinações de página e largura, 14 verificações axe e WebKit. Confirmado o CTA em 390 × 844 inclusive com o aviso de cookies aberto. Capturas e provas na entrega ao proprietário.
