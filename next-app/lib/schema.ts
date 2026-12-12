@@ -39,10 +39,6 @@ export function personSchema() {
     worksFor: { "@type": "Organization", name: "ViannaLegal" },
     memberOf: { "@type": "Organization", name: "Ordem dos Advogados de Portugal" },
     identifier: "OA n.º 56666p",
-    alumniOf: [
-      { "@type": "CollegeOrUniversity", name: "Universidade de Lisboa" },
-      { "@type": "CollegeOrUniversity", name: "Universidade Portucalense" },
-    ],
     knowsAbout: "Direito da Nacionalidade Portuguesa",
     url: `${SITE_URL}/quem-somos`,
   };

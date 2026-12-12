@@ -1,0 +1,16 @@
+# Leitura integral das 8 páginas fixas (next-app/content/*.mdx). Formato: página <commit lido/finalizado>. Cada uma lida na íntegra, uma a uma, com fontes.
+# Base: 735bea9. Páginas alteradas: documentos e quem-somos (commit 8e97c32, que também limpa o JSON-LD em lib/schema.ts). As restantes: sem alteração.
+home 735bea9
+cidadania-portuguesa 735bea9
+quanto-custa 735bea9
+prazos-e-acompanhamento 735bea9
+quem-mora-no-brasil 735bea9
+politica-privacidade 735bea9
+documentos 8e97c32
+quem-somos 8e97c32
+# nota documentos: removida a secção de paleografia e as menções a paleografia no título/descrição (contrariavam a decisão de 30/11/2026, dúvida 55, «sem paleografia ou arquivos sem fonte»).
+# nota quem-somos: removidas «Licenciada pela Universidade de Lisboa / Pós-graduação Portucalense» (sem fonte no repositório) e o alumniOf do JSON-LD. Repor só com confirmação da Kathia.
+# nota quanto-custa: conferidos RERN 2.1.1, 2.2.1, 2.2.2, 3.1, 3.4 h), 4.2, 2.4; MG (Portaria 8.664/CGJ/2025 + ISSQN Betim = R$186,15), AM (Lei 8.212/2026), CE (Portaria 2.982/2025), PB (Lei 14.343/2026), AL (Lei 9.778/2025), SP (Lei 11.331/2002; tabela 2026), BA (tabela 2026, vigência 01/01/2026), RO (Lei 2.936/2012, cód. 204 c), RR (Provimento 5 de 28/01/2026, vigência 01/02/2026); CNJ Res. 228/2016 art. 18 e Provimento 149/2023 art. 14; BCB VET. RJ (R$156,92): conferido em 05/12 (dúvida 102); PDF do TJRJ não reaberto hoje.
+# nota prazos-e-acompanhamento: tabela = compilação de outubro 2026 (prazos-data.ts). A página externa Cidadania e Visto já mostra +1 mês em alguns campos do Porto (inscrição de maiores 8, netos 37, naturalização 34); sem quadro primário não se altera. Texto da página já diz que atualização posterior não é quadro oficial. LO 1/2026 arts. 7.º/8.º, Regulamento art. 41.º, consulta de estado (fases «Submetido», exceções, gratuita, Linha Registos) conferidos.
+# nota quem-mora-no-brasil: LN arts. 6.º, 15.º, 17.º, Regulamento art. 31.º, Portaria 344/2023 art. 3.º n.os 4-5, reforma da rede consular (17/10/2025), páginas Justiça (netos, filhos, correio) conferidos. NÃO abertos por manutenção/permissão: IRN «Organizar o casamento» e notícia IRN (portal em manutenção 503 a 11-12/12), autenticacao.gov.pt (sem aprovação), DL 51/2021 (não aberto).
+# nota politica-privacidade: Web3Forms, GA4 só após «Aceitar», WhatsApp +351 913 134 260 e botão «Preferências de cookies» conferidos no código. Prazos de conservação (12 meses; 10 anos) são decisão do escritório, não conferidos em norma.
