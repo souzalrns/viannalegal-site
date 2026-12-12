@@ -249,7 +249,7 @@ export function QuizApp() {
                           href="https://wa.me/351913134260?text=Ol%C3%A1%20Kathia%2C%20fiz%20o%20quiz%20no%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso."
                           target="_blank"
                           rel="noopener noreferrer"
-                          style={{ background: "#25D366", color: "#fff", fontWeight: 700, padding: "0.75rem", borderRadius: "0.75rem", textAlign: "center", textDecoration: "none" }}
+                          style={{ background: "var(--gold)", color: "var(--brand)", fontWeight: 700, padding: "0.75rem", borderRadius: "0.75rem", textAlign: "center", textDecoration: "none" }}
                         >
                           Falar no WhatsApp
                         </a>
@@ -258,6 +258,7 @@ export function QuizApp() {
                       <form onSubmit={handleLead} style={{ display: "flex", flexDirection: "column", gap: "0.6rem" }}>
                         <input
                           type="text"
+                          aria-label="Seu nome"
                           placeholder="Seu nome"
                           required
                           maxLength={100}
@@ -267,6 +268,7 @@ export function QuizApp() {
                         />
                         <input
                           type="email"
+                          aria-label="Seu e-mail"
                           placeholder="Seu e-mail"
                           required
                           maxLength={200}
@@ -276,6 +278,7 @@ export function QuizApp() {
                         />
                         <input
                           type="tel"
+                          aria-label="WhatsApp (opcional)"
                           placeholder="WhatsApp (opcional)"
                           maxLength={20}
                           value={leadData.whatsapp}
