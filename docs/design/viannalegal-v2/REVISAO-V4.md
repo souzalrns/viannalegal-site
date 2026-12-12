@@ -17,3 +17,11 @@ Foram revistos os 11 materiais de referência V2 e comparadas capturas de 15 pá
 Build Next de produção concluído, com avisos de Fast Refresh e de múltiplos lockfiles. Na primeira ronda, 105 combinações de página e largura em Chromium, 7 percursos WebKit com perfil iPhone 13, 12 verificações axe e comparação de 157 HTML, sem divergências protegidas. O envio do formulário foi simulado.
 
 Os resultados da repetição após os ajustes, o endereço do preview e quaisquer limitações ficam no corpo do PR. A entrega inclui os pares completos em antes/ e depois/ e os relatórios em testes/. A próxima ação é rever os pares, em especial o retrato e a ordem do quiz no telemóvel. Não publicar nem integrar automaticamente.
+
+## Refinamentos a partir de 5e21d8b
+
+- ab34ffb usa o JPEG original da Kathia no perfil e na abertura. O contorno SVG acompanha a fotografia de 800 × 873. Se mudar a fotografia, substituir ou remover a máscara. O contacto utiliza a versão WebP original em dimensão reduzida.
+- 356bab4 acrescenta o índice lateral em ecrãs largos, a barra de progresso em navegadores com suporte a scroll timeline e atalhos de navegação depois do resultado. O índice continua a usar details e ligações HTML sem JavaScript.
+- cbc3c8d melhora o contraste do botão de WhatsApp, a identificação dos campos do quiz e os alinhamentos.
+
+Validação contra a V4 anterior com 157 ficheiros de conteúdo e lógica verificados por SHA-256 e 157 páginas HTML sem divergência no conteúdo protegido. Os títulos e descrições dos 22 resultados foram comparados com os dados do quiz em Chromium a 320 px. Build e TypeScript concluídos. A revisão não altera os textos jurídicos nem cria outra identidade ou pose fotográfica. Capturas completas, comparação e relatórios entregues no chat. Próximo passo após a revisão do proprietário é escolher os blocos a conservar e validar contra a versão editorial que for usada na integração. Manter o PR #225 em rascunho.
