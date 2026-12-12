@@ -421,7 +421,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .cookie-actions button { min-height: 44px; border-radius: var(--radius); border: 1.5px solid var(--brand-2); background: #fff; color: var(--brand-2); font: 600 0.875rem var(--font-body); cursor: pointer; }
 .cookie-actions button:last-child { background: var(--brand-2); color: #fff; }
 .cookie-prefs { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
-@media (max-width: 640px) { .cookie-card { left: 10px; right: 72px; bottom: calc(10px + var(--safe-b)); max-width: none; } }
+@media (max-width: 640px) { .cookie-card { left: 10px; right: 10px; bottom: calc(10px + var(--safe-b)); max-width: none; } }
 
 /* ===== 12. Telemóvel ===== */
 @media (max-width: 767px) {
@@ -969,7 +969,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .home-resource-link { display: inline-block; margin-top: .55rem; font-size: clamp(.86rem, .99vw, .95rem); font-weight: 700; color: #79500f; }
 .home .home-prose {
   max-width: none;
-  padding-block: clamp(1.5rem, 3vw, 3rem);
+  padding-block: .5rem;
 }
 .home-resource-summaries { display: grid; gap: .55rem; font-size: .92rem; color: var(--ink-soft); }
 .home .home-prose > * { max-width: var(--reading); margin-inline: auto; }
@@ -1534,3 +1534,26 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 }
 .refine-search button { background: var(--brand-2); color: var(--paper); cursor: pointer; }
 .refine-search span { grid-column: 1/-1; color: var(--ink-soft); font-size: .925rem; }
+
+.home-prose summary {
+  cursor: pointer;
+  text-align: center;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--brand-2);
+  padding-block: .8rem;
+}
+.home-prose summary::marker { color: var(--gold-ink); }
+.home-prose[open] summary { margin-bottom: 1.15rem; border-bottom: 1px solid var(--border); }
+.home-prose[open] { padding-bottom: 2rem; }
+@media print {
+  .home-prose::details-content { content-visibility: visible; }
+}
+@media (max-width: 639px) {
+  .profile-hero .profile-head { gap: 1rem; padding-top: 1rem; }
+  .profile-hero .portrait-study { width: min(52vw, 13rem); }
+  .profile-head > div { display: flex; flex-direction: column; }
+  .profile-head .answer-block { order: 1; margin: 1.25rem 0 0; }
+  .profile-head .hero-ctas .btn { padding-inline: .25rem; }
+  .profile-head h1 { margin-bottom: 1.1rem; }
+}

@@ -119,11 +119,10 @@ export function CtaBand({ whatsapp, home = false }: { whatsapp: string; home?: b
 }
 
 const MARCOS = [
-  { ano: "2004", titulo: "Início da carreira no Brasil" },
+  { ano: "2002", titulo: "Inscrição na OAB (Brasil)" },
   {
     ano: "2017",
-    titulo: "Inscrição na Ordem dos Advogados de Portugal",
-    detalhe: "OA n.º 56666p, com atuação presencial nas Conservatórias e Tribunais portugueses.",
+    titulo: "Inscrição na Ordem dos Advogados de Portugal (OA n.º 56666p)",
   },
   {
     ano: "Hoje",
