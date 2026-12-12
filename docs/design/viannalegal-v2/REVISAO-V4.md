@@ -25,3 +25,9 @@ Os resultados da repetição após os ajustes, o endereço do preview e quaisque
 - cbc3c8d melhora o contraste do botão de WhatsApp, a identificação dos campos do quiz e os alinhamentos.
 
 Validação contra a V4 anterior com 157 ficheiros de conteúdo e lógica verificados por SHA-256 e 157 páginas HTML sem divergência no conteúdo protegido. Os títulos e descrições dos 22 resultados foram comparados com os dados do quiz em Chromium a 320 px. Build e TypeScript concluídos. A revisão não altera os textos jurídicos nem cria outra identidade ou pose fotográfica. Capturas completas, comparação e relatórios entregues no chat. Próximo passo após a revisão do proprietário é escolher os blocos a conservar e validar contra a versão editorial que for usada na integração. Manter o PR #225 em rascunho.
+
+## Retrato provisório e biblioteca
+
+- da4ea16 apresenta a versão tratada do print exclusivamente em /quem-somos quando VERCEL_ENV é preview. A legenda identifica o tratamento por IA. Há diferenças no sorriso, no cabelo e nas mãos. A imagem serve para avaliar o enquadramento. Antes de promover o trabalho, substituir o estudo por uma fotografia original ou retirar este commit. O build de produção foi verificado com a fotografia real anterior.
+- 68f0e72 liga o nome da autora ao perfil, inclui o guia principal nas buscas e permite refinar ou limpar a pesquisa na lista. O histórico do navegador guarda o termo na entrada da biblioteca para o regresso após abrir um resultado. A ordenação dá prioridade a palavras inteiras no título durante a pesquisa.
+- Conferidos em 390 e 1440 px os percursos artigo → perfil e pesquisa por “guia completo” → leitura → voltar → refinar para “netos” → limpar. As provas e o relatório de validação acompanham a entrega. O PR continua em rascunho e não altera main.
