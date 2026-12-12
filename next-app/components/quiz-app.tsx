@@ -124,6 +124,7 @@ export function QuizApp() {
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem", marginTop: "1rem" }}>
             {currentNode.options.map((opt, i) => (
               <button key={i} onClick={() => goTo(opt.next)} className="quiz-option-button">
+                {currentKey === "q1" && <Icon name={opt.next === "q_descendencia" ? "descendencia" : "residencia"} size={32} />}
                 <span className="quiz-emoji" aria-hidden="true">{opt.icon}</span>
                 {opt.label}
               </button>
