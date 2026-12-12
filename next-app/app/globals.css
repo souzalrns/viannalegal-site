@@ -1300,3 +1300,53 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   .page-hero-media::after { background: linear-gradient(90deg,var(--brand),#0f2d23a8 50%,transparent); }
   .page-hero:not(.profile-hero) .page-hero-inner > :is(h1,.answer-block) { max-width: 55vw; }
 }
+
+/* Ferramentas e contacto */
+.quiz-panel .quiz-option-button:is(:focus-visible,:hover) {
+  background: #e6ede7;
+  border-color: var(--brand-2);
+}
+.quiz-panel .quiz-option-button:is(:focus-visible,:hover)::before {
+  background: var(--brand-2);
+  box-shadow: inset 0 0 0 3px var(--paper);
+  border-color: var(--brand-2);
+}
+.quiz-panel .quiz-option-button { padding-block: 1.1rem; }
+.quiz-panel .quiz-card h2 { text-wrap: balance; }
+.contact-panel form > div:has(#contact-phone) { grid-column: 1 / -1; }
+.contact-panel [aria-invalid=true] { border-color: #9c342b; background: #fff8f6; }
+.cost-nav a { min-height: 44px; text-decoration: none; }
+.cost-nav a:is(:hover,:focus-visible) { text-decoration: underline; }
+@media (max-width: 899px) {
+  .quiz-layout { gap: 1rem; padding-block: 1.15rem; }
+  .quiz-layout .page-hero, .quiz-layout .page-hero-inner { display: contents; }
+  .quiz-layout .page-hero-inner > :is(nav,p,h1,.answer-block) { margin: 0; }
+  .quiz-layout .quiz-hero-points { order: 1; margin: .5rem 0; color: var(--ivory); }
+  .quiz-layout .quiz-card { padding: .25rem 0; }
+  .quiz-layout .quiz-option-button { font-size: 1rem; padding: .85rem .65rem; }
+  .quiz-layout .quiz-option-button::after { padding: 0; }
+  .quiz-layout .quiz-progress-row { margin-bottom: .6rem; }
+  .quiz-layout .quiz-progress { min-width: 0; }
+  .contact-layout { padding-top: 0; }
+  .contact-layout > .page-hero { margin-inline: calc(-1 * var(--gutter)); border-radius: 0; }
+  .contact-panel { padding: 1.15rem; }
+  .cost-nav { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .cost-nav h2 { grid-column: 1/-1; }
+  .cost-nav a { font-size: .86rem; padding: .45rem; overflow-wrap: anywhere; }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  .quiz-hero-points, .contact-hero-points { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .quiz-layout .quiz-hero-points li, .contact-layout .contact-hero-points li { flex-direction: column; }
+}
+@media (min-width: 900px) {
+  .quiz-layout .page-hero-inner {
+    background: linear-gradient(var(--brand) calc(100% - 10rem),transparent);
+  }
+  .quiz-layout .quiz-panel { align-self: start; min-height: 0; }
+  .quiz-panel .quiz-card { padding: clamp(1rem, 2.4vw, 2.5rem) 1rem; }
+  .quiz-panel .quiz-card h2 { font-size: clamp(2rem, 3vw, 3rem); }
+  .contact-layout > .page-hero {
+    background-image: linear-gradient(90deg,var(--brand) 24%,#0f2d23df 52%,#0f2d2330),url("/design/mockup/contacto.webp");
+    background-size: cover;
+  }
+}
