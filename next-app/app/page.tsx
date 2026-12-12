@@ -1,3 +1,4 @@
+import { GuideThumbnail } from "@/components/guide-thumbnail";
 import type { Metadata } from "next";
 import { getPage, getBlogPost } from "@/lib/content";
 import { Icon, type IconName } from "@/components/icons";
@@ -234,7 +235,7 @@ export default function HomePage() {
             {RECURSOS.map(({ entry, title, image, action }) => (
               <li key={entry.routePath}>
                 <a className="resource-card" href={entry.routePath}>
-                  <img src={`/design/mockup/${image}.webp`} alt="" width={128} height={92} loading="lazy" />
+                  <GuideThumbnail image={image} width={128} height={92} />
                   <div className="resource-card-body">
                     <h3>{title}</h3>
                     <span className="home-resource-link">{action} <span aria-hidden="true">→</span></span>

@@ -1,3 +1,4 @@
+import { GuideThumbnail } from "@/components/guide-thumbnail";
 import { Icon, type IconName } from "@/components/icons";
 import type { Metadata } from "next";
 import { libraryTopics } from "@/content/library-topics";
@@ -76,7 +77,7 @@ export default function BlogIndexPage() {
           <ul>
             {featured.map(({ href, label, image }) => (
               <li key={href}><a href={href}>
-                <img src={`/design/mockup/${image}.webp`} alt="" loading="lazy" />
+                <GuideThumbnail image={image} />
                 <strong>{label}</strong>
               </a></li>
             ))}
