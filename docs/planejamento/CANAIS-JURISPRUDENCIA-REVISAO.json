@@ -815,6 +815,27 @@
         "diferencial": "As cópias primárias desses quadros não foram confirmadas nesta consulta."
       },
       {
+        "id": "p9-1",
+        "pergunta": "O que é possível citar dos dados de pedidos por país?",
+        "secao_concorrente": "A aprovação é o começo, não o fim",
+        "origem": "corpo",
+        "comparacao": "Distingue o objeto da fiscalização preventiva do texto publicado.",
+        "estado": "validado",
+        "tipo": "direta",
+        "destino": "/blog/quantos-pedidos-nacionalidade-pendentes-irn",
+        "secao": "Que dados por país foram publicados?",
+        "resposta": "Brasil, Cabo Verde, Angola, Moldávia e Guiné-Bissau",
+        "condicao": "Antes de comparar esse quadro com a notícia de 2012",
+        "passo": "confirme a cobertura dos consulados e a definição de entrada",
+        "fonte": {
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_acq?geo=PT&citizen=BR&age=TOTAL&sex=T&unit=NR&time=2024",
+          "referencia": "Eurostat, migr_acq, confronto entre aquisição e entrada"
+        },
+        "resultado": "supera",
+        "ganho": "Identifica a ordem histórica e mostra o limite da comparação com os dados do Eurostat.",
+        "diferencial": "Publica a ordem das cinco nacionalidades, sem indicar quantos pedidos correspondem a cada uma."
+      },
+      {
         "id": "p3-q1",
         "pergunta": "Quais são seus direitos como cidadão português após a aprovação?",
         "secao_concorrente": "Quais são seus direitos como cidadão português após a aprovação?",
@@ -912,7 +933,8 @@
       "url_alternativa": "https://irn.justica.gov.pt/Noticias-do-IRN/Nacionalidade-IRN-recebeu-mais-de-1-5-milhoes-de-pedidos-em-5-anos",
       "comparacao_final": "O balanço oficial apresenta a série agregada. A Cidadania e Visto reúne quadros por conservatória. O guia distingue o saldo nacional dos períodos das tabelas e indica quais números vieram da fonte oficial, da imprensa e da compilação.",
       "ganhos": [
-        "p3-1"
+        "p3-1",
+        "p9-1"
       ]
     }
   }
