@@ -91,11 +91,12 @@ export default function BlogIndexPage() {
         </aside>
         }
         topics={libraryTopics.map(({ id, label }) => ({ id, label }))}
-        entries={posts.filter((post) => post.slug !== "como-tirar-cidadania-portuguesa").map((post) => ({
+        entries={posts.map((post) => ({
           href: post.routePath,
           title: post.h1,
           description: post.description,
           topic: topicsBySlug.get(post.slug),
+          featuredGuide: post.slug === "como-tirar-cidadania-portuguesa",
         }))}
       />
     </main>

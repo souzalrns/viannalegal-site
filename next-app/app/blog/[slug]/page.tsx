@@ -108,7 +108,7 @@ export default async function BlogPostPage({ params }: Props) {
       <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
+        Por {content.author === "Kathia Vianna" ? <a className="byline-profile" href="/quem-somos">{content.author}</a> : content.author ?? "ViannaLegal"} · Atualizado em{" "}
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
