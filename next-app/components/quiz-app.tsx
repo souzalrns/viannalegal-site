@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Icon } from "./icons";
 import { NODES } from "@/content/quiz-nodes-data";
 
 // Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
@@ -17,6 +18,15 @@ const colorMap: Record<string, string> = {
   yellow: "#d97706",
   orange: "#ea580c",
   red: "#dc2626",
+};
+
+// Atalhos de leitura após o resultado. Não participam na árvore de decisão.
+const readingLinks: Record<string, [string, string]> = {
+  result_filho_menor: ["filhos-menores", "Cidadania para Filhos Menores"],
+  result_filho_maior: ["filhos-maiores", "Cidadania para Filhos Maiores"],
+  result_neto_forte: ["netos", "Cidadania para Netos"],
+  result_conjuge_ok: ["conjuges", "Cidadania por Casamento"],
+  result_residencia_ok: ["residencia", "Nacionalidade por Residência"],
 };
 
 export function QuizApp() {
@@ -166,6 +176,7 @@ export function QuizApp() {
       {currentNode.kind === "result" &&
         (() => {
           const r = currentNode;
+          const service = readingLinks[currentKey];
           const validRelated = (r.relatedArticles ?? []).filter((a) => AVAILABLE_BLOG_SLUGS.has(a.slug));
           return (
             <div>
@@ -195,6 +206,17 @@ export function QuizApp() {
                 </div>
               )}
 
+              <nav className="quiz-resources" aria-label="Recursos relacionados">
+                <a href={service ? "/cidadania-portuguesa/" + service[0] : "/cidadania-portuguesa"}>
+                  <Icon name="biblioteca" size={24} />{service?.[1] ?? "Vias de nacionalidade"}
+                </a>
+                {r.docs.length > 0 && (
+                  <a href="/quanto-custa#calculadora-documentos">
+                    <Icon name="custos" size={24} />Calculadora de certidões e apostilas
+                  </a>
+                )}
+              </nav>
+
               {validRelated.length > 0 && (
                 <div className="quiz-card" style={{ marginTop: "1rem" }}>
                   <p style={{ fontWeight: 700, fontSize: "0.85rem", textTransform: "uppercase" }}>
@@ -211,7 +233,7 @@ export function QuizApp() {
               <div style={{ background: "#163c2c", color: "#fff", borderRadius: "1rem", padding: "1.5rem", marginTop: "1rem" }}>
                 {!sent ? (
                   <>
-                    <h3 style={{ marginTop: 0 }}>Quer uma avaliação do seu caso?</h3>
+                    <h3 style={{ marginTop: 0, color: "var(--paper)" }}>Quer uma avaliação do seu caso?</h3>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
                       A Kathia Vianna analisa pessoalmente o seu perfil e responde em até 24 horas.
                     </p>

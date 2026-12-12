@@ -1,3 +1,4 @@
+import { ArticleIndex } from "@/components/article-index";
 import { libraryTopics } from "@/content/library-topics";
 import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
@@ -117,7 +118,7 @@ export default async function BlogPostPage({ params }: Props) {
       <div className="answer-block">{content.answerBlock}</div>
 
       {headings.length >= 3 && (
-        <details className="article-index">
+        <ArticleIndex>
           <summary>Índice do artigo</summary>
           <nav aria-label="Índice do artigo">
             <ol>
@@ -126,7 +127,7 @@ export default async function BlogPostPage({ params }: Props) {
               ))}
             </ol>
           </nav>
-        </details>
+        </ArticleIndex>
       )}
       <article dangerouslySetInnerHTML={{ __html: articleHtml }} />
 
