@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { WhatsAppButton } from "./whatsapp-button";
 import { NAV_ITEMS, whatsappUrl } from "@/lib/site-config";
 
 const modalities = [
@@ -98,6 +99,7 @@ export function SiteHeader() {
           Avaliar o meu caso
         </a>
 
+        <WhatsAppButton />
         <button
           type="button"
           className="menu-toggle mobile-only"

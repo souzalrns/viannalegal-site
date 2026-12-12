@@ -388,9 +388,31 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .quiz-nav-button:disabled { opacity: 0.45; cursor: default; }
 
 /* ===== 11. Componentes flutuantes ===== */
-.whatsapp-float { position: fixed; right: 1rem; bottom: calc(1rem + var(--safe-b)); z-index: 60; width: 56px; height: 56px; border-radius: 50%; background: #1fa855; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28); transition: transform 0.2s; }
-.whatsapp-float:hover { transform: scale(1.06); color: #fff; }
-@media (max-width: 640px) { .whatsapp-float { width: 48px; height: 48px; right: 0.75rem; bottom: calc(0.75rem + var(--safe-b)); } .whatsapp-float svg { width: 24px; height: 24px; } }
+.whatsapp-float {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--ivory);
+  background: var(--brand-2);
+  border: 1px solid var(--gold);
+}
+.whatsapp-float:hover { color: white; background: var(--brand); }
+@media (max-width: 1279px) {
+  .nav-bar { gap: .6rem; }
+  .nav-bar .brand { margin-right: auto; }
+}
+@media (max-width: 375px) {
+  .nav-bar .brand { gap: .35rem; }
+  .nav-bar .brand img { width: 2.2rem; }
+  .nav-bar .brand-name { font-size: 1.15rem; }
+}
+/* A navegação larga já contém o mesmo destino no botão de avaliação. */
+@media (min-width: 1280px) {
+  .whatsapp-float { display: none; }
+}
 
 .cookie-card { position: fixed; left: 16px; bottom: calc(16px + var(--safe-b)); z-index: 40; max-width: 340px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 12px 14px; box-shadow: var(--shadow-hover); font-size: 0.875rem; line-height: 1.45; color: var(--ink); }
 .cookie-card p { margin: 0 0 10px; }
