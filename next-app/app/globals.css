@@ -1484,15 +1484,18 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 .quiz-interaction form input:focus-visible { outline-color: var(--gold); }
 .quiz-interaction form input { min-width: 0; font-size: 1rem; }
 
-/* Estudo provisório, só no ambiente de pré-visualização. */
-.portrait-study {
+/* Retrato profissional */
+.profile-portrait {
   margin: 0;
   padding: 1.8rem 0 1rem;
   width: min(94%, 25rem);
   justify-self: center;
   text-align: center;
 }
-.portrait-study img {
+.profile-portrait img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 43%;
   display: block;
   width: 100%;
   height: auto;
@@ -1500,13 +1503,8 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   outline: 1px solid var(--gold);
   outline-offset: 4px;
 }
-.portrait-study figcaption {
-  font: 400 .8rem/1.5 var(--font-body);
-  color: var(--ivory);
-  margin-top: 1rem;
-}
 @media (max-width: 899px) {
-  .portrait-study { width: min(94%, 62vw, 15rem); padding: .5rem 0 0; }
+  .profile-portrait { width: min(94%, 62vw, 15rem); padding: .5rem 0 0; }
 }
 
 .article-cover .byline-profile {
@@ -1551,7 +1549,7 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 }
 @media (max-width: 639px) {
   .profile-hero .profile-head { gap: 1rem; padding-top: 1rem; }
-  .profile-hero .portrait-study { width: min(52vw, 13rem); }
+  .profile-hero .profile-portrait { width: min(52vw, 13rem); }
   .profile-head > div { display: flex; flex-direction: column; }
   .profile-head .answer-block { order: 1; margin: 1.25rem 0 0; }
   .profile-head .hero-ctas .btn { padding-inline: .25rem; }
