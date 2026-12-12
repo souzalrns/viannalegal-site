@@ -1483,3 +1483,28 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
 .quiz-interaction form input::placeholder { color: var(--ivory); opacity: 1; }
 .quiz-interaction form input:focus-visible { outline-color: var(--gold); }
 .quiz-interaction form input { min-width: 0; font-size: 1rem; }
+
+/* Estudo provisório, só no ambiente de pré-visualização. */
+.portrait-study {
+  margin: 0;
+  padding: 1.8rem 0 1rem;
+  width: min(94%, 25rem);
+  justify-self: center;
+  text-align: center;
+}
+.portrait-study img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+}
+.portrait-study figcaption {
+  font: 400 .8rem/1.5 var(--font-body);
+  color: var(--ivory);
+  margin-top: 1rem;
+}
+@media (max-width: 899px) {
+  .portrait-study { width: min(94%, 62vw, 15rem); padding: .5rem 0 0; }
+}
