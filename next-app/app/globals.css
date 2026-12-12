@@ -604,6 +604,9 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
 .brand-name { font-size: 1.55rem; }
 .brand-name small { letter-spacing: .3em; }
 .hero-mockup::before { background: none; }
+.hero-mockup .hero-photo img {
+    clip-path: polygon(18% 100%, 16% 93%, 15% 80%, 15% 63%, 15% 55%, 16% 52%, 19% 50%, 27% 48%, 29% 47%, 28% 42%, 26% 36%, 26% 29%, 28% 23%, 30% 18%, 33% 12%, 37% 7%, 42% 4%, 49% 3%, 54% 3%, 58% 5%, 60% 8%, 62% 13%, 64% 19%, 64% 24%, 65% 30%, 66% 36%, 67% 43%, 67% 52%, 73% 54%, 78% 57%, 80% 65%, 83% 72%, 85% 78%, 89% 84%, 92% 91%, 95% 100%);
+}
 .hero-mockup .hero-title { font-size: clamp(2.45rem, 3.9vw, 4.6rem); }
 .hero-mockup .hero-trust { margin: 0; padding-block: 1rem; }
 .home-vias { padding-block: clamp(1.75rem, 3vw, 3rem); }
@@ -617,7 +620,7 @@ form button[type="submit"]:disabled { opacity: 0.6; cursor: default; }
   .hero-mockup .hero-photo { justify-self: start; align-self: end; max-width: 32rem; position: relative; margin-left: -1rem; }
   .hero-mockup .hero-photo img {
     border-radius: 0;
-    clip-path: polygon(18% 100%, 16% 93%, 15% 80%, 15% 63%, 15% 55%, 16% 52%, 19% 50%, 27% 48%, 29% 47%, 28% 42%, 26% 36%, 26% 29%, 28% 23%, 30% 18%, 33% 12%, 37% 7%, 42% 4%, 49% 3%, 54% 3%, 58% 5%, 60% 8%, 62% 13%, 64% 19%, 64% 24%, 65% 30%, 66% 36%, 67% 43%, 67% 52%, 73% 54%, 78% 57%, 80% 65%, 83% 72%, 85% 78%, 89% 84%, 92% 91%, 95% 100%);
+
   }
   .hero-mockup .hero-photo figcaption { position: absolute; right: -1rem; bottom: 1.2rem; max-width: 14rem; transform: translateX(25%); padding: .5rem .75rem; border-top: 1px solid var(--gold); background: var(--brand); }
   .hero-mockup .hero-trust { max-width: 42rem; margin-bottom: 1.5rem; }
@@ -1190,4 +1193,47 @@ body:not(:has(main.home)) .masthead-utility { display: none; }
   .service-strip li a > svg { width: 1.8rem; height: 1.8rem; }
   .service-strip li a strong { font-size: .99rem; }
   .service-strip .icon-copy small { font-size: .8rem; }
+}
+
+/* Retrato e credenciais nos ecrãs compactos */
+@media (max-width: 899px) {
+  .hero-mockup .hero-grid { gap: 1.15rem; padding-block: 1.5rem; }
+  .hero-mockup .hero-photo {
+    width: 100%;
+    max-width: none;
+    align-self: end;
+    background: linear-gradient(90deg, #102f26 5%, transparent 85%),
+      url("/design/mockup/porto.webp") right center / cover no-repeat;
+  }
+  .hero-mockup .hero-photo img { aspect-ratio: 800 / 873; border-radius: 0; }
+  .hero-mockup .hero-photo figcaption { background: #102f26; }
+  .hero-mockup .hero-title { line-height: 1.06; text-wrap: balance; }
+  .profile-hero .profile-head { padding-block: 1.5rem; }
+}
+@media (max-width: 639px) {
+  .hero-mockup .hero-photo {
+    display: grid;
+    grid-template-columns: 43% 57%;
+    align-items: end;
+    background-size: 100% 100%, 68% 100%;
+    background-image: linear-gradient(90deg,#102f26 32%,transparent 84%),url("/design/mockup/porto.webp");
+  }
+  .hero-mockup .hero-photo picture { grid-area: 1 / 2; }
+  .hero-mockup .hero-photo figcaption { grid-area: 1 / 1; align-self: center; padding: .6rem 0; line-height: 1.5; }
+  .hero-mockup .hero-ctas, .profile-head .hero-ctas {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: .55rem;
+  }
+  .hero-mockup .hero-ctas .btn, .profile-head .btn { padding: .65rem .35rem; font-size: .9rem; }
+  .profile-hero .profile-photo { max-width: none; }
+  .profile-hero .profile-photo img { width: 100%; aspect-ratio: 1.62; object-fit: cover; object-position: center 21%; }
+  .home-vias .via-options a { padding-block: .4rem; }
+}
+@media (min-width: 640px) and (max-width: 899px) {
+  .profile-hero .profile-head { grid-template-columns: 38% minmax(0,1fr); gap: 1.5rem; }
+  .profile-hero .profile-photo { align-self: start; }
+  .profile-hero .profile-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+  .hero-mockup .hero-grid { grid-template-areas: "intro portrait" "actions portrait" "trust trust"; }
+  .hero-mockup .hero-photo { align-self: center; }
 }

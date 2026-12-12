@@ -3,16 +3,18 @@ import type { ReactNode } from "react";
 const drawings = {
   filhos: (
     <>
-      <circle cx="12" cy="10" r="5" />
-      <circle cx="27" cy="11" r="4.3" />
-      <path d="M2 28v-2c0-4.1 3.8-7 10-7s10 2.9 10 7v2zM22 28h16v-2c0-4-4.2-6.8-10.1-6.8-1.6 0-3.1.2-4.5.6" />
+      <circle cx="13" cy="8" r="5" />
+      <circle cx="30" cy="16" r="3.5" />
+      <path d="M2 30v-5c0-5.3 4.5-9 11-9 4.5 0 7.8 1.8 9.7 4.6M2 30h36v-2c0-4-3.5-6-8-6s-8 2-8 6v2" />
     </>
   ),
   netos: (
     <>
-      <circle cx="12" cy="10.5" r="4.6" />
-      <circle cx="27.5" cy="9" r="5.1" />
-      <path d="M2 28v-2c0-4.2 4.1-7.4 10-7.4 2.5 0 4.7.5 6.4 1.5M2 28h13.5v-2c0-4.5 4.5-8 12-8s11 3.5 11 8v2z" />
+      <circle cx="20" cy="6" r="4" />
+      <path d="M20 10v4M9 18v-4h22v4" />
+      <circle cx="9" cy="21" r="3" />
+      <circle cx="31" cy="21" r="3" />
+      <path d="M2 31c0-7 14-7 14 0zM24 31c0-7 14-7 14 0z" />
     </>
   ),
   descendencia: (
