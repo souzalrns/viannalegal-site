@@ -61,7 +61,7 @@ export function ContactForm() {
   if (formState === "success") {
     return (
       <div className="answer-block" role="status">
-        <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna responde em até 24 horas.
+        <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna entrará em contato.
       </div>
     );
   }

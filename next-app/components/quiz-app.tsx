@@ -236,7 +236,7 @@ export function QuizApp() {
                   <>
                     <h3 style={{ marginTop: 0, color: "var(--paper)" }}>Quer uma avaliação do seu caso?</h3>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
-                      A Kathia Vianna analisa pessoalmente o seu perfil e responde em até 24 horas.
+                      A Kathia Vianna analisa pessoalmente o seu perfil e responde ao seu contato.
                     </p>
                     {!showLead ? (
                       <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
@@ -311,7 +311,7 @@ export function QuizApp() {
                   <div style={{ textAlign: "center" }}>
                     <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Recebemos o seu contato!</p>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
-                      A Kathia vai analisar o seu caso e entrar em contato em até 24 horas.
+                      A Kathia vai analisar o seu caso e entrar em contato.
                     </p>
                   </div>
                 )}
