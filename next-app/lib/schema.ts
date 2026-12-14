@@ -1,6 +1,10 @@
 import { SITE_URL } from "./seo";
 import type { FaqItem } from "./content";
 
+/** Referências mínimas, repetidas nas páginas onde o @graph da home não existe. */
+const orgRef = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "ViannaLegal", url: SITE_URL };
+const siteRef = { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "ViannaLegal", url: SITE_URL };
+
 /** Organization + WebSite — só na home. */
 export function organizationSchema() {
   return {
@@ -95,9 +99,9 @@ export function blogPostingSchema(opts: {
       name: opts.author,
       jobTitle: "Advogada",
       description: "Advogada inscrita na Ordem dos Advogados de Portugal, cédula n.º 56666p",
-      worksFor: { "@id": `${SITE_URL}/#organization` },
+      worksFor: orgRef,
     },
-    publisher: { "@id": `${SITE_URL}/#organization` },
+    publisher: orgRef,
     datePublished: opts.datePublished,
     dateModified: opts.dateModified,
     inLanguage: "pt-BR",
@@ -120,8 +124,8 @@ export function webPageSchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     inLanguage: "pt-BR",
-    isPartOf: { "@id": `${SITE_URL}/#website` },
-    about: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: siteRef,
+    about: orgRef,
     ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
     ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
   };

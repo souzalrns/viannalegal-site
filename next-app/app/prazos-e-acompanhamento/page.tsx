@@ -26,7 +26,7 @@ export default function PrazosEAcompanhamentoPage() {
   return (
     <>
     <PageHero eyebrow="Prazos e acompanhamento" title={content.h1} lead={content.answerBlock} image="organizacao-processos" crumbs={[{label:"Início",href:"/"},{label:"Prazos e acompanhamento"}]}>
-      <p className="meta-line">Por {content.author ?? "ViannaLegal"} · Actualizado em {content.dateModified ?? content.datePublished}</p>
+      <p className="meta-line">Por {content.author ?? "ViannaLegal"} · Atualizado em {content.dateModified ?? content.datePublished}</p>
     </PageHero>
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />

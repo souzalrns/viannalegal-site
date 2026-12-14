@@ -2,6 +2,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Crawlers de IA — permitidos explicitamente (AEO/GEO)
 User-agent: GPTBot
@@ -24,9 +25,6 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
-
-# Sem conteúdo útil para indexação
-Disallow: /api/
 
 # Sitemap gerado dinamicamente por app/sitemap.ts a partir das rotas reais.
 Sitemap: https://viannalegal.com.br/sitemap.xml
