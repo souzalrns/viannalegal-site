@@ -93,7 +93,7 @@ export default function HomePage() {
             <p className="hero-tagline">Cidadania Portuguesa</p>
             <h1 className="hero-title">{content.h1}</h1>
             <p className="hero-lead">
-              A dupla cidadania é o presente que você deixa para os filhos, passando de geração em geração.
+              A herança que nenhum inventário divide. Descubra a via que pode se aplicar ao seu caso e conte com acompanhamento jurídico perante as autoridades portuguesas.
             </p>
           </div>
           <div className="hero-actions">

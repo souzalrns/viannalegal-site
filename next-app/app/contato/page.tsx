@@ -9,7 +9,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/contato",
   title: "Contato | Cidadania Portuguesa",
   description:
-    "Fale com a ViannaLegal sobre o seu processo de cidadania portuguesa. Resposta em até 24 horas por e-mail ou WhatsApp.",
+    "Fale com a ViannaLegal sobre o seu processo de cidadania portuguesa. Contato por formulário, e-mail ou WhatsApp.",
   ogType: "website",
 });
 
@@ -21,7 +21,7 @@ export default function ContatoPage() {
         title="Entre em contato"
         image="pesquisa-juridica"
         crumbs={[{ label: "Início", href: "/" }, { label: "Contato" }]}
-        lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente em até 24 horas. Para urgências, use o WhatsApp direto.</>}
+        lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente. Para urgências, use o WhatsApp direto.</>}
       >
         <ul className="contact-hero-points" aria-label="Canais e atendimento">
           <li><Icon name="consulta" /><a className="icon-copy" href="#formulario-contacto"><strong>Avaliação do seu caso</strong><small>Conte a sua situação no formulário</small></a></li>
