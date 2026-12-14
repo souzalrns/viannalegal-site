@@ -21,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR">
       <body>
-        <a href="#conteudo" className="skip-link">Saltar para o conteúdo</a>
+        <a href="#conteudo" className="skip-link">Pular para o conteúdo</a>
         <SiteHeader />
         <div id="conteudo" tabIndex={-1}>{children}</div>
         <CtaBand whatsapp={whatsappUrl()} />

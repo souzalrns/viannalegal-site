@@ -146,7 +146,7 @@ export function ContactForm() {
       </p>
 
       <button type="submit" disabled={formState === "submitting"}>
-        {formState === "submitting" ? "A enviar…" : "Enviar mensagem"}
+        {formState === "submitting" ? "Enviando…" : "Enviar mensagem"}
       </button>
 
       {formState === "error" && (

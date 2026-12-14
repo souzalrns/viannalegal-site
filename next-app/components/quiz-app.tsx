@@ -236,7 +236,7 @@ export function QuizApp() {
                   <>
                     <h3 style={{ marginTop: 0, color: "var(--paper)" }}>Quer uma avaliação do seu caso?</h3>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
-                      A Kathia Vianna analisa pessoalmente o seu perfil e responde ao seu contato.
+                      A Kathia Vianna analisa o seu perfil e responde ao seu contato.
                     </p>
                     {!showLead ? (
                       <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
@@ -291,7 +291,7 @@ export function QuizApp() {
                           disabled={sending}
                           style={{ background: "#fff", color: "#163c2c", fontWeight: 700, padding: "0.75rem", borderRadius: "0.75rem", border: "none", cursor: "pointer" }}
                         >
-                          {sending ? "A enviar…" : "Enviar e receber análise"}
+                          {sending ? "Enviando…" : "Enviar e receber análise"}
                         </button>
                         {sendError && (
                           <p role="alert" style={{ fontSize: "0.85rem", margin: 0 }}>

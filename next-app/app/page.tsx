@@ -39,10 +39,10 @@ const TRUST: { icon: IconName; figure: string; label: string; description: strin
 ];
 
 const WHY: { icon: IconName; title: string; detail: string }[] = [
-  { icon: "seguranca", title: "Segurança jurídica", detail: "Atuação ética e em conformidade com a legislação portuguesa." },
-  { icon: "pesquisa", title: "Estratégia personalizada", detail: "Análise individual e orientação adequada à sua realidade." },
+  { icon: "seguranca", title: "Segurança jurídica", detail: "Atuação conforme a legislação portuguesa." },
+  { icon: "pesquisa", title: "Estratégia personalizada", detail: "Análise individual da sua situação." },
   { icon: "filhos", title: "Acompanhamento próximo", detail: "Comunicação clara e suporte durante todo o processo." },
-  { icon: "legislacao", title: "Experiência comprovada", detail: "Mais de 20 anos de advocacia entre o Brasil e Portugal." },
+  { icon: "legislacao", title: "Experiência na área", detail: "Mais de 20 anos de advocacia entre o Brasil e Portugal." },
 ];
 
 const VIAS: { title: string; icon: HomeViaIconName; href: string; description: string }[] = [
@@ -102,7 +102,7 @@ export default function HomePage() {
                 Falar com a Kathia
               </a>
               <a className="btn btn-outline" href="/quiz-elegibilidade">
-                Veja se tem direito
+                Faça o teste de elegibilidade
               </a>
             </div>
             <ul className="hero-trust">

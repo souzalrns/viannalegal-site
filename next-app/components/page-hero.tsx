@@ -106,12 +106,12 @@ export function CtaBand({ whatsapp, home = false }: { whatsapp: string; home?: b
       </div>
       <div className="container-width">
         <h2>{home ? "Vamos conhecer a sua história?" : "Falar com a Kathia"}</h2>
-        {home && <p>Fale diretamente com a advogada e receba uma orientação segura e personalizada sobre a sua situação.</p>}
+        {home && <p>Fale diretamente com a advogada e conte a sua situação para uma análise individual do caso.</p>}
         <div className="hero-ctas">
           <a className="btn btn-gold" href={whatsapp} target="_blank" rel="noopener noreferrer">
-            {home ? "Entrar em contacto" : "Falar com a Kathia"}
+            {home ? "Falar com a Kathia" : "Falar com a Kathia"}
           </a>
-          {!home && <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>}
+          {!home && <a className="btn btn-outline" href="/quiz-elegibilidade">Faça o teste de elegibilidade</a>}
         </div>
       </div>
     </section>
@@ -152,7 +152,7 @@ export function ProfileTimeline() {
         </div>
         <figure className="pullquote">
           <div className="profile-quote-image" aria-hidden="true" />
-          <blockquote>Acompanha cada família do primeiro contato até à certidão de nascimento portuguesa.</blockquote>
+          <blockquote>Acompanha cada família do primeiro contato até a certidão de nascimento portuguesa.</blockquote>
         </figure>
       </div>
     </section>
