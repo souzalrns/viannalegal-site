@@ -19,7 +19,7 @@ export default function QuizPage() {
     "@type": "WebPage",
     name: "Quiz de Elegibilidade para Cidadania Portuguesa",
     description:
-      "Ferramenta interativa que ajuda a identificar a via mais adequada de cidadania portuguesa conforme o perfil do utilizador.",
+      "Ferramenta interativa que ajuda a identificar a via mais adequada de cidadania portuguesa conforme o perfil do usuário.",
     url: "https://viannalegal.com.br/quiz-elegibilidade",
   };
 
