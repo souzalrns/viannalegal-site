@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { webPageSchema, jsonLd } from "@/lib/schema";
+import { webPageSchema, jsonLd, breadcrumbSchema } from "@/lib/schema";
 import { ContactForm } from "@/components/contact-form";
 import { Icon } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
@@ -16,6 +16,7 @@ export const metadata: Metadata = buildMetadata({
 export default function ContatoPage() {
   return (
     <main className="contact-layout">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Contato", path: "/contato" }]))} />
       <PageHero
         eyebrow="Contato"
         title="Entre em contato"

@@ -5,6 +5,7 @@ import { libraryTopics } from "@/content/library-topics";
 import { LibrarySearch } from "@/components/library-search";
 import { getBlogPost, getBlogSlugs } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, webPageSchema, jsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = buildMetadata({
   path: "/blog",
@@ -41,6 +42,8 @@ export default function BlogIndexPage() {
 
   return (
     <main className="library-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Biblioteca jurídica", path: "/blog" }]))} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(webPageSchema({ headline: "Biblioteca Jurídica | Cidadania Portuguesa", description: "Artigos da ViannaLegal sobre cidadania portuguesa para brasileiros: vias, documentos, prazos do IRN e a Lei Orgânica 1/2026.", path: "/blog" }))} />
       <LibrarySearch
         introduction={<>
 
