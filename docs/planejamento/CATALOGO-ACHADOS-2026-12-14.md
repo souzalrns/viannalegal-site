@@ -35,22 +35,22 @@ Não verificado pelo revisor e ainda aberto: leitura integral dos 138 artigos do
 
 | # | Achado | Decisão |
 |---|---|---|
-| U1 | Quiz: sucesso do envio sem `role="status"`, foco perdido; erro sem WhatsApp ao lado | PR 2 |
-| U2 | Contato: erros de validação sem foco no primeiro campo nem resumo | PR 2 |
-| U3 | Quiz: foco vai ao painel inteiro; `<progress>` repetido; passos fixos em 5 | PR 2 |
-| U4 | Contraste #059669 e #d97706 sobre branco abaixo de 4,5:1 | PR 2 (usar #047857 e #b45309 ou os tokens) |
-| U5 | Quiz só dentro do menu «Serviços» | PR 2: «Teste de elegibilidade» à vista no cabeçalho |
-| U6 | Menu desktop não fecha com Tab (só clique fora ou Esc) | PR 2 (`focusout`) |
+| U1 | Quiz: sucesso do envio sem `role="status"`, foco perdido; erro sem WhatsApp ao lado | FEITO (PR de 14/12: UX, schema e llms.txt) |
+| U2 | Contato: erros de validação sem foco no primeiro campo nem resumo | FEITO (PR de 14/12: UX, schema e llms.txt) |
+| U3 | Quiz: foco vai ao painel inteiro; `<progress>` repetido; passos fixos em 5 | FEITO EM PARTE: foco no título da pergunta e rótulo «Progresso estimado do quiz». Os 5 passos fixos ficam, porque os ramos têm profundidades diferentes (progresso é só estimativa) |
+| U4 | Contraste #059669 e #d97706 sobre branco abaixo de 4,5:1 | FEITO (PR de 14/12: UX, schema e llms.txt) |
+| U5 | Quiz só dentro do menu «Serviços» | FEITO (PR de 14/12: UX, schema e llms.txt) |
+| U6 | Menu desktop não fecha com Tab (só clique fora ou Esc) | FEITO (PR de 14/12: UX, schema e llms.txt) |
 | U7 | Texto pt-PT no site pt-BR | FEITO |
-| U8 | Número do WhatsApp repetido em `quiz-app.tsx` e `contact-form.tsx` | PR 2: usar `whatsappUrl()` de `lib/site-config` |
+| U8 | Número do WhatsApp repetido em `quiz-app.tsx` e `contact-form.tsx` | FEITO (PR de 14/12: UX, schema e llms.txt) |
 
 ## C. SEO, GEO e visibilidade em IA (10 itens)
 
 | # | Achado | Decisão |
 |---|---|---|
 | S1 | Sem `sameAs` em Organization/Person | KATHIA/Luiz: só perfis reais confirmados (LinkedIn, Instagram, página da Ordem). Não inventar |
-| S2 | Person e autor do BlogPosting sem `@id`; faltam `mainEntityOfPage`, `image`, `reviewedBy` | PR 3 (schema) |
-| S3 | `llms.txt` lista só 1 artigo; sem Lei 1/2026, taxas, prazos, netos | PR 3: 15 a 20 guias gerados do frontmatter |
+| S2 | Person e autor do BlogPosting sem `@id`; faltam `mainEntityOfPage`, `image`, `reviewedBy` | FEITO: `@id` de Person e BlogPosting, `mainEntityOfPage`, `image`. `reviewedBy` não entra: a autora e a revisora são a mesma pessoa e a propriedade não é do BlogPosting |
+| S3 | `llms.txt` lista só 1 artigo; sem Lei 1/2026, taxas, prazos, netos | FEITO: 17 guias lidos do frontmatter em `app/llms.txt/route.ts` (lista de slugs no próprio ficheiro) |
 | S4 | Canibalização em netos (4 artigos + a página de via) | DEPOIS DO CORTE: eleger canónico por intenção, diferenciar title/h1, 301 do que for redundante, com a Kathia |
 | S5 | Dois artigos de pedido de urgência duplicados | DEPOIS DO CORTE (fundir com 301 ou separar fundamentos × como pedir) |
 | S6 | Falta o artigo de topo «como pedir nacionalidade portuguesa sendo brasileiro» | CONTEÚDO NOVO: com árvore de decisão e ligação ao quiz; Kathia valida |
@@ -78,3 +78,16 @@ Factos oficiais (gov.pt, «Pedir a nacionalidade portuguesa», atualizado a 21/0
 - O pedido **online** só pode ser submetido por advogado ou solicitador.
 
 Por isso o site não deve dizer que advogado é obrigatório. Formulações seguras: «O pedido online de nacionalidade só pode ser submetido por advogado ou solicitador (fonte: gov.pt)»; «Acompanhamento jurídico em todas as fases»; «Procuração para a advogada, sem necessidade de reconhecimento presencial» só se confirmado (os modelos do IRN dizem que a procuração passada a advogado ou solicitador dispensa o reconhecimento; conferir o caso concreto antes de publicar).
+
+## F. Medição de concorrentes no Google (14/12/2026)
+
+Método: 7 buscas no Chrome do Luiz (gl=br, pt-BR, página 1; resultado personalizado, vale como tendência). Termos: «cidadania portuguesa», «para netos», «quanto custa», «quanto tempo demora», «bisneto», «por casamento», «advogado cidadania portuguesa» e «viannalegal».
+
+| # | Achado | Decisão |
+|---|---|---|
+| G1 | A Cidadania e Visto domina as buscas por via, custo e prazo (blog atualizado, quadros de prazos, anúncios pagos na mesma busca). A Cidadania Já aparece na busca genérica e na de marca, mas não nas buscas por netos, bisnetos e casamento | Informação. Guiar o conteúdo novo (S6, S9) pelos temas em que a Cidadania e Visto ganha: prazos, custos, bisnetos |
+| G2 | No mapa de «advogado cidadania portuguesa» aparecem três escritórios do Porto com nota 5,0 e 23 a 96 avaliações. A Kathia não aparece | PRIORIDADE: ficha do Google Business com avaliações reais. Depende da Kathia e do Luiz (verificação da ficha, pedido de avaliações a clientes que concordem) |
+| G3 | A ViannaLegal só aparece na busca pelo nome. Nas buscas genéricas não aparece na primeira página, o que é esperado enquanto a produção serve o site antigo | Remedir 2 a 4 semanas depois do corte |
+| G4 | O site antigo mostra «Mais de 800 casos» na home e no Quem Somos, e «1.200+ casos» na página de casamento | Só vale se o corte demorar: alinhar para o número validado. O site novo já usa o validado |
+| G5 | Resultados de IA do Google citam a Cidadania e Visto e a Você Português como fontes | Reforça S2 e S3 (feitos) e S8 (resposta direta no início dos artigos) |
+

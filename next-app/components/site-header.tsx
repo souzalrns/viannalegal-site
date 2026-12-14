@@ -69,7 +69,10 @@ export function SiteHeader() {
             { label: "Serviços", paths: ["/quanto-custa", "/documentos", "/quiz-elegibilidade"] },
             { label: "Guias e artigos", paths: ["/blog", "/lei"] },
           ].map(group => (
-            <details className="nav-group" key={group.label} onToggle={e => {
+            <details className="nav-group" key={group.label} onBlur={e => {
+              // Fecha o menu quando o foco sai dele (Tab), não só com clique fora ou Esc.
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) e.currentTarget.removeAttribute("open");
+            }} onToggle={e => {
               if (e.currentTarget.open) desktopNav.current?.querySelectorAll("details[open]").forEach(d => { if (d !== e.currentTarget) d.removeAttribute("open"); });
             }}>
               <summary>{group.label}</summary>
@@ -83,6 +86,7 @@ export function SiteHeader() {
               </div>
             </details>
           ))}
+          <a href="/quiz-elegibilidade">Teste de elegibilidade</a>
           <a href="/quem-somos">Sobre a advogada</a>
           <a href="/contato">Contato</a>
           <a href="/blog#library-query" aria-label="Pesquisar na biblioteca jurídica" title="Pesquisar na biblioteca jurídica">

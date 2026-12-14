@@ -26,6 +26,10 @@ A ViannaLegal é o serviço jurídico da advogada Kathia Vianna (Ordem dos Advog
 - [Quem Somos](https://viannalegal.com.br/quem-somos): perfil da advogada Kathia Vianna
 - [Contato](https://viannalegal.com.br/contato): WhatsApp e formulário
 
+## Guias
+
+{{guias}}
+
 ## Factos principais
 
 - Taxas oficiais do IRN (RERN): atribuição a menor gratuita; atribuição a maior €175 (item 2.1.1); aquisição ou naturalização de maior €250 (item 2.2.1)

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./icons";
 import { NODES } from "@/content/quiz-nodes-data";
+import { whatsappUrl } from "@/lib/site-config";
 
 // Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
 const AVAILABLE_BLOG_SLUGS = new Set<string>([
@@ -14,8 +15,8 @@ const AVAILABLE_BLOG_SLUGS = new Set<string>([
 ]);
 
 const colorMap: Record<string, string> = {
-  green: "#059669",
-  yellow: "#d97706",
+  green: "#047857",
+  yellow: "#b45309",
   orange: "#ea580c",
   red: "#dc2626",
 };
@@ -46,7 +47,11 @@ export function QuizApp() {
   useEffect(() => {
     if (!moveFocus.current) return;
     moveFocus.current = false;
-    questionPanel.current?.focus({ preventScroll: true });
+    const heading = questionPanel.current?.querySelector<HTMLElement>("h2");
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
     questionPanel.current?.scrollIntoView({ block: "nearest", behavior: "instant" });
   }, [currentKey]);
 
@@ -107,11 +112,11 @@ export function QuizApp() {
   if (!currentNode) return null;
 
   return (
-    <div ref={questionPanel} tabIndex={-1} className="quiz-interaction">
+    <div ref={questionPanel} className="quiz-interaction">
       {!isResult && (
         <div className="quiz-progress-row">
           <span>Progresso</span>
-          <progress className="quiz-progress" value={progress} max={100} aria-label="Progresso" />
+          <progress className="quiz-progress" value={progress} max={100} aria-label="Progresso estimado do quiz" />
           <span>{progress}%</span>
         </div>
       )}
@@ -152,7 +157,7 @@ export function QuizApp() {
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", fontSize: "0.85rem" }}>
                   <div>
-                    <p style={{ fontWeight: 600, color: "#059669", margin: "0 0 0.4rem" }}>Vantagens</p>
+                    <p style={{ fontWeight: 600, color: "#047857", margin: "0 0 0.4rem" }}>Vantagens</p>
                     <ul style={{ margin: 0, paddingLeft: "1rem" }}>
                       {opt.pros.map((p, j) => (
                         <li key={j}>{p}</li>
@@ -160,7 +165,7 @@ export function QuizApp() {
                     </ul>
                   </div>
                   <div>
-                    <p style={{ fontWeight: 600, color: "#d97706", margin: "0 0 0.4rem" }}>Desvantagens</p>
+                    <p style={{ fontWeight: 600, color: "#b45309", margin: "0 0 0.4rem" }}>Desvantagens</p>
                     <ul style={{ margin: 0, paddingLeft: "1rem" }}>
                       {opt.cons.map((c, j) => (
                         <li key={j}>{c}</li>
@@ -247,7 +252,7 @@ export function QuizApp() {
                           Quero avaliação por e-mail
                         </button>
                         <a
-                          href="https://wa.me/351913134260?text=Ol%C3%A1%20Kathia%2C%20fiz%20o%20quiz%20no%20site%20e%20gostaria%20de%20uma%20an%C3%A1lise%20do%20meu%20caso."
+                          href={whatsappUrl("Olá Kathia, fiz o quiz no site e gostaria de uma análise do meu caso.")}
                           target="_blank"
                           rel="noopener noreferrer"
                           style={{ background: "var(--gold)", color: "var(--brand)", fontWeight: 700, padding: "0.75rem", borderRadius: "0.75rem", textAlign: "center", textDecoration: "none" }}
@@ -261,6 +266,7 @@ export function QuizApp() {
                           type="text"
                           aria-label="Seu nome"
                           placeholder="Seu nome"
+                          autoFocus
                           required
                           maxLength={100}
                           value={leadData.name}
@@ -295,7 +301,16 @@ export function QuizApp() {
                         </button>
                         {sendError && (
                           <p role="alert" style={{ fontSize: "0.85rem", margin: 0 }}>
-                            Não foi possível enviar agora. Tente de novo ou fale por WhatsApp.
+                            Não foi possível enviar agora. Tente de novo ou{" "}
+                            <a
+                              href={whatsappUrl("Olá Kathia, fiz o quiz no site e gostaria de uma análise do meu caso.")}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{ color: "#fff", textDecoration: "underline" }}
+                            >
+                              fale por WhatsApp
+                            </a>
+                            .
                           </p>
                         )}
                         <p style={{ fontSize: "0.75rem", opacity: 0.8, margin: 0 }}>
@@ -308,7 +323,7 @@ export function QuizApp() {
                     )}
                   </>
                 ) : (
-                  <div style={{ textAlign: "center" }}>
+                  <div role="status" style={{ textAlign: "center" }}>
                     <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Recebemos o seu contato!</p>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
                       A Kathia vai analisar o seu caso e entrar em contato.
