@@ -3,6 +3,7 @@ import type { FaqItem } from "./content";
 
 /** Referências mínimas, repetidas nas páginas onde o @graph da home não existe. */
 const orgRef = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "ViannaLegal", url: SITE_URL };
+const personId = `${SITE_URL}/#kathia-vianna`;
 const siteRef = { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "ViannaLegal", url: SITE_URL };
 
 /** Organization + WebSite — só na home. */
@@ -38,9 +39,10 @@ export function personSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": personId,
     name: "Kathia Vianna",
     jobTitle: "Advogada",
-    worksFor: { "@type": "Organization", name: "ViannaLegal" },
+    worksFor: orgRef,
     memberOf: { "@type": "Organization", name: "Ordem dos Advogados de Portugal" },
     identifier: "OA n.º 56666p",
     knowsAbout: "Direito da Nacionalidade Portuguesa",
@@ -91,11 +93,15 @@ export function blogPostingSchema(opts: {
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${SITE_URL}${opts.path}#article`,
     headline: opts.headline,
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${opts.path}` },
+    image: `${SITE_URL}/og-image.jpg`,
     author: {
       "@type": "Person",
+      ...(opts.author === "Kathia Vianna" ? { "@id": personId } : {}),
       name: opts.author,
       jobTitle: "Advogada",
       description: "Advogada inscrita na Ordem dos Advogados de Portugal, cédula n.º 56666p",
