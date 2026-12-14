@@ -68,7 +68,7 @@ Não verificado pelo revisor e ainda aberto: leitura integral dos 138 artigos do
 - M5 FEITO EM PARTE: os 21 títulos acima de 70 caracteres e as 13 descrições acima de 170 foram encurtados (descrições agora até 160). Ficam 32 títulos entre 66 e 70 caracteres e 13 descrições entre 161 e 170, no limite do corte do Google; só mexer se a medição pedir.
 - B2 FEITO EM PARTE: os sete artigos sem ligação de entrada passaram a ter uma ligação contextual cada. Ficam por conferir os três fora de qualquer tema da biblioteca (`content/library-topics`).
 - B3 FEITO: BreadcrumbList nas 8 páginas fixas; `/lei` e `/blog` com WebPage e BreadcrumbList.
-- B4 FEITO EM PARTE: `lastModified` no sitemap onde o conteúdo guarda data (quanto-custa, quem-somos, documentos, prazos, quem-mora-no-brasil e `/blog`, com a data do artigo mais recente). Home, cidadania-portuguesa, contato, quiz, lei e as vias não têm data no conteúdo e ficam sem `lastModified`, em vez de levarem data inventada.
+- B4 FEITO EM PARTE: `lastModified` no sitemap onde o conteúdo guarda data (quanto-custa, prazos, quem-mora-no-brasil e `/blog`, com a data do artigo mais recente). Home, cidadania-portuguesa, quem-somos, documentos, contato, quiz, lei e as vias não têm `date_modified` no conteúdo e ficam sem `lastModified`, em vez de levarem data inventada.
 - Regulamento da Nacionalidade (promulgado a 13/12/2026) ainda não publicado no Diário da República: reconferir arts. 18.º, 20.º-A, 24.º, 27.º, 30.º-B/C, dúvidas 130 e 131.
 
 ## E. Como destacar a atuação de advogado, sem citar a Ordem
