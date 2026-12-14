@@ -77,11 +77,11 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Procuração para a advogada', note: 'Modelo fornecido por nós, reconhecida em cartório.' },
     ],
     timeline: [
-      { stage: 'Análise inicial e montagem da estratégia de vínculo efetivo', duration: '15-30 dias' },
-      { stage: 'Localização e regularização de certidões', duration: '1-4 meses (varia conforme arquivo)' },
-      { stage: 'Montagem e distribuição do processo na conservatória', duration: '30-60 dias' },
+      { stage: 'Análise inicial e montagem da estratégia de vínculo efetivo', duration: 'Varia conforme o caso' },
+      { stage: 'Localização e regularização de certidões', duration: 'Varia conforme o caso' },
+      { stage: 'Montagem e distribuição do processo na conservatória', duration: 'Varia conforme o caso' },
       { stage: 'Análise pelo IRN (Instituto dos Registos e do Notariado)', duration: '{{prazo:netos}}' },
-      { stage: 'Registro da nacionalidade e emissão do cartão de cidadão/passaporte', duration: '2-4 meses' },
+      { stage: 'Registro da nacionalidade e emissão do cartão de cidadão/passaporte', duration: 'Varia conforme o caso' },
     ],
     commonMistakes: [
       'Reunir provas de vínculo efetivo genéricas ou sem data, que não conseguem ser verificadas pela conservatória.',
@@ -139,9 +139,9 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Procuração assinada pelos responsáveis legais', note: 'Reconhecida em cartório.' },
     ],
     timeline: [
-      { stage: 'Análise inicial e checklist de documentos', duration: '7-15 dias' },
-      { stage: 'Regularização e apostilamento de certidões', duration: '30-60 dias' },
-      { stage: 'Distribuição do processo na conservatória competente', duration: '15-30 dias' },
+      { stage: 'Análise inicial e checklist de documentos', duration: 'Varia conforme o caso' },
+      { stage: 'Regularização e apostilamento de certidões', duration: 'Varia conforme o caso' },
+      { stage: 'Distribuição do processo na conservatória competente', duration: 'Varia conforme o caso' },
       { stage: 'Análise e registo pelo IRN', duration: '{{prazo:filhos-menores-inscricao}} (inscrição) / {{prazo:filhos-menores-transcricao}} (transcrição)' },
     ],
     commonMistakes: [
@@ -199,9 +199,9 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Procuração para a advogada', note: 'Reconhecida em cartório.' },
     ],
     timeline: [
-      { stage: 'Análise inicial e checklist de documentos', duration: '7-15 dias' },
-      { stage: 'Regularização e apostilamento de certidões', duration: '30-60 dias' },
-      { stage: 'Distribuição do processo na conservatória ou consulado', duration: '15-30 dias' },
+      { stage: 'Análise inicial e checklist de documentos', duration: 'Varia conforme o caso' },
+      { stage: 'Regularização e apostilamento de certidões', duration: 'Varia conforme o caso' },
+      { stage: 'Distribuição do processo na conservatória ou consulado', duration: 'Varia conforme o caso' },
       { stage: 'Análise e registo pelo IRN', duration: '{{prazo:filhos-maiores-inscricao}} (inscrição) / {{prazo:filhos-maiores-transcricao}} (transcrição)' },
     ],
     commonMistakes: [
@@ -260,9 +260,9 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Procuração para a advogada', note: 'Reconhecida em cartório por ambas as partes, quando aplicável.' },
     ],
     timeline: [
-      { stage: 'Análise inicial e verificação do tempo de casamento', duration: '15-30 dias' },
+      { stage: 'Análise inicial e verificação do tempo de casamento', duration: 'Varia conforme o caso' },
       { stage: 'Transcrição do casamento (se ainda não feita)', duration: '{{prazo:transcricao-casamento}}' },
-      { stage: 'Montagem e distribuição do processo de cidadania', duration: '30-60 dias' },
+      { stage: 'Montagem e distribuição do processo de cidadania', duration: 'Varia conforme o caso' },
       { stage: 'Análise pelo IRN', duration: '{{prazo:casamento}} (casamento) e {{prazo:uniao-de-facto}} (união de facto)' },
     ],
     commonMistakes: [
@@ -321,9 +321,9 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Comprovativo de meios de subsistência', note: 'Conforme exigido pelo IRN.' },
     ],
     timeline: [
-      { stage: 'Análise inicial do tempo de residência e elegibilidade', duration: '15-30 dias' },
-      { stage: 'Reunião e regularização de documentos e certificados', duration: '1-3 meses' },
-      { stage: 'Submissão do processo ao IRN', duration: '30 dias' },
+      { stage: 'Análise inicial do tempo de residência e elegibilidade', duration: 'Varia conforme o caso' },
+      { stage: 'Reunião e regularização de documentos e certificados', duration: 'Varia conforme o caso' },
+      { stage: 'Submissão do processo ao IRN', duration: 'Varia conforme o caso' },
       { stage: 'Análise e decisão', duration: '{{prazo:naturalizacao}}' },
     ],
     commonMistakes: [
@@ -475,10 +475,10 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Procuração para a advogada', note: 'Reconhecida em cartório.' },
     ],
     timeline: [
-      { stage: 'Análise inicial e checklist de documentos', duration: '7-15 dias' },
-      { stage: 'Apostilamento e regularização da certidão', duration: '15-30 dias' },
-      { stage: 'Submissão à conservatória portuguesa', duration: '15-30 dias' },
-      { stage: 'Confirmação do registro', duration: '30-60 dias' },
+      { stage: 'Análise inicial e checklist de documentos', duration: 'Varia conforme o caso' },
+      { stage: 'Apostilamento e regularização da certidão', duration: 'Varia conforme o caso' },
+      { stage: 'Submissão à conservatória portuguesa', duration: 'Varia conforme o caso' },
+      { stage: 'Confirmação do registro', duration: 'Varia conforme o caso' },
     ],
     commonMistakes: [
       'Apresentar certidão de casamento desatualizada ou sem apostilamento, gerando devolução do pedido.',

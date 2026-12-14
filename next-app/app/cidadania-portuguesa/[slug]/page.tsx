@@ -149,7 +149,7 @@ export default async function ViaPage({ params }: Props) {
       </section>
       <section className="service-timeline">
       <h2 id="etapas">Linha do tempo do processo</h2>
-      <p className="timeline-note">Os tempos das etapas são estimativas de organização do trabalho e variam conforme o caso. Os prazos de análise, quando indicados, baseiam-se nos quadros do IRN.</p>
+      <p className="timeline-note">Os tempos de cada etapa variam conforme o caso. Os prazos de análise, quando indicados, baseiam-se nos quadros do IRN.</p>
       <table>
         <thead>
           <tr>

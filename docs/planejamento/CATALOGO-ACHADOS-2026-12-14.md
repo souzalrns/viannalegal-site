@@ -17,7 +17,7 @@ Decisões do Luiz em 14/12/2026 que valem para tudo abaixo:
 | C3 | «direito automático», «já está garantido por lei» (filhos menores) | FEITO: «pode ter direito», sem «mais rápido» nem «garantido»; texto sem afirmar o momento da aquisição |
 | C4 | «caminho mais rápido e com maior chance de êxito» (FAQ naturalização) | FEITO |
 | C5 | «Quanto antes… garantir as condições» (FAQ filhos menores) | FEITO: «avalie com a advogada o enquadramento do caso antes de apresentar o pedido» |
-| C6 | Durações próprias das etapas (7-15 dias, 1-4 meses, 30-60 dias…) sem fonte oficial | FEITO o rótulo na linha do tempo («estimativas de organização do trabalho… prazos de análise baseiam-se nos quadros do IRN»). KATHIA: confirmar os valores; sem confirmação, retirar. Os prazos do IRN (`{{prazo:…}}`) já estavam tratados (DUVIDAS 2, 13, 21, 30) |
+| C6 | Durações próprias das etapas (7-15 dias, 1-4 meses, 30-60 dias…) sem fonte oficial | FEITO (decisão do Luiz, 14/12/2026): retiradas; as etapas ficam com «Varia conforme o caso» e só os prazos de análise do IRN (`{{prazo:…}}`) mantêm números. Nada a confirmar com a Kathia |
 | C7 | «A herança que nenhum inventário divide» / «nunca perde o valor» | «herança…» NÃO MEXER (aprovado pelo Luiz no PR #231). «nunca perde o valor» FEITO (retirado) |
 | C8 | CTA «Veja se tem direito» sugere veredito | FEITO: «Faça o teste de elegibilidade» (4 ficheiros) |
 | C9 | «Para urgências, use o WhatsApp direto» | FEITO: «Se preferir, fale pelo WhatsApp» (sem horário nem prazo) |
