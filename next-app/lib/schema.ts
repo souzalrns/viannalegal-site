@@ -98,7 +98,7 @@ export function blogPostingSchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${opts.path}` },
-    image: `${SITE_URL}/og-image.jpg`,
+    image: `${SITE_URL}/og-kathia.jpg`,
     author: {
       "@type": "Person",
       ...(opts.author === "Kathia Vianna" ? { "@id": personId } : {}),
