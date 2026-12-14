@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { webPageSchema, faqSchema, jsonLd } from "@/lib/schema";
+import { webPageSchema, faqSchema, jsonLd, breadcrumbSchema } from "@/lib/schema";
 import { PageHero } from "@/components/page-hero";
 
 const content = getPage("prazos-e-acompanhamento");
@@ -29,6 +29,7 @@ export default function PrazosEAcompanhamentoPage() {
       <p className="meta-line">Por {content.author ?? "ViannaLegal"} · Atualizado em {content.dateModified ?? content.datePublished}</p>
     </PageHero>
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Prazos e acompanhamento", path: "/prazos-e-acompanhamento" }]))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       {faq.length > 0 && (
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqSchema(faq))} />

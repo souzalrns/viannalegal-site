@@ -3,7 +3,7 @@ import portraitSmall from "./kathia-480.webp";
 import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
-import { personSchema, jsonLd } from "@/lib/schema";
+import { personSchema, jsonLd, breadcrumbSchema } from "@/lib/schema";
 import { CredentialStrip, ProfileTimeline, ProfileAreas } from "@/components/page-hero";
 
 const content = getPage("quem-somos");
@@ -49,6 +49,7 @@ export default function QuemSomosPage() {
       <CredentialStrip />
       <ProfileTimeline />
       <main className="profile-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Quem somos", path: "/quem-somos" }]))} />
         <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
       </main>
       <ProfileAreas />

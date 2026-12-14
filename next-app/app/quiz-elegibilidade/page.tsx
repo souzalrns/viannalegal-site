@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
-import { jsonLd } from "@/lib/schema";
+import { jsonLd, breadcrumbSchema } from "@/lib/schema";
 import { QuizApp } from "@/components/quiz-app";
 import { Icon } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
@@ -25,6 +25,7 @@ export default function QuizPage() {
 
   return (
     <main className="quiz-layout">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Quiz de elegibilidade", path: "/quiz-elegibilidade" }]))} />
     <PageHero eyebrow="Teste de elegibilidade" title="Você tem direito à cidadania portuguesa?" image="heranca-chave" crumbs={[{label:"Início",href:"/"},{label:"Elegibilidade"}]} lead={<>Responda algumas perguntas e descubra qual é o caminho mais adequado para o seu caso — leva cerca de 2 minutos. O resultado é indicativo; a Kathia Vianna confirma o seu caso específico depois.</>}>
       <ul className="quiz-hero-points" aria-label="Como funciona">
         <li><Icon name="prazos" /><span><strong>Cerca de 2 minutos</strong> Perguntas sobre o seu caso.</span></li>

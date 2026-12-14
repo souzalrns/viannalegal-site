@@ -3,7 +3,7 @@ import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { CalculadoraDocumentos } from "@/components/calculadora-documentos";
 import { Icon } from "@/components/icons";
-import { faqSchema, jsonLd } from "@/lib/schema";
+import { faqSchema, jsonLd, breadcrumbSchema } from "@/lib/schema";
 import { PageHero } from "@/components/page-hero";
 
 const content = getPage("quanto-custa");
@@ -23,6 +23,7 @@ export default function QuantoCustaPage() {
       <a className="btn btn-gold" href="#calculadora-documentos">Abrir a calculadora</a>
     </PageHero>
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Quanto custa", path: "/quanto-custa" }]))} />
       {faq.length > 0 && (
         <script
           type="application/ld+json"

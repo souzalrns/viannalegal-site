@@ -61,14 +61,14 @@ Não verificado pelo revisor e ainda aberto: leitura integral dos 138 artigos do
 
 ## D. Pendentes das revisões anteriores (não esquecidos)
 
-- M1 og:image do logo (usar `public/kv-logo.png`).
+- M1 logo do schema: FEITO (agora `kv-logo.png`, quadrado, em vez da imagem de partilha).
 - M2 deploy do corte tem de ser «production», senão o site sai noindex.
 - M3 redirect do PDF de checklist: manter até a Kathia rever o PDF.
 - M4 301 de artigos específicos para páginas genéricas: rever com a Kathia.
-- M5 53 títulos acima de 65 caracteres e 20 descrições acima de 165.
-- B2 sete artigos sem ligações internas e três fora de qualquer tema da biblioteca.
-- B3 BreadcrumbList em páginas fixas; `/lei` e `/blog` sem JSON-LD.
-- B4 datas e `lastModified` nas páginas fixas.
+- M5 FEITO EM PARTE: os 21 títulos acima de 70 caracteres e as 13 descrições acima de 170 foram encurtados (descrições agora até 160). Ficam 32 títulos entre 66 e 70 caracteres e 13 descrições entre 161 e 170, no limite do corte do Google; só mexer se a medição pedir.
+- B2 FEITO EM PARTE: os sete artigos sem ligação de entrada passaram a ter uma ligação contextual cada. Ficam por conferir os três fora de qualquer tema da biblioteca (`content/library-topics`).
+- B3 FEITO: BreadcrumbList nas 8 páginas fixas; `/lei` e `/blog` com WebPage e BreadcrumbList.
+- B4 FEITO EM PARTE: `lastModified` no sitemap onde o conteúdo guarda data (quanto-custa, prazos, quem-mora-no-brasil e `/blog`, com a data do artigo mais recente). Home, cidadania-portuguesa, quem-somos, documentos, contato, quiz, lei e as vias não têm `date_modified` no conteúdo e ficam sem `lastModified`, em vez de levarem data inventada.
 - Regulamento da Nacionalidade (promulgado a 13/12/2026) ainda não publicado no Diário da República: reconferir arts. 18.º, 20.º-A, 24.º, 27.º, 30.º-B/C, dúvidas 130 e 131.
 
 ## E. Como destacar a atuação de advogado, sem citar a Ordem
@@ -90,4 +90,4 @@ Método: 7 buscas no Chrome do Luiz (gl=br, pt-BR, página 1; resultado personal
 | G3 | A ViannaLegal só aparece na busca pelo nome. Nas buscas genéricas não aparece na primeira página, o que é esperado enquanto a produção serve o site antigo | Remedir 2 a 4 semanas depois do corte |
 | G4 | O site antigo mostra «Mais de 800 casos» na home e no Quem Somos, e «1.200+ casos» na página de casamento | Só vale se o corte demorar: alinhar para o número validado. O site novo já usa o validado |
 | G5 | Resultados de IA do Google citam a Cidadania e Visto e a Você Português como fontes | Reforça S2 e S3 (feitos) e S8 (resposta direta no início dos artigos) |
-
+- «contacto» para «contato» (pt-BR): 187 ocorrências em 86 ficheiros, fora de URLs, `route_path` e das listas «Fontes». FEITO.

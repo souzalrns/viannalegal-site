@@ -16,7 +16,7 @@ export function organizationSchema() {
         "@id": `${SITE_URL}/#organization`,
         name: "ViannaLegal",
         url: SITE_URL,
-        logo: `${SITE_URL}/og-image.jpg`,
+        logo: `${SITE_URL}/kv-logo.png`,
         areaServed: ["BR", "PT"],
         knowsLanguage: "pt-BR",
         description:
