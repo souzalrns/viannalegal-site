@@ -2,6 +2,16 @@ import type { Metadata } from "next";
 
 export const SITE_URL = "https://viannalegal.com.br";
 
+/**
+ * Base da imagem do cartão de compartilhamento. Enquanto o domínio real ainda serve o site antigo,
+ * a imagem tem de vir do endereço onde este site está no ar (VERCEL_PROJECT_PRODUCTION_URL);
+ * depois do corte esse endereço passa a ser o próprio domínio. Fora da Vercel usa o SITE_URL.
+ */
+const OG_BASE = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : SITE_URL;
+const OG_IMAGE = `${OG_BASE}/og-kathia.jpg`;
+
 interface PageMeta {
   path: string;
   title: string;
@@ -27,13 +37,13 @@ export function buildMetadata({ path, title, description, ogType = "website" }: 
       siteName: "ViannaLegal",
       locale: "pt_BR",
       type: ogType,
-      images: [{ url: `${SITE_URL}/og-kathia.jpg`, width: 1200, height: 630, alt: "ViannaLegal — Cidadania portuguesa" }],
+      images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "ViannaLegal — Cidadania portuguesa" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}/og-kathia.jpg`],
+      images: [OG_IMAGE],
     },
   };
 }
