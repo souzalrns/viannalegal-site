@@ -17,11 +17,11 @@ export default function ContatoPage() {
   return (
     <main className="contact-layout">
       <PageHero
-        eyebrow="Contacto"
+        eyebrow="Contato"
         title="Entre em contato"
         image="pesquisa-juridica"
         crumbs={[{ label: "Início", href: "/" }, { label: "Contato" }]}
-        lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna responde pessoalmente. Para urgências, use o WhatsApp direto.</>}
+        lead={<>Como posso falar com a ViannaLegal? Preencha o formulário abaixo com o seu caso — a Kathia Vianna lê a sua mensagem e responde pelos canais indicados. Se preferir, fale pelo WhatsApp.</>}
       >
         <ul className="contact-hero-points" aria-label="Canais e atendimento">
           <li><Icon name="consulta" /><a className="icon-copy" href="#formulario-contacto"><strong>Avaliação do seu caso</strong><small>Conte a sua situação no formulário</small></a></li>

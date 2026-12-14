@@ -84,7 +84,7 @@ export function SiteHeader() {
             </details>
           ))}
           <a href="/quem-somos">Sobre a advogada</a>
-          <a href="/contato">Contacto</a>
+          <a href="/contato">Contato</a>
           <a href="/blog#library-query" aria-label="Pesquisar na biblioteca jurídica" title="Pesquisar na biblioteca jurídica">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           </a>

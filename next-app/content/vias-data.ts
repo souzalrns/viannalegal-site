@@ -56,12 +56,12 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     heroDuration: '{{prazo:netos}}*',
     heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido.',
     intro: [
-      'Ter um avô ou avó nascido em Portugal é, hoje, um dos caminhos mais buscados por brasileiros para conquistar a cidadania europeia. A boa notícia é que esse direito existe e é amplamente reconhecido pela lei portuguesa. A má notícia é que, diferente do processo para filhos, o caminho dos netos não é automático: a lei exige a comprovação de um "vínculo efetivo com a comunidade nacional portuguesa" — um critério que gera dúvida em quase todo processo que chega até nós.',
+      'Ter um avô ou avó nascido em Portugal é, hoje, um dos caminhos mais buscados por brasileiros para conquistar a cidadania europeia. A lei portuguesa prevê esse caminho. Diferente do processo para filhos, porém, o caminho dos netos exige a comprovação de um "vínculo efetivo com a comunidade nacional portuguesa" — um critério que costuma gerar dúvidas.',
       'Esse requisito existe desde a reforma da Lei da Nacionalidade de 2020 e continua valendo com a Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026), que reforçou o rigor na análise documental sem eliminar a via de netos. Na prática, isso significa que ser neto de português, por si só, não basta: é preciso reunir provas concretas de que você mantém uma ligação real com Portugal e a cultura portuguesa.',
       'Apesar dessa exigência, a via continua aberta a quem consegue reunir as provas certas, no formato certo, desde o início — por isso a organização documental pesa tanto neste caminho.',
     ],
     whoQualifiesIntro:
-      'Você provavelmente tem direito à cidadania portuguesa como neto se puder demonstrar:',
+      'Você pode ter direito à cidadania portuguesa como neto se puder demonstrar:',
     whoQualifies: [
       'Filiação comprovada: seu pai ou sua mãe é filho(a) de um avô ou avó nascido em Portugal (ou que tenha adquirido a nacionalidade portuguesa antes do seu nascimento).',
       'Certidões em ordem: existência de certidões de nascimento, casamento e, quando aplicável, óbito, que estabeleçam a cadeia completa avô → pai/mãe → você.',
@@ -117,13 +117,13 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     breadcrumbLabel: 'Cidadania para Filhos Menores',
     heroTitle: 'Cidadania Portuguesa para Filhos Menores',
     heroSubtitle:
-      'Se um dos pais é cidadão português, o filho menor de idade tem direito automático à nacionalidade — sem exigência de vínculo efetivo. É o processo mais rápido entre todos os caminhos de descendência.',
+      'Se um dos pais é cidadão português, o filho menor de idade pode ter direito à nacionalidade portuguesa, sem exigência de prova de vínculo efetivo, ao contrário do caminho dos netos.',
     heroDuration: '{{prazo:filhos-menores}}',
     heroDurationNote: '* Todos os prazos deste site baseiam-se em informação do IRN (quadros de outubro de 2026 do Arquivo Central do Porto e da Conservatória dos Registos Centrais). Variam consoante o serviço que analisa o pedido. Inscrição: {{prazo:filhos-menores-inscricao}}; transcrição: {{prazo:filhos-menores-transcricao}}.',
     intro: [
-      'Entre todos os processos de cidadania por descendência, o de filhos menores é o mais célere. A lei portuguesa reconhece que quem nasce filho de português é português desde o nascimento — não é necessário provar vínculo cultural ou afetivo com Portugal, como ocorre no caso dos netos.',
+      'Entre todos os processos de cidadania por descendência, o de filhos menores é um dos mais diretos. A lei portuguesa prevê a atribuição da nacionalidade aos filhos de português; não é necessário provar vínculo cultural ou afetivo com Portugal, como ocorre no caso dos netos.',
       'Isso significa que, sendo confirmada a filiação com as certidões corretas, o processo costuma seguir um trâmite relativamente previsível, com foco em garantir que toda a documentação esteja completa e correta desde a primeira submissão.',
-      'O ponto de atenção mais comum nesse tipo de processo não é o direito em si — que já está garantido por lei — e sim detalhes formais: tradução, apostilamento e prazo de validade das certidões brasileiras.',
+      'O ponto de atenção mais comum nesse tipo de processo costuma estar nos detalhes formais: tradução, apostilamento e prazo de validade das certidões brasileiras.',
     ],
     whoQualifiesIntro: 'O filho menor de idade tem direito à cidadania portuguesa quando:',
     whoQualifies: [
@@ -163,7 +163,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'O processo muda se o filho completar 18 anos durante a tramitação?',
         answer:
-          'O processo segue as regras vigentes na data de entrada do pedido. Recomendamos iniciar o quanto antes para garantir as condições do processo simplificado de menor de idade.',
+          'O processo segue as regras vigentes na data de entrada do pedido. Avalie com a advogada o enquadramento do caso antes de apresentar o pedido.',
       },
     ],
     relatedServices: ['filhos-maiores', 'netos'],
@@ -345,7 +345,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'Posso solicitar a naturalização enquanto ainda tenho outro processo de cidadania em andamento (ex: por descendência)?',
         answer:
-          'Avaliamos isso caso a caso, já que normalmente faz sentido seguir pelo caminho mais rápido e com maior chance de êxito, em vez de tramitar dois pedidos simultâneos.',
+          'Avaliamos isso caso a caso, para definir qual pedido se aplica e evitar tramitar dois pedidos ao mesmo tempo.',
       },
     ],
     relatedServices: ['conjuges', 'transcricao-casamento'],

@@ -85,7 +85,7 @@ export default async function ViaPage({ params }: Props) {
       crumbs={[{ label: "Início", href: "/" }, { label: "Cidadania portuguesa", href: "/cidadania-portuguesa" }, { label: content.breadcrumbLabel }]}
       lead={<>{content.heroSubtitle}{content.heroDurationNote && <small className="hero-note">{content.heroDurationNote}</small>}</>}
     >
-      <a className="btn btn-gold" href="/quiz-elegibilidade">Veja se tem direito</a>
+      <a className="btn btn-gold" href="/quiz-elegibilidade">Faça o teste de elegibilidade</a>
       {content.atualizadoEm && <p className="meta-line">Atualizado em {content.atualizadoEm}</p>}
     </PageHero>
     <ServiceStrip />
@@ -149,6 +149,7 @@ export default async function ViaPage({ params }: Props) {
       </section>
       <section className="service-timeline">
       <h2 id="etapas">Linha do tempo do processo</h2>
+      <p className="timeline-note">Os tempos das etapas são estimativas de organização do trabalho e variam conforme o caso. Os prazos de análise, quando indicados, baseiam-se nos quadros do IRN.</p>
       <table>
         <thead>
           <tr>

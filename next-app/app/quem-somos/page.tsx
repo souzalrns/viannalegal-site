@@ -41,7 +41,7 @@ export default function QuemSomosPage() {
             <div className="answer-block">{content.answerBlock}</div>
             <div className="hero-ctas">
               <a className="btn btn-gold" href="/contato">Falar com a Kathia</a>
-              <a className="btn btn-outline" href="/quiz-elegibilidade">Veja se tem direito</a>
+              <a className="btn btn-outline" href="/quiz-elegibilidade">Faça o teste de elegibilidade</a>
             </div>
           </div>
         </div>
