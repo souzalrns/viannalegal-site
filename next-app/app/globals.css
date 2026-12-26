@@ -183,7 +183,7 @@ blockquote { border-left: 3px solid var(--gold); margin: var(--s6) 0; padding: v
 
 /* Tabelas: scroll local, nunca global */
 table { border-collapse: collapse; width: 100%; margin: var(--s4) 0; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-th, td { border: 1px solid var(--border); padding: 0.65rem 0.85rem; text-align: left; font-size: 0.9375rem; vertical-align: top; }
+th, td { border: 1px solid var(--border); padding: 0.65rem 0.85rem; text-align: left; font-size: 0.9375rem; vertical-align: top; overflow-wrap: break-word; }
 th { background: var(--ivory); color: var(--brand); font-weight: 600; }
 
 /* ===== 7. Home — V3 editorial composition ===== */
