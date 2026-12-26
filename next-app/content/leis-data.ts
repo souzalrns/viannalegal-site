@@ -83,13 +83,22 @@ export const DIPLOMAS: Diploma[] = [
     citacao: /Retifica[cç][ãa]o n\.º 17\/2026|Declara[cç][ãa]o de Retifica[cç][ãa]o/,
   },
   {
+    id: "decreto-lei-234-2026",
+    grupo: "Nacionalidade",
+    tipo: "Decreto-Lei",
+    nome: "Decreto-Lei n.º 234/2026, de 18 de dezembro",
+    resumo: "Altera o Regulamento da Nacionalidade para aplicar a Lei Orgânica n.º 1/2026: provas de conhecimentos, subsistência, dados biométricos e tramitação. Em vigor a 1 de janeiro de 2027.",
+    dre: "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012",
+    citacao: /Decreto-Lei n\.º 234\/2026/,
+  },
+  {
     id: "regulamento-nacionalidade",
     grupo: "Nacionalidade",
     tipo: "Decreto-Lei",
     nome: "Regulamento da Nacionalidade Portuguesa (Decreto-Lei n.º 237-A/2006, de 14 de dezembro)",
     resumo: "Regula o procedimento dos pedidos de atribuição, aquisição e perda da nacionalidade.",
     dre: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175",
-    nota: "A versão consolidada do Diário da República pode ainda não refletir a Lei Orgânica n.º 1/2026. Confirme a data da versão ao consultar.",
+    nota: "Alterado pelo Decreto-Lei n.º 234/2026, com entrada em vigor a 1 de janeiro de 2027. Confirme se a versão consolidada já inclui esse diploma.",
     citacao: /Regulamento da Nacionalidade|Decreto-Lei n\.º 237-A\/2006/,
   },
   {
