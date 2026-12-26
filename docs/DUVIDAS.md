@@ -436,9 +436,11 @@ Publicado a 18/12/2026, em vigor a 01/01/2027. Texto lido por inteiro no [Diári
 | 127 | RESOLVIDA quanto à norma | Art. 10.º-A n.os 2 e 3: requisitos e documentos do neto. Falta a portaria das provas |
 | 128 | RESOLVIDA | Art. 24.º-A revogado; pendentes nos arts. 6.º a 8.º do decreto-lei |
 | 135 | RESOLVIDA | Art. 42.º n.º 4 revogado; vale o art. 40.º-B. Redação anterior só para pendentes a 19/05/2026 |
-| 123, 134 | ABERTA (Kathia) | Art. 14.º n.º 2 exige «decisão de tribunal português competente». Confirmar se a sentença brasileira revista pela Relação satisfaz |
+| 123, 134 | RESOLVIDA (não perguntar à Kathia) | A sentença brasileira tem de passar pela revisão e confirmação no Tribunal da Relação, que é decisão de tribunal português. Já respondido pela Kathia (G3, ronda 3) e coerente com jurisprudência da Relação e com o concorrente (Cidadania e Visto). O site já diz isto |
 | 32, 34 | ABERTA (Kathia) | O decreto-lei também não define «pendente» |
 | 138 (nova) | ABERTA (Claude, semanal) | Vigiar a publicação das portarias das provas e do modelo da declaração solene |
-| 139 (nova) | ABERTA (Kathia) | Pedidos entrados de 19/05 a 31/12/2026: que tramitação e prazos se aplicam a partir de 01/01/2027? O art. 11.º só trata do indeferimento liminar |
+| 139 (nova) | FECHADA sem texto | Pedidos de 19/05 a 31/12/2026: nem o decreto-lei nem o concorrente indicam prazos próprios. O site diz só o que está no art. 11.º |
+| 140 (nova) | ABERTA (Claude) | Correio: o Regulamento deixou de o prever a partir de 01/01/2027 (arts. 18.º e 32.º; antes «a remeter por via postal»). Site corrigido. Em janeiro, ver se o Portal da Justiça e o IRN mudam a página do correio |
+| 141 (nova) | ABERTA (Claude) | Ler por inteiro, contra o decreto-lei, os artigos ainda não confrontados com ele (ver lista em `docs/conferencia/DL-234-POR-CONFRONTAR.txt`) |
 
 **D05** (teste de visibilidade com 50 perguntas no Google e nas IAs): fazer só 2 a 4 semanas depois do corte do domínio.
