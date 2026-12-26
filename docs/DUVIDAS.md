@@ -441,6 +441,6 @@ Publicado a 18/12/2026, em vigor a 01/01/2027. Texto lido por inteiro no [Diári
 | 138 (nova) | ABERTA (Claude, semanal) | Vigiar a publicação das portarias das provas e do modelo da declaração solene |
 | 139 (nova) | FECHADA sem texto | Pedidos de 19/05 a 31/12/2026: nem o decreto-lei nem o concorrente indicam prazos próprios. O site diz só o que está no art. 11.º |
 | 140 (nova) | ABERTA (Claude) | Correio: o Regulamento deixou de o prever a partir de 01/01/2027 (arts. 18.º e 32.º; antes «a remeter por via postal»). Site corrigido. Em janeiro, ver se o Portal da Justiça e o IRN mudam a página do correio |
-| 141 (nova) | ABERTA (Claude) | Ler por inteiro, contra o decreto-lei, os artigos ainda não confrontados com ele (ver lista em `docs/conferencia/DL-234-POR-CONFRONTAR.txt`) |
+| 141 | FECHADA | A revisão jurídica integral dos 138 artigos mantém-se válida e NÃO se repete (decisão do Luiz, 26/12/2026). As regras alteradas pelo decreto-lei foram procuradas nos 81 artigos não alterados: nenhuma contradição encontrada; 5 completados |
 
 **D05** (teste de visibilidade com 50 perguntas no Google e nas IAs): fazer só 2 a 4 semanas depois do corte do domínio.
