@@ -464,3 +464,12 @@ Formulário em https://duvidas-kathia-souza-vianna.vercel.app/ ; respostas em `p
 
 Vigilância das portarias (dúvida 138) e do canal do correio (140): **ainda NÃO está ativa**. A criação da tarefa agendada semanal foi bloqueada em 26/12/2026 e aguarda aprovação do Luiz. Até lá, verificar à mão no Diário da República.
 
+## Cotejo com 5 publicações sobre o Decreto-Lei n.º 234/2026 (26/12/2026)
+
+Lidas na íntegra e confrontadas com o texto do Diário da República: Cidadania e Visto (guia do regulamento e guia do neto), TOF Advogados, Rosinara Ferreira Advogada, Cidadania4u. **Não repetir.**
+
+- **Corrigido:** a página de inscrição e transcrição dizia que o posto consular aceita procuração (arts. 9.º e 31.º, n.º 2).
+- **Acrescentado à página do Regulamento:** pedir já ou esperar; quadro do que cada via tem de provar; causas de indeferimento liminar; data da receção; presunção da carta registada; tratamento automático.
+- **Já estava no site:** oposição em 2 anos, art. 40.º-B, prova posterior em 1 ano (art. 10.º, n.º 9), prestações sociais, janela de 9 anos, falha técnica na biometria.
+- **Não usado:** valor do salário mínimo e tempos de espera de terceiros (sem fonte oficial confirmada nesta leitura).
+
