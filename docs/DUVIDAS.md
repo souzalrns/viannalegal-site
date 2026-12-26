@@ -462,5 +462,5 @@ Formulário em https://duvidas-kathia-souza-vianna.vercel.app/ ; respostas em `p
 | 123, 134 | Respondida pela Kathia (ronda 3, G3) |
 | 52, 53, 62, 64, 66, 67, 73, 75, 120 | O site só afirma o que tem fonte; não é preciso acrescentar nada |
 
-Vigilância das portarias (dúvida 138) e do canal do correio (140): tarefa agendada semanal, segunda-feira, com aviso ao Luiz.
+Vigilância das portarias (dúvida 138) e do canal do correio (140): **ainda NÃO está ativa**. A criação da tarefa agendada semanal foi bloqueada em 26/12/2026 e aguarda aprovação do Luiz. Até lá, verificar à mão no Diário da República.
 
