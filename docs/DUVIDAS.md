@@ -444,3 +444,23 @@ Publicado a 18/12/2026, em vigor a 01/01/2027. Texto lido por inteiro no [Diári
 | 141 | FECHADA | A revisão jurídica integral dos 138 artigos mantém-se válida e NÃO se repete (decisão do Luiz, 26/12/2026). As regras alteradas pelo decreto-lei foram procuradas nos 81 artigos não alterados: nenhuma contradição encontrada; 5 completados |
 
 **D05** (teste de visibilidade com 50 perguntas no Google e nas IAs): fazer só 2 a 4 semanas depois do corte do domínio.
+
+## Ronda final à Kathia: 7 perguntas (26/12/2026)
+
+Formulário em https://duvidas-kathia-souza-vianna.vercel.app/ ; respostas em `public.duvidas_kathia`, `id='kathia-4'`. A versão de 28 perguntas (19/12) foi substituída: repetia perguntas já respondidas.
+
+**Antes de abrir qualquer pergunta à Kathia, ler as respostas gravadas:** `select id, dados->>'texto' from public.duvidas_kathia order by id;`
+
+| Perguntadas | Dúvida |
+|---|---|
+| 1 a 7 | 74 (certidão de óbito); 122 (12 e 6 meses); 126 e 129 (divórcio ou morte); C12-01 (18 anos durante o pedido); 60 (assinatura eletrónica na procuração); WhatsApp e horário; páginas oficiais (`sameAs`) |
+
+| Fechadas sem perguntar | Motivo |
+|---|---|
+| 18, 24, 32, 34, 49, 51, 54, 76 | Já respondidas pela Kathia (formulários 1 e 3): manter o que o site diz |
+| 127, 128, 135, 83, 98, 110 | Respondidas pelo Decreto-Lei n.º 234/2026 ou pelo Regulamento em vigor (arts. 31.º e 43.º-A) |
+| 123, 134 | Respondida pela Kathia (ronda 3, G3) |
+| 52, 53, 62, 64, 66, 67, 73, 75, 120 | O site só afirma o que tem fonte; não é preciso acrescentar nada |
+
+Vigilância das portarias (dúvida 138) e do canal do correio (140): tarefa agendada semanal, segunda-feira, com aviso ao Luiz.
+
