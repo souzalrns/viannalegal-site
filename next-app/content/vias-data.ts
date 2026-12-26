@@ -318,7 +318,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Certificado de registo criminal português e do país de origem', note: 'Emitidos dentro da validade exigida.' },
       { item: 'Certificado de conhecimento da língua portuguesa', note: 'CIPLE ou equivalente, salvo dispensa aplicável.' },
       { item: 'Certidão de nascimento', note: 'Apostilada e traduzida, se necessário.' },
-      { item: 'Comprovativo de meios de subsistência', note: 'Conforme exigido pelo IRN.' },
+      { item: 'Comprovativo de meios de subsistência', note: 'Documentos dos 12 meses anteriores ao pedido (art. 25.º-C do Regulamento, em vigor a partir de 1 de janeiro de 2027).' },
     ],
     timeline: [
       { stage: 'Análise inicial do tempo de residência e elegibilidade', duration: 'Varia conforme o caso' },
@@ -366,7 +366,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     intro: [
       'O artigo 6.º n.º 8 da Lei da Nacionalidade, na redação da Lei Orgânica n.º 1/2026, de 18 de maio, dispensa os bisnetos do requisito geral de residência da alínea b) do n.º 1 (sete anos para nacionais de países de língua oficial portuguesa, dez para os restantes) e exige, em vez disso, cinco anos de residência legal em território nacional.',
       'A dispensa é só da alínea b). Os outros requisitos do n.º 1 do artigo 6.º, como a idade, o conhecimento da língua e da cultura, a declaração de adesão aos princípios do Estado de direito democrático, a ausência das condenações e ameaças previstas nas alíneas f) a h) e a capacidade para assegurar a subsistência, não são dispensados pelo texto do n.º 8.',
-      'Esta página reflete o texto da lei. Não encontrámos fonte oficial sobre prazos de análise, documentos específicos ou prática do IRN para esta via; esses pontos estão por esclarecer e não são tratados aqui.',
+      'O Decreto-Lei n.º 234/2026, em vigor a partir de 1 de janeiro de 2027, aditou ao Regulamento o art. 22.º-A, que confirma os requisitos e lista os documentos desta via. Não encontrámos fonte oficial sobre o prazo de análise.',
     ],
     whoQualifiesIntro: 'Quem pode pedir a naturalização como bisneto, segundo o art. 6.º n.º 8:',
     whoQualifies: [
@@ -375,11 +375,12 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       'Que cumpra os restantes requisitos do artigo 6.º n.º 1, com exceção da alínea b).',
     ],
     documentsNeeded: [
-      { item: 'Prova da descendência em 3.º grau de português originário', note: 'O n.º 8 exige a qualidade de descendente de português originário. As certidões da cadeia de filiação são o meio natural de a provar; a lei não lista documentos.' },
-      { item: 'Prova de residência legal em Portugal há pelo menos cinco anos', note: 'Art. 6.º n.º 8. A lei não lista os documentos de prova.' },
-      { item: 'Prova de conhecimento da língua e da cultura portuguesas', note: 'Art. 6.º n.º 1 c): por teste ou certificado. O n.º 10 presume cumprida a primeira parte da alínea c) para nacionais de países de língua oficial portuguesa, salvo falta manifesta de domínio da língua.' },
+      { item: 'Prova da descendência em 3.º grau de português originário', note: 'Certidões de nascimento do requerente, do bisavô ou da bisavó portuguesa e dos ascendentes intermédios (art. 22.º-A, n.º 2, do Regulamento).' },
+      { item: 'Prova de residência legal em Portugal há pelo menos cinco anos', note: 'Art. 6.º n.º 8 da Lei. O comprovativo é pedido pelos serviços à AIMA (art. 27.º-A do Regulamento). Guarde os seus títulos de residência.' },
+      { item: 'Provas de conhecimentos', note: 'Certificados de aprovação em cultura, história e símbolos e em direitos, deveres e organização política (arts. 25.º e 25.º-A do Regulamento). O formato depende de portaria. A língua presume-se para nacionais de países de língua oficial portuguesa, salvo falta manifesta de domínio.' },
+      { item: 'Declaração solene de adesão aos princípios democráticos', note: 'Escrita e lida de viva-voz perante o serviço (art. 25.º-B do Regulamento).' },
       { item: 'Certificados de registo criminal', note: 'Art. 6.º n.º 11: de Portugal e do país do nascimento, do país da nacionalidade e dos países de residência, quando neles tenha residido depois de completar a idade de imputabilidade penal.' },
-      { item: 'Prova de capacidade para assegurar a subsistência', note: 'Art. 6.º n.º 1 i). A lei não lista os documentos de prova.' },
+      { item: 'Prova de capacidade para assegurar a subsistência', note: 'Documentos dos 12 meses anteriores ao pedido (art. 25.º-C do Regulamento).' },
       { item: 'Documento de identificação válido' },
       { item: 'Procuração, se houver procurador', note: 'Forma prevista nas minutas do IRN: ver Quem mora no Brasil.' },
     ],

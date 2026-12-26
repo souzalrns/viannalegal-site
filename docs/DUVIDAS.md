@@ -424,3 +424,21 @@ Ponto de retoma (07/12/2026): Onda 6 iniciada. Artigo 1 (`nasci-em-portugal-sou-
 | 140 | Transcrição de casamento: €120 (item 3.1) + €30 se houver pacto antenupcial (item 4.2). **Resolvida em 09/12/2026:** tabela enviada pelo Luiz (QUANTO-CUSTA.md). Artigo corrigido. | RESOLVIDA | Luiz (tabela) |
 
 Ponto de retoma (09/12/2026): Onda 6 concluída (10 de 10). Próximo: uniformizar as ligações `lei/1981-34536975` nos restantes artigos (tarefa mecânica) e conferir os artigos de transcrição de casamento/registo.
+
+## Decreto-Lei n.º 234/2026 publicado (26/12/2026)
+
+Publicado a 18/12/2026, em vigor a 01/01/2027. Texto lido por inteiro no [Diário da República](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012); resumo em `docs/fontes/decreto-lei-234-2026-resumo.md`. Estado novo das dúvidas (prevalece sobre as linhas acima):
+
+| # | Estado | Resposta do decreto-lei |
+|---|---|---|
+| 46, 112, 131 | RESOLVIDA | Diploma publicado; páginas do site atualizadas |
+| 117, 130 | RESOLVIDA | Art. 56.º do Regulamento alinhado com a lei (2 anos do registo); n.º 5 revogado |
+| 127 | RESOLVIDA quanto à norma | Art. 10.º-A n.os 2 e 3: requisitos e documentos do neto. Falta a portaria das provas |
+| 128 | RESOLVIDA | Art. 24.º-A revogado; pendentes nos arts. 6.º a 8.º do decreto-lei |
+| 135 | RESOLVIDA | Art. 42.º n.º 4 revogado; vale o art. 40.º-B. Redação anterior só para pendentes a 19/05/2026 |
+| 123, 134 | ABERTA (Kathia) | Art. 14.º n.º 2 exige «decisão de tribunal português competente». Confirmar se a sentença brasileira revista pela Relação satisfaz |
+| 32, 34 | ABERTA (Kathia) | O decreto-lei também não define «pendente» |
+| 138 (nova) | ABERTA (Claude, semanal) | Vigiar a publicação das portarias das provas e do modelo da declaração solene |
+| 139 (nova) | ABERTA (Kathia) | Pedidos entrados de 19/05 a 31/12/2026: que tramitação e prazos se aplicam a partir de 01/01/2027? O art. 11.º só trata do indeferimento liminar |
+
+**D05** (teste de visibilidade com 50 perguntas no Google e nas IAs): fazer só 2 a 4 semanas depois do corte do domínio.

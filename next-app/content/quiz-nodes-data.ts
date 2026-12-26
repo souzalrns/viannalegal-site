@@ -458,7 +458,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🏠', tag: 'Duas vias disponíveis',
     title: 'Bisneto com 7+ anos em Portugal — naturalização ou Art. 6.º n.º 8',
-    desc: 'Com 7 ou mais anos de residência legal em Portugal, você tem duas vias disponíveis: naturalização por residência (prazo de análise: {{prazo:naturalizacao}}) e a via de bisneto do Art. 6.º n.º 8 da Lei 1/2026 (prazo a confirmar após a regulamentação). A assessoria avalia qual é mais vantajosa no seu caso específico.',
+    desc: 'Com 7 ou mais anos de residência legal em Portugal, você tem duas vias disponíveis: naturalização por residência (prazo de análise: {{prazo:naturalizacao}}) e a via de bisneto do Art. 6.º n.º 8 da Lei 1/2026 (requisitos e documentos no art. 22.º-A do Regulamento, em vigor a partir de 1 de janeiro de 2027). A assessoria avalia qual é mais vantajosa no seu caso específico.',
     docs: [
       'Autorização de residência legal em Portugal (histórico de 7 anos)',
       'Certidão de nascimento do bisavô/bisavó em Portugal',
@@ -476,7 +476,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🆕', tag: 'Via disponível — Lei 1/2026',
     title: 'Bisneto com 5 a 6 anos em Portugal — Art. 6.º n.º 8',
-    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo a confirmar após a regulamentação. Nota: a regulamentação detalhada desta via tem prazo até agosto de 2026 — a assessoria acompanha as atualizações.',
+    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Os documentos estão no art. 22.º-A do Regulamento da Nacionalidade (Decreto-Lei n.º 234/2026), em vigor a partir de 1 de janeiro de 2027. O pedido exige também provas de conhecimentos, declaração solene e meios de subsistência.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento do avô/avó e do pai/mãe',
@@ -509,7 +509,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'orange', icon: '⚠️', tag: 'Situação a analisar',
     title: 'Bisavô português, avô e pai falecidos, sem residência em Portugal',
-    desc: 'Com os dois ascendentes intermédios já falecidos e sem residência em Portugal, as vias diretas de descendência não estão disponíveis. A regulamentação do Art. 6.º n.º 8 da Lei 1/2026 ainda está em definição (prazo agosto 2026) e pode trazer novas possibilidades. Por agora, a via disponível seria a naturalização por residência após mudar para Portugal (7 anos para brasileiros). Recomendamos análise jurídica individualizada para explorar todas as opções.',
+    desc: 'Com os dois ascendentes intermédios já falecidos e sem residência em Portugal, as vias diretas de descendência não estão disponíveis. A via de bisneto do Art. 6.º n.º 8 da Lei 1/2026 exige 5 anos de residência legal em Portugal, e o Regulamento em vigor a partir de 1 de janeiro de 2027 confirma essa condição. Outra via seria a naturalização por residência após mudar para Portugal (7 anos para brasileiros). Recomendamos análise jurídica individualizada para explorar todas as opções.',
     docs: [],
     relatedArticles: [
       { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que a Lei 1/2026 prevê para bisnetos' },
