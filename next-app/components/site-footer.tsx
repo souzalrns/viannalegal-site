@@ -23,6 +23,9 @@ export function SiteFooter() {
               <a href="/politica-privacidade">Política de Privacidade</a>
             </li>
             <li>
+              <a href="/informacoes-legais">Informações Legais</a>
+            </li>
+            <li>
               <CookiePrefsButton />
             </li>
           </ul>
