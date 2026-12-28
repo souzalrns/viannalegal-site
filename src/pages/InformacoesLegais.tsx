@@ -53,12 +53,8 @@ export default function InformacoesLegais() {
                     <span className="font-mono text-sm">Cédula n.º 56666P</span>
                   </div>
                   <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
-                    <span className="text-primary-foreground/60 text-sm">NIF / NIPC</span>
-                    <span className="font-mono text-sm">[NIF A PREENCHER]</span>
-                  </div>
-                  <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
                     <span className="text-primary-foreground/60 text-sm">Morada</span>
-                    <span className="font-mono text-sm">[MORADA A PREENCHER]</span>
+                    <span className="font-mono text-sm">Lisboa e Porto</span>
                   </div>
                   <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
                     <span className="text-primary-foreground/60 text-sm">Email</span>
