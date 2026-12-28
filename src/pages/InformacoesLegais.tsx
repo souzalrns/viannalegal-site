@@ -53,10 +53,6 @@ export default function InformacoesLegais() {
                     <span className="font-mono text-sm">Cédula n.º 56666P</span>
                   </div>
                   <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
-                    <span className="text-primary-foreground/60 text-sm">Morada</span>
-                    <span className="font-mono text-sm">Lisboa e Porto</span>
-                  </div>
-                  <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
                     <span className="text-primary-foreground/60 text-sm">Email</span>
                     <span className="font-mono text-sm">{SITE_CONFIG.lawyer.email}</span>
                   </div>
@@ -65,6 +61,9 @@ export default function InformacoesLegais() {
                     <span className="font-mono text-sm">{SITE_CONFIG.whatsapp.display}</span>
                   </div>
                 </div>
+                <p className="not-prose mt-3 text-xs text-muted-foreground">
+                  Morada: R. Jorge Dias, 128, 4400-484 Vila Nova de Gaia
+                </p>
 
                 <h2 className="font-display text-2xl font-semibold text-foreground mt-8 mb-4">
                   Actividade exercida
