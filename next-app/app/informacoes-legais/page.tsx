@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   ...buildMetadata({
     path: "/informacoes-legais",
     title: "Informações Legais | ViannaLegal",
-    description: "Identificação da advogada, inscrição na Ordem dos Advogados, contactos e Livro de Reclamações.",
+    description: "Identificação da advogada, inscrição na Ordem dos Advogados, contactos e reclamações.",
     ogType: "website",
   }),
   robots: { index: false, follow: true },
@@ -43,10 +43,10 @@ export default function InformacoesLegaisPage() {
           <a href="https://www.consumidor.gov.pt" target="_blank" rel="noopener noreferrer">www.consumidor.gov.pt</a>.
         </p>
 
-        <h2>Livro de Reclamações</h2>
+        <h2>Reclamações</h2>
         <p>
-          O Livro de Reclamações Eletrónico está disponível em{" "}
-          <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener noreferrer">www.livroreclamacoes.pt</a>.
+          As queixas sobre o exercício da advocacia podem ser apresentadas ao Conselho de Deontologia do Porto da
+          Ordem dos Advogados (<a href="https://www.oa.pt" target="_blank" rel="noopener noreferrer">www.oa.pt</a>).
         </p>
       </article>
     </main>
