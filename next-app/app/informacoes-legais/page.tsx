@@ -3,7 +3,6 @@ import { buildMetadata } from "@/lib/seo";
 
 // Identificação exigida pelo art. 10.º do DL n.º 7/2004. Mesma rota e mesmo
 // `noindex, follow` da página do site atual (src/pages/InformacoesLegais.tsx).
-// Falta o número de identificação fiscal (alínea d do n.º 1).
 export const metadata: Metadata = {
   ...buildMetadata({
     path: "/informacoes-legais",
@@ -22,6 +21,7 @@ export default function InformacoesLegaisPage() {
         <h2>Identificação</h2>
         <ul>
           <li>Nome: Kathia Vianna</li>
+          <li>NIF: 289880718</li>
           <li>Título profissional: advogada, inscrita em Portugal na Ordem dos Advogados, cédula n.º 56666P</li>
           <li>E-mail: <a href="mailto:kathia.vianna-56666p@adv.oa.pt">kathia.vianna-56666p@adv.oa.pt</a></li>
           <li>WhatsApp: +351 913 134 260</li>
