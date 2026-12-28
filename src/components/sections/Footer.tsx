@@ -30,7 +30,6 @@ const footerLinks: { services: FooterLink[]; company: FooterLink[]; legal: Foote
     { label: 'Política de Privacidade',   href: '/politica-privacidade' },
     { label: 'Termos de Uso',             href: '/termos-uso' },
     { label: 'Informações Legais',        href: '/informacoes-legais' },
-    { label: 'Livro de Reclamações',      href: 'https://www.livroreclamacoes.pt' },
   ],
 };
 
