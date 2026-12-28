@@ -10,6 +10,7 @@ export function SiteFooter() {
             Kathia Vianna <span>— Advogada</span>
           </p>
           <p>Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal, n.º 56666p.</p>
+          <p>Lisboa e Porto</p>
         </div>
         <div>
           <p className="footer-title">Navegação</p>

@@ -104,7 +104,7 @@ export function Footer() {
             </div>
             <div className="flex items-center gap-2 text-sm text-primary-foreground/60">
               <MapPin className="w-4 h-4 text-gold flex-shrink-0" />
-              Lisboa, Portugal
+              Lisboa e Porto
             </div>
             <a
               href={SITE_CONFIG.whatsapp.url}
