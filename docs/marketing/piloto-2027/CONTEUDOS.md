@@ -1,0 +1,90 @@
+# Conteúdos para aprovação da Kathia
+
+Textos em português do Brasil, para o público brasileiro. **Aprovar, corrigir ou recusar peça a peça.** Nada sai sem isso.
+
+Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colegas, sem «especialista», sem casos ou dados de clientes.
+
+---
+## Artigo LinkedIn · O que muda para quem já pediu
+Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/edit/7540494118683299842/>. Atenção à frase «não localizei publicadas até 26 de dezembro de 2026»: atualizar a data no dia.
+
+---
+## C1 · Duas datas
+**Imagens:** `visuais/c1-duas-datas-1.jpg` a `-6.jpg`
+
+> Dois pedidos da mesma família podem seguir regras diferentes.
+>
+> A nova lei está em vigor desde 19/05/2026. As alterações ao regulamento entram em vigor em 01/01/2027. Para saber o que vale no seu caso, comece pela data em que o pedido foi apresentado.
+>
+> Fez o pedido antes de 19/05/2026 e ele ainda aguardava decisão nessa data? Em regra, continua valendo o regulamento antigo. Há exceções, como os pedidos de descendentes de judeus sefarditas.
+>
+> Guarde o comprovante de apresentação. É ele que mostra a data.
+>
+> Conteúdo informativo. Não substitui a análise do caso.
+>
+> #NacionalidadePortuguesa #CidadaniaPortuguesa
+
+**Texto alternativo:** Seis cartões que explicam que a data do pedido define quais regras se aplicam.
+**Base legal:** Lei Orgânica n.º 1/2026, arts. 7.º e 8.º; Decreto-Lei n.º 234/2026, arts. 6.º a 12.º.
+
+---
+## C2 · Neto em 2027
+**Imagens:** `visuais/c2-neto-em-2027-1.jpg` a `-6.jpg`
+
+> Neto de português continua tendo direito. O que muda é a preparação.
+>
+> Passam a ser exigidas a prova de cultura, história e símbolos nacionais, a prova de direitos, deveres e organização política e uma declaração solene lida em voz alta. O pedido inclui também a coleta de dados biométricos.
+>
+> Para brasileiros, o conhecimento da língua é presumido. Morar em Portugal e comprovar renda não fazem parte dos requisitos do neto.
+>
+> O formato e o valor das provas ainda dependem de portarias. Até 28/12/2026, não as localizamos publicadas.
+>
+> Conteúdo informativo. Não substitui a análise do caso.
+>
+> #NacionalidadePortuguesa #NetosDePortugueses
+
+**Texto alternativo:** Seis cartões com o que continua igual e o que passa a ser pedido aos netos de portugueses em 2027.
+**Base legal:** Lei da Nacionalidade, arts. 1.º, n.º 3, e 6.º, n.º 1, als. c) a h); Regulamento, arts. 10.º-A, 25.º, 25.º-A, 25.º-B e 42.º-A.
+
+**Versão curta (LinkedIn e Google):**
+> Netos de portugueses mantêm o direito à nacionalidade em 2027, mas passam a ter de comprovar conhecimentos sobre Portugal e a prestar uma declaração solene. Para brasileiros, a língua é presumida. As portarias que definem as provas ainda não foram localizadas (28/12/2026).
+
+---
+## P3 · Quem pode pedir online
+**Imagem:** `visuais/p3-quem-pode-pedir-online-1.jpg`
+
+> Muita gente pergunta se dá para fazer o pedido pela internet.
+>
+> O sistema online é reservado a advogados e solicitadores inscritos em Portugal. Quem trata do próprio pedido pode entregá-lo pessoalmente, na conservatória ou no consulado.
+>
+> A partir de 01/01/2027, o regulamento deixa de mencionar o envio do pedido por correio. Antes de enviar documentos por essa via, confirme com o IRN.
+>
+> Conteúdo informativo. Não substitui a análise do caso.
+>
+> #NacionalidadePortuguesa
+
+**Texto alternativo:** Quadro que compara o pedido com advogado, feito online, e sem advogado, com entrega presencial.
+**Base:** Portal da Justiça, «Submeter pedido de nacionalidade» (página de 18/12/2026); Regulamento, arts. 32.º, n.º 2, e 43.º-A, n.º 2.
+
+---
+## P4 · O que trava o pedido no início
+**Imagem:** `visuais/p4-recusa-no-inicio-1.jpg`
+
+> Antes de entregar o pedido, vale conferir quatro pontos: formulário completo e assinado, documento de identificação válido, certidões com valor de prova e, se houver representante, a prova dos poderes.
+>
+> A partir de 01/01/2027, a falta de um deles pode levar à recusa logo na primeira análise. Quem recebe essa notificação tem 20 dias para se pronunciar.
+>
+> Conteúdo informativo. Não substitui a análise do caso.
+>
+> #NacionalidadePortuguesa
+
+**Texto alternativo:** Lista com quatro falhas que podem travar o pedido de nacionalidade na análise inicial.
+**Base legal:** Regulamento, arts. 32.º, n.os 4 e 5, e 41.º, n.º 1.
+
+---
+## Ligações com origem
+Trocar `CANAL` por `instagram`, `facebook`, `linkedin` ou `google`:
+
+`https://viannalegal.com.br/<página>?utm_source=CANAL&utm_medium=social&utm_campaign=piloto-2027`
+
+No WhatsApp, o texto já escrito identifica o canal: `Olá! Vim pelo Instagram e tenho uma dúvida sobre nacionalidade portuguesa.`

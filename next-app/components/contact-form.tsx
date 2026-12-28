@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { medirContacto } from "@/lib/medir";
 import { whatsappUrl } from "@/lib/site-config";
 
 type FormState = "idle" | "submitting" | "success" | "error";
@@ -53,6 +54,7 @@ export function ContactForm() {
 
       const data = await res.json();
       if (data.success) {
+        medirContacto("formulario");
         setFormState("success");
       } else {
         throw new Error(data.message || "Falha no envio");
