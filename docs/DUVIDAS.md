@@ -493,3 +493,4 @@ Não voltar a perguntar. No site entram como prática ou orientação, sem atrib
 - **Fonte oficial:** Consulado-Geral de Portugal em Valência (PDF, também indica gratuidade).
 - **Fora do site por falta de fonte oficial lida:** exigência de marido português «originário» e pedido pelos descendentes depois da morte da mulher.
 - **Falecimento depois da declaração (casamentos posteriores a 1981):** não foi localizada norma nem decisão específica; o artigo diz isso.
+- **Linha a seguir (Luiz, 29/12/2026):** divórcio e morte depois da declaração tratam-se por analogia, como tema controverso. O Ministério Público pode opor-se e nem todos podem aplicar o acórdão de 2016. O site nunca garante o resultado.
