@@ -249,7 +249,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     whoQualifies: [
       'É casado(a) civilmente ou possui união de facto reconhecida judicialmente com cidadão português há, no mínimo, 3 anos.',
       'O casamento ou união está (ou será) registrado junto à conservatória portuguesa, via transcrição.',
-      'Mantém o vínculo matrimonial durante toda a tramitação do processo — separação ou divórcio durante o processo pode interromper o pedido.',
+      'Está casado(a) ou em união de facto na data em que faz a declaração. Se o casamento foi até 2 de outubro de 1981, a mulher estrangeira casada com português tem regra própria e mantém o direito mesmo divorciada ou viúva.',
       'Não há impedimento por condenação penal grave conforme legislação portuguesa.',
     ],
     documentsNeeded: [
@@ -268,7 +268,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     commonMistakes: [
       'Dar entrada no pedido de cidadania antes de concluir a transcrição do casamento, gerando indeferimento ou suspensão.',
       'Não reunir provas suficientes da união de facto em casos sem casamento civil formalizado.',
-      'Desconsiderar que separações informais (sem divórcio formal) podem ser interpretadas como rompimento do vínculo durante a análise.',
+      'Adiar a declaração quando há divórcio em curso: a lei exige que seja feita durante o casamento.',
     ],
     faqs: [
       {
@@ -284,7 +284,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'E se eu me divorciar depois de já ter a cidadania portuguesa?',
         answer:
-          'Uma vez concedida e registrada a nacionalidade, ela não é automaticamente revertida por divórcio posterior. O vínculo conjugal precisa estar mantido apenas durante a tramitação do próprio pedido.',
+          'Uma vez concedida e registrada a nacionalidade, ela não é revertida por divórcio posterior.',
       },
     ],
     relatedServices: ['transcricao-casamento', 'residencia'],
