@@ -6850,7 +6850,7 @@ Após a aprovação, no consulado de Portugal no Brasil — para o Cartão de Ci
 
 ## Perguntas frequentes
 
-**Vão me perguntar sobre a história de Portugal?** Não no processo padrão de filhos e netos. Os requisitos de história e cultura aplicam-se a netos, bisnetos e naturalização, nos termos do Decreto-Lei n.º 234/2026.
+**Vão me perguntar sobre a história de Portugal?** Os filhos, não. Netos, bisnetos e quem pede naturalização por residência precisam de certificado de aprovação em prova, nos termos do Decreto-Lei n.º 234/2026.
 
 **Preciso ir a Portugal em algum momento?** Não — nem para protocolar, nem para acompanhar, nem para a aprovação. O único comparecimento físico é no consulado no Brasil, para os documentos.
 
