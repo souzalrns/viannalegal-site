@@ -361,7 +361,7 @@ Lidos e conferidos: presuncao-criminal-nacionalidade-ministerio-publico, vinculo
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 126 | divorcio-durante-pedido: o artigo assentava num «acórdão do TCAS, proc. 13069/16, de 07/04/2016». O link do DRE não existe e o processo não foi encontrado; saiu do artigo. A lei (art. 3.º n.º 1) só exige declaração «na constância do casamento» e não regula o divórcio posterior à declaração. Falta: (a) o acórdão verificado (dgsi.pt), se existir; (b) a prática do IRN quando o casamento se dissolve com o pedido pendente. | ABERTA | Luiz (acórdão) · Kathia (prática do IRN, ronda final) |
+| 126 | divorcio-durante-pedido: o artigo assentava num «acórdão do TCAS, proc. 13069/16, de 07/04/2016». O link do DRE não existe e o processo não foi encontrado; saiu do artigo. A lei (art. 3.º n.º 1) só exige declaração «na constância do casamento» e não regula o divórcio posterior à declaração. Falta: (a) o acórdão verificado (dgsi.pt), se existir; (b) a prática do IRN quando o casamento se dissolve com o pedido pendente. **Resolvida em 29/12/2026:** o acórdão existe em dgsi.pt (TCAS, proc. 13069/16, 07/04/2016, rel. Helena Canelas; texto integral lido na fonte; por maioria, com um voto vencido; oposição do MP fundada na falta de ligação efetiva): divórcio na pendência do processo não impede a aquisição, se a declaração foi feita após 3 anos e na constância do casamento. | RESOLVIDA | — |
 | 127 | vinculo-efetivo: o Regulamento da Nacionalidade (DRE consolidado) art. 10.º-A n.º 2 ainda define a ligação efetiva do neto com o texto de 2022 (língua, sem condenação a 3 anos ou mais, sem perigo de terrorismo), enquanto a Lei art. 1.º n.º 3 remete agora para as alíneas c) a h) do art. 6.º n.º 1. Qual a lista de documentos que o IRN exige na prática para o neto, e se o Regulamento já foi ou vai ser adaptado, não está nas fontes. O artigo diz só o que as duas normas dizem. | ABERTA | Kathia (ronda final) |
 
 Fechado nesta ronda: o acórdão do TC n.º 1133/2025 é a fiscalização preventiva do Decreto n.º 17/XVII (não trata de alteração do registo criminal na pendência); a frase foi retirada de presuncao-criminal.
@@ -481,8 +481,16 @@ Não voltar a perguntar. No site entram como prática ou orientação, sem atrib
 |---|---|---|---|
 | 1 | 74 | Não juntar nem discutir se a certidão de óbito é pedida: omitir o assunto | quiz, netos (`vias-data.ts`), `documentos`, artigos do óbito e do pai falecido. O óbito fica só como pista de pesquisa |
 | 2 | 122 | 12 e 6 meses confirmados, como prática e não regra oficial | `prazo-de-validade-dos-documentos` |
-| 3 | 126, 129 | Divórcio ou morte depois da declaração: o pedido continua; comunicar | artigos do divórcio e do falecimento |
+| 3 | 126, 129 | Divórcio ou morte depois da declaração: o pedido continua; comunicar. **Corrigido a 29/12/2026 por indicação do Luiz:** faltava a regra de 1981 | artigos do divórcio e do falecimento, casamento, atribuição/aquisição e página de cônjuges |
 | 4 | C12-01 | Neto que faz 18 anos: o pedido continua; atualizar identificação | `cidadania-portuguesa-neto-menor-de-idade` |
 | 5 | 60 | O IRN não aceita procuração assinada pelo gov.br ou ICP-Brasil | `procuracao-para-nacionalidade-portuguesa` |
 | 6 | WhatsApp e horário | Confirmados | sem alteração |
 | 7 | `sameAs` | Ligar Instagram, Facebook e LinkedIn | rodapé e dados estruturados |
+
+### Casamento até 02/10/1981 (29/12/2026)
+
+- **Regra:** Base X da Lei n.º 2098, de 29/07/1959. A mulher estrangeira que casou com português até 02/10/1981, inclusive, adquiriu a nacionalidade pelo casamento e mantém o direito mesmo divorciada ou viúva. Não abrange o marido estrangeiro de portuguesa.
+- **Fonte oficial:** Consulado-Geral de Portugal em Valência (PDF, também indica gratuidade).
+- **Fora do site por falta de fonte oficial lida:** exigência de marido português «originário» e pedido pelos descendentes depois da morte da mulher.
+- **Falecimento depois da declaração (casamentos posteriores a 1981):** não foi localizada norma nem decisão específica; o artigo diz isso.
+- **Linha a seguir (Luiz, 29/12/2026):** divórcio e morte depois da declaração tratam-se por analogia, como tema controverso. O Ministério Público pode opor-se e nem todos podem aplicar o acórdão de 2016. O site nunca garante o resultado.
