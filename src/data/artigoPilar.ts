@@ -5269,7 +5269,7 @@ CPLP (inclui brasileiros) e UE: de 5 para **7 anos**. Outras nationalidades: de 
 Revogada a possibilidade de contar o período de espera pelo título de residência. Agora só conta a partir da **emissão efectiva do título** pela AIMA.
 
 **3. Nova via para bisnetos (Art. 6.º n.º 8):**
-Primeira via específica para bisnetos de portugueses — exigindo **5 anos de residência legal em Portugal**. É uma via de aquisição (não atribuição), com dois sub-tipos: Via 1 (atribuição originária) e Via 2 (aquisição derivada). Especificidades ainda em regulamentação.
+Primeira via específica para bisnetos de portugueses — exigindo **5 anos de residência legal em Portugal**. É uma via de aquisição (não atribuição), com dois sub-tipos: Via 1 (atribuição originária) e Via 2 (aquisição derivada). Especificidades no Decreto-Lei n.º 234/2026.
 
 **4. Novos requisitos de conhecimento cultural e cívico:**
 Para processos de aquisição: conhecimento de cultura e história portuguesas, organização política do Estado, declaração de adesão ao Estado de Direito. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível.
@@ -6850,7 +6850,7 @@ Após a aprovação, no consulado de Portugal no Brasil — para o Cartão de Ci
 
 ## Perguntas frequentes
 
-**Vão me perguntar sobre a história de Portugal?** Não no processo padrão de filhos e netos. Os novos requisitos de história e cultura são para naturalização (ainda em regulamentação).
+**Vão me perguntar sobre a história de Portugal?** Não no processo padrão de filhos e netos. Os requisitos de história e cultura aplicam-se a netos, bisnetos e naturalização, nos termos do Decreto-Lei n.º 234/2026.
 
 **Preciso ir a Portugal em algum momento?** Não — nem para protocolar, nem para acompanhar, nem para a aprovação. O único comparecimento físico é no consulado no Brasil, para os documentos.
 
