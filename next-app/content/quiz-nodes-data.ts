@@ -98,7 +98,7 @@ const NODES: Record<string, QuizNode> = {
     hint: 'Se o pai/mãe estiver vivo, existe uma estratégia muito mais vantajosa do que ir diretamente como neto.',
     options: [
       { icon: '😊', label: 'Sim, está vivo(a)',    next: 'q_neto_opcoes' },
-      { icon: '🕊️', label: 'Não, já faleceu',     next: 'q_neto_avo_vivo' },
+      { icon: '🕊️', label: 'Não, já faleceu',     next: 'q_neto_doc_avo' },
       { icon: '🤷', label: 'Não tenho certeza',   next: 'q_neto_opcoes' },
     ],
   },
@@ -123,7 +123,7 @@ const NODES: Record<string, QuizNode> = {
           'Precisa comprovar vínculo com Portugal (viagens, cultura, idioma)',
           'Mais risco se a documentação de vínculo for fraca',
         ],
-        next: 'q_neto_avo_vivo',
+        next: 'q_neto_doc_avo',
       },
       {
         icon: '🛡️',
@@ -145,36 +145,13 @@ const NODES: Record<string, QuizNode> = {
     ],
   },
 
-  q_neto_avo_vivo: {
-    kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'O avô ou avó português(a) ainda está vivo(a)?',
-    hint: 'Isso determina quais documentos são necessários para provar a descendência.',
-    options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'q_neto_doc_avo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'q_neto_obito' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'q_neto_doc_avo' },
-    ],
-  },
-
-  q_neto_obito: {
-    kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'Você consegue obter a certidão de óbito do avô ou avó?',
-    hint: 'Quando o avô/avó já faleceu, essa certidão é obrigatória para fechar a cadeia de descendência.',
-    options: [
-      { icon: '✅', label: 'Sim, tenho ou consigo obter', next: 'q_neto_doc_avo' },
-      { icon: '⚠️', label: 'Não sei onde obter',         next: 'q_neto_municipio' },
-    ],
-  },
-
   q_neto_municipio: {
     kind: 'question',
     category: 'Descendência — Neto(a)',
     text: 'Você sabe em qual região ou cidade de Portugal o avô/avó nasceu?',
     hint: 'Com essa informação é possível pesquisar nos arquivos paroquiais e conservatórias portuguesas.',
     options: [
-      { icon: '📍', label: 'Sim, sei a cidade ou região', next: 'q_neto_doc_avo' },
+      { icon: '📍', label: 'Sim, sei a cidade ou região', next: 'result_neto_fraco' },
       { icon: '❌', label: 'Não tenho essa informação',   next: 'result_neto_pesquisa' },
     ],
   },
@@ -187,7 +164,7 @@ const NODES: Record<string, QuizNode> = {
     options: [
       { icon: '✅', label: 'Sim, tenho ou sei como obter',              next: 'result_neto_forte' },
       { icon: '⚠️', label: 'Não tenho, mas posso pesquisar',           next: 'result_neto_fraco' },
-      { icon: '❌', label: 'Não tenho e não sei por onde começar',      next: 'result_neto_pesquisa' },
+      { icon: '❌', label: 'Não tenho e não sei por onde começar',      next: 'q_neto_municipio' },
     ],
   },
 
@@ -370,7 +347,6 @@ const NODES: Record<string, QuizNode> = {
     docs: [
       'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
       'Certidão de casamento do avô/avó',
-      'Certidão de óbito do avô/avó (se falecido)',
       'Certidão de nascimento do pai/mãe (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
       'Documentos de vínculo efetivo com Portugal',
@@ -443,7 +419,7 @@ const NODES: Record<string, QuizNode> = {
     desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. As duas etapas são sucessivas e a preparação entre pedidos pode acrescentar tempo. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
-      'Certidão de nascimento e óbito do avô/avó (apostiladas)',
+      'Certidão de nascimento do avô/avó (apostilada)',
       'Certidão de nascimento do pai/mãe (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
       'Documentos de vínculo efetivo com Portugal (para o processo do pai/mãe)',
@@ -554,7 +530,7 @@ const NODES: Record<string, QuizNode> = {
     desc: 'O bisavô já faleceu, mas o avô/avó pode pedir como neto(a) do trisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. A partir daí a cadeia segue como filho(a): pai/mãe ({{prazo:filhos-maiores-inscricao}}), você ({{prazo:filhos-maiores-inscricao}}). O avô/avó é o ponto crítico — precisa comprovar o vínculo com Portugal.',
     docs: [
       'Certidão de nascimento do trisavô/trisavó em Portugal',
-      'Certidão de nascimento e óbito do bisavô/bisavó',
+      'Certidão de nascimento do bisavô/bisavó',
       'Documentos de vínculo efetivo com Portugal (para o processo do avô/avó)',
     ],
     relatedArticles: [

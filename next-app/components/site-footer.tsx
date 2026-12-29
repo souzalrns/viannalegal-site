@@ -1,4 +1,4 @@
-import { NAV_ITEMS } from "@/lib/site-config";
+import { NAV_ITEMS, SOCIAL_LINKS } from "@/lib/site-config";
 import { CookiePrefsButton } from "@/components/cookie-consent";
 
 export function SiteFooter() {
@@ -11,6 +11,13 @@ export function SiteFooter() {
           </p>
           <p>Kathia Vianna, advogada inscrita na Ordem dos Advogados de Portugal, n.º 56666p.</p>
           <p>Lisboa e Porto</p>
+          <ul className="footer-social" aria-label="Redes sociais">
+            {SOCIAL_LINKS.map((item) => (
+              <li key={item.href}>
+                <a href={item.href} target="_blank" rel="noopener noreferrer me">{item.label}</a>
+              </li>
+            ))}
+          </ul>
         </div>
         <div>
           <p className="footer-title">Navegação</p>

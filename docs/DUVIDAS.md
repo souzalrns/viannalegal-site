@@ -8,7 +8,7 @@ Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externa
 
 ## C12-01 · Maioridade durante um pedido de neto
 
-**ABERTA · Para a ronda final com a Kathia.** Quando o requerente apresenta o pedido como menor e completa 18 anos durante a tramitação, em que situações os serviços pedem atualização da declaração, identificação, poderes de representação ou dos elementos relativos aos emolumentos? O [art. 31.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715) regula a representação e o [art. 10.º, n.º 1, alíneas g) e h), do RERN](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063) estabelece a gratuidade dos atos de atribuição a menor. O artigo C12 orienta a confirmar a situação com o serviço e a guardar as comunicações com data.
+**RESOLVIDA (28/12/2026, ronda final).** O pedido continua; atualiza-se a identificação e pode ser pedida confirmação da declaração em nome próprio. Pergunta original: quando o requerente apresenta o pedido como menor e completa 18 anos durante a tramitação, em que situações os serviços pedem atualização da declaração, identificação, poderes de representação ou dos elementos relativos aos emolumentos? O [art. 31.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715) regula a representação e o [art. 10.º, n.º 1, alíneas g) e h), do RERN](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063) estabelece a gratuidade dos atos de atribuição a menor. O artigo C12 orienta a confirmar a situação com o serviço e a guardar as comunicações com data.
 
 ## REGISTO DE VALIDAÇÃO COM A KATHIA (não voltar a perguntar: vale para qualquer agente ou IA)
 
@@ -382,7 +382,7 @@ Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações
 
 | N.º | Dúvida | Estado | Quem decide |
 |---|---|---|---|
-| 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência foi retirada de `falecimento-conjuge-durante-nacionalidade-portuguesa` e de `divorcio-durante-pedido-nacionalidade-portuguesa`. A prática do IRN quando o cônjuge português falece antes do registo fica para a ronda final. | ABERTA | Kathia (ronda final) |
+| 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência foi retirada de `falecimento-conjuge-durante-nacionalidade-portuguesa` e de `divorcio-durante-pedido-nacionalidade-portuguesa`. A prática do IRN quando o cônjuge português falece antes do registo fica para a ronda final. | RESOLVIDA (ronda final) | — |
 | 130 | O Regulamento (art. 56.º n.º 5, versão consolidada consultada) ainda não reflete a LO 1/2026 e o Portal da Justiça lista hipóteses de ligação efetiva (ex.: casado há 6 anos) que não constam dessa versão. Confirmar quando o decreto-lei de 29/10/2026 for publicado. | ABERTA | Retoma após publicação |
 | 131 | Decreto-lei regulamentar aprovado a 29/10/2026: confirmar se já foi publicado no DR (última verificação nesta ronda: só o comunicado do Conselho de Ministros; sem publicação localizada). Atualizar `lei-organica-1-2026-...-o-que-mudou`. | ABERTA | Técnico (semanal) |
 
@@ -473,3 +473,16 @@ Lidas na íntegra e confrontadas com o texto do Diário da República: Cidadania
 - **Já estava no site:** oposição em 2 anos, art. 40.º-B, prova posterior em 1 ano (art. 10.º, n.º 9), prestações sociais, janela de 9 anos, falha técnica na biometria.
 - **Não usado:** valor do salário mínimo e tempos de espera de terceiros (sem fonte oficial confirmada nesta leitura).
 
+### Respostas da ronda final (28/12/2026) e aplicação no site novo (29/12/2026)
+
+Não voltar a perguntar. No site entram como prática ou orientação, sem atribuição à Kathia.
+
+| N.º | Dúvida | Resposta | Onde foi aplicada |
+|---|---|---|---|
+| 1 | 74 | Não juntar nem discutir se a certidão de óbito é pedida: omitir o assunto | quiz, netos (`vias-data.ts`), `documentos`, artigos do óbito e do pai falecido. O óbito fica só como pista de pesquisa |
+| 2 | 122 | 12 e 6 meses confirmados, como prática e não regra oficial | `prazo-de-validade-dos-documentos` |
+| 3 | 126, 129 | Divórcio ou morte depois da declaração: o pedido continua; comunicar | artigos do divórcio e do falecimento |
+| 4 | C12-01 | Neto que faz 18 anos: o pedido continua; atualizar identificação | `cidadania-portuguesa-neto-menor-de-idade` |
+| 5 | 60 | O IRN não aceita procuração assinada pelo gov.br ou ICP-Brasil | `procuracao-para-nacionalidade-portuguesa` |
+| 6 | WhatsApp e horário | Confirmados | sem alteração |
+| 7 | `sameAs` | Ligar Instagram, Facebook e LinkedIn | rodapé e dados estruturados |

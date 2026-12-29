@@ -64,7 +64,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       'Você pode ter direito à cidadania portuguesa como neto se puder demonstrar:',
     whoQualifies: [
       'Filiação comprovada: seu pai ou sua mãe é filho(a) de um avô ou avó nascido em Portugal (ou que tenha adquirido a nacionalidade portuguesa antes do seu nascimento).',
-      'Certidões em ordem: existência de certidões de nascimento, casamento e, quando aplicável, óbito, que estabeleçam a cadeia completa avô → pai/mãe → você.',
+      'Certidões em ordem: existência de certidões de nascimento e, quando aplicável, de casamento, que estabeleçam a cadeia completa avô → pai/mãe → você.',
       'Vínculo efetivo demonstrável: conhecimento básico do idioma português (o que normalmente já é atendido por brasileiros nativos), histórico de visitas a Portugal, participação em associações ou comunidades lusófonas, ou outros laços culturais e familiares documentáveis.',
       'Ausência de condenação penal grave que, segundo a lei portuguesa, impeça a aquisição da nacionalidade.',
     ],

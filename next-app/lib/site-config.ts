@@ -1,3 +1,10 @@
+/** Perfis oficiais. Usados no rodapé e nos dados estruturados (sameAs). */
+export const SOCIAL_LINKS = [
+  { label: "Instagram", href: "https://www.instagram.com/kathiavianna.adv" },
+  { label: "Facebook", href: "https://www.facebook.com/kathiavianna.advogada" },
+  { label: "LinkedIn", href: "https://pt.linkedin.com/in/kathiavianna" },
+];
+
 /** Contactos e textos de WhatsApp — iguais aos do site atual (src/config/site.ts). */
 export const WHATSAPP_NUMBER = "351913134260";
 export const WHATSAPP_MESSAGE =
