@@ -31,7 +31,7 @@ Tem avô ou avó português(a) originário?
 └── NÃO ↓
 
 Tem bisavô/bisavó português(a) e reside em Portugal há 5+ anos?
-├── SIM → Via de Bisnetos — Lei 1/2026 (regulamentação pendente)
+├── SIM → Via de Bisnetos — Lei 1/2026 (Decreto-Lei n.º 234/2026)
 └── NÃO ↓
 
 É casado(a) ou tem união de facto com português(a) há 3+ anos?
@@ -106,7 +106,7 @@ A Lei Orgânica 1/2026 alterou substancialmente a Lei da Nacionalidade portugues
 | Filhos nascidos em PT | 2 anos residência dos pais | **5 anos** residência dos pais |
 | Vínculo efetivo | Critérios gerais | Requisitos reforçados |
 
-> **Importante:** Processos já protocolados antes de 19/05/2026 mantêm o regime anterior. A regulamentação complementar da Lei 1/2026 deve ser publicada até agosto de 2026.
+> **Importante:** Processos já protocolados antes de 19/05/2026 mantêm o regime anterior. O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027.
 
 ---
 
@@ -215,7 +215,7 @@ O processo tramita internamente por 7 fases:
 |-----------|-----------|---------|------------|
 | Certidão de nascimento do requerente | Cartório brasileiro | Sim | Menos de 12 meses |
 | Certidão de nascimento do progenitor português | IRN / Conservatória | Não | Emitida em Portugal |
-| Documento de identificação | RG ou passaporte | Sim | RG emitido há menos de 10 anos |
+| Documento de identificação | RG ou passaporte | Sim | RG em bom estado e legível |
 | Registo criminal | Polícia Federal | Sim | Menos de 6 meses |
 | Certidão de casamento dos pais | Cartório brasileiro | Sim | Se casados — e transcrita em PT |
 | Procuração | Cartório brasileiro | Sim | Se processo por mandatário |
@@ -429,7 +429,7 @@ Antes de apresentar o pedido ao IRN, confirme cada ponto:
 - [ ] Certidões actualizadas (menos de 12 meses; antecedentes criminais menos de 6 meses)
 - [ ] Todas as certidões em inteiro teor por cópia reprográfica (+ digitada se o original for ilegível)
 - [ ] Apostila de Haia em todos os documentos brasileiros
-- [ ] Documento de identificação válido (RG emitido há menos de 10 anos)
+- [ ] Documento de identificação válido (RG em bom estado e legível)
 
 **Documentação portuguesa:**
 - [ ] Assento do ascendente português obtido
@@ -572,7 +572,7 @@ Antes de ler o contexto histórico abaixo, é importante perceber o que vigora h
 | Filhos nascidos em PT | Progenitor precisa de 5 anos de residência legal |
 | Processos já protocolados | Regime anterior (5 anos) mantido |
 
-O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027.
 
 ---
 
@@ -628,7 +628,7 @@ Se submeteu o pedido antes de 19 de maio de 2026, o regime que se aplica ao seu 
 
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 A cidadania portuguesa por descendência é uma das formas mais acessíveis de obter a nacionalidade europeia para brasileiros. Portugal reconhece o direito dos seus descendentes — mesmo nascidos no exterior — de reivindicar a cidadania dos seus antepassados.
 
@@ -653,7 +653,7 @@ Netos de cidadãos portugueses têm direito à cidadania desde 2015, mas com a L
 - **Novo:** ausência de condenação por crimes graves (pena ≥ 3 anos em crimes de terrorismo, criminalidade violenta organizada ou crimes contra o Estado)
 - Documentação completa da linhagem (avô/avó → pai/mãe → requerente)
 
-> ⚠️ **Regulamentação pendente:** O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026 (prazo de 90 dias após a lei). Os critérios exactos de avaliação do vínculo efetivo e do teste de conhecimentos ainda não estão formalmente definidos.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 - Prazo estimado: 36-54 meses (com o backlog actual de 700k processos)
 
@@ -667,7 +667,7 @@ Importante: a via para bisnetos tem duas naturezas jurídicas distintas com cons
 
 **Para quem está no Brasil:** a via directa não está disponível. O único caminho é o processo sequencial — pai/mãe obtém primeiro a cidadania como neto(a), e o bisneto requer depois como filho(a) de português.
 
-> ⚠️ A via de bisnetos ainda aguarda regulamentação específica (prazo: até 16 de agosto de 2026).
+> ⚠️ O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
 ## Documentos Necessários por Categoria
 
@@ -708,7 +708,7 @@ Com o [backlog de 700.000 processos](/blog/700-mil-processos-irn-o-que-significa
 | Transcrição de casamento (registo em PT) | **{{prazo_transcricao}}** |
 | Netos menores | **{{prazo_filhos_menores}}** |
 | Netos maiores | **{{prazo_netos_maiores}}** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar** — regulamentação pendente até agosto de 2026 |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 > 📋 **Sobre estes prazos — leia antes de interpretar**
 >
@@ -750,7 +750,7 @@ Com o [backlog de 700.000 processos](/blog/700-mil-processos-irn-o-que-significa
 
 ## O Que é Vínculo Efetivo com a Comunidade Portuguesa?
 
-> ⚠️ **Aviso importante (junho de 2026):** A Lei Orgânica 1/2026 alterou os requisitos de vínculo efetivo, mas o decreto regulamentador **ainda não foi publicado** (prazo oficial: até 16 de agosto de 2026). Adicionalmente, a Lei 1/2026 introduziu um **teste de conhecimentos de história e cultura portuguesas** que é exigido a netos, bisnetos e cônjuges — separado e adicional ao vínculo efetivo. O formato deste teste também ainda não está regulamentado. As informações sobre formas de comprovação descritas neste artigo baseiam-se na prática administrativa do IRN vigente até 2025, podendo ser alteradas quando a regulamentação for publicada.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. Nos pedidos pendentes a 19 de maio de 2026 aplica-se o regime anterior. Nos novos pedidos, o Decreto-Lei n.º 234/2026 verifica a ligação efetiva pelos conhecimentos exigidos, pela declaração solene e pela ausência das condenações, riscos de segurança e medidas restritivas previstos (art. 10.º-A do Regulamento). O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 O vínculo efetivo é um requisito legal introduzido em 2022 para [netos de portugueses](/blog/cidadania-portuguesa-netos-guia-definitivo-2025) que desejam obter a cidadania portuguesa. Trata-se da demonstração de uma **ligação real e contínua** com Portugal, sua cultura, língua e comunidade.
 
@@ -771,15 +771,15 @@ A [Lei da Nacionalidade portuguesa](/blog/veto-tribunal-constitucional-dezembro-
 
 O vínculo efetivo surgiu como um meio-termo: permite que netos obtenham a cidadania, mas exige demonstração de ligação cultural.
 
-## ⚠️ Atenção: A Regulamentação Ainda Não Foi Publicada
+## ⚠️ Atenção: há um novo regulamento
 
-A Lei Orgânica 1/2026 alterou os requisitos de vínculo efetivo para netos, mas **a regulamentação específica que define formalmente os critérios de comprovação ainda não foi publicada** (situação em junho de 2026). O que existe até agora é a prática administrativa do IRN desenvolvida desde 2022, que orientou a análise dos processos durante esse período.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. Nos pedidos pendentes a 19 de maio de 2026 aplica-se o regime anterior. Nos novos pedidos, o Decreto-Lei n.º 234/2026 verifica a ligação efetiva pelos conhecimentos exigidos, pela declaração solene e pela ausência das condenações, riscos de segurança e medidas restritivas previstos (art. 10.º-A do Regulamento).
 
-Recomendamos acompanhar o [Diário da República](https://dre.pt) e o [portal do IRN](https://irn.justica.gov.pt) para a publicação do decreto regulamentador.
+O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ## As Formas de Comprovação Aceites na Prática
 
-Com base na **prática administrativa do IRN** desde 2022 (antes da regulamentação formal da Lei 1/2026), as seguintes evidências têm sido aceites. **Atenção:** após a publicação do decreto regulamentador, estes critérios poderão ser alterados.
+Com base na **prática administrativa do IRN** desde 2022 as seguintes evidências foram aceites no regime anterior. **Atenção:** nos novos pedidos aplicam-se os critérios do Decreto-Lei n.º 234/2026.
 
 O IRN avalia o **conjunto da prova** — não há lista fechada nem critérios pontuais obrigatórios. Quanto mais elementos apresentar, mais sólido será o dossiê.
 
@@ -1018,7 +1018,7 @@ Não espere mais para começar. Se você ainda não tem um dossiê forte, comece
 
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Os prazos apresentados são estimativas baseadas em dados públicos disponíveis. Cada processo tem as suas particularidades. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Os prazos apresentados são estimativas baseadas em dados públicos disponíveis. Cada processo tem as suas particularidades. Consulte sempre um advogado.
 
 O Instituto dos Registos e Notariado (IRN) é o órgão responsável por analisar os pedidos de nacionalidade portuguesa. O volume de processos pendentes atingiu um recorde histórico em 2026 — e perceber como isto afecta o seu caso é fundamental para gerir expectativas e estratégia.
 
@@ -1041,7 +1041,7 @@ Estes prazos referem-se ao tempo de análise **após o protocolo do pedido** —
 | Transcrição de casamento (registo em PT) | **{{prazo_transcricao}}** |
 | Netos menores | **{{prazo_filhos_menores}}** |
 | Netos maiores | **{{prazo_netos_maiores}}** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar** — regulamentação pendente até agosto de 2026 |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 ### Cidadania por Casamento / União de Facto
 
@@ -1414,7 +1414,7 @@ Seja para aproveitar a mobilidade global, acessar oportunidades profissionais na
 
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo. Os documentos exactos variam por caso. Consulte sempre um advogado especializado. O decreto regulamentador da Lei 1/2026 (prazo: até 16 de agosto de 2026) pode introduzir novos requisitos documentais.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo. Os documentos exactos variam por caso. Consulte sempre um advogado. O Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027, atualiza os requisitos documentais.
 
 Este guia apresenta os [documentos necessários](/blog/como-buscar-certidoes-portuguesas-portugal) para os principais tipos de processo de cidadania portuguesa, actualizados com os novos requisitos da Lei 1/2026.
 
@@ -1437,7 +1437,7 @@ Independentemente da via, estes documentos são sempre necessários:
 A Lei 1/2026 introduziu requisitos documentais adicionais aplicáveis a **netos, bisnetos, casamento, união de facto e naturalização**:
 
 - **Prova de conhecimento da língua portuguesa** — diploma de escolaridade (brasileiros geralmente isentos por diploma) ou certificado CAPLE nível A2
-- **Prova de conhecimentos de história e cultura portuguesas** — o formato exacto aguarda o decreto regulamentador (prazo: até 16 de agosto de 2026)
+- **Prova de conhecimentos de história e cultura portuguesas** — o formato será definido por portaria, ainda não disponível
 - **Declaração de adesão aos princípios do Estado de direito democrático** — documento a assinar no acto do pedido
 
 ## Documentos por Tipo de Processo
@@ -1566,7 +1566,7 @@ Todos os documentos emitidos no Brasil precisam de ser apostilados pela Convenç
 
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 O casamento com cidadão(ã) português(a) abre uma via legítima de acesso à nacionalidade portuguesa. Diferente da cidadania por descendência, esta é uma **aquisição** de nacionalidade — produz efeitos a partir da data de aprovação e não retroage ao nascimento.
 
@@ -1604,7 +1604,7 @@ Tal como para netos e naturalização, o casamento passou a exigir:
 - **Prova de conhecimentos de história e cultura portuguesas** (formato a regulamentar)
 - **Declaração de adesão aos princípios do Estado de direito democrático**
 
-> ⚠️ **Regulamentação pendente:** Os critérios exactos de avaliação dos conhecimentos de história e cultura ainda aguardam o decreto regulamentador (prazo: até 16 de agosto de 2026).
+> ⚠️ **Provas de conhecimentos:** O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 5. Idoneidade Civil
 
@@ -1665,7 +1665,7 @@ Se tem ascendência portuguesa **e** está casado(a) com português(a), vale a p
 - A cidadania por descendência (neto/filho) é **originária** — retroage ao nascimento e transmite-se plenamente aos filhos
 - A cidadania por casamento é **derivada** — produz efeitos a partir da aprovação, com restrições na transmissão
 
-Um advogado especializado pode ajudar a escolher a via mais adequada ao seu caso.
+Um advogado pode ajudar a escolher a via mais adequada ao seu caso.
 
 ## Fontes e Referências Oficiais
 
@@ -1692,7 +1692,7 @@ Um advogado especializado pode ajudar a escolher a via mais adequada ao seu caso
 
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor desde 19 de maio de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 A naturalização por residência é o caminho para quem vive legalmente em Portugal mas não tem ascendência portuguesa nem está casado com um cidadão português. A Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026, é a alteração mais abrangente ao regime de cidadania em mais de uma década — e tem impacto directo e imediato em brasileiros.
 
@@ -1742,7 +1742,7 @@ A Lei 1/2026 não se limitou a aumentar prazos. Adicionou também:
 Os candidatos à naturalização deverão comprovar domínio satisfatório da história e cultura do país, assinar uma declaração formal de respeito ao Estado de direito democrático, comprovar meios económicos de subsistência e não registar condenações criminais superiores a 3 anos em crimes de alta gravidade.
 
 **Teste de história e cultura:**
-É uma novidade importante — mesmo falantes nativos de português (como brasileiros) precisam de comprovar conhecimentos de história e cultura **portuguesas** específicamente. Os critérios exactos ainda aguardam regulamentação detalhada.
+É uma novidade importante — mesmo falantes nativos de português (como brasileiros) precisam de comprovar conhecimentos de história e cultura **portuguesas** específicamente. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 **Declaração de respeito ao Estado de direito democrático:**
 Nova exigência formal sem equivalente no regime anterior.
@@ -1778,7 +1778,7 @@ Exige-se certificado de nível **A2** do Quadro Europeu Comum de Referência.
 
 ### 3. Conhecimento de História e Cultura Portuguesas
 
-Novidade da Lei 1/2026. Todos os requerentes precisam comprovar conhecimentos básicos de história e cultura de Portugal — independentemente de serem lusófonos ou não. O formato do teste ainda aguarda regulamentação específica.
+Novidade da Lei 1/2026. Netos, bisnetos e requerentes de naturalização por residência precisam comprovar conhecimentos sobre a cultura, a história e os símbolos de Portugal, mesmo sendo lusófonos. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 4. Idoneidade Civil
 
@@ -1812,7 +1812,7 @@ Comprovação de capacidade para se manter:
 
 **Língua e integração:**
 - Diplomas de escolaridade brasileiros **ou** certificado CAPLE nível A2
-- Documentação de conhecimento de história/cultura (aguarda regulamentação)
+- Documentação de conhecimento de história/cultura (formato da prova por definir em portaria)
 
 ## Prazos de Análise Actuais
 
@@ -2177,7 +2177,7 @@ Se você está tendo dificuldade, não desista. A ViannaLegal tem experiência e
 
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 Desde 2015, netos de cidadãos portugueses têm o direito de requerer a cidadania portuguesa. A Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026, reforçou significativamente os requisitos — é essencial perceber o que mudou.
 
@@ -2195,7 +2195,7 @@ Até maio de 2026, os netos precisavam essencialmente de comprovar o vínculo ef
 - **Declaração de adesão aos princípios do Estado de direito democrático**
 - **Regime de registo criminal mais exigente** — condenação por crime com pena ≥ 3 anos por terrorismo, criminalidade violenta organizada, crimes contra o Estado ou auxílio à imigração ilegal impede a atribuição
 
-> ⚠️ **Regulamentação pendente:** O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026. O formato do teste de conhecimentos e os critérios exactos de avaliação do vínculo efetivo ainda não estão definidos. Acompanhe o [Diário da República](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996).
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível. Acompanhe o [Diário da República](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996).
 
 ## Quem Tem Direito
 
@@ -2235,7 +2235,7 @@ Todos os requerentes — incluindo brasileiros — precisam de demonstrar conhec
 - Direitos e deveres fundamentais
 - Princípios do Estado de direito democrático
 
-O formato de avaliação aguarda regulamentação.
+O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 4. Língua Portuguesa
 
@@ -2393,7 +2393,7 @@ O processo está pronto para decisão do conservador. Etapa geralmente curta.
 Parabéns. O próximo passo é solicitar a certidão de nacionalidade e, em seguida, o Cartão de Cidadão e passaporte.
 
 **Indeferido / arquivado**
-Não desista. É possível recorrer ou reabrir o processo com documentação complementar. Consulte um advogado especializado.
+Não desista. É possível recorrer ou reabrir o processo com documentação complementar. Consulte um advogado.
 
 ## Problemas comuns e soluções
 
@@ -2462,7 +2462,7 @@ Se seu processo entrou em diligência, foi indeferido ou você simplesmente quer
 
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. A regulamentação da via para bisnetos ainda não foi publicada à data deste artigo. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027. Consulte sempre um advogado.
 
 A Lei Orgânica 1/2026 trouxe uma novidade que poucos artigos explicam com clareza: para bisnetos de portugueses, **existem agora duas vias com natureza jurídica completamente diferente** — e a distinção tem consequências práticas enormes, especialmente no que pode ser transmitido aos seus filhos.
 
@@ -2493,9 +2493,9 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 - A cidadania produz efeitos **a partir do acto de concessão** (não retroage ao nascimento)
 - A transmissão aos filhos do bisneto tem **restrições maiores** do que na Via 1
 - Pode ser anulada em casos previstos em lei
-- Está sujeita a requisitos de integração que ainda aguardam regulamentação específica
+- Está sujeita a requisitos de integração fixados no Decreto-Lei n.º 234/2026
 
-> ⚠️ **Regulamentação pendente:** A Via 2 ainda não tem decreto regulamentador publicado. Os requisitos exactos de integração e os critérios de avaliação não estão formalmente definidos à data deste artigo.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
 ## Comparação Directa
 
@@ -2506,8 +2506,8 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 | **Transmissão aos filhos** | Originária (plena) | Derivada (com restrições) |
 | **Revogabilidade** | Não pode ser revogada | Pode ser anulada em casos previstos |
 | **Onde posso estar** | Brasil ou Portugal | Obrigatoriamente em Portugal |
-| **Regulamentação** | Regime já estabelecido | Ainda aguarda regulamentação |
-| **Complexidade** | Alta (processo sequencial) | Moderada (mas incerteza legal) |
+| **Regulamentação** | Regime já estabelecido | Decreto-Lei n.º 234/2026 |
+| **Complexidade** | Alta (processo sequencial) | Moderada |
 
 ## Qual Via Escolher?
 
@@ -2519,11 +2519,11 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 
 **Se tem filhos e quer transmitir a cidadania a eles:** A Via 1 é claramente mais vantajosa — a cidadania originária transmite-se de forma plena, sem as restrições da cidadania por aquisição.
 
-## O Que Está Pendente
+## O Que Diz o Novo Regulamento
 
-A Lei 1/2026 criou o enquadramento, mas a regulamentação específica da Via 2 ainda não foi publicada. Isto significa que, neste momento, não existe uma lista formal de critérios de integração, não há um formulário específico, e os prazos administrativos não estão definidos.
+O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
-O [Diário da República](https://dre.pt) é o local oficial onde essa regulamentação será publicada. Recomendamos acompanhar e consultar um advogado especializado antes de tomar qualquer decisão sobre qual via seguir.
+Recomendamos consultar um advogado antes de tomar qualquer decisão sobre qual via seguir.
 
 ## Fontes e Referências Oficiais
 
@@ -2550,7 +2550,7 @@ O [Diário da República](https://dre.pt) é o local oficial onde essa regulamen
 
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo. Para análise do seu caso específico, consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo. Para análise do seu caso específico, consulte sempre um advogado.
 
 Uma das dúvidas mais urgentes desde a promulgação da Lei Orgânica 1/2026 em maio de 2026 é: **quem já tinha um pedido em curso fica sujeito às novas regras?** A resposta oficial do IRN é clara — e é uma boa notícia para quem já agiu.
 
@@ -2631,7 +2631,7 @@ Se tem elegibilidade para submeter agora, a data de submissão funciona como uma
 
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Os números e prazos aqui apresentados são estimativas baseadas em dados públicos. Cada processo tem as suas particularidades. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Os números e prazos aqui apresentados são estimativas baseadas em dados públicos. Cada processo tem as suas particularidades. Consulte sempre um advogado.
 
 Quando a Lei Orgânica 1/2026 foi promulgada em 3 de maio de 2026, aconteceu algo previsível mas de proporções históricas: **uma corrida massiva às plataformas do IRN** para submeter pedidos antes das novas regras entrarem em vigor. O resultado está agora documentado: mais de 700.000 processos pendentes de análise.
 
@@ -2674,7 +2674,7 @@ Com 700.000 processos na fila, a realidade para quem submete hoje é dura:
 | Netos maiores | **{{prazo_netos_maiores}}** |
 | Casamento / União de facto | **{{prazo_casamento}}** |
 | Naturalização CPLP (7 anos) | **{{prazo_naturalizacao}}** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar** — regulamentação pendente até agosto de 2026 |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 > 📋 **Sobre estes prazos — leia antes de interpretar**
 >
@@ -2734,7 +2734,7 @@ Por outro lado, submeter um processo incompleto pode ser pior do que esperar par
 
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de tomar decisões com base neste conteúdo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de tomar decisões com base neste conteúdo.
 
 Se tem filhos nascidos em Portugal ou planeia ter, a Lei Orgânica 1/2026 trouxe uma alteração que passa despercebida no meio do debate sobre prazos de residência e bisnetos — mas que afecta directamente milhares de famílias: **as regras para a cidadania de filhos nascidos em Portugal mudaram de forma significativa**.
 
@@ -2848,7 +2848,7 @@ A Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026) adicionou requis
 - Conhecimento da organização política do Estado e dos direitos e deveres fundamentais
 - Declaração solene de adesão aos princípios do Estado de Direito democrático
 
-A forma de avaliação desses novos critérios ainda depende de regulamentação esperada até agosto de 2026. A via de netos **continua existindo** — com rigor adicional, mas não foi extinta.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. A via de netos **continua existindo** — com rigor adicional, mas não foi extinta.
 
 ## Passo a passo do processo
 
@@ -3247,7 +3247,7 @@ O processo inclui coleta de biometria (impressões digitais e foto ao vivo). Nã
 
 **Validade do passaporte por faixa etária:** Menores de 4 anos: 2 anos | 4 a 24 anos: 5 anos | 25+ anos: 10 anos
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3288,7 +3288,7 @@ A lei anterior permitia contar o período de espera pelo título de residência 
 
 *Exemplo:* Uma brasileira que chegou em janeiro de 2021, pediu autorização em março de 2021, mas só recebeu o título em agosto de 2022. Pela regra antiga, contava desde março de 2021. Pela nova, conta desde agosto de 2022 — precisando esperar até agosto de 2029 para protocolar.
 
-**Novos requisitos de conhecimento cultural e cívico:** Conhecimento de cultura e história portuguesas, organização política do Estado, e declaração de adesão ao Estado de Direito. A forma exacta de avaliação está em regulamentação — prazo governamental até agosto de 2026.
+**Novos requisitos de conhecimento cultural e cívico:** Conhecimento de cultura e história portuguesas, organização política do Estado, e declaração de adesão ao Estado de Direito. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível.
 
 ## O que conta para o prazo
 
@@ -3315,9 +3315,9 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
 
 **O tempo de espera pelo título na AIMA conta?** Não, desde maio de 2026.
 
-**A regulamentação dos novos requisitos culturais já saiu?** Não — em junho de 2026, ainda em regulamentação com prazo até agosto de 2026. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
+**A regulamentação dos novos requisitos culturais já saiu?** Sim. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3378,7 +3378,7 @@ Quantos processos aprovados? Têm representação jurídica em Portugal? Como re
 
 **Se o processo está parado e não tenho acompanhamento, posso contratar agora?** Sim — é possível assumir um processo já iniciado, com nova procuração. A ViannaLegal avalia a situação e define a melhor estratégia.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3454,7 +3454,7 @@ Passaporte português: acesso a 190+ países, livre circulação na UE, direito 
 
 **As taxas do IRN podem mudar?** Sim, são actualizadas anualmente. Confirme os valores actuais no site do IRN antes de dar entrada.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3500,7 +3500,7 @@ O prazo de 3 anos precisa estar cumprido na data do **protocolo do pedido de cid
 
 ## O que mudou com a Lei 1/2026 para cônjuges
 
-O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conhecimento cultural e cívico — cuja forma de avaliação ainda está em regulamentação (prazo até agosto de 2026). Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
+O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conhecimento cultural e cívico. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
 
 ## Perguntas frequentes
 
@@ -3510,7 +3510,7 @@ O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conheciment
 
 **Posso fazer o processo estando no Brasil?** Sim — todo o processo é feito por procuração, a distância, sem necessidade de viajar a Portugal.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3586,7 +3586,7 @@ O processo de netos é o mais complexo do ponto de vista documental — cadeia d
 
 **E se eu nunca fui a Portugal? O vínculo efetivo fica fraco?** Não inviabiliza o processo. Participação em associações portuguesas no Brasil, diplomas em português, correspondência com parentes compensam a ausência de viagens.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3644,7 +3644,7 @@ O processo é conduzido por **procuração** — autorização legal para que a 
 
 **Preciso de conta bancária em Portugal para o processo?** Não é obrigatório. Para netos, ter conta pode ser elemento de vínculo — mas não é requisito.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3713,7 +3713,7 @@ Certidões portuguesas não precisam de apostila — são obtidas pelo portal [e
 
 **A e-certidão digital tem o mesmo prazo?** Sim. O prazo é o mesmo independentemente do formato — conta a data de emissão.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3767,7 +3767,7 @@ Se o processo foi protocolado antes dos 18 anos, **mantém o tratamento priorit�
 
 **Posso incluir vários filhos num único processo?** Depende do caso. A assessoria indica a forma mais eficiente para cada situação familiar.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3825,7 +3825,7 @@ Se o requerente viveu em outro país por mais de 1 ano após a maioridade, pode 
 
 **A certidão da Polícia Federal é o documento exigido** no processo de cidadania portuguesa.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3889,7 +3889,7 @@ Com passaporte português, pode estudar em qualquer universidade da UE pagando a
 
 **Posso viajar para Portugal com o passaporte português sem ser residente?** Sim — como cidadão português, entra em Portugal sem qualquer restrição.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -3958,7 +3958,7 @@ A resposta à diligência inclui: a certidão corrigida (se necessária correcç
 
 **Posso usar a certidão com erro e explicar na petição que está errada?** Não — se o erro afecta identidade ou filiação, a correcção formal é o caminho correcto.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4016,7 +4016,7 @@ O Brasil reconhece plenamente a dupla cidadania. Você pode votar em Portugal (n
 
 **Como faço a inscrição no recenseamento eleitoral português?** No consulado de Portugal da sua área, com Cartão de Cidadão português e comprovante de residência no Brasil.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4102,7 +4102,7 @@ Indiretamente — a documentação base é a mesma, o que reduz custos. A aprova
 **Se um dos pais é brasileiro sem nenhuma ligação com Portugal, ele pode se recusar por razões ideológicas?**
 Juridicamente, a recusa injustificada de autorizar um direito do filho pode ser questionada judicialmente. O caminho é a autorização judicial descrita acima.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4164,7 +4164,7 @@ Filhos menores nascidos depois da aprovação são automaticamente portugueses. 
 
 **Minha família ainda está em processo. A minha aprovação ajuda?** Indiretamente — confirma que a documentação base está correcta. Mas o processo de cada familiar é independente.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4266,7 +4266,7 @@ Tecnicamente é possível ter direito pelas duas vias, mas raramente faz sentido
 **Se eu me divorciar durante os anos de análise do processo por casamento, perco o direito?**
 Depende do momento e da legislação vigente. O divórcio durante o processo de aquisição por casamento pode afetar o direito — essa é precisamente uma das razões por que essa via tem especificidades que justificam análise jurídica individualizada.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4356,7 +4356,7 @@ Nesse caso, a análise recai sobre se o pai ou mãe nasceu enquanto ela ainda er
 **Meu avô (do lado masculino) também era português. Isso ajuda?**
 Sim — se o avô paterno era português e o seu pai ou mãe nasceu dessa relação enquanto o avô ainda era português, o processo pode seguir por essa linha, independentemente da situação da avó.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4411,7 +4411,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são igu
 
 **Moro no interior de SP. O processo é diferente?** Não — o processo é o mesmo independentemente de onde no estado você mora.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4465,7 +4465,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são os 
 
 **Moro no interior do RJ. O consulado do Rio ainda é o competente?** Sim — o Consulado Geral do Rio é competente para todo o estado do RJ.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4521,7 +4521,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são os 
 
 **Posso solicitar o Cartão de Cidadão em Curitiba morando em Santa Catarina?** Sim — SC está na área de competência do Consulado de Curitiba. Confirme no site do consulado.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4574,7 +4574,7 @@ Se você chegou há 2 anos e é neto de português, a via de neto pode ser exerc
 
 **Posso dar entrada no processo pessoalmente numa conservatória em Portugal?** Para alguns tipos, sim. Para netos adultos, o processo segue normalmente pela CRC em Lisboa.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4661,7 +4661,7 @@ Não pela via de filho adotivo. Mas se você é biologicamente neto desses avós
 **Preciso revelar que sou adotado no processo de cidadania?**
 A certidão de nascimento atualizada pós-adoção é o documento apresentado — e ela registra os adotantes como pais. Não é necessária nenhuma declaração adicional sobre a adoção.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4705,7 +4705,7 @@ Não existe "herança de cidadania" no sentido estrito. O que existe é o direit
 
 ## Dupla herança: bens nos dois países
 
-Famílias luso-brasileiras com bens nos dois países precisam conduzir o inventário nos dois sistemas jurídicos simultaneamente. A cidadania portuguesa do herdeiro facilita o acesso ao sistema português, mas não elimina a necessidade de advogado especializado em direito sucessório internacional para casos complexos.
+Famílias luso-brasileiras com bens nos dois países precisam conduzir o inventário nos dois sistemas jurídicos simultaneamente. A cidadania portuguesa do herdeiro facilita o acesso ao sistema português, mas não elimina a necessidade de advogado em direito sucessório internacional para casos complexos.
 
 ## Perguntas frequentes
 
@@ -4715,7 +4715,7 @@ Famílias luso-brasileiras com bens nos dois países precisam conduzir o invent�
 
 **A cidadania portuguesa afecta o meu inventário no Brasil?** Não directamente — as regras de inventário no Brasil aplicam-se aos bens situados no Brasil.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4780,7 +4780,7 @@ Se o pai faleceu sem formalizar a cidadania, em alguns casos é mais simples con
 
 **Tenho direito como filho e como neto. Qual escolher?** A via de filho é mais simples (sem vínculo efetivo) com prazo para adultos similar ou maior. A assessoria avalia qual tem documentação mais sólida.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4826,7 +4826,7 @@ A naturalização por residência exige presença em Portugal — 7 anos para br
 
 **Moro em Portugal e sou neto de português. Qual processo é mais vantajoso?** Via de neto: {{prazo_netos_maiores}}, sem exigência de residência. Naturalização (se já tem 7 anos de residência): {{prazo_naturalizacao}} de análise, mas pressupõe 7 anos já cumpridos. A assessoria avalia qual é mais eficiente para cada situação.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4886,7 +4886,7 @@ Se a tradução precisar ser usada em Portugal, também pode precisar de [Aposti
 
 **A tradução pode ser feita por advogado ou empresa de tradução comum?** Não — apenas Tradutores Públicos habilitados pela Junta Comercial têm essa autorização.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4941,7 +4941,7 @@ Da data de início da convivência — não da data do reconhecimento judicial. 
 
 **Qual é mais vantajoso: esperar mais 3 anos de casamento ou fazer o reconhecimento judicial?** Depende de quanto tempo de convivência já existe. Em muitos casos, se a intenção é formalizar, o casamento civil é mais simples e rápido como ponto de partida.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -4995,7 +4995,7 @@ Ao detectar "em diligência" no portal, contacte a assessoria imediatamente. O t
 | Netos maiores | {{prazo_netos_maiores}} |
 | Casamento / União de facto | {{prazo_casamento}} |
 | Naturalização CPLP | {{prazo_naturalizacao}} |
-| Bisnetos (Art. 6.º n.º 8) | A confirmar — regulamentação pendente até agosto de 2026 |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 ## O que NÃO agiliza o processo
 
@@ -5009,7 +5009,7 @@ Enviar e-mails ao [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) per
 
 **Recebi uma diligência por e-mail. Quem responde?** A sua assessoria jurídica, que tem procuração. Encaminhe imediatamente com todos os detalhes.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5061,7 +5061,7 @@ Se você residir em outro país da UE (Alemanha, França, etc.), as obrigações
 
 **Tenho 20 anos e estou no serviço militar brasileiro. A cidadania portuguesa interfere?** Não. As obrigações militares brasileiras são independentes de qualquer outra cidadania.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5122,7 +5122,7 @@ A [Lei 1/2026](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-11235
 
 **Já dei entrada há 4 anos e ainda não saiu.** Verifique o status no [portal oficial](https://nacionalidade.justica.gov.pt). Se "em análise", está na fila normal. Se "em diligência", responda imediatamente. Se "arquivado", consulte um advogado.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5177,7 +5177,7 @@ A mudança da Lei 1/2026 afecta directamente quem chegou a Portugal nos últimos
 
 **Sou cabo-verdiano residente em Portugal há 6 anos. Posso pedir naturalização?** Não — com a Lei 1/2026, o prazo é 7 anos para CPLP. Se não protocolou antes de 19 de maio de 2026 com os 5 anos cumpridos, aguarda mais 1 ano.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5234,7 +5234,7 @@ O processo de cidadania extingue-se. Os herdeiros que também tenham direito pre
 
 **Minha assessoria encerrou as atividades. O que faço?** O processo continua no IRN. Emita nova procuração para nova assessoria com o número de processo.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5269,10 +5269,10 @@ CPLP (inclui brasileiros) e UE: de 5 para **7 anos**. Outras nationalidades: de 
 Revogada a possibilidade de contar o período de espera pelo título de residência. Agora só conta a partir da **emissão efectiva do título** pela AIMA.
 
 **3. Nova via para bisnetos (Art. 6.º n.º 8):**
-Primeira via específica para bisnetos de portugueses — exigindo **5 anos de residência legal em Portugal**. É uma via de aquisição (não atribuição), com dois sub-tipos: Via 1 (atribuição originária) e Via 2 (aquisição derivada). Especificidades ainda em regulamentação.
+Primeira via específica para bisnetos de portugueses — exigindo **5 anos de residência legal em Portugal**. É uma via de aquisição (não atribuição), com dois sub-tipos: Via 1 (atribuição originária) e Via 2 (aquisição derivada). Especificidades no Decreto-Lei n.º 234/2026.
 
 **4. Novos requisitos de conhecimento cultural e cívico:**
-Para processos de aquisição: conhecimento de cultura e história portuguesas, organização política do Estado, declaração de adesão ao Estado de Direito. Forma de avaliação em regulamentação (prazo: agosto de 2026).
+Para processos de aquisição: conhecimento de cultura e história portuguesas, organização política do Estado, declaração de adesão ao Estado de Direito. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível.
 
 **5. Filhos nascidos em Portugal: nova exigência:**
 Pais estrangeiros passam a precisar de **5 anos de residência legal** em Portugal (antes era 1 ano).
@@ -5299,7 +5299,7 @@ Pedidos protocolados antes de 19 de maio de 2026 seguem as regras anteriores em 
 
 **Sou bisneto de português. A nova lei abre um caminho?** Sim — mas exige 5 anos de residência legal em Portugal. Se você mora no Brasil, essa via não está disponível.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5354,7 +5354,7 @@ Processos de descendentes de Macau ou Goa exigem análise jurídica especializad
 
 **Meu avô era luso-goês e veio para o Brasil após 1961. Tenho direito?** Depende do status de cidadania do seu avô em 1961 e se foi mantida após a integração pela Índia. Exige análise jurídica específica.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5417,7 +5417,7 @@ O ePortugal exige autenticação (Cartão de Cidadão, Chave Móvel Digital) par
 
 **Posso usar o ePortugal para acompanhar o processo de cidadania?** Não — o acompanhamento é feito no portal específico [nacionalidade.justica.gov.pt](https://nacionalidade.justica.gov.pt).
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5490,7 +5490,7 @@ Pesquisa online disponível no [Digitarq](https://arquivos.pt) e FamilySearch.
 
 **E se o avô era da Madeira ou Açores?** Os arquivos são diferentes — Arquivo Regional da Madeira ou dos Açores. O processo de pesquisa é o mesmo, mas o arquivo muda.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5568,7 +5568,7 @@ Com o número de processo, acompanhe em [nacionalidade.justica.gov.pt](https://n
 
 **E se eu descobrir que falta algum documento depois de entregar?** Contacte a assessoria imediatamente. Antes da análise formal, pode ser possível complementar.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5658,7 +5658,7 @@ Sim. Documentos civis brasileiros apresentados em Portugal precisam da [Apostila
 **Posso iniciar o processo de um irmão que também tem direito ao mesmo tempo?**
 Sim. Cada processo é individual, mas podem correr em paralelo — geralmente com a mesma documentação base, o que reduz custos de obtenção de certidões.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5761,7 +5761,7 @@ Os arquivos açorianos estão no Arquivo Regional dos Açores, separado dos dist
 **A pesquisa genealógica está incluída na assessoria?**
 Depende do caso. A ViannaLegal realiza pesquisa em arquivos portugueses quando necessário. O que o IRN exige é a certidão em inteiro teor — a forma como é obtida é parte da estratégia de instrução do processo.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5858,7 +5858,7 @@ A cidadania do irmão não transfere automaticamente para você — cada process
 **Quanto tempo leva o reconhecimento de paternidade antes de iniciar a cidadania?**
 O reconhecimento voluntário em cartório pode ser feito em dias. O reconhecimento judicial varia de meses a anos, dependendo da comarca e das provas disponíveis. Esse tempo precisa ser planejado como etapa anterior ao processo de cidadania em si.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5915,7 +5915,7 @@ Durante o processo, divergências como "Antônio" no BR vs. "António" no PT sã
 
 **E se eu quiser usar o nome português em todos os contextos?** Pode pedir a rectificação do nome nos registros civis brasileiros para adoptar a grafia portuguesa. É um processo separado no cartório brasileiro.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -5966,7 +5966,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são os 
 
 **Posso solicitar o passaporte no Consulado de Recife morando no Ceará?** Sim — Ceará está na área de competência do Consulado Geral de Recife.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6010,7 +6010,7 @@ Estrangeiros com residência legal continuada. Para brasileiros e CPLP: **7 anos
 
 ## Via 5: Nova via de bisnetos (Art. 6.º n.º 8, Lei 1/2026)
 
-Bisnetos de portugueses, com 5 anos de residência legal em Portugal. Aquisição — exige presença física no país. Prazo: A confirmar — regulamentação pendente até agosto de 2026.
+Bisnetos de portugueses, com 5 anos de residência legal em Portugal. Aquisição — exige presença física no país. Prazo: Sem prazo de análise publicado.
 
 ## Via 6: Filhos nascidos em Portugal de pais estrangeiros
 
@@ -6040,7 +6040,7 @@ Adoptados em adoção plena por cidadão(ã) português(a). Mesmos direitos que 
 
 **Existe prazo para exercer o direito?** Para atribuição (filiação, netos): não existe caducidade. Para aquisição: os requisitos precisam estar mantidos no momento do pedido.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6099,7 +6099,7 @@ Filhos de cidadãos portugueses nascidos após a aprovação são automaticament
 
 **E para o Reino Unido (pós-Brexit)?** O Brexit criou condições diferentes: cidadãos da UE no RU pagam propinas similares a estudantes internacionais. O benefício aplica-se plenamente aos 27 países da UE.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6166,7 +6166,7 @@ A análise da cadeia de filiação com assessoria antes de iniciar o levantament
 
 **Tenho parentes com cidadania pela mesma linha. Posso usar os documentos deles?** As certidões são documentos públicos — você solicita as mesmas nos mesmos arquivos. O processo em si não é transferível.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6216,7 +6216,7 @@ Se você viveu em outro país por mais de 1 ano após a maioridade, pode ser nec
 
 **A cidadania americana afecta o processo de cidadania portuguesa?** Não directamente. O processo português segue normalmente. A implicação prática é apenas a possível necessidade de certidão criminal americana se você residiu nos EUA por mais de 1 ano após a maioridade.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6255,7 +6255,7 @@ Estimativas baseadas nas informações das conservatórias aos advogados (estado
 | Netos maiores de português | {{prazo_netos_maiores}} |
 | Casamento / União de facto | {{prazo_casamento}} |
 | Naturalização CPLP (7 anos) | {{prazo_naturalizacao}} |
-| Bisnetos (Art. 6.º n.º 8) | A confirmar — regulamentação pendente até agosto de 2026 |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 O prazo contabilizado é a partir da **data de distribuição formal do processo** no [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) — não de quando você começou a reunir documentos.
 
@@ -6279,7 +6279,7 @@ O prazo de análise para naturalização ({{prazo_naturalizacao}}) é menor do q
 
 **Meu processo tem 48 meses. Está além do prazo?** Para netos maiores, o estimado é {{prazo_netos_maiores}}. Com 48 meses, está além da estimativa mas dentro de variação plausível. Verifique se não há diligência pendente no [portal oficial](https://nacionalidade.justica.gov.pt).
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6329,7 +6329,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são igu
 
 **Posso solicitar o Cartão de Cidadão em Belo Horizonte?** Sim — para residentes na área de competência do Consulado de BH. Confirme no site do consulado.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6377,7 +6377,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são os 
 
 **Posso solicitar o passaporte em Curitiba ou preciso ir a São Paulo?** Residentes no Paraná e SC usam o Consulado de Curitiba para Cartão de Cidadão e passaporte.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6451,7 +6451,7 @@ Documentos necessários: Cartão de Cidadão anterior (para renovação) ou prov
 
 **O consulado pode me dar informações sobre o andamento do meu processo no IRN?** Geralmente não — o processo de cidadania é tratado pela CRC em Lisboa. O consulado não tem acesso ao sistema de processos do IRN.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6511,7 +6511,7 @@ Sobre erros que geram problemas, veja nosso artigo sobre [erros na árvore genea
 
 **O recurso pode piorar a situação?** O recurso hierárquico tem risco limitado. O contencioso tem custos se perdido, mas não piora a situação jurídica.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6576,7 +6576,7 @@ Não. O protocolo do processo de cidadania é feito junto à Conservatória dos 
 
 **Posso assinar a procuração electronicamente?** O IRN tem requisitos específicos. Confirme com a assessoria antes de usar assinatura digital.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6643,7 +6643,7 @@ Com tanta informação circulando sobre cidadania portuguesa — em grupos de Wh
 
 **Verdade:** A cidadania portuguesa não altera as obrigações fiscais no Brasil. Enquanto você residir no Brasil, continua sujeito às regras brasileiras de tributação. A tributação é determinada pelo local de residência, não pela nationalidade.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6692,7 +6692,7 @@ Os prazos do [IRN](https://irn.justica.gov.pt/nacionalidade-portuguesa) são os 
 
 **Moro em Brasília mas minha família é de Minas. Onde faço as apostilas?** No estado emissor da certidão — no TJ/MG para certidões emitidas em Minas, mesmo residindo no DF.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6748,7 +6748,7 @@ A cidadania portuguesa não implica residência fiscal em Portugal. Para quem vi
 
 **A cidadania portuguesa isenta de impostos na compra de imóvel?** Não — os impostos são os mesmos para cidadãos e estrangeiros. A isenção de IMT para habitação própria existe para todos que comprem para habitar em Portugal.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6803,7 +6803,7 @@ Para quem vive em Portugal e tem rendimentos de fontes brasileiras, o Acordo Bra
 
 **Se eu trabalhar remotamente para empresa brasileira vivendo em Portugal, como fico fiscalmente?** Situação complexa — em geral sujeito ao IRS português como residente, com o acordo de dupla tributação definindo o tratamento dos rendimentos. Consulte um contabilista especializado em fiscalidade internacional antes de se mudar.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6834,7 +6834,7 @@ O processo de cidadania por descendência (filhos, netos), por casamento e por n
 
 ## Quando pode haver avaliação adicional
 
-A [Lei Orgânica 1/2026](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996) introduziu novos requisitos de conhecimento cultural e cívico — especialmente para processos de naturalização. A forma exacta de avaliação (exame, entrevista, certificado) está em regulamentação com prazo até agosto de 2026.
+A [Lei Orgânica 1/2026](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996) introduziu novos requisitos de conhecimento cultural e cívico — especialmente para processos de naturalização. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível.
 
 Para processos de descendência (filhos, netos) e por casamento, não existe previsão de entrevista nos requisitos vigentes.
 
@@ -6850,13 +6850,13 @@ Após a aprovação, no consulado de Portugal no Brasil — para o Cartão de Ci
 
 ## Perguntas frequentes
 
-**Vão me perguntar sobre a história de Portugal?** Não no processo padrão de filhos e netos. Os novos requisitos de história e cultura são para naturalização (ainda em regulamentação).
+**Vão me perguntar sobre a história de Portugal?** Não no processo padrão de filhos e netos. Os requisitos de história e cultura aplicam-se a netos, bisnetos e naturalização, nos termos do Decreto-Lei n.º 234/2026.
 
 **Preciso ir a Portugal em algum momento?** Não — nem para protocolar, nem para acompanhar, nem para a aprovação. O único comparecimento físico é no consulado no Brasil, para os documentos.
 
 **A diligência é uma espécie de entrevista?** Não — é um pedido de documentação ou esclarecimento por escrito, respondido pela assessoria.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6914,7 +6914,7 @@ Filhos de pai ou mãe português nascidos em Portugal são automaticamente portu
 
 **A dupla cidadania cria conflito?** Não — o Brasil e Portugal reconhecem plenamente a dupla cidadania. Os dois sistemas jurídicos coexistem sem conflito.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -6961,7 +6961,7 @@ O que muda é a localização de alguns documentos.
 
 **O facto de o avô ter vivido em Portugal depois de voltar muda o meu processo?** Não em termos de requisitos. O que pode mudar é a localização de alguns documentos.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -7019,7 +7019,7 @@ Principalmente: direito de viajar com o passaporte português, acesso à UE sem 
 
 **Que benefícios tenho imediatamente sem residir em Portugal?** Principalmente os de livre circulação, viagem e participação política. Os benefícios sociais surgem com a residência efectiva.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -7083,7 +7083,7 @@ A renovação é feita no consulado de Portugal da sua área de residência no B
 
 **Se eu me naturalizar americano, perco a portuguesa?** Não automaticamente. Portugal reconhece a dupla cidadania. A naturalização americana não exige renúncia à nationalidade portuguesa.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -7183,7 +7183,7 @@ Cada processo é independente. Um pode estar aprovado enquanto o outro está em 
 **A mudança de endereço afeta o processo?**
 Não o andamento em si — mas pode fazer com que as notificações do IRN não cheguem. Mantenha o e-mail e endereço cadastrados sempre atualizados junto à assessoria, para que diligências possam ser respondidas dentro do prazo.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -7262,7 +7262,7 @@ A análise do caso — entender se você tem direito, por qual via, e o que est�
 
 **A aprovação é garantida?** Não existe garantia. Uma boa assessoria maximiza as chances — processo correctamente montado, diligências respondidas a tempo — mas a decisão é do IRN.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 

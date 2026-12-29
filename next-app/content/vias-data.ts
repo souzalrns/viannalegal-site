@@ -366,7 +366,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     intro: [
       'O artigo 6.º n.º 8 da Lei da Nacionalidade, na redação da Lei Orgânica n.º 1/2026, de 18 de maio, dispensa os bisnetos do requisito geral de residência da alínea b) do n.º 1 (sete anos para nacionais de países de língua oficial portuguesa, dez para os restantes) e exige, em vez disso, cinco anos de residência legal em território nacional.',
       'A dispensa é só da alínea b). Os outros requisitos do n.º 1 do artigo 6.º, como a idade, o conhecimento da língua e da cultura, a declaração de adesão aos princípios do Estado de direito democrático, a ausência das condenações e ameaças previstas nas alíneas f) a h) e a capacidade para assegurar a subsistência, não são dispensados pelo texto do n.º 8.',
-      'O Decreto-Lei n.º 234/2026, em vigor a partir de 1 de janeiro de 2027, aditou ao Regulamento o art. 22.º-A, que confirma os requisitos e lista os documentos desta via. Não encontrámos fonte oficial sobre o prazo de análise.',
+      'O Decreto-Lei n.º 234/2026, em vigor a partir de 1 de janeiro de 2027, aditou ao Regulamento o art. 22.º-A, que confirma os requisitos e lista os documentos desta via. Não há prazo oficial de análise publicado.',
     ],
     whoQualifiesIntro: 'Quem pode pedir a naturalização como bisneto, segundo o art. 6.º n.º 8:',
     whoQualifies: [

@@ -1,7 +1,7 @@
 // ViannaLegal — Conteúdo dos artigos Parte 1
 export const blogContentPart1: Record<string, string> = {
   'veto-tribunal-constitucional-dezembro-2025': `
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 **Nota editorial (junho de 2026):** Este artigo documenta o veto do Tribunal Constitucional de dezembro de 2025, que é relevante para perceber a evolução legislativa. Contudo, **a Lei Orgânica 1/2026 (em vigor desde 19 de maio de 2026) alterou posteriormente o regime** — ver aviso detalhado no início do artigo.
 
@@ -15,12 +15,12 @@ Antes de ler o contexto histórico abaixo, é importante perceber o que vigora h
 |---------|--------------------------|
 | Prazo residência CPLP/UE | **7 anos** |
 | Prazo residência outros países | **10 anos** |
-| Bisnetos | [Via jurídica aprovada — Aguarda regulamentação do IRN para início de pedidos] (5 anos residência em PT) |
+| Bisnetos | [Regulamentada pelo Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027] (5 anos residência em PT) |
 | Regime sefardita | **Extinto** para novos pedidos |
 | Filhos nascidos em PT | Progenitor precisa de 5 anos de residência legal |
 | Processos já protocolados | Regime anterior (5 anos) mantido |
 
-O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027.
 
 ---
 
@@ -60,7 +60,7 @@ Se submeteu o pedido antes de 19 de maio de 2026, o regime que se aplica ao seu 
   'guia-completo-cidadania-portuguesa-2025': `
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 A cidadania portuguesa por descendência é uma das formas mais acessíveis de obter a nacionalidade europeia para brasileiros. Portugal reconhece o direito dos seus descendentes — mesmo nascidos no exterior — de reivindicar a cidadania dos seus antepassados.
 
@@ -85,13 +85,13 @@ Netos de cidadãos portugueses têm direito à cidadania desde 2015, mas com a L
 - **Novo:** ausência de condenação por crimes graves (pena ≥ 3 anos em crimes de terrorismo, criminalidade violenta organizada ou crimes contra o Estado)
 - Documentação completa da linhagem (avô/avó → pai/mãe → requerente)
 
-> ⚠️ **Regulamentação pendente:** O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026 (prazo de 90 dias após a lei). Os critérios exactos de avaliação do vínculo efetivo e do teste de conhecimentos ainda não estão formalmente definidos.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 - Prazo estimado: 36-54 meses (com o backlog actual de 700k processos)
 
-### 3. Bisnetos de Portugueses — Nova Via da Lei 1/2026 [Via jurídica aprovada — Aguarda regulamentação do IRN para início de pedidos]
+### 3. Bisnetos de Portugueses — Nova Via da Lei 1/2026 [Regulamentada pelo Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027]
 
-A Lei 1/2026 criou uma via para bisnetos, ainda aguardando regulamentação para novos pedidos — algo que antes só era possível pelo processo sequencial.
+A Lei 1/2026 criou uma via para bisnetos, regulamentada pelo Decreto-Lei n.º 234/2026 a partir de 1 de janeiro de 2027 — algo que antes só era possível pelo processo sequencial.
 
 **Requisito:** residência legal em Portugal há pelo menos **5 anos** (art. 6.º, n.º 8 da Lei 1/2026).
 
@@ -99,7 +99,7 @@ Importante: a via para bisnetos tem duas naturezas jurídicas distintas com cons
 
 **Para quem está no Brasil:** a via directa não está disponível. O único caminho é o processo sequencial — pai/mãe obtém primeiro a cidadania como neto(a), e o bisneto requer depois como filho(a) de português.
 
-> ⚠️ A via de bisnetos ainda aguarda regulamentação específica (prazo: até 16 de agosto de 2026).
+> ⚠️ O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
 ## Documentos Necessários por Categoria
 
@@ -117,7 +117,7 @@ Importante: a via para bisnetos tem duas naturezas jurídicas distintas com cons
 - Documentação de [vínculo efetivo](/blog/vinculo-efetivo-como-comprovar)
 - Prova de conhecimento de história e cultura portuguesas (formato a regulamentar)
 
-### Bisnetos de Portugueses [Via jurídica aprovada — Aguarda regulamentação do IRN para início de pedidos] (Lei 1/2026)
+### Bisnetos de Portugueses [Regulamentada pelo Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027] (Lei 1/2026)
 
 - Cadeia documental completa de 4 gerações (bisavô/avó → avô/avó → pai/mãe → requerente)
 - Assento de nascimento do bisavô/avó nos registos portugueses
@@ -136,7 +136,7 @@ Com o [backlog de 700.000 processos](/blog/700-mil-processos-irn-o-que-significa
 | Transcrição de casamento (registo em PT) | **2 a 3 meses** |
 | Netos menores | **3 a 5 meses** |
 | Netos maiores | **42 a 48 meses** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar — regulamentação pendente até agosto de 2026** |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 > 📋 **Sobre estes prazos — leia antes de interpretar**
 >
@@ -160,11 +160,11 @@ Com o [backlog de 700.000 processos](/blog/700-mil-processos-irn-o-que-significa
 - [Lei n.º 37/81 (Lei da Nacionalidade) — texto consolidado](https://dre.pt/dre/legislacao-consolidada/lei-organica/2004-34527875)
 `,
   'vinculo-efetivo-como-comprovar': `
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## O Que é Vínculo Efetivo com a Comunidade Portuguesa?
 
-> ⚠️ **Aviso importante (junho de 2026):** A Lei Orgânica 1/2026 alterou os requisitos de vínculo efetivo, mas o decreto regulamentador **ainda não foi publicado** (prazo oficial: até 16 de agosto de 2026). Adicionalmente, a Lei 1/2026 introduziu um **teste de conhecimentos de história e cultura portuguesas** que é exigido a netos, bisnetos e cônjuges — separado e adicional ao vínculo efetivo. O formato deste teste também ainda não está regulamentado. As informações sobre formas de comprovação descritas neste artigo baseiam-se na prática administrativa do IRN vigente até 2025, podendo ser alteradas quando a regulamentação for publicada.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. Nos pedidos pendentes a 19 de maio de 2026 aplica-se o regime anterior. Nos novos pedidos, o Decreto-Lei n.º 234/2026 verifica a ligação efetiva pelos conhecimentos exigidos, pela declaração solene e pela ausência das condenações, riscos de segurança e medidas restritivas previstos (art. 10.º-A do Regulamento). O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 O vínculo efetivo é um requisito legal introduzido em 2022 para [netos de portugueses](/blog/cidadania-portuguesa-netos-guia-definitivo-2025) que desejam obter a cidadania portuguesa. Trata-se da demonstração de uma **ligação real e contínua** com Portugal, sua cultura, língua e comunidade.
 
@@ -185,15 +185,15 @@ A [Lei da Nacionalidade portuguesa](/blog/veto-tribunal-constitucional-dezembro-
 
 O vínculo efetivo surgiu como um meio-termo: permite que netos obtenham a cidadania, mas exige demonstração de ligação cultural.
 
-## ⚠️ Atenção: A Regulamentação Ainda Não Foi Publicada
+## ⚠️ Atenção: há um novo regulamento
 
-A Lei Orgânica 1/2026 alterou os requisitos de vínculo efetivo para netos, mas **a regulamentação específica que define formalmente os critérios de comprovação ainda não foi publicada** (situação em junho de 2026). O que existe até agora é a prática administrativa do IRN desenvolvida desde 2022, que orientou a análise dos processos durante esse período.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. Nos pedidos pendentes a 19 de maio de 2026 aplica-se o regime anterior. Nos novos pedidos, o Decreto-Lei n.º 234/2026 verifica a ligação efetiva pelos conhecimentos exigidos, pela declaração solene e pela ausência das condenações, riscos de segurança e medidas restritivas previstos (art. 10.º-A do Regulamento).
 
-Recomendamos acompanhar o [Diário da República](https://dre.pt) e o [portal do IRN](https://irn.justica.gov.pt) para a publicação do decreto regulamentador.
+O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ## As Formas de Comprovação Aceites na Prática
 
-Com base na **prática administrativa do IRN** desde 2022 (antes da regulamentação formal da Lei 1/2026), as seguintes evidências têm sido aceites. **Atenção:** após a publicação do decreto regulamentador, estes critérios poderão ser alterados.
+Com base na **prática administrativa do IRN** desde 2022 as seguintes evidências foram aceites no regime anterior. **Atenção:** nos novos pedidos aplicam-se os critérios do Decreto-Lei n.º 234/2026.
 
 O IRN avalia o **conjunto da prova** — não há lista fechada nem critérios pontuais obrigatórios. Quanto mais elementos apresentar, mais sólido será o dossiê.
 
@@ -416,7 +416,7 @@ Não espere mais para começar. Se você ainda não tem um dossiê forte, comece
   'backlog-irn-prazos-reais-2025': `
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Os prazos apresentados são estimativas baseadas em dados públicos disponíveis. Cada processo tem as suas particularidades. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Os prazos apresentados são estimativas baseadas em dados públicos disponíveis. Cada processo tem as suas particularidades. Consulte sempre um advogado.
 
 O Instituto dos Registos e Notariado (IRN) é o órgão responsável por analisar os pedidos de nacionalidade portuguesa. O volume de processos pendentes atingiu um recorde histórico em 2026 — e perceber como isto afecta o seu caso é fundamental para gerir expectativas e estratégia.
 
@@ -439,7 +439,7 @@ Estes prazos referem-se ao tempo de análise **após o protocolo do pedido** —
 | Transcrição de casamento (registo em PT) | **2 a 3 meses** |
 | Netos menores | **3 a 5 meses** |
 | Netos maiores | **42 a 48 meses** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar — regulamentação pendente até agosto de 2026** |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 ### Cidadania por Casamento / União de Facto
 
@@ -493,7 +493,7 @@ Depois do protocolo, pode acompanhar o estado no [portal MJ.pt](/blog/como-acomp
 - [Presidência da República — nota sobre promulgação Lei 1/2026](https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/05/presidente-da-republica-promulga-decreto-da-assembleia-da-republica/)
 `,
   'dupla-cidadania-brasil-portugal-vantagens': `
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Introdução: Por Que a Dupla Cidadania é Tão Valiosa?
 
@@ -782,7 +782,7 @@ Seja para aproveitar a mobilidade global, acessar oportunidades profissionais na
   'documentos-cidadania-portuguesa-lista-completa': `
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo. Os documentos exactos variam por caso. Consulte sempre um advogado especializado. O decreto regulamentador da Lei 1/2026 (prazo: até 16 de agosto de 2026) pode introduzir novos requisitos documentais.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo. Os documentos exactos variam por caso. Consulte sempre um advogado. O Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027, atualiza os requisitos documentais.
 
 Este guia apresenta os [documentos necessários](/blog/como-buscar-certidoes-portuguesas-portugal) para os principais tipos de processo de cidadania portuguesa, actualizados com os novos requisitos da Lei 1/2026.
 
@@ -802,7 +802,7 @@ Independentemente da via, estes documentos são sempre necessários:
 A Lei 1/2026 introduziu requisitos documentais adicionais aplicáveis a **netos, bisnetos, casamento, união de facto e naturalização**:
 
 - **Prova de conhecimento da língua portuguesa** — diploma de escolaridade (brasileiros geralmente isentos por diploma) ou certificado CAPLE nível A2
-- **Prova de conhecimentos de história e cultura portuguesas** — o formato exacto aguarda o decreto regulamentador (prazo: até 16 de agosto de 2026)
+- **Prova de conhecimentos de história e cultura portuguesas** — o formato será definido por portaria, ainda não disponível
 - **Declaração de adesão aos princípios do Estado de direito democrático** — documento a assinar no acto do pedido
 
 ## Documentos por Tipo de Processo
@@ -874,7 +874,7 @@ A Lei 1/2026 introduziu requisitos documentais adicionais aplicáveis a **netos,
 
 ---
 
-### BISNETOS [Via jurídica aprovada — Aguarda regulamentação do IRN para início de pedidos] (Lei 1/2026 — requer 5 anos residência em PT)
+### BISNETOS [Regulamentada pelo Decreto-Lei n.º 234/2026, em vigor a 1 de janeiro de 2027] (Lei 1/2026 — requer 5 anos residência em PT)
 
 - Cadeia documental completa de 4 gerações (bisavô/avó → avô/avó → pai/mãe → requerente)
 - Assento de nascimento do bisavô/avó nos registos portugueses
@@ -913,7 +913,7 @@ Todos os documentos emitidos no Brasil precisam de ser apostilados pela Convenç
   'cidadania-portuguesa-por-casamento-guia-completo': `
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 O casamento com cidadão(ã) português(a) abre uma via legítima de acesso à nacionalidade portuguesa. Diferente da cidadania por descendência, esta é uma **aquisição** de nacionalidade — produz efeitos a partir da data de aprovação e não retroage ao nascimento.
 
@@ -951,7 +951,7 @@ Tal como para netos e naturalização, o casamento passou a exigir:
 - **Prova de conhecimentos de história e cultura portuguesas** (formato a regulamentar)
 - **Declaração de adesão aos princípios do Estado de direito democrático**
 
-> ⚠️ **Regulamentação pendente:** Os critérios exactos de avaliação dos conhecimentos de história e cultura ainda aguardam o decreto regulamentador (prazo: até 16 de agosto de 2026).
+> ⚠️ **Provas de conhecimentos:** O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 5. Idoneidade Civil
 
@@ -1012,7 +1012,7 @@ Se tem ascendência portuguesa **e** está casado(a) com português(a), vale a p
 - A cidadania por descendência (neto/filho) é **originária** — retroage ao nascimento e transmite-se plenamente aos filhos
 - A cidadania por casamento é **derivada** — produz efeitos a partir da aprovação, com restrições na transmissão
 
-Um advogado especializado pode ajudar a escolher a via mais adequada ao seu caso.
+Um advogado pode ajudar a escolher a via mais adequada ao seu caso.
 
 ## Fontes e Referências Oficiais
 
@@ -1023,7 +1023,7 @@ Um advogado especializado pode ajudar a escolher a via mais adequada ao seu caso
   'cidadania-portuguesa-por-residencia-passo-a-passo': `
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor desde 19 de maio de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 A naturalização por residência é o caminho para quem vive legalmente em Portugal mas não tem ascendência portuguesa nem está casado com um cidadão português. A Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026, é a alteração mais abrangente ao regime de cidadania em mais de uma década — e tem impacto directo e imediato em brasileiros.
 
@@ -1073,7 +1073,7 @@ A Lei 1/2026 não se limitou a aumentar prazos. Adicionou também:
 Os candidatos à naturalização deverão comprovar domínio satisfatório da história e cultura do país, assinar uma declaração formal de respeito ao Estado de direito democrático, comprovar meios económicos de subsistência e não registar condenações criminais superiores a 3 anos em crimes de alta gravidade.
 
 **Teste de história e cultura:**
-É uma novidade importante — mesmo falantes nativos de português (como brasileiros) precisam de comprovar conhecimentos de história e cultura **portuguesas** específicamente. Os critérios exactos ainda aguardam regulamentação detalhada.
+É uma novidade importante — mesmo falantes nativos de português (como brasileiros) precisam de comprovar conhecimentos de história e cultura **portuguesas** específicamente. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 **Declaração de respeito ao Estado de direito democrático:**
 Nova exigência formal sem equivalente no regime anterior.
@@ -1109,7 +1109,7 @@ Exige-se certificado de nível **A2** do Quadro Europeu Comum de Referência.
 
 ### 3. Conhecimento de História e Cultura Portuguesas
 
-Novidade da Lei 1/2026. Todos os requerentes precisam comprovar conhecimentos básicos de história e cultura de Portugal — independentemente de serem lusófonos ou não. O formato do teste ainda aguarda regulamentação específica.
+Novidade da Lei 1/2026. Netos, bisnetos e requerentes de naturalização por residência precisam comprovar conhecimentos sobre a cultura, a história e os símbolos de Portugal, mesmo sendo lusófonos. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 4. Idoneidade Civil
 
@@ -1143,7 +1143,7 @@ Comprovação de capacidade para se manter:
 
 **Língua e integração:**
 - Diplomas de escolaridade brasileiros **ou** certificado CAPLE nível A2
-- Documentação de conhecimento de história/cultura (aguarda regulamentação)
+- Documentação de conhecimento de história/cultura (formato da prova por definir em portaria)
 
 ## Prazos de Análise Actuais
 
@@ -1191,7 +1191,7 @@ Para quem não tem ascendência, a naturalização por residência é o único c
 - [AIMA — Agência para a Integração, Migrações e Asilo](https://aima.gov.pt)
 `,
   'como-buscar-certidoes-portuguesas-portugal': `
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Introdução: A Busca pelas Raízes
 
@@ -1478,7 +1478,7 @@ Se você está tendo dificuldade, não desista. A ViannaLegal tem experiência e
   'cidadania-portuguesa-netos-guia-definitivo-2025': `
 **Actualizado em 23 de junho de 2026 — Lei Orgânica 1/2026 em vigor**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de iniciar o seu processo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de iniciar o seu processo.
 
 Desde 2015, netos de cidadãos portugueses têm o direito de requerer a cidadania portuguesa. A Lei Orgânica 1/2026, em vigor desde 19 de maio de 2026, reforçou significativamente os requisitos — é essencial perceber o que mudou.
 
@@ -1496,7 +1496,7 @@ Até maio de 2026, os netos precisavam essencialmente de comprovar o vínculo ef
 - **Declaração de adesão aos princípios do Estado de direito democrático**
 - **Regime de registo criminal mais exigente** — condenação por crime com pena ≥ 3 anos por terrorismo, criminalidade violenta organizada, crimes contra o Estado ou auxílio à imigração ilegal impede a atribuição
 
-> ⚠️ **Regulamentação pendente:** O decreto regulamentador da Lei 1/2026 deve ser publicado até 16 de agosto de 2026. O formato do teste de conhecimentos e os critérios exactos de avaliação do vínculo efetivo ainda não estão definidos. Acompanhe o [Diário da República](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996).
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026, de 18 de dezembro, regulamenta a Lei Orgânica n.º 1/2026 e entra em vigor a 1 de janeiro de 2027. O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível. Acompanhe o [Diário da República](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996).
 
 ## Quem Tem Direito
 
@@ -1536,7 +1536,7 @@ Todos os requerentes — incluindo brasileiros — precisam de demonstrar conhec
 - Direitos e deveres fundamentais
 - Princípios do Estado de direito democrático
 
-O formato de avaliação aguarda regulamentação.
+O formato das provas de conhecimentos será definido por portaria, que ainda não está disponível.
 
 ### 4. Língua Portuguesa
 
@@ -1680,7 +1680,7 @@ O processo está pronto para decisão do conservador. Etapa geralmente curta.
 Parabéns. O próximo passo é solicitar a certidão de nacionalidade e, em seguida, o Cartão de Cidadão e passaporte.
 
 **Indeferido / arquivado**
-Não desista. É possível recorrer ou reabrir o processo com documentação complementar. Consulte um advogado especializado.
+Não desista. É possível recorrer ou reabrir o processo com documentação complementar. Consulte um advogado.
 
 ## Problemas comuns e soluções
 
@@ -1732,7 +1732,7 @@ Se seu processo entrou em diligência, foi indeferido ou você simplesmente quer
   'bisnetos-via1-vs-via2-cidadania-portuguesa': `
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. A regulamentação da via para bisnetos ainda não foi publicada à data deste artigo. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027. Consulte sempre um advogado.
 
 A Lei Orgânica 1/2026 trouxe uma novidade que poucos artigos explicam com clareza: para bisnetos de portugueses, **existem agora duas vias com natureza jurídica completamente diferente** — e a distinção tem consequências práticas enormes, especialmente no que pode ser transmitido aos seus filhos.
 
@@ -1763,9 +1763,9 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 - A cidadania produz efeitos **a partir do acto de concessão** (não retroage ao nascimento)
 - A transmissão aos filhos do bisneto tem **restrições maiores** do que na Via 1
 - Pode ser anulada em casos previstos em lei
-- Está sujeita a requisitos de integração que ainda aguardam regulamentação específica
+- Está sujeita a requisitos de integração fixados no Decreto-Lei n.º 234/2026
 
-> ⚠️ **Regulamentação pendente:** A Via 2 ainda não tem decreto regulamentador publicado. Os requisitos exactos de integração e os critérios de avaliação não estão formalmente definidos à data deste artigo.
+> ⚠️ **Novo regulamento:** O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
 ## Comparação Directa
 
@@ -1776,8 +1776,8 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 | **Transmissão aos filhos** | Originária (plena) | Derivada (com restrições) |
 | **Revogabilidade** | Não pode ser revogada | Pode ser anulada em casos previstos |
 | **Onde posso estar** | Brasil ou Portugal | Obrigatoriamente em Portugal |
-| **Regulamentação** | Regime já estabelecido | Ainda aguarda regulamentação |
-| **Complexidade** | Alta (processo sequencial) | Moderada (mas incerteza legal) |
+| **Regulamentação** | Regime já estabelecido | Decreto-Lei n.º 234/2026 |
+| **Complexidade** | Alta (processo sequencial) | Moderada |
 
 ## Qual Via Escolher?
 
@@ -1789,11 +1789,11 @@ O bisneto que resida legalmente em Portugal há pelo menos 5 anos pode solicitar
 
 **Se tem filhos e quer transmitir a cidadania a eles:** A Via 1 é claramente mais vantajosa — a cidadania originária transmite-se de forma plena, sem as restrições da cidadania por aquisição.
 
-## O Que Está Pendente
+## O Que Diz o Novo Regulamento
 
-A Lei 1/2026 criou o enquadramento, mas a regulamentação específica da Via 2 ainda não foi publicada. Isto significa que, neste momento, não existe uma lista formal de critérios de integração, não há um formulário específico, e os prazos administrativos não estão definidos.
+O Decreto-Lei n.º 234/2026 (art. 22.º-A do Regulamento) fixa os requisitos e os documentos desta via a partir de 1 de janeiro de 2027.
 
-O [Diário da República](https://dre.pt) é o local oficial onde essa regulamentação será publicada. Recomendamos acompanhar e consultar um advogado especializado antes de tomar qualquer decisão sobre qual via seguir.
+Recomendamos consultar um advogado antes de tomar qualquer decisão sobre qual via seguir.
 
 ## Fontes e Referências Oficiais
 
@@ -1803,7 +1803,7 @@ O [Diário da República](https://dre.pt) é o local oficial onde essa regulamen
   'protocolo-antes-lei-1-2026-o-que-muda': `
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo. Para análise do seu caso específico, consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo. Para análise do seu caso específico, consulte sempre um advogado.
 
 Uma das dúvidas mais urgentes desde a promulgação da Lei Orgânica 1/2026 em maio de 2026 é: **quem já tinha um pedido em curso fica sujeito às novas regras?** A resposta oficial do IRN é clara — e é uma boa notícia para quem já agiu.
 
@@ -1867,7 +1867,7 @@ Se tem elegibilidade para submeter agora, a data de submissão funciona como uma
   '700-mil-processos-irn-o-que-significa-para-voce': `
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Os números e prazos aqui apresentados são estimativas baseadas em dados públicos. Cada processo tem as suas particularidades. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Os números e prazos aqui apresentados são estimativas baseadas em dados públicos. Cada processo tem as suas particularidades. Consulte sempre um advogado.
 
 Quando a Lei Orgânica 1/2026 foi promulgada em 3 de maio de 2026, aconteceu algo previsível mas de proporções históricas: **uma corrida massiva às plataformas do IRN** para submeter pedidos antes das novas regras entrarem em vigor. O resultado está agora documentado: mais de 700.000 processos pendentes de análise.
 
@@ -1910,7 +1910,7 @@ Com 700.000 processos na fila, a realidade para quem submete hoje é dura:
 | Netos maiores | **42 a 48 meses** |
 | Casamento / União de facto | **50 a 54 meses** |
 | Naturalização CPLP (7 anos) | **27 a 30 meses** |
-| Bisnetos (Art. 6.º n.º 8) | **A confirmar — regulamentação pendente até agosto de 2026** |
+| Bisnetos (Art. 6.º n.º 8) | Sem prazo de análise publicado |
 
 > 📋 **Sobre estes prazos — leia antes de interpretar**
 >
@@ -1953,7 +1953,7 @@ Por outro lado, submeter um processo incompleto pode ser pior do que esperar par
   'filhos-nascidos-em-portugal-nova-lei-2026': `
 **Actualizado em 23 de junho de 2026**
 
-> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado antes de tomar decisões com base neste conteúdo.
+> ⚠️ **Aviso jurídico:** Este artigo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado antes de tomar decisões com base neste conteúdo.
 
 Se tem filhos nascidos em Portugal ou planeia ter, a Lei Orgânica 1/2026 trouxe uma alteração que passa despercebida no meio do debate sobre prazos de residência e bisnetos — mas que afecta directamente milhares de famílias: **as regras para a cidadania de filhos nascidos em Portugal mudaram de forma significativa**.
 
@@ -2053,7 +2053,7 @@ A Lei Orgânica n.º 1/2026 (em vigor desde 19 de maio de 2026) adicionou requis
 - Conhecimento da organização política do Estado e dos direitos e deveres fundamentais
 - Declaração solene de adesão aos princípios do Estado de Direito democrático
 
-A forma de avaliação desses novos critérios ainda depende de regulamentação esperada até agosto de 2026. A via de netos **continua existindo** — com rigor adicional, mas não foi extinta.
+O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. A via de netos **continua existindo** — com rigor adicional, mas não foi extinta.
 
 ## Passo a passo do processo
 
@@ -2396,7 +2396,7 @@ O processo inclui coleta de biometria (impressões digitais e foto ao vivo). Nã
 
 **Validade do passaporte por faixa etária:** Menores de 4 anos: 2 anos | 4 a 24 anos: 5 anos | 25+ anos: 10 anos
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -2421,7 +2421,7 @@ A lei anterior permitia contar o período de espera pelo título de residência 
 
 *Exemplo:* Uma brasileira que chegou em janeiro de 2021, pediu autorização em março de 2021, mas só recebeu o título em agosto de 2022. Pela regra antiga, contava desde março de 2021. Pela nova, conta desde agosto de 2022 — precisando esperar até agosto de 2029 para protocolar.
 
-**Novos requisitos de conhecimento cultural e cívico:** Conhecimento de cultura e história portuguesas, organização política do Estado, e declaração de adesão ao Estado de Direito. A forma exacta de avaliação está em regulamentação — prazo governamental até agosto de 2026.
+**Novos requisitos de conhecimento cultural e cívico:** Conhecimento de cultura e história portuguesas, organização política do Estado, e declaração de adesão ao Estado de Direito. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível.
 
 ## O que conta para o prazo
 
@@ -2448,9 +2448,9 @@ Pedidos formalmente protocolados antes de 19 de maio de 2026 seguem as regras an
 
 **O tempo de espera pelo título na AIMA conta?** Não, desde maio de 2026.
 
-**A regulamentação dos novos requisitos culturais já saiu?** Não — em junho de 2026, ainda em regulamentação com prazo até agosto de 2026. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
+**A regulamentação dos novos requisitos culturais já saiu?** Sim. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -2495,7 +2495,7 @@ Quantos processos aprovados? Têm representação jurídica em Portugal? Como re
 
 **Se o processo está parado e não tenho acompanhamento, posso contratar agora?** Sim — é possível assumir um processo já iniciado com nova procuração.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -2555,7 +2555,7 @@ Passaporte português: acesso a 190+ países, livre circulação na UE, direito 
 
 **As taxas do IRN podem mudar?** Sim, são actualizadas anualmente. Confirme os valores actuais no site do IRN antes de dar entrada.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -2585,7 +2585,7 @@ O prazo de 3 anos precisa estar cumprido na data do **protocolo do pedido de cid
 
 ## O que mudou com a Lei 1/2026 para cônjuges
 
-O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conhecimento cultural e cívico — cuja forma de avaliação ainda está em regulamentação (prazo até agosto de 2026). Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
+O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conhecimento cultural e cívico. O Decreto-Lei n.º 234/2026, de 18 de dezembro, já regulamenta estes requisitos e entra em vigor a 1 de janeiro de 2027. O formato das provas será definido por portaria, ainda não disponível. Acompanhe em [irn.justica.gov.pt](https://irn.justica.gov.pt).
 
 ## Perguntas frequentes
 
@@ -2595,7 +2595,7 @@ O prazo de 3 anos foi mantido. Foram adicionados novos requisitos de conheciment
 
 **Posso fazer o processo estando no Brasil?** Sim — todo o processo é feito por procuração, a distância, sem necessidade de viajar a Portugal.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 
@@ -2655,7 +2655,7 @@ O processo de netos é o mais complexo do ponto de vista documental — cadeia d
 
 **E se eu nunca fui a Portugal? O vínculo efetivo fica fraco?** Não inviabiliza o processo. Participação em associações portuguesas no Brasil, diplomas em português, correspondência com parentes compensam a ausência de viagens.
 
-> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado especializado.
+> ⚠️ **Aviso jurídico:** Este conteúdo é informativo e não substitui análise jurídica individualizada. Consulte sempre um advogado.
 
 ## Fontes e Referências Oficiais
 

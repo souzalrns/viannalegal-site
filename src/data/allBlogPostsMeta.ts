@@ -332,7 +332,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Passaporte Português: Como Solicitar Após Aprovação da Cidadania. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Passaporte Português: Como Solicitar Após Aprovação da Cidadania. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -347,7 +347,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Home,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Naturalização por Residência em Portugal: Requisitos Atualizados 2026. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Naturalização por Residência em Portugal: Requisitos Atualizados 2026. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -362,7 +362,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Escolher um Advogado de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Escolher um Advogado de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -377,7 +377,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Users,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Quanto Custa o Processo de Cidadania Portuguesa para Netos?. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Quanto Custa o Processo de Cidadania Portuguesa para Netos?. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -392,7 +392,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Heart,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Cônjuges: 3 ou 6 Anos de Casamento?. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Cônjuges: 3 ou 6 Anos de Casamento?. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -407,7 +407,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Checklist Completa de Documentos para Netos de Portugueses. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Checklist Completa de Documentos para Netos de Portugueses. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -422,7 +422,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros que Moram no Brasil em 2026. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros que Moram no Brasil em 2026. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -437,7 +437,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Prazo de Validade dos Documentos na Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Prazo de Validade dos Documentos na Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -467,7 +467,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Obter a Certidão de Antecedentes Criminais para Portugal. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Obter a Certidão de Antecedentes Criminais para Portugal. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -497,7 +497,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Corrigir Erros em Certidões para Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Corrigir Erros em Certidões para Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -527,7 +527,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Heart,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Filhos de Pais Separados. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Filhos de Pais Separados. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -542,7 +542,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'O Que Fazer Após a Aprovação da Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'O Que Fazer Após a Aprovação da Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -557,7 +557,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Diferença entre Atribuição e Aquisição de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Diferença entre Atribuição e Aquisição de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -572,7 +572,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Quem Tem Avó que Perdeu a Nacionalidade. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Quem Tem Avó que Perdeu a Nacionalidade. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -587,7 +587,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros em São Paulo. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros em São Paulo. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -602,7 +602,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros no Rio de Janeiro. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros no Rio de Janeiro. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -617,7 +617,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros no Sul do Brasil. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros no Sul do Brasil. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -647,7 +647,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Adotados por Portugueses. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Adotados por Portugueses. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -662,7 +662,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa e Herança: O que os Descendentes Precisam Saber. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa e Herança: O que os Descendentes Precisam Saber. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -677,7 +677,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Heart,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Filho vs. Neto: Diferenças no Processo de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Filho vs. Neto: Diferenças no Processo de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -692,7 +692,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Pedir Cidadania no Brasil ou em Portugal: Vantagens e Desvantagens. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Pedir Cidadania no Brasil ou em Portugal: Vantagens e Desvantagens. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -707,7 +707,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Tradução Juramentada de Documentos para Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Tradução Juramentada de Documentos para Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -722,7 +722,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Casais em União de Facto (União Estável). Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Casais em União de Facto (União Estável). Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -737,7 +737,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Search,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Acompanhar o Andamento do Processo de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Acompanhar o Andamento do Processo de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -797,7 +797,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Atualização de Dados no Processo de Cidadania Já Iniciado. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Atualização de Dados no Processo de Cidadania Já Iniciado. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -812,7 +812,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Atualizações da Lei da Nacionalidade Portuguesa em 2026. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Atualizações da Lei da Nacionalidade Portuguesa em 2026. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -827,7 +827,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Quem Tem Antepassados de Macau ou Goa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Quem Tem Antepassados de Macau ou Goa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -842,7 +842,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Search,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Usar o Portal ePortugal no Processo de Cidadania. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Usar o Portal ePortugal no Processo de Cidadania. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -857,7 +857,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Descendentes de Emigrantes. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Descendentes de Emigrantes. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -872,7 +872,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Checklist Final Antes de Entregar o Processo de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Checklist Final Antes de Entregar o Processo de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -887,7 +887,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Quem Tem Pai Falecido. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Quem Tem Pai Falecido. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -902,7 +902,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Quem Tem Documentos Perdidos. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Quem Tem Documentos Perdidos. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -917,7 +917,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Heart,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Filhos Nascidos Fora do Casamento. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Filhos Nascidos Fora do Casamento. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -932,7 +932,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa e Nome Português: Como Alterar Após a Aprovação. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa e Nome Português: Como Alterar Após a Aprovação. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -947,7 +947,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros no Nordeste. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros no Nordeste. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -977,7 +977,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: TrendingUp,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa e Acesso à Universidade na Europa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa e Acesso à Universidade na Europa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -992,7 +992,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Erros Comuns na Árvore Genealógica para Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Erros Comuns na Árvore Genealógica para Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1022,7 +1022,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Clock,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Tempo Médio de Aprovação por Tipo de Processo em 2026. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Tempo Médio de Aprovação por Tipo de Processo em 2026. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1052,7 +1052,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros em Curitiba e Paraná. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros em Curitiba e Paraná. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1067,7 +1067,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: MapPin,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Consulado de Portugal no Brasil: Onde Fica e Para Que Serve. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Consulado de Portugal no Brasil: Onde Fica e Para Que Serve. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1097,7 +1097,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Documentos Digitais vs. Físicos no Processo de Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Documentos Digitais vs. Físicos no Processo de Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1112,7 +1112,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa: Mitos e Verdades. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa: Mitos e Verdades. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1127,7 +1127,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: Scale,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Brasileiros em Brasília e Centro-Oeste. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Brasileiros em Brasília e Centro-Oeste. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1157,7 +1157,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: TrendingUp,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Benefícios Fiscais para Novos Cidadãos Portugueses. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Benefícios Fiscais para Novos Cidadãos Portugueses. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1172,7 +1172,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Preparar a Entrevista no IRN para Cidadania Portuguesa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Preparar a Entrevista no IRN para Cidadania Portuguesa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1217,7 +1217,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: TrendingUp,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa e Acesso a Benefícios Sociais na Europa. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa e Acesso a Benefícios Sociais na Europa. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1232,7 +1232,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Como Manter a Cidadania Portuguesa Ativa Após a Aprovação. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Como Manter a Cidadania Portuguesa Ativa Após a Aprovação. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1247,7 +1247,7 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa para Quem Tem Processo Parado Há Anos. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa para Quem Tem Processo Parado Há Anos. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   },
 
   {
@@ -1262,6 +1262,6 @@ export const allBlogPostsMeta: BlogPostMeta[] = [
     icon: FileText,
     featured: false,
     relatedSlugs: ['guia-completo-cidadania-portuguesa-2025', 'documentos-cidadania-portuguesa-lista-completa', 'backlog-irn-prazos-reais-2025'],
-    metaDescription: 'Cidadania Portuguesa — Perguntas Finais Antes de Começar. Assessoria especializada em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
+    metaDescription: 'Cidadania Portuguesa — Perguntas Finais Antes de Começar. Assessoria em cidadania portuguesa. Kathia Vianna, OA n.º 56666p.',
   }
 ];
