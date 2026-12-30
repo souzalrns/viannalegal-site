@@ -28,6 +28,8 @@ const SECURITY_HEADERS = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // O repositório tem outro package-lock na raiz (site antigo): fixa a raiz desta app.
+  turbopack: { root: __dirname },
 
   async headers() {
     const headers = [...SECURITY_HEADERS];
