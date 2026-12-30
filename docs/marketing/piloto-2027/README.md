@@ -77,7 +77,7 @@ Resultado que interessa: **contactos recebidos → consultas marcadas → proces
 - **Aumentar o volume:** só depois de haver números reais de contactos recebidos.
 
 ### Ensaio com tema fictício
-Em [`ensaio/`](ensaio). Vai do tema aprovado à [prévia pronta para revisão](ensaio/resultado/PREVIA.md), com o motor, os agentes e o comando de publicação que já existem no `network-agents-setup`.
+Em [`ensaio/`](ensaio). Vai do tema aprovado à [prévia pronta para revisão](ensaio/resultado/PREVIA.md), com o motor e o comando de publicação que já existem no `network-agents-setup`.
 
 | Etapa | No ensaio | Bloqueio provado |
 |---|---|---|
