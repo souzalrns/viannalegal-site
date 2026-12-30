@@ -197,5 +197,5 @@ Fonte: `BLUEPRINT-SITE-ALTO-TRAFEGO(1).md`, secção 2, tabelas A–P. Foram con
 | P6 | Tribunal Constitucional e a lei da nacionalidade | 1600 | P2 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | P7 | Como ler um acórdão ou despacho do IRN | 1500 | P3 | 1 · Brasil, triagem inicial | [Cobertura na rota existente, com validação local](CANAIS-JURISPRUDENCIA-RELATORIO.md). |
 | P8 | Cronologia legislativa da nacionalidade portuguesa | 2200 | P2 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
-| P9 | Estatísticas de pedidos de nacionalidade por país | 1500 | P2 | 1 · Brasil, triagem inicial | [Cobertura parcial. Falta série oficial de entradas por nacionalidade do requerente](rascunhos/P3-P9-ESTATISTICAS-IRN.md). |
+| P9 | Estatísticas de pedidos de nacionalidade por país | 1500 | P2 | 1 · Brasil, triagem inicial | [Encerrada com a cobertura disponível. Série de entradas por nacionalidade do requerente sem fonte confirmada](rascunhos/P3-P9-ESTATISTICAS-IRN.md). |
 | P10 | Retificações e alterações do Diário da República, com data | 900 | P1 | 1 · Brasil, triagem inicial | Conciliação individual pendente. |
