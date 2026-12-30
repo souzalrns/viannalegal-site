@@ -1,0 +1,29 @@
+# Releitura integral pós-conciliação (PRs #208-#219). Formato: slug <commit lido> — só entra com leitura integral e fontes conferidas.
+# Base: 8027b4f. Pendentes: 26.
+cidadania-portuguesa-mitos-e-verdades 8027b4f
+como-escolher-um-advogado-de-cidadania-portuguesa 41a8e88+
+cidadania-portuguesa-para-quem-tem-antepassados-de-macau-ou-goa 6fbef37+
+onde-pedir-nacionalidade-portuguesa d7d3aab
+cidadania-portuguesa-para-bisnetos f413d57
+lei-organica-1-2026-nacionalidade-portuguesa-o-que-mudou 0bf2645+
+quantos-pedidos-nacionalidade-pendentes-irn 5dd974d
+# nota: IRN (515.334; 367.348; 124.663), Observador (690.480; 26/23/13%; 30/06), Eurostat (7.187) e Lusa 2012 (85.647) conferidos nas fontes. NÃO conferidos (PDF sem texto / domínio bloqueado): quadros 14.6 e 14.2 do Observatório das Migrações; PDF da petição 205/XVII; página Cidadania e Visto.
+cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige 35cdf8b
+trabalhar-ou-estudar-em-portugal-da-direito-a-nacionalidade 2111845+
+regulamentacao-da-lei-da-nacionalidade-1-2026 0300c53+
+readquirir-nacionalidade-portuguesa-perda defc694
+presuncao-criminal-nacionalidade-ministerio-publico b44b9ba
+por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer 7acced4+
+pedido-online-nacionalidade-portuguesa-advogado 415d3a5+
+lei-da-nacionalidade-anotada-artigos-principais 1d4ff4d+
+inscricao-e-transcricao-de-nascimento-filhos-de-portugueses 08f5e40+
+filhos-nascidos-em-portugal-nova-lei-2026 18183cd+
+dupla-cidadania-brasil-portugal-vantagens 44c779d+
+divergencias-de-nome-na-cidadania-portuguesa f2b5d60
+cidadania-portuguesa-para-quem-mora-em-portugal ac5ec5f+
+cidadania-portuguesa-para-filhos-nascidos-fora-do-casamento 5996dc7
+cidadania-portuguesa-para-filhos-de-pais-separados 15cd474
+cidadania-portuguesa-para-brasileiros-com-dupla-nacionalidade-nao-portuguesa 0b02d99
+cidadania-portuguesa-para-adotados-por-portugueses 3cb748b
+cidadania-portuguesa-o-que-acontece-se-eu-viver-entre-brasil-e-portugal 492e476+
+cidadania-portuguesa-e-aquisicao-de-imoveis-em-portugal 20dc671

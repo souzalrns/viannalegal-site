@@ -13,7 +13,7 @@ export default function InformacoesLegais() {
         <title>Informações Legais | ViannaLegal</title>
         <meta
           name="description"
-          content="Identificação legal da ViannaLegal: inscrição na Ordem dos Advogados, regime profissional, resolução alternativa de litígios e Livro de Reclamações."
+          content="Identificação legal da ViannaLegal: inscrição na Ordem dos Advogados, regime profissional, resolução alternativa de litígios e reclamações."
         />
         <link rel="canonical" href="https://viannalegal.com.br/informacoes-legais" />
         <meta name="robots" content="noindex, follow" />
@@ -53,12 +53,8 @@ export default function InformacoesLegais() {
                     <span className="font-mono text-sm">Cédula n.º 56666P</span>
                   </div>
                   <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
-                    <span className="text-primary-foreground/60 text-sm">NIF / NIPC</span>
-                    <span className="font-mono text-sm">[NIF A PREENCHER]</span>
-                  </div>
-                  <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
-                    <span className="text-primary-foreground/60 text-sm">Morada</span>
-                    <span className="font-mono text-sm">[MORADA A PREENCHER]</span>
+                    <span className="text-primary-foreground/60 text-sm">NIF</span>
+                    <span className="font-mono text-sm">289880718</span>
                   </div>
                   <div className="flex justify-between border-b border-primary-foreground/10 pb-3">
                     <span className="text-primary-foreground/60 text-sm">Email</span>
@@ -69,6 +65,9 @@ export default function InformacoesLegais() {
                     <span className="font-mono text-sm">{SITE_CONFIG.whatsapp.display}</span>
                   </div>
                 </div>
+                <p className="not-prose mt-3 text-xs text-muted-foreground">
+                  Morada: R. Jorge Dias, 128, 4400-484 Vila Nova de Gaia
+                </p>
 
                 <h2 className="font-display text-2xl font-semibold text-foreground mt-8 mb-4">
                   Actividade exercida
@@ -125,25 +124,20 @@ export default function InformacoesLegais() {
                   recorrer a uma Entidade de Resolução Alternativa de Litígios de Consumo. Mais informação em{' '}
                   <a href="https://www.consumidor.gov.pt" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
                     www.consumidor.gov.pt
-                  </a>{' '}
-                  e na plataforma europeia{' '}
-                  <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
-                    ec.europa.eu/consumers/odr
-                  </a>
-                  . Para clientes no Brasil, aplicam-se os canais de defesa do consumidor previstos no
+                  </a>. Para clientes no Brasil, aplicam-se os canais de defesa do consumidor previstos no
                   Código de Defesa do Consumidor brasileiro.
                 </p>
 
                 <h2 className="font-display text-2xl font-semibold text-foreground mt-8 mb-4">
-                  Livro de Reclamações
+                  Reclamações
                 </h2>
                 <p>
-                  Este prestador de serviços dispõe de Livro de Reclamações Eletrónico, nos termos do
-                  Decreto-Lei n.º 74/2017. Pode aceder-lhe em{' '}
-                  <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
-                    www.livroreclamacoes.pt
+                  As queixas sobre o exercício da advocacia podem ser apresentadas ao Conselho de
+                  Deontologia do Porto da Ordem dos Advogados (
+                  <a href="https://www.oa.pt" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
+                    www.oa.pt
                   </a>
-                  .
+                  ).
                 </p>
 
                 <h2 className="font-display text-2xl font-semibold text-foreground mt-8 mb-4">

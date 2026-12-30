@@ -13,3 +13,5 @@ PDFs enviados pelo Luiz em 29/11/2026, com a extração de texto ao lado (`.txt`
 Taxas também em https://irn.justica.gov.pt/Custos-dos-servicos (atualizada em 28/07/2026, conferida em 29/11/2026).
 
 Regra: texto de lei só copiado destes ficheiros, nunca de memória.
+
+- `decreto-lei-234-2026-resumo.md`: resumo por artigo do Decreto-Lei n.º 234/2026 (altera o Regulamento da Nacionalidade, em vigor a 01/01/2027). Não é o texto oficial; fonte: https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012

@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { DIPLOMAS, GRUPOS } from "@/content/leis-data";
 import styles from "@/components/leis.module.css";
+import { PageHero } from "@/components/page-hero";
+import { breadcrumbSchema, webPageSchema, jsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = buildMetadata({
   path: "/lei",
@@ -26,12 +28,11 @@ function contarCitacoes(): Record<string, number> {
 export default function LeiPage() {
   const citacoes = contarCitacoes();
   return (
+    <>
+    <PageHero eyebrow="Legislação" title="Legislação da nacionalidade portuguesa" image="pesquisa-juridica" crumbs={[{label:"Início",href:"/"},{label:"Legislação"}]} lead={<>Os diplomas em que se apoiam os guias deste site. Cada card abre o Diário da República. Quando não há ligação oficial disponível, abre o texto integral que guardámos. Os guias indicam o artigo exato de cada norma.</>} />
     <main className={styles.pagina}>
-      <h1>Legislação da nacionalidade portuguesa</h1>
-      <div className="answer-block">
-        Os diplomas em que se apoiam os guias deste site. Cada card abre o Diário da República. Quando não há ligação
-        oficial disponível, abre o texto integral que guardámos. Os guias indicam o artigo exato de cada norma.
-      </div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbSchema([{ name: "Início", path: "/" }, { name: "Legislação", path: "/lei" }]))} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(webPageSchema({ headline: "Legislação da nacionalidade portuguesa: leis, regulamentos e deliberações", description: "Os diplomas que sustentam os guias do site: Lei da Nacionalidade, Lei Orgânica n.º 1/2026, Regulamento, RERN e deliberações do IRN, com ligação ao Diário da República ou ao texto integral.", path: "/lei" }))} />
       {GRUPOS.map((g) => {
         const itens = DIPLOMAS.filter((d) => d.grupo === g);
         if (itens.length === 0) return null;
@@ -83,5 +84,6 @@ export default function LeiPage() {
         Diário da República.
       </p>
     </main>
+    </>
   );
 }

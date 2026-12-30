@@ -1,3 +1,4 @@
+import { ArticleIndex } from "@/components/article-index";
 import { libraryTopics } from "@/content/library-topics";
 import { EditorialGuide } from "@/components/editorial-guide";
 import type { Metadata } from "next";
@@ -69,8 +70,19 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3)
     .map(getBlogPost);
 
+  const headings: { id: string; label: string }[] = [];
+  const reservedIds = new Set(Array.from(content.bodyHtml.matchAll(/\bid=["']([^"']+)["']/g), ([, id]) => id));
+  const articleHtml = content.bodyHtml.replace(/<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g, (original, attributes: string | undefined, label: string) => {
+    const existingId = attributes?.match(/\bid=["']([^"']+)["']/)?.[1];
+    let id = existingId ?? `secao-${headings.length + 1}`;
+    while (!existingId && reservedIds.has(id)) id += "-artigo";
+    reservedIds.add(id);
+    headings.push({ id, label });
+    return existingId ? original : `<h2 id="${id}"${attributes ?? ""}>${label}</h2>`;
+  });
+
   return (
-    <main style={isGuide ? { maxWidth: "none", padding: 0 } : undefined}>
+    <main className="article-layout">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(postingSchema)} />
       <script
         type="application/ld+json"
@@ -90,17 +102,34 @@ export default async function BlogPostPage({ params }: Props) {
       )}
 
       {isGuide ? <EditorialGuide content={content} /> : <div className="editorial-article">
+      <header className="article-cover">
+      <div className="container-width">
       <nav className="article-breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/blog">Biblioteca jurídica</a></nav>
       <p className="library-eyebrow">{topic ? <a href={`/blog?tema=${topic.id}#library-results-heading`}>{topic.label}</a> : "Biblioteca jurídica"}</p>
       <h1>{content.h1}</h1>
       <p className="meta-line">
-        Por {content.author ?? "ViannaLegal"} · Atualizado em{" "}
+        Por {content.author === "Kathia Vianna" ? <a className="byline-profile" href="/quem-somos">{content.author}</a> : content.author ?? "ViannaLegal"} · Atualizado em{" "}
         {formatDatePt(content.dateModified ?? content.datePublished)}
         {citesIrn && " · Fonte dos prazos: quadros do IRN, outubro de 2026"}
       </p>
+      </div>
+      </header>
+      <div className="article-reading">
       <div className="answer-block">{content.answerBlock}</div>
 
-      <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
+      {headings.length >= 3 && (
+        <ArticleIndex>
+          <summary>Índice do artigo</summary>
+          <nav aria-label="Índice do artigo">
+            <ol>
+              {headings.map(({ id, label }) => (
+                <li key={id}><a href={`#${id}`} dangerouslySetInnerHTML={{ __html: label.replace(/<[^>]*>/g, "") }} /></li>
+              ))}
+            </ol>
+          </nav>
+        </ArticleIndex>
+      )}
+      <article dangerouslySetInnerHTML={{ __html: articleHtml }} />
 
       {content.faq.length > 0 && content.faqFromBody.length === 0 && (
         <section aria-label="Perguntas frequentes">
@@ -133,6 +162,7 @@ export default async function BlogPostPage({ params }: Props) {
         </ul>
       </aside>
       <p className="meta-line">Conteúdo informativo — não substitui a análise jurídica individual.</p>
+      </div>
       </div>}
     </main>
   );

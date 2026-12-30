@@ -38,3 +38,23 @@
  .index, .context { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 7rem); overflow: auto; font-size: .9rem; }
  .mobileIndex { display: none; }
 }
+@media (min-width: 900px) {
+ .cover { background: linear-gradient(90deg,var(--brand) 45%,transparent 76%), url("/design/mockup/arco.webp") right center / auto 100% no-repeat var(--brand); padding-inline: var(--gutter); }
+ .cover h1, .cover p { max-width: 54%; }
+}
+@media (min-width: 1100px) {
+ .grid { grid-template-columns: minmax(13rem,1fr) minmax(0,3.8fr); max-width: var(--container); padding-inline: var(--gutter); }
+ .index { background: var(--ivory); border: 1px solid var(--border); border-radius: .45rem; padding: 1rem; }
+ .reading { max-width: none; }
+ .context { grid-column: 2; position: static; max-height: none; }
+}
+.meta { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+.meta img { border-radius: 50%; object-fit: cover; object-position: center 25%; border: 1px solid var(--gold); }
+.grid { background: #f8f2eb; }
+.index { background: #faf6ef; border-color: #ded3c1; }
+.index > ol > li { border-top: 1px solid #ded3c1; }
+.index > ol > li:first-child > a { background: #f0dfb8; padding-inline: .5rem; border-radius: .25rem; }
+.index > ol > li > a { font-weight: 650; }
+@media (min-width: 900px) {
+ .cover { padding-block: clamp(1.8rem, 3.4vw, 3.4rem); }
+}

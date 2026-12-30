@@ -8,7 +8,7 @@ Decisões de 30/11/2026: nasceram do cruzamento de três respostas (duas externa
 
 ## C12-01 · Maioridade durante um pedido de neto
 
-**ABERTA · Para a ronda final com a Kathia.** Quando o requerente apresenta o pedido como menor e completa 18 anos durante a tramitação, em que situações os serviços pedem atualização da declaração, identificação, poderes de representação ou dos elementos relativos aos emolumentos? O [art. 31.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715) regula a representação e o [art. 10.º, n.º 1, alíneas g) e h), do RERN](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063) estabelece a gratuidade dos atos de atribuição a menor. O artigo C12 orienta a confirmar a situação com o serviço e a guardar as comunicações com data.
+**RESOLVIDA (28/12/2026, ronda final).** O pedido continua; atualiza-se a identificação e pode ser pedida confirmação da declaração em nome próprio. Pergunta original: quando o requerente apresenta o pedido como menor e completa 18 anos durante a tramitação, em que situações os serviços pedem atualização da declaração, identificação, poderes de representação ou dos elementos relativos aos emolumentos? O [art. 31.º](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175-180718715) regula a representação e o [art. 10.º, n.º 1, alíneas g) e h), do RERN](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34475775-118877063) estabelece a gratuidade dos atos de atribuição a menor. O artigo C12 orienta a confirmar a situação com o serviço e a guardar as comunicações com data.
 
 ## REGISTO DE VALIDAÇÃO COM A KATHIA (não voltar a perguntar: vale para qualquer agente ou IA)
 
@@ -20,6 +20,7 @@ Atualizado em 30/11/2026, por indicação do Luiz.
 
 4. **2.ª parte do formulário (30/11/2026), RESPONDIDA:** mesmo link, 5 perguntas sobre as dúvidas 78 a 81 (RG, certidão reprográfica, antecedentes criminais, procuração, A2+). Respostas gravadas em `public.duvidas_kathia` com `id='kathia-2'` (as da 1.ª parte estão em `id='kathia'`). Ler com: `select atualizado_em, dados->>'texto' from public.duvidas_kathia where id='kathia-2';`. Dúvida 80 fechada pelo Luiz: vale «mais de 800 processos».
 5. **Respostas da 2.ª parte (Kathia, 30/11/2026, `id='kathia-2'`):** (1) RG: «não é bem assim», já apresentou RG com mais de 10 anos sem problemas, **logo a regra «RG com menos de 10 anos» não entra no site** (contraria o ponto 2a, dito antes pelo Luiz; prevalece a resposta direta da Kathia, o Luiz foi avisado); (2) certidão reprográfica + digitada: **só prática do escritório**, entra como «prática confirmada pela Kathia»; (3) antecedentes criminais 3 meses: **orientação formal do IRN** (a Kathia não indicou o documento; o site diz «orientação do IRN, confirmada pela Kathia» e que a lista oficial consultada não fixa o número); (4) procuração: **não é necessário reconhecimento de firma quando passada a advogado** (já é o que o site diz, com base nas minutas do IRN); (5) certificado A2: **orientação formal do IRN, pedido a quem não é de país de língua portuguesa**, portanto **não se aplica a brasileiros**: não usar A2+ como prova de vínculo para brasileiros. **Decisão do Luiz (30/11/2026, depois):** (RG) o site diz que é «recomendável» documento recente e legível, sem número de anos (a CIN tem validade por idade, Decreto 10.977/2022); (criminal) a validade vem escrita no próprio certificado, e o site mantém «3 meses, orientação do IRN confirmada pela Kathia»; (A2) pode dizer que é dispensado para cidadãos de países de língua portuguesa (Brasil e PALOP).
+6. **«800+ processos acompanhados» (14/12/2026, Luiz).** Número real, informado pela Kathia; sem prova documental no repositório. Fica no site como está (home, cabeçalho de página, quem-somos). Não voltar a levantar nem pedir prova. Ano de inscrição (OAB 2002; OA Portugal 2017) é facto, não marca: manter.
 
 Aplicação das respostas do formulário (30/11/2026): 2 a 5, 7, 9, 10, 12 e 14 a 16 = manter o que o site já diz (sem alteração); 6 = o site mantém «pode pedir prioridade» (deliberação do IRN de 20/05/2026), sem prometer deferimento; 8 = tabela do protocolo com «comprovativo de entrega com a data» para pedidos em papel ou no consulado; 11 = página de tradução lista quem pode traduzir (fonte AIMA); 13 = página dos filhos de estrangeiros nascidos em Portugal diz que o RERN (art. 10.º n.º 1 a)) torna gratuito o assento e que, pela prática da Kathia, a declaração da alínea f) é isenta; 1 = inscrições OAB 2002 e Ordem 2017 (ver dúvida 82).
 
@@ -360,7 +361,7 @@ Lidos e conferidos: presuncao-criminal-nacionalidade-ministerio-publico, vinculo
 
 | # | Dúvida | Estado | Quem fecha |
 |---|---|---|---|
-| 126 | divorcio-durante-pedido: o artigo assentava num «acórdão do TCAS, proc. 13069/16, de 07/04/2016». O link do DRE não existe e o processo não foi encontrado; saiu do artigo. A lei (art. 3.º n.º 1) só exige declaração «na constância do casamento» e não regula o divórcio posterior à declaração. Falta: (a) o acórdão verificado (dgsi.pt), se existir; (b) a prática do IRN quando o casamento se dissolve com o pedido pendente. | ABERTA | Luiz (acórdão) · Kathia (prática do IRN, ronda final) |
+| 126 | divorcio-durante-pedido: o artigo assentava num «acórdão do TCAS, proc. 13069/16, de 07/04/2016». O link do DRE não existe e o processo não foi encontrado; saiu do artigo. A lei (art. 3.º n.º 1) só exige declaração «na constância do casamento» e não regula o divórcio posterior à declaração. Falta: (a) o acórdão verificado (dgsi.pt), se existir; (b) a prática do IRN quando o casamento se dissolve com o pedido pendente. **Resolvida em 29/12/2026:** o acórdão existe em dgsi.pt (TCAS, proc. 13069/16, 07/04/2016, rel. Helena Canelas; texto integral lido na fonte; por maioria, com um voto vencido; oposição do MP fundada na falta de ligação efetiva): divórcio na pendência do processo não impede a aquisição, se a declaração foi feita após 3 anos e na constância do casamento. | RESOLVIDA | — |
 | 127 | vinculo-efetivo: o Regulamento da Nacionalidade (DRE consolidado) art. 10.º-A n.º 2 ainda define a ligação efetiva do neto com o texto de 2022 (língua, sem condenação a 3 anos ou mais, sem perigo de terrorismo), enquanto a Lei art. 1.º n.º 3 remete agora para as alíneas c) a h) do art. 6.º n.º 1. Qual a lista de documentos que o IRN exige na prática para o neto, e se o Regulamento já foi ou vai ser adaptado, não está nas fontes. O artigo diz só o que as duas normas dizem. | ABERTA | Kathia (ronda final) |
 
 Fechado nesta ronda: o acórdão do TC n.º 1133/2025 é a fiscalização preventiva do Decreto n.º 17/XVII (não trata de alteração do registo criminal na pendência); a frase foi retirada de presuncao-criminal.
@@ -381,7 +382,7 @@ Lido e conferido: lei-da-nacionalidade-anotada-artigos-principais (57 citações
 
 | N.º | Dúvida | Estado | Quem decide |
 |---|---|---|---|
-| 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência foi retirada de `falecimento-conjuge-durante-nacionalidade-portuguesa` e de `divorcio-durante-pedido-nacionalidade-portuguesa`. A prática do IRN quando o cônjuge português falece antes do registo fica para a ronda final. | ABERTA | Kathia (ronda final) |
+| 129 | A dúvida 126 (acórdão TCAS proc. 13069/16, não verificável) estende-se ao falecimento do cônjuge: a referência foi retirada de `falecimento-conjuge-durante-nacionalidade-portuguesa` e de `divorcio-durante-pedido-nacionalidade-portuguesa`. A prática do IRN quando o cônjuge português falece antes do registo fica para a ronda final. | RESOLVIDA (ronda final) | — |
 | 130 | O Regulamento (art. 56.º n.º 5, versão consolidada consultada) ainda não reflete a LO 1/2026 e o Portal da Justiça lista hipóteses de ligação efetiva (ex.: casado há 6 anos) que não constam dessa versão. Confirmar quando o decreto-lei de 29/10/2026 for publicado. | ABERTA | Retoma após publicação |
 | 131 | Decreto-lei regulamentar aprovado a 29/10/2026: confirmar se já foi publicado no DR (última verificação nesta ronda: só o comunicado do Conselho de Ministros; sem publicação localizada). Atualizar `lei-organica-1-2026-...-o-que-mudou`. | ABERTA | Técnico (semanal) |
 
@@ -423,3 +424,73 @@ Ponto de retoma (07/12/2026): Onda 6 iniciada. Artigo 1 (`nasci-em-portugal-sou-
 | 140 | Transcrição de casamento: €120 (item 3.1) + €30 se houver pacto antenupcial (item 4.2). **Resolvida em 09/12/2026:** tabela enviada pelo Luiz (QUANTO-CUSTA.md). Artigo corrigido. | RESOLVIDA | Luiz (tabela) |
 
 Ponto de retoma (09/12/2026): Onda 6 concluída (10 de 10). Próximo: uniformizar as ligações `lei/1981-34536975` nos restantes artigos (tarefa mecânica) e conferir os artigos de transcrição de casamento/registo.
+
+## Decreto-Lei n.º 234/2026 publicado (26/12/2026)
+
+Publicado a 18/12/2026, em vigor a 01/01/2027. Texto lido por inteiro no [Diário da República](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012); resumo em `docs/fontes/decreto-lei-234-2026-resumo.md`. Estado novo das dúvidas (prevalece sobre as linhas acima):
+
+| # | Estado | Resposta do decreto-lei |
+|---|---|---|
+| 46, 112, 131 | RESOLVIDA | Diploma publicado; páginas do site atualizadas |
+| 117, 130 | RESOLVIDA | Art. 56.º do Regulamento alinhado com a lei (2 anos do registo); n.º 5 revogado |
+| 127 | RESOLVIDA quanto à norma | Art. 10.º-A n.os 2 e 3: requisitos e documentos do neto. Falta a portaria das provas |
+| 128 | RESOLVIDA | Art. 24.º-A revogado; pendentes nos arts. 6.º a 8.º do decreto-lei |
+| 135 | RESOLVIDA | Art. 42.º n.º 4 revogado; vale o art. 40.º-B. Redação anterior só para pendentes a 19/05/2026 |
+| 123, 134 | RESOLVIDA (não perguntar à Kathia) | A sentença brasileira tem de passar pela revisão e confirmação no Tribunal da Relação, que é decisão de tribunal português. Já respondido pela Kathia (G3, ronda 3) e coerente com jurisprudência da Relação e com o concorrente (Cidadania e Visto). O site já diz isto |
+| 32, 34 | ABERTA (Kathia) | O decreto-lei também não define «pendente» |
+| 138 (nova) | ABERTA (Claude, semanal) | Vigiar a publicação das portarias das provas e do modelo da declaração solene |
+| 139 (nova) | FECHADA sem texto | Pedidos de 19/05 a 31/12/2026: nem o decreto-lei nem o concorrente indicam prazos próprios. O site diz só o que está no art. 11.º |
+| 140 (nova) | ABERTA (Claude) | Correio: o Regulamento deixou de o prever a partir de 01/01/2027 (arts. 18.º e 32.º; antes «a remeter por via postal»). Site corrigido. Em janeiro, ver se o Portal da Justiça e o IRN mudam a página do correio |
+| 141 | FECHADA | A revisão jurídica integral dos 138 artigos mantém-se válida e NÃO se repete (decisão do Luiz, 26/12/2026). As regras alteradas pelo decreto-lei foram procuradas nos 81 artigos não alterados: nenhuma contradição encontrada; 5 completados |
+
+**D05** (teste de visibilidade com 50 perguntas no Google e nas IAs): fazer só 2 a 4 semanas depois do corte do domínio.
+
+## Ronda final à Kathia: 7 perguntas (26/12/2026)
+
+Formulário em https://duvidas-kathia-souza-vianna.vercel.app/ ; respostas em `public.duvidas_kathia`, `id='kathia-4'`. A versão de 28 perguntas (19/12) foi substituída: repetia perguntas já respondidas.
+
+**Antes de abrir qualquer pergunta à Kathia, ler as respostas gravadas:** `select id, dados->>'texto' from public.duvidas_kathia order by id;`
+
+| Perguntadas | Dúvida |
+|---|---|
+| 1 a 7 | 74 (certidão de óbito); 122 (12 e 6 meses); 126 e 129 (divórcio ou morte); C12-01 (18 anos durante o pedido); 60 (assinatura eletrónica na procuração); WhatsApp e horário; páginas oficiais (`sameAs`) |
+
+| Fechadas sem perguntar | Motivo |
+|---|---|
+| 18, 24, 32, 34, 49, 51, 54, 76 | Já respondidas pela Kathia (formulários 1 e 3): manter o que o site diz |
+| 127, 128, 135, 83, 98, 110 | Respondidas pelo Decreto-Lei n.º 234/2026 ou pelo Regulamento em vigor (arts. 31.º e 43.º-A) |
+| 123, 134 | Respondida pela Kathia (ronda 3, G3) |
+| 52, 53, 62, 64, 66, 67, 73, 75, 120 | O site só afirma o que tem fonte; não é preciso acrescentar nada |
+
+Vigilância das portarias (dúvida 138) e do canal do correio (140): **ainda NÃO está ativa**. A criação da tarefa agendada semanal foi bloqueada em 26/12/2026 e aguarda aprovação do Luiz. Até lá, verificar à mão no Diário da República.
+
+## Cotejo com 5 publicações sobre o Decreto-Lei n.º 234/2026 (26/12/2026)
+
+Lidas na íntegra e confrontadas com o texto do Diário da República: Cidadania e Visto (guia do regulamento e guia do neto), TOF Advogados, Rosinara Ferreira Advogada, Cidadania4u. **Não repetir.**
+
+- **Corrigido:** a página de inscrição e transcrição dizia que o posto consular aceita procuração (arts. 9.º e 31.º, n.º 2).
+- **Acrescentado à página do Regulamento:** pedir já ou esperar; quadro do que cada via tem de provar; causas de indeferimento liminar; data da receção; presunção da carta registada; tratamento automático.
+- **Já estava no site:** oposição em 2 anos, art. 40.º-B, prova posterior em 1 ano (art. 10.º, n.º 9), prestações sociais, janela de 9 anos, falha técnica na biometria.
+- **Não usado:** valor do salário mínimo e tempos de espera de terceiros (sem fonte oficial confirmada nesta leitura).
+
+### Respostas da ronda final (28/12/2026) e aplicação no site novo (29/12/2026)
+
+Não voltar a perguntar. No site entram como prática ou orientação, sem atribuição à Kathia.
+
+| N.º | Dúvida | Resposta | Onde foi aplicada |
+|---|---|---|---|
+| 1 | 74 | Não juntar nem discutir se a certidão de óbito é pedida: omitir o assunto | quiz, netos (`vias-data.ts`), `documentos`, artigos do óbito e do pai falecido. O óbito fica só como pista de pesquisa |
+| 2 | 122 | 12 e 6 meses confirmados, como prática e não regra oficial | `prazo-de-validade-dos-documentos` |
+| 3 | 126, 129 | Divórcio ou morte depois da declaração: o pedido continua; comunicar. **Corrigido a 29/12/2026 por indicação do Luiz:** faltava a regra de 1981 | artigos do divórcio e do falecimento, casamento, atribuição/aquisição e página de cônjuges |
+| 4 | C12-01 | Neto que faz 18 anos: o pedido continua; atualizar identificação | `cidadania-portuguesa-neto-menor-de-idade` |
+| 5 | 60 | O IRN não aceita procuração assinada pelo gov.br ou ICP-Brasil | `procuracao-para-nacionalidade-portuguesa` |
+| 6 | WhatsApp e horário | Confirmados | sem alteração |
+| 7 | `sameAs` | Ligar Instagram, Facebook e LinkedIn | rodapé e dados estruturados |
+
+### Casamento até 02/10/1981 (29/12/2026)
+
+- **Regra:** Base X da Lei n.º 2098, de 29/07/1959. A mulher estrangeira que casou com português até 02/10/1981, inclusive, adquiriu a nacionalidade pelo casamento e mantém o direito mesmo divorciada ou viúva. Não abrange o marido estrangeiro de portuguesa.
+- **Fonte oficial:** Consulado-Geral de Portugal em Valência (PDF, também indica gratuidade).
+- **Fora do site por falta de fonte oficial lida:** exigência de marido português «originário» e pedido pelos descendentes depois da morte da mulher.
+- **Falecimento depois da declaração (casamentos posteriores a 1981):** não foi localizada norma nem decisão específica; o artigo diz isso.
+- **Linha a seguir (Luiz, 29/12/2026):** divórcio e morte depois da declaração tratam-se por analogia, como tema controverso. O Ministério Público pode opor-se e nem todos podem aplicar o acórdão de 2016. O site nunca garante o resultado.

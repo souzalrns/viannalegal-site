@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getPage } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { serviceSchema, jsonLd } from "@/lib/schema";
+import { PageHero } from "@/components/page-hero";
 
 const content = getPage("cidadania-portuguesa");
 
@@ -21,11 +22,12 @@ export default function CidadaniaPortuguesaPage() {
   });
 
   return (
+    <>
+    <PageHero eyebrow="Cidadania portuguesa" title={content.h1} lead={content.answerBlock} image="patrimonio-rural" crumbs={[{label:"Início",href:"/"},{label:"Cidadania portuguesa"}]} />
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
-      <h1>{content.h1}</h1>
-      <div className="answer-block">{content.answerBlock}</div>
       <article dangerouslySetInnerHTML={{ __html: content.bodyHtml }} />
     </main>
+    </>
   );
 }

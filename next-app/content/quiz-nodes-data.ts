@@ -1,8 +1,5 @@
-// Árvore de decisão real do quiz de elegibilidade — extraída de src/pages/Quiz.tsx
-// do repo souzalrns/viannalegal-site. Interpolações dinâmicas de PRAZOS_IRN/TAXAS_IRN
-// resolvidas para valores literais reais (ver relatório M2 para detalhe).
-// NOTA: heroDuration de 'netos' em serviceContent.ts tinha o mesmo padrão de
-// referência a PRAZOS_IRN sem import — bug real na fonte, corrigido aqui e em vias-data.ts.
+// Árvore de decisão do teste de elegibilidade. Lida por inteiro e revista pela lei em 29/12/2026
+// (docs/conferencia/LEITURA-PAGINAS-FIXAS.txt). Prazos: só pelos marcadores de prazos-data.ts.
 
 import { resolverPrazosEm } from './prazos-data';
 
@@ -46,248 +43,283 @@ export interface Result {
 
 export type QuizNode = Question | Comparison | Result;
 
+// Artigos de aprofundamento usados nos resultados. Todos os slugs têm de existir em content/blog.
+const ART = {
+  guia: { slug: 'como-tirar-cidadania-portuguesa', title: 'Guia: como tirar a cidadania portuguesa' },
+  filhos: { slug: 'cidadania-portuguesa-para-filhos-de-portugueses-o-que-a-lei-exige', title: 'Filhos de portugueses: o que a lei exige' },
+  transmitir: { slug: 'transmitir-nacionalidade-portuguesa-aos-filhos', title: 'Quando o pai ou a mãe adquiriu a nacionalidade' },
+  comparar: { slug: 'filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa', title: 'Filho, neto ou bisneto: qual via verificar' },
+  falecido: { slug: 'cidadania-portuguesa-para-quem-tem-pai-falecido', title: 'Quando o ascendente já faleceu' },
+  netos: { slug: 'cidadania-portuguesa-para-netos-o-que-a-lei-exige', title: 'Netos de portugueses: o que a lei exige' },
+  docsNetos: { slug: 'documentos-para-cidadania-portuguesa-netos', title: 'Checklist de documentos para netos' },
+  vinculo: { slug: 'vinculo-efetivo-como-comprovar', title: 'Ligação efetiva: o que a lei pede ao neto' },
+  buscar: { slug: 'como-buscar-certidoes-portuguesas-portugal', title: 'Como procurar certidões em Portugal' },
+  genealogia: { slug: 'pesquisa-genealogica-em-portugal', title: 'Roteiro de pesquisa genealógica' },
+  perdidos: { slug: 'cidadania-portuguesa-para-quem-tem-documentos-perdidos', title: 'Quando faltam documentos da família' },
+  bisnetos: { slug: 'cidadania-portuguesa-para-bisnetos', title: 'Bisnetos: o que é possível em 2026' },
+  resBisnetos: { slug: 'residencia-legal-bisnetos-portugueses', title: 'Residência legal para bisnetos' },
+  naturalizacao: { slug: 'naturalizacao-por-residencia-nacionalidade-portuguesa-o-que-a-lei-exige', title: 'Naturalização por residência: o que a lei exige' },
+  contar: { slug: 'como-contar-residencia-legal-naturalizacao-portuguesa', title: 'Como contar o tempo de residência legal' },
+  regulamento: { slug: 'regulamentacao-da-lei-da-nacionalidade-1-2026', title: 'O novo Regulamento da Nacionalidade' },
+  casamento: { slug: 'cidadania-portuguesa-por-casamento-ou-uniao-de-facto', title: 'Nacionalidade por casamento ou união de facto' },
+  docsCasamento: { slug: 'documentos-nacionalidade-portuguesa-por-casamento', title: 'Documentos para a nacionalidade por casamento' },
+  seisAnos: { slug: 'nacionalidade-casamento-seis-anos-filhos-comuns', title: 'Mais de seis anos de relação ou filhos comuns' },
+  tresAnos: { slug: 'como-contar-tres-anos-casamento-nacionalidade-portuguesa', title: 'Como contar e provar o tempo de casamento' },
+  uniao: { slug: 'reconhecimento-judicial-uniao-de-facto-nacionalidade', title: 'Como preparar o reconhecimento da união de facto' },
+  divorcio: { slug: 'divorcio-durante-pedido-nacionalidade-portuguesa', title: 'Divórcio e pedido de nacionalidade' },
+  viuvez: { slug: 'falecimento-conjuge-durante-nacionalidade-portuguesa', title: 'Falecimento do cônjuge e nacionalidade' },
+  nascidos: { slug: 'filhos-nascidos-em-portugal-nova-lei-2026', title: 'Filhos nascidos em Portugal: a lei de 2026' },
+};
+
 const NODES: Record<string, QuizNode> = {
 
-  // ════════════════════════════════════════════════════════════
-  // PERGUNTA DE ENTRADA — duas linhas
-  // ════════════════════════════════════════════════════════════
+  // ── ENTRADA ───────────────────────────────────────────────
   q1: {
     kind: 'question',
     category: 'Ponto de partida',
-    text: 'Como você pretende obter a cidadania portuguesa?',
-    hint: 'Escolha a linha que melhor descreve a sua situação. Cada uma tem um fluxo completamente diferente.',
+    text: 'Qual é a sua ligação com Portugal?',
+    hint: 'Escolha a opção que melhor descreve a sua situação. Se as duas se aplicam, comece pela ascendência.',
     options: [
-      { icon: '🧬', label: 'Tenho ascendência portuguesa — tenho um familiar português', next: 'q_descendencia' },
-      { icon: '🏡', label: 'Não tenho ascendência — mas tenho outro vínculo com Portugal', next: 'q_outros_vinculos' },
+      { icon: '🧬', label: 'Tenho um familiar português na linha direta (pai, mãe, avós ou anteriores)', next: 'q_descendencia' },
+      { icon: '🏡', label: 'Não tenho ascendência, mas tenho outro vínculo com Portugal', next: 'q_outros_vinculos' },
     ],
   },
 
-  // ════════════════════════════════════════════════════════════
-  // LINHA A — DESCENDÊNCIA
-  // ════════════════════════════════════════════════════════════
+  // ── LINHA A: DESCENDÊNCIA ─────────────────────────────────
   q_descendencia: {
     kind: 'question',
-    category: 'Linha A — Descendência',
+    category: 'Linha A: Descendência',
     text: 'Qual é o parente português mais próximo que você tem na família?',
-    hint: 'Quanto mais próxima a geração, mais simples e rápido tende a ser o processo.',
+    hint: 'Conta quem é ou foi português, mesmo que já tenha falecido. Cada geração tem requisitos próprios.',
     options: [
-      { icon: '👨‍👩‍👧', label: 'Pai ou Mãe',               next: 'q_filho_idade' },
-      { icon: '👴👵', label: 'Avô ou Avó',                next: 'q_neto_pai_vivo' },
-      { icon: '🧓',   label: 'Bisavô ou Bisavó',          next: 'q_bisneto_avo_vivo' },
-      { icon: '👴',   label: 'Trisavô ou geração anterior', next: 'q_trisavo_bisavo_vivo' },
+      { icon: '👨‍👩‍👧', label: 'Pai ou mãe', next: 'q_filho_origem' },
+      { icon: '👴👵', label: 'Avô ou avó', next: 'q_neto_pai_vivo' },
+      { icon: '🧓', label: 'Bisavô ou bisavó', next: 'q_bisneto_avo_vivo' },
+      { icon: '👴', label: 'Trisavô ou trisavó', next: 'q_trisavo_bisavo_vivo' },
     ],
   },
 
   // ── FILHOS ────────────────────────────────────────────────
+  q_filho_origem: {
+    kind: 'question',
+    category: 'Descendência: Filho(a)',
+    text: 'Como o seu pai ou a sua mãe se tornou português(a)?',
+    hint: 'É português de origem quem já nasceu português e também quem teve a nacionalidade reconhecida como filho ou neto de português. Casamento e residência são aquisição.',
+    options: [
+      { icon: '🇵🇹', label: 'É português(a) de origem', next: 'q_filho_idade' },
+      { icon: '📄', label: 'Adquiriu a nacionalidade antes de eu nascer', next: 'q_filho_idade' },
+      { icon: '📅', label: 'Adquiriu a nacionalidade depois de eu nascer', next: 'q_filho_aquisicao_idade' },
+      { icon: '🤷', label: 'Não sei', next: 'q_filho_idade' },
+    ],
+  },
+
   q_filho_idade: {
     kind: 'question',
-    category: 'Descendência — Filho(a)',
+    category: 'Descendência: Filho(a)',
     text: 'Você tem menos de 18 anos?',
-    hint: 'Para menores de idade o processo é muito mais rápido — leva {{prazo:filhos-menores}}, conforme seja por inscrição ou por transcrição.',
+    hint: 'A idade não retira o direito do filho de português. Muda quem assina o pedido, a taxa e o prazo de análise.',
     options: [
-      { icon: '🧒', label: 'Sim, sou menor de 18 anos',  next: 'result_filho_menor' },
+      { icon: '🧒', label: 'Sim, ou o pedido é para um filho menor', next: 'result_filho_menor' },
       { icon: '🧑', label: 'Não, já sou maior de idade', next: 'result_filho_maior' },
+    ],
+  },
+
+  q_filho_aquisicao_idade: {
+    kind: 'question',
+    category: 'Descendência: Filho(a)',
+    text: 'O filho que vai pedir ainda é menor de 18 anos?',
+    hint: 'Quando o pai ou a mãe adquire a nacionalidade depois do nascimento do filho, a lei prevê uma via própria para filhos menores ou incapazes.',
+    options: [
+      { icon: '🧒', label: 'Sim, é menor', next: 'result_filho_aquisicao_menor' },
+      { icon: '🧑', label: 'Não, já é maior de idade', next: 'result_filho_aquisicao_maior' },
     ],
   },
 
   // ── NETOS ─────────────────────────────────────────────────
   q_neto_pai_vivo: {
     kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'O seu pai ou mãe — filho(a) direto(a) do avô/avó português(a) — ainda está vivo(a)?',
-    hint: 'Se o pai/mãe estiver vivo, existe uma estratégia muito mais vantajosa do que ir diretamente como neto.',
+    category: 'Descendência: Neto(a)',
+    text: 'O seu pai ou a sua mãe, filho(a) do avô ou da avó português(a), está vivo(a)?',
+    hint: 'Se estiver, há dois caminhos possíveis e vale a pena compará-los.',
     options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',    next: 'q_neto_opcoes' },
-      { icon: '🕊️', label: 'Não, já faleceu',     next: 'q_neto_avo_vivo' },
-      { icon: '🤷', label: 'Não tenho certeza',   next: 'q_neto_opcoes' },
+      { icon: '😊', label: 'Sim, está vivo(a)', next: 'q_neto_opcoes' },
+      { icon: '🕊️', label: 'Não, já faleceu', next: 'q_neto_doc_avo' },
+      { icon: '🤷', label: 'Não tenho certeza', next: 'q_neto_doc_avo' },
     ],
   },
 
-  // Tela de comparação — coração do fluxo de netos
   q_neto_opcoes: {
     kind: 'comparison',
-    category: 'Descendência — Neto(a)',
-    text: 'Boas notícias — você tem duas opções. Qual prefere?',
-    subtitle: 'Como o seu pai ou mãe está vivo(a), existe uma estratégia muito mais vantajosa do que ir diretamente como neto(a).',
+    category: 'Descendência: Neto(a)',
+    text: 'Há dois caminhos possíveis. Qual quer ver primeiro?',
+    subtitle: 'Você pode pedir diretamente como neto(a), ou o seu pai ou a sua mãe pede primeiro como filho(a) e você pede depois.',
     options: [
       {
-        icon: '⚡',
-        label: 'Opção 1 — Direta',
+        icon: '1️⃣',
+        label: 'Opção 1: pedir como neto(a)',
         tag: 'Um processo só',
         pros: [
-          '⏱️ Prazo: {{prazo:netos}}',
-          'Um único processo — você pede diretamente como neto(a)',
-          'Investimento menor',
+          'Prazo de análise indicativo: {{prazo:netos}}',
+          'Um único pedido, feito por você',
+          'Não depende de o seu pai ou a sua mãe pedir',
         ],
         cons: [
-          'Precisa comprovar vínculo com Portugal (viagens, cultura, idioma)',
-          'Mais risco se a documentação de vínculo for fraca',
+          'Exige ligação efetiva à comunidade nacional e os requisitos das alíneas c) a h) do art. 6.º, n.º 1',
+          'A partir de 1 de janeiro de 2027, inclui certificados de aprovação em provas e declaração solene',
         ],
-        next: 'q_neto_avo_vivo',
+        next: 'q_neto_doc_avo',
       },
       {
-        icon: '🛡️',
-        label: 'Opção 2 — Via ascendente (recomendada)',
-        tag: 'Mais rápida e sem vínculo',
+        icon: '2️⃣',
+        label: 'Opção 2: primeiro o pai ou a mãe',
+        tag: 'Sem prova de ligação',
         pros: [
-          '⏱️ Prazo total: {{prazo:filhos-maiores-inscricao x2}} (dois processos de filho)',
-          '1.º: pai/mãe pede como filho(a) do avô/avó → {{prazo:filhos-maiores-inscricao}}',
-          '2.º: você pede como filho(a) do pai/mãe → {{prazo:filhos-maiores-inscricao}}',
-          'Nenhum dos dois precisa comprovar vínculo com Portugal',
-          'Juridicamente mais sólido — cadeia completa',
+          'A via de filho não exige prova de ligação efetiva nem provas de conhecimentos',
+          'O seu pai ou a sua mãe também fica com a nacionalidade reconhecida',
+          'Soma indicativa das duas análises: {{prazo:filhos-maiores-inscricao x2}}, conforme o serviço',
         ],
         cons: [
-          'Investimento maior (dois processos)',
-          'Requer que o pai/mãe queira participar',
+          'São dois pedidos, um depois do outro, com documentos e taxas próprios',
+          'Depende de o seu pai ou a sua mãe querer pedir',
+          'Conforme o serviço, pode demorar mais do que o pedido de neto',
         ],
         next: 'result_neto_via_pai',
       },
     ],
   },
 
-  q_neto_avo_vivo: {
-    kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'O avô ou avó português(a) ainda está vivo(a)?',
-    hint: 'Isso determina quais documentos são necessários para provar a descendência.',
-    options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'q_neto_doc_avo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'q_neto_obito' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'q_neto_doc_avo' },
-    ],
-  },
-
-  q_neto_obito: {
-    kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'Você consegue obter a certidão de óbito do avô ou avó?',
-    hint: 'Quando o avô/avó já faleceu, essa certidão é obrigatória para fechar a cadeia de descendência.',
-    options: [
-      { icon: '✅', label: 'Sim, tenho ou consigo obter', next: 'q_neto_doc_avo' },
-      { icon: '⚠️', label: 'Não sei onde obter',         next: 'q_neto_municipio' },
-    ],
-  },
-
-  q_neto_municipio: {
-    kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'Você sabe em qual região ou cidade de Portugal o avô/avó nasceu?',
-    hint: 'Com essa informação é possível pesquisar nos arquivos paroquiais e conservatórias portuguesas.',
-    options: [
-      { icon: '📍', label: 'Sim, sei a cidade ou região', next: 'q_neto_doc_avo' },
-      { icon: '❌', label: 'Não tenho essa informação',   next: 'result_neto_pesquisa' },
-    ],
-  },
-
   q_neto_doc_avo: {
     kind: 'question',
-    category: 'Descendência — Neto(a)',
-    text: 'Você tem acesso à certidão de nascimento do avô ou avó emitida em Portugal?',
-    hint: 'Esse é o documento central do processo de neto — sem ele não é possível comprovar a ascendência.',
+    category: 'Descendência: Neto(a)',
+    text: 'Você tem a certidão de nascimento portuguesa do avô ou da avó, ou os dados do registo?',
+    hint: 'Os dados são a conservatória, o ano e o número do registo. Quando o nascimento está registado em Portugal, podem dispensar a entrega da certidão.',
     options: [
-      { icon: '✅', label: 'Sim, tenho ou sei como obter',              next: 'result_neto_forte' },
-      { icon: '⚠️', label: 'Não tenho, mas posso pesquisar',           next: 'result_neto_fraco' },
-      { icon: '❌', label: 'Não tenho e não sei por onde começar',      next: 'result_neto_pesquisa' },
+      { icon: '✅', label: 'Sim, tenho a certidão ou os dados', next: 'result_neto_forte' },
+      { icon: '⚠️', label: 'Não, mas sei onde nasceu', next: 'result_neto_fraco' },
+      { icon: '❌', label: 'Não tenho nem sei onde nasceu', next: 'result_neto_pesquisa' },
     ],
   },
 
   // ── BISNETOS ──────────────────────────────────────────────
   q_bisneto_avo_vivo: {
     kind: 'question',
-    category: 'Descendência — Bisneto(a)',
-    text: 'O seu avô ou avó — filho(a) direto(a) do bisavô/bisavó português(a) — ainda está vivo(a)?',
-    hint: 'Se o avô/avó estiver vivo, ele pode pedir como filho(a) de português — muito mais simples e rápido.',
+    category: 'Descendência: Bisneto(a)',
+    text: 'O seu avô ou a sua avó, filho(a) do bisavô ou da bisavó português(a), está vivo(a)?',
+    hint: 'Se estiver, pode pedir como filho(a) de português. A geração seguinte pede depois.',
     options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'result_bisneto_avo_vivo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'q_bisneto_pai_vivo' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'result_bisneto_avo_vivo' },
+      { icon: '😊', label: 'Sim, está vivo(a)', next: 'result_bisneto_avo_vivo' },
+      { icon: '🕊️', label: 'Não, já faleceu', next: 'q_bisneto_pai_vivo' },
+      { icon: '🤷', label: 'Não tenho certeza', next: 'q_bisneto_pai_vivo' },
     ],
   },
 
   q_bisneto_pai_vivo: {
     kind: 'question',
-    category: 'Descendência — Bisneto(a)',
-    text: 'E o seu pai ou mãe — neto(a) do bisavô/bisavó português(a) — ainda está vivo(a)?',
-    hint: 'Se o pai/mãe estiver vivo, pode pedir como neto(a) de português e depois você pede como filho(a).',
+    category: 'Descendência: Bisneto(a)',
+    text: 'E o seu pai ou a sua mãe, neto(a) do bisavô ou da bisavó português(a), está vivo(a)?',
+    hint: 'Se estiver, pode verificar a via de neto. Depois, você verifica a via de filho.',
     options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'result_bisneto_pai_vivo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'q_bisneto_sem_ascendentes' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'result_bisneto_pai_vivo' },
+      { icon: '😊', label: 'Sim, está vivo(a)', next: 'result_bisneto_pai_vivo' },
+      { icon: '🕊️', label: 'Não, já faleceu', next: 'q_bisneto_sem_ascendentes' },
+      { icon: '🤷', label: 'Não tenho certeza', next: 'q_bisneto_sem_ascendentes' },
     ],
   },
 
   q_bisneto_sem_ascendentes: {
     kind: 'question',
-    category: 'Descendência — Bisneto(a)',
-    text: 'Avô/avó e pai/mãe já faleceram. Você reside legalmente em Portugal?',
-    hint: 'A Lei 1/2026 criou uma via para bisnetos com 5 anos de residência legal em Portugal. Existe também a via de naturalização por 7 anos de residência.',
+    category: 'Descendência: Bisneto(a)',
+    text: 'Você reside legalmente em Portugal?',
+    hint: 'A lei prevê a naturalização de bisnetos de portugueses de origem com pelo menos 5 anos de residência legal em Portugal.',
     options: [
-      { icon: '🇵🇹', label: 'Sim, resido em Portugal',          next: 'q_bisneto_anos_residencia' },
-      { icon: '🇧🇷', label: 'Não, moro no Brasil',              next: 'result_bisneto_sem_saida' },
-      { icon: '✈️',  label: 'Estou a planear mudar para Portugal', next: 'result_bisneto_planear' },
+      { icon: '🇵🇹', label: 'Sim, resido em Portugal', next: 'q_bisneto_anos_residencia' },
+      { icon: '🇧🇷', label: 'Não, moro no Brasil ou noutro país', next: 'result_bisneto_sem_saida' },
+      { icon: '✈️', label: 'Estou planejando mudar para Portugal', next: 'result_bisneto_planear' },
     ],
   },
 
   q_bisneto_anos_residencia: {
     kind: 'question',
-    category: 'Descendência — Bisneto(a)',
+    category: 'Descendência: Bisneto(a)',
     text: 'Há quantos anos reside legalmente em Portugal?',
-    hint: 'A via de bisnetos exige 5 anos. A naturalização por residência exige 7 anos para brasileiros.',
+    hint: 'A via de bisnetos exige 5 anos. A naturalização geral exige 7 anos a brasileiros, outros nacionais de países de língua oficial portuguesa e cidadãos da União Europeia, e 10 anos aos restantes.',
     options: [
-      { icon: '✅', label: '7 anos ou mais',    next: 'result_bisneto_naturalizacao' },
-      { icon: '⏳', label: '5 a 6 anos',        next: 'result_bisneto_art6' },
-      { icon: '📅', label: 'Menos de 5 anos',  next: 'result_bisneto_aguardar' },
+      { icon: '✅', label: '7 anos ou mais', next: 'result_bisneto_naturalizacao' },
+      { icon: '⏳', label: 'Entre 5 e 7 anos', next: 'result_bisneto_art6' },
+      { icon: '📅', label: 'Menos de 5 anos', next: 'result_bisneto_aguardar' },
     ],
   },
 
   // ── TRISAVÔ ───────────────────────────────────────────────
   q_trisavo_bisavo_vivo: {
     kind: 'question',
-    category: 'Descendência — Trisavô',
-    text: 'O seu bisavô ou bisavó — filho(a) direto(a) do trisavô português — ainda está vivo(a)?',
-    hint: 'Se o bisavô/bisavó estiver vivo, ele pode pedir como filho(a) de português e a cadeia segue normalmente.',
+    category: 'Descendência: Trisavô ou trisavó',
+    text: 'O seu bisavô ou a sua bisavó, filho(a) do trisavô ou da trisavó português(a), está vivo(a)?',
+    hint: 'Se estiver, pode pedir como filho(a) de português. As gerações seguintes pedem depois.',
     options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'result_trisavo_bisavo_vivo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'q_trisavo_avo_vivo' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'result_trisavo_bisavo_vivo' },
+      { icon: '😊', label: 'Sim, está vivo(a)', next: 'result_trisavo_bisavo_vivo' },
+      { icon: '🕊️', label: 'Não, já faleceu', next: 'q_trisavo_avo_vivo' },
+      { icon: '🤷', label: 'Não tenho certeza', next: 'q_trisavo_avo_vivo' },
     ],
   },
 
   q_trisavo_avo_vivo: {
     kind: 'question',
-    category: 'Descendência — Trisavô',
-    text: 'E o seu avô ou avó — neto(a) do trisavô português — ainda está vivo(a)?',
-    hint: 'O avô pode pedir como neto(a) do trisavô português — pula uma geração, o que é permitido.',
+    category: 'Descendência: Trisavô ou trisavó',
+    text: 'E o seu avô ou a sua avó, neto(a) do trisavô ou da trisavó português(a), está vivo(a)?',
+    hint: 'Se estiver, pode verificar a via de neto.',
     options: [
-      { icon: '😊', label: 'Sim, está vivo(a)',  next: 'result_trisavo_avo_vivo' },
-      { icon: '🕊️', label: 'Não, já faleceu',   next: 'result_trisavo_sem_saida' },
-      { icon: '🤷', label: 'Não tenho certeza', next: 'result_trisavo_avo_vivo' },
+      { icon: '😊', label: 'Sim, está vivo(a)', next: 'result_trisavo_avo_vivo' },
+      { icon: '🕊️', label: 'Não, já faleceu', next: 'q_trisavo_pai_vivo' },
+      { icon: '🤷', label: 'Não tenho certeza', next: 'q_trisavo_pai_vivo' },
     ],
   },
 
-  // ════════════════════════════════════════════════════════════
-  // LINHA B — OUTROS VÍNCULOS
-  // ════════════════════════════════════════════════════════════
+  q_trisavo_pai_vivo: {
+    kind: 'question',
+    category: 'Descendência: Trisavô ou trisavó',
+    text: 'O seu pai ou a sua mãe, bisneto(a) do português ou da portuguesa, reside legalmente em Portugal há pelo menos 5 anos?',
+    hint: 'A via de bisnetos do art. 6.º, n.º 8, só abrange quem reside legalmente em Portugal.',
+    options: [
+      { icon: '🇵🇹', label: 'Sim', next: 'result_trisavo_pai_residente' },
+      { icon: '❌', label: 'Não, ou já faleceu', next: 'result_trisavo_sem_saida' },
+    ],
+  },
+
+  // ── LINHA B: OUTROS VÍNCULOS ──────────────────────────────
   q_outros_vinculos: {
     kind: 'question',
-    category: 'Linha B — Outros vínculos',
+    category: 'Linha B: Outros vínculos',
     text: 'Qual é o seu vínculo com Portugal?',
     options: [
-      { icon: '💍', label: 'Sou casado(a) ou em união de facto com português(a)', next: 'q_conjuge_tempo' },
-      { icon: '🏡', label: 'Resido legalmente em Portugal',                        next: 'q_residencia_anos' },
-      { icon: '❓', label: 'Nenhum vínculo direto',                               next: 'result_nenhum' },
+      { icon: '💍', label: 'Sou casado(a) ou vivo em união de facto (união estável) com português(a)', next: 'q_conjuge_tempo' },
+      { icon: '💔', label: 'Fui casado(a) com português(a): houve divórcio ou o cônjuge faleceu', next: 'q_ex_conjuge' },
+      { icon: '🏡', label: 'Resido legalmente em Portugal', next: 'q_residencia_anos' },
+      { icon: '👶', label: 'Eu ou o meu filho nascemos em Portugal, de pais estrangeiros', next: 'result_nascido_portugal' },
+      { icon: '❓', label: 'Nenhum vínculo direto', next: 'result_nenhum' },
     ],
   },
 
   // ── CÔNJUGE ───────────────────────────────────────────────
   q_conjuge_tempo: {
     kind: 'question',
-    category: 'Casamento / União de facto',
+    category: 'Casamento ou união de facto',
     text: 'Há quanto tempo dura este casamento ou união de facto?',
     hint: 'A lei exige mais de 3 anos de casamento ou união de facto com cidadão(ã) português(a).',
     options: [
       { icon: '📅', label: 'Até 3 anos', next: 'result_conjuge_cedo' },
-      { icon: '✅', label: 'Mais de 3 anos',  next: 'result_conjuge_ok' },
+      { icon: '✅', label: 'Mais de 3 anos', next: 'result_conjuge_ok' },
+    ],
+  },
+
+  q_ex_conjuge: {
+    kind: 'question',
+    category: 'Casamento terminado',
+    text: 'Qual destas situações é a sua?',
+    hint: 'A declaração é o ato em que se pede a nacionalidade pelo casamento.',
+    options: [
+      { icon: '📜', label: 'Sou mulher estrangeira e casei com português até 2 de outubro de 1981', next: 'result_conjuge_1981' },
+      { icon: '📨', label: 'Fiz a declaração durante o casamento, que terminou depois', next: 'result_ex_conjuge_pendente' },
+      { icon: '❌', label: 'O casamento terminou antes de eu fazer a declaração', next: 'result_ex_conjuge_sem_via' },
     ],
   },
 
@@ -296,375 +328,380 @@ const NODES: Record<string, QuizNode> = {
     kind: 'question',
     category: 'Naturalização por residência',
     text: 'Há quantos anos reside legalmente em Portugal?',
-    hint: 'A Lei 1/2026 fixou o prazo em 7 anos para brasileiros e cidadãos da CPLP. Para outras nacionalidades são 10 anos.',
+    hint: 'O prazo é de 7 anos para nacionais de países de língua oficial portuguesa, como o Brasil, e da União Europeia. Para as outras nacionalidades, é de 10 anos.',
     options: [
-      { icon: '✅', label: '7 anos ou mais (brasileiro/CPLP)',   next: 'result_residencia_ok' },
-      { icon: '✅', label: '10 anos ou mais (outras nationalidades)', next: 'result_residencia_ok' },
-      { icon: '⏳', label: 'Entre 5 e 6 anos (brasileiro/CPLP)', next: 'result_residencia_quase' },
-      { icon: '📅', label: 'Menos de 5 anos',                    next: 'result_residencia_cedo' },
+      { icon: '✅', label: '7 anos ou mais (brasileiro, outro país de língua portuguesa ou UE)', next: 'result_residencia_ok' },
+      { icon: '✅', label: '10 anos ou mais (outras nacionalidades)', next: 'result_residencia_ok' },
+      { icon: '⏳', label: 'Entre 5 anos e o prazo da minha nacionalidade', next: 'result_residencia_quase' },
+      { icon: '📅', label: 'Menos de 5 anos', next: 'result_residencia_cedo' },
     ],
   },
 
-  // ════════════════════════════════════════════════════════════
-  // RESULTADOS — LINHA A (DESCENDÊNCIA)
-  // ════════════════════════════════════════════════════════════
-
+  // ── RESULTADOS: FILHOS ────────────────────────────────────
   result_filho_menor: {
     kind: 'result',
-    type: 'green', icon: '🌟', tag: 'Via mais rápida de todas!',
-    title: 'Ótima notícia — filho(a) menor de português(a)',
-    desc: 'Como filho(a) menor de cidadão(ã) português(a), você tem o processo mais simples e mais rápido. Prazo estimado: {{prazo:filhos-menores}} (inscrição ou transcrição). Pode ser feito 100% do Brasil, por procuração, sem precisar viajar a Portugal.',
+    type: 'green', icon: '🌟', tag: 'Via a verificar: filho',
+    title: 'Filho(a) menor de português(a)',
+    desc: 'A lei reconhece a nacionalidade de origem ao filho de pai ou mãe portuguesa. Não exige prova de ligação a Portugal nem de língua (art. 1.º, n.º 1, al. c)). O pedido referente a menor é gratuito e a análise tem prazo indicativo de {{prazo:filhos-menores}}, conforme seja por inscrição ou por transcrição. Confirme que a filiação está registada e que o progenitor já era português quando o filho nasceu, ou é português de origem.',
     docs: [
-      'Certidão de nascimento do filho (apostilada)',
-      'Certidão de nascimento do pai/mãe português(a)',
-      'Prova de nationalidade portuguesa do pai/mãe',
-      'Certidão de casamento dos pais (se aplicável)',
+      'Certidão de nascimento do menor (apostilada)',
+      'Certidão de nascimento portuguesa do pai ou da mãe, ou os dados do registo',
+      'Documento de identificação do menor, a partir dos 14 anos',
+      'Identificação dos representantes legais que assinam o pedido',
     ],
-    relatedArticles: [
-      { slug: 'cidadania-portuguesa-para-menores-de-idade-o-que-os-pais-precisam-saber', title: 'O que os pais precisam saber sobre cidadania para menores' },
-      { slug: 'filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa', title: 'Filho vs. neto: quais são as diferenças?' },
-    ],
+    relatedArticles: [ART.filhos, ART.transmitir],
   },
 
   result_filho_maior: {
     kind: 'result',
-    type: 'green', icon: '✅', tag: 'Alta probabilidade',
-    title: 'Filho(a) maior de português(a) — direito direto',
-    desc: 'Como filho(a) maior de cidadão(ã) português(a), você tem direito direto à nationalidade. Prazo estimado: {{prazo:filhos-maiores-inscricao}} por inscrição, conforme o serviço do IRN que analisa o pedido. Pode ser feito 100% do Brasil, sem viagem a Portugal e sem comprovar vínculo.',
+    type: 'green', icon: '✅', tag: 'Via a verificar: filho',
+    title: 'Filho(a) maior de português(a)',
+    desc: 'O filho adulto mantém a via da nacionalidade de origem, sem limite de idade e sem prova de ligação a Portugal (art. 1.º, n.º 1, al. c)). A análise tem prazo indicativo de {{prazo:filhos-maiores-inscricao}} por inscrição, conforme o serviço. Confirme dois pontos: a filiação foi estabelecida quando você era menor (art. 14.º), e o seu pai ou a sua mãe é português de origem ou já era português quando você nasceu.',
     docs: [
       'Certidão de nascimento do requerente (apostilada)',
-      'Certidão de nascimento do pai/mãe português(a)',
-      'Prova de nationalidade portuguesa do pai/mãe',
-      'Certidão de casamento dos pais ou reconhecimento de paternidade',
-      'Certidão criminal federal + estadual (apostiladas)',
+      'Certidão de nascimento portuguesa do pai ou da mãe, ou os dados do registo',
+      'Documento de identificação do requerente',
+      'Certidão de casamento dos pais, se explicar uma mudança de nome ou a filiação',
     ],
-    relatedArticles: [
-      { slug: 'filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa', title: 'Filho vs. neto: diferenças no processo' },
-      { slug: 'cidadania-portuguesa-para-quem-tem-pai-falecido', title: 'E se o pai já faleceu? Ainda tenho direito?' },
-      { slug: 'tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026', title: 'Quanto tempo leva na prática em 2026' },
-    ],
+    relatedArticles: [ART.filhos, ART.comparar, ART.falecido],
   },
 
+  result_filho_aquisicao_menor: {
+    kind: 'result',
+    type: 'green', icon: '📄', tag: 'Via a verificar: aquisição',
+    title: 'Filho(a) menor de quem adquiriu a nacionalidade',
+    desc: 'Quando o pai ou a mãe adquire a nacionalidade depois do nascimento do filho, o filho menor ou incapaz também pode adquiri-la, mediante declaração (art. 2.º). É uma aquisição, com efeitos a partir do registo, e o Ministério Público pode opor-se nos casos do art. 9.º. Se o filho está perto dos 18 anos, dê atenção à data da declaração.',
+    docs: [
+      'Certidão de nascimento do menor (apostilada)',
+      'Dados do registo de nacionalidade do pai ou da mãe',
+      'Identificação dos representantes legais que assinam a declaração',
+    ],
+    relatedArticles: [ART.transmitir, ART.comparar],
+  },
+
+  result_filho_aquisicao_maior: {
+    kind: 'result',
+    type: 'orange', icon: '⚠️', tag: 'Verificar outra via',
+    title: 'O progenitor adquiriu a nacionalidade depois do seu nascimento',
+    desc: 'A via do art. 2.º é para filhos menores ou incapazes. Se você já é maior, essa aquisição, por si só, não abre a via de filho. Confirme no registo se foi mesmo aquisição: se foi reconhecida a nacionalidade de origem, os efeitos vêm desde o nascimento e a via de filho pode existir. Veja também se tem um avô ou uma avó português(a) de origem.',
+    docs: [],
+    relatedArticles: [ART.transmitir, ART.comparar],
+  },
+
+  // ── RESULTADOS: NETOS ─────────────────────────────────────
   result_neto_via_pai: {
     kind: 'result',
-    type: 'green', icon: '🛡️', tag: 'Estratégia recomendada',
-    title: 'Via ascendente — dois processos de filho, sem vínculo',
-    desc: 'Esta costuma ser a estratégia mais rápida quando o pai/mãe está vivo e o pedido é analisado no Arquivo Central do Porto. Em vez de você pedir como neto ({{prazo:netos}} + comprovar vínculo), o pai/mãe pede primeiro como filho(a) do avô/avó português e depois você também pede como filho(a). A referência para duas inscrições de filhos maiores é de {{prazo:filhos-maiores-inscricao x2}}, sem contar a preparação entre pedidos. Compare com a via de neto e consulte a tabela de prazos do portal para ver o quadro de referência.',
+    type: 'green', icon: '🛡️', tag: 'Dois pedidos sucessivos',
+    title: 'Primeiro o pai ou a mãe, depois você',
+    desc: 'O seu pai ou a sua mãe pede como filho(a) do avô ou da avó português(a). Com a nacionalidade de origem reconhecida, você pode pedir como filho(a). Nenhum dos dois pedidos exige prova de ligação a Portugal. A soma indicativa das análises é de {{prazo:filhos-maiores-inscricao x2}}, conforme o serviço, sem contar a preparação entre pedidos. O pedido direto como neto(a) tem referência de {{prazo:netos}}: compare os dois antes de decidir.',
     docs: [
-      'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
-      'Certidão de nascimento do pai/mãe (apostilada)',
+      'Certidão de nascimento portuguesa do avô ou da avó, ou os dados do registo',
+      'Certidão de nascimento do pai ou da mãe (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
-      'Certidão criminal de ambos (apostiladas)',
+      'Documento de identificação de cada requerente',
     ],
-    relatedArticles: [
-      { slug: 'filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa', title: 'Filho vs. neto: diferenças no processo' },
-      { slug: 'checklist-completa-de-documentos-para-netos-de-portugueses', title: 'Checklist completa de documentos para netos' },
-    ],
+    relatedArticles: [ART.comparar, ART.filhos],
   },
 
   result_neto_forte: {
     kind: 'result',
-    type: 'green', icon: '🇵🇹', tag: 'Boa probabilidade',
-    title: 'Neto(a) direto — processo viável',
-    desc: 'Com a certidão de nascimento do avô ou avó em mãos, o processo tem base documental sólida. O IRN vai avaliar o vínculo com Portugal (viagens, conhecimento da língua, ligações à comunidade portuguesa). Prazo estimado: {{prazo:netos}}.',
+    type: 'green', icon: '🇵🇹', tag: 'Via a verificar: neto',
+    title: 'Neto(a) de português(a): pedido direto',
+    desc: 'O registo do avô ou da avó é o ponto de partida. A lei exige que essa pessoa tenha nacionalidade portuguesa de origem e não a tenha perdido. O neto declara que quer ser português, tem ligação efetiva à comunidade nacional e cumpre as alíneas c) a h) do art. 6.º, n.º 1. A língua presume-se para brasileiros. A partir de 1 de janeiro de 2027, os outros conhecimentos provam-se com certificados de aprovação em provas, que ainda dependem de portaria. Prazo de análise indicativo: {{prazo:netos}}.',
     docs: [
-      'Certidão de nascimento do avô/avó em Portugal (em inteiro teor)',
-      'Certidão de casamento do avô/avó',
-      'Certidão de óbito do avô/avó (se falecido)',
-      'Certidão de nascimento do pai/mãe (apostilada)',
+      'Certidão de nascimento portuguesa do avô ou da avó, ou os dados do registo',
+      'Certidão de nascimento do pai ou da mãe que liga as gerações (apostilada)',
       'Certidão de nascimento do requerente (apostilada)',
-      'Documentos de vínculo efetivo com Portugal',
-      'Certidão criminal federal + estadual (apostiladas)',
+      'Documento de identificação válido',
+      'Registo criminal do país da naturalidade, da nacionalidade e dos países de residência a partir dos 16 anos',
+      'A partir de 2027: certificados das provas de conhecimentos e declaração solene',
     ],
-    relatedArticles: [
-      { slug: 'checklist-completa-de-documentos-para-netos-de-portugueses', title: 'Checklist completa de documentos para netos' },
-      { slug: 'como-acompanhar-o-andamento-do-processo-de-cidadania-portuguesa', title: 'Como acompanhar o processo passo a passo' },
-      { slug: 'tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026', title: 'Prazos reais de aprovação em 2026' },
-    ],
+    relatedArticles: [ART.netos, ART.docsNetos, ART.vinculo],
   },
 
   result_neto_fraco: {
     kind: 'result',
-    type: 'yellow', icon: '⚠️', tag: 'Análise necessária',
-    title: 'Neto(a) — precisa localizar a certidão do avô/avó primeiro',
-    desc: 'Sem a certidão de nascimento do avô ou avó em mãos, é preciso localizá-la nos arquivos portugueses antes de dar entrada no processo. Na maioria dos casos o registo existe em Portugal — mas requer pesquisa especializada. Não é um bloqueio, é um passo adicional.',
+    type: 'yellow', icon: '⚠️', tag: 'Falta localizar o registo',
+    title: 'Neto(a): localizar primeiro o registo do avô ou da avó',
+    desc: 'Antes do pedido, é preciso encontrar o assento de nascimento ou de batismo em Portugal. Com o nome, a localidade e uma data aproximada, a pesquisa pode começar na conservatória ou no arquivo que guarda os livros. Compare a filiação com as certidões da família para confirmar que é a mesma pessoa.',
     docs: [
-      'Pesquisa nos arquivos distritais portugueses (pela assessoria)',
-      'Certidão de nascimento do avô/avó (a ser localizada em Portugal)',
-      'Certidão de nascimento do pai/mãe (apostilada)',
-      'Certidão de nascimento do requerente (apostilada)',
+      'Nome completo, localidade e data aproximada de nascimento do avô ou da avó',
+      'Certidão de nascimento do pai ou da mãe',
+      'Certidão de nascimento do requerente',
     ],
-    relatedArticles: [
-      { slug: 'cidadania-portuguesa-para-quem-tem-documentos-perdidos', title: 'Como resolver quando não tem documentos do avô' },
-      { slug: 'erros-comuns-na-arvore-genealogica-para-cidadania-portuguesa', title: 'Erros comuns na árvore genealógica' },
-    ],
+    relatedArticles: [ART.buscar, ART.genealogia, ART.netos],
   },
 
   result_neto_pesquisa: {
     kind: 'result',
     type: 'yellow', icon: '🔍', tag: 'Pesquisa necessária',
-    title: 'Antes de desistir — vale fazer uma pesquisa genealógica',
-    desc: 'Não saber a origem do avô não fecha o processo automaticamente. Com o nome completo do avô e uma data aproximada, profissionais especializados conseguem rastrear os documentos nos arquivos portugueses. A maioria dos imigrantes tem registos preservados em Portugal.',
+    title: 'Comece pela origem do avô ou da avó',
+    desc: 'Não saber onde o avô nasceu não encerra a questão. Os documentos brasileiros da família podem trazer pistas sobre a naturalidade, a filiação e a idade. Reúna esses dados antes de procurar em Portugal. O resultado da pesquisa depende dos registos que existirem.',
     docs: [
-      'Nome completo do avô/avó',
-      'Qualquer documento brasileiro que o mencione (certidão de casamento, óbito, RG antigo)',
-      'Período e local aproximado de chegada ao Brasil',
+      'Nome completo do avô ou da avó e dos pais, se souber',
+      'Documentos brasileiros que o mencionem, como certidões de casamento, de óbito ou de nascimento dos filhos',
+      'Período e local aproximados de chegada ao Brasil',
     ],
-    relatedArticles: [
-      { slug: 'cidadania-portuguesa-para-quem-tem-documentos-perdidos', title: 'Como encontrar documentos do avô quando a família não tem nada' },
-      { slug: 'cidadania-portuguesa-para-descendentes-de-emigrantes', title: 'Descendentes de emigrantes: onde estão os documentos' },
-    ],
+    relatedArticles: [ART.genealogia, ART.perdidos],
   },
 
-  // ── RESULTADOS BISNETOS ───────────────────────────────────
-
+  // ── RESULTADOS: BISNETOS ──────────────────────────────────
   result_bisneto_avo_vivo: {
     kind: 'result',
-    type: 'green', icon: '✨', tag: 'Excelente — caminho claro',
-    title: 'Bisavô português e avô vivo — cadeia de filhos',
-    desc: 'Esta é a situação mais favorável. O avô/avó é filho(a) direto do bisavô português — pode pedir como filho(a) em {{prazo:filhos-maiores-inscricao}}. Depois o pai/mãe pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Por fim você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. Total: {{prazo:filhos-maiores-inscricao x3}} para três processos. Nenhum precisa comprovar vínculo com Portugal.',
+    type: 'green', icon: '✨', tag: 'Pedidos sucessivos',
+    title: 'Bisavô português e avô vivo: um pedido por geração',
+    desc: 'O seu avô ou a sua avó pode pedir como filho(a) de português. Depois, o seu pai ou a sua mãe pede como filho(a), e por fim você. A soma indicativa das três análises é de {{prazo:filhos-maiores-inscricao x3}}, conforme o serviço. A via de filho não exige prova de ligação a Portugal. Se o seu pai ou a sua mãe já faleceu, você pode verificar a via de neto(a) depois de o avô ou a avó ter a nacionalidade de origem reconhecida, com os requisitos próprios dessa via.',
     docs: [
-      'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
-      'Certidão de nascimento do avô/avó (apostilada)',
-      'Certidão de nascimento do pai/mãe (apostilada)',
-      'Certidão de nascimento do requerente (apostilada)',
-      'Certidão criminal de cada requerente (apostiladas)',
+      'Certidão de nascimento portuguesa do bisavô ou da bisavó, ou os dados do registo',
+      'Certidões de nascimento do avô ou da avó, do pai ou da mãe e do requerente (apostiladas)',
+      'Documento de identificação de cada requerente',
     ],
-    relatedArticles: [
-      { slug: 'filho-vs-neto-diferencas-no-processo-de-cidadania-portuguesa', title: 'Filho vs. neto: diferenças no processo' },
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Todas as formas de obter cidadania em 2026' },
-    ],
+    relatedArticles: [ART.bisnetos, ART.comparar],
   },
 
   result_bisneto_pai_vivo: {
     kind: 'result',
-    type: 'green', icon: '🇵🇹', tag: 'Caminho disponível',
-    title: 'Bisavô português, avô falecido, pai/mãe vivo — via de neto',
-    desc: 'O avô já faleceu, mas o pai/mãe ainda está vivo e pode pedir como neto(a) do bisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. Depois você pede como filho(a) — mais {{prazo:filhos-maiores-inscricao}}. As duas etapas são sucessivas e a preparação entre pedidos pode acrescentar tempo. Apenas o pai/mãe precisa comprovar vínculo com Portugal.',
+    type: 'green', icon: '🇵🇹', tag: 'Dois pedidos sucessivos',
+    title: 'O seu pai ou a sua mãe pode verificar a via de neto',
+    desc: 'O português é avô ou avó do seu pai ou da sua mãe. Essa pessoa pode verificar a via de neto, com referência de {{prazo:netos}} e os requisitos de ligação efetiva e conhecimentos. Com a nacionalidade de origem reconhecida, você pode pedir como filho(a), com referência de {{prazo:filhos-maiores-inscricao}}. São pedidos sucessivos e a preparação entre eles acrescenta tempo.',
     docs: [
-      'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
-      'Certidão de nascimento e óbito do avô/avó (apostiladas)',
-      'Certidão de nascimento do pai/mãe (apostilada)',
-      'Certidão de nascimento do requerente (apostilada)',
-      'Documentos de vínculo efetivo com Portugal (para o processo do pai/mãe)',
+      'Certidão de nascimento portuguesa do bisavô ou da bisavó, ou os dados do registo',
+      'Certidões de nascimento do avô ou da avó, do pai ou da mãe e do requerente (apostiladas)',
+      'Documentos próprios da via de neto, para o pedido do pai ou da mãe',
     ],
-    relatedArticles: [
-      { slug: 'checklist-completa-de-documentos-para-netos-de-portugueses', title: 'Checklist de documentos para netos' },
-      { slug: 'tempo-medio-de-aprovacao-por-tipo-de-processo-em-2026', title: 'Prazos reais em 2026' },
-    ],
+    relatedArticles: [ART.bisnetos, ART.netos],
   },
 
   result_bisneto_naturalizacao: {
     kind: 'result',
-    type: 'green', icon: '🏠', tag: 'Duas vias disponíveis',
-    title: 'Bisneto com 7+ anos em Portugal — naturalização ou Art. 6.º n.º 8',
-    desc: 'Com 7 ou mais anos de residência legal em Portugal, você tem duas vias disponíveis: naturalização por residência (prazo de análise: {{prazo:naturalizacao}}) e a via de bisneto do Art. 6.º n.º 8 da Lei 1/2026 (prazo a confirmar após a regulamentação). A assessoria avalia qual é mais vantajosa no seu caso específico.',
+    type: 'green', icon: '🏠', tag: 'Duas vias a comparar',
+    title: 'Bisneto(a) com 7 anos ou mais em Portugal',
+    desc: 'Há duas vias de naturalização a comparar. A geral exige 7 anos de residência legal a brasileiros, outros nacionais de países de língua oficial portuguesa e cidadãos da União Europeia, e 10 anos aos restantes. A de bisneto (art. 6.º, n.º 8) exige 5 anos e a prova da descendência de português de origem; nela, a lei diz que o Governo «pode conceder». As duas exigem também conhecimentos, declaração solene, registo criminal e meios de subsistência. Referência para a via geral: {{prazo:naturalizacao}}. O IRN não divulga prazo para a via de bisnetos.',
     docs: [
-      'Autorização de residência legal em Portugal (histórico de 7 anos)',
-      'Certidão de nascimento do bisavô/bisavó em Portugal',
+      'Títulos de residência e respetivas datas',
       'Certidão de nascimento do requerente (apostilada)',
-      'Certidão criminal (Brasil e Portugal)',
+      'Para a via de bisneto: certidões do bisavô ou da bisavó e das gerações intermédias',
+      'Registos criminais dos países aplicáveis',
       'Prova de meios de subsistência',
     ],
-    relatedArticles: [
-      { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'Naturalização por residência: requisitos 2026' },
-      { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que mudou com a Lei 1/2026' },
-    ],
+    relatedArticles: [ART.naturalizacao, ART.resBisnetos, ART.regulamento],
   },
 
   result_bisneto_art6: {
     kind: 'result',
-    type: 'green', icon: '🆕', tag: 'Via disponível — Lei 1/2026',
-    title: 'Bisneto com 5 a 6 anos em Portugal — Art. 6.º n.º 8',
-    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo a confirmar após a regulamentação. Nota: a regulamentação detalhada desta via tem prazo até agosto de 2026 — a assessoria acompanha as atualizações.',
+    type: 'green', icon: '📘', tag: 'Tempo de residência cumprido',
+    title: 'Bisneto(a) com 5 anos ou mais em Portugal: art. 6.º, n.º 8',
+    desc: 'O Governo pode conceder a nacionalidade a bisnetos de portugueses de origem com pelo menos 5 anos de residência legal em Portugal. O tempo é só uma das condições. O pedido exige também provas de conhecimentos, declaração solene, registo criminal e meios de subsistência. Os documentos constam do art. 22.º-A do Regulamento, em vigor a partir de 1 de janeiro de 2027. O IRN não divulga prazo para esta via.',
     docs: [
-      'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
-      'Certidão de nascimento do avô/avó e do pai/mãe',
-      'Certidão de nascimento do requerente (apostilada)',
-      'Prova de residência legal em Portugal (mínimo 5 anos)',
-      'Autorização de residência válida',
-      'Certidão criminal (Brasil e Portugal)',
+      'Certidão de nascimento portuguesa do bisavô ou da bisavó',
+      'Certidões de nascimento do avô ou da avó, do pai ou da mãe e do requerente',
+      'Títulos de residência que mostrem os 5 anos',
+      'Certificados das provas de conhecimentos e declaração solene',
+      'Registos criminais dos países aplicáveis',
+      'Prova de meios de subsistência',
     ],
-    relatedArticles: [
-      { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que mudou com a Lei Orgânica 1/2026' },
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Todas as formas de obter cidadania em 2026' },
-    ],
+    relatedArticles: [ART.resBisnetos, ART.bisnetos, ART.regulamento],
   },
 
   result_bisneto_aguardar: {
     kind: 'result',
-    type: 'yellow', icon: '⏳', tag: 'Quase lá',
-    title: 'Bisneto em Portugal — acumular o tempo de residência',
-    desc: 'Você está em Portugal mas ainda não completou os 5 anos exigidos pelo Art. 6.º n.º 8 da Lei 1/2026. Use o tempo para organizar toda a documentação genealógica — quando completar o prazo, o processo começa mais rapidamente.',
+    type: 'yellow', icon: '⏳', tag: 'Falta tempo de residência',
+    title: 'Bisneto(a) em Portugal: completar os 5 anos',
+    desc: 'A via de bisneto (art. 6.º, n.º 8) exige pelo menos 5 anos de residência legal em Portugal. Enquanto o tempo corre, reúna as certidões das quatro gerações e guarde os títulos de residência com as respetivas datas.',
     docs: [
-      'Certidão de nascimento do bisavô/bisavó em Portugal (começar a pesquisar já)',
-      'Comprovantes de residência legal acumulados',
+      'Certidão de nascimento portuguesa do bisavô ou da bisavó',
+      'Títulos e renovações de residência, por ordem de data',
     ],
-    relatedArticles: [
-      { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'Requisitos da Lei 1/2026 para bisnetos' },
-    ],
+    relatedArticles: [ART.resBisnetos, ART.bisnetos],
   },
 
   result_bisneto_sem_saida: {
     kind: 'result',
     type: 'orange', icon: '⚠️', tag: 'Situação a analisar',
-    title: 'Bisavô português, avô e pai falecidos, sem residência em Portugal',
-    desc: 'Com os dois ascendentes intermédios já falecidos e sem residência em Portugal, as vias diretas de descendência não estão disponíveis. A regulamentação do Art. 6.º n.º 8 da Lei 1/2026 ainda está em definição (prazo agosto 2026) e pode trazer novas possibilidades. Por agora, a via disponível seria a naturalização por residência após mudar para Portugal (7 anos para brasileiros). Recomendamos análise jurídica individualizada para explorar todas as opções.',
+    title: 'Bisavô português, sem residência em Portugal',
+    desc: 'A atribuição por descendência chega ao neto. Para o bisneto, a lei prevê a naturalização com pelo menos 5 anos de residência legal em Portugal (art. 6.º, n.º 8). Sem residência, verifique se o seu avô ou os seus pais chegaram a ter a nacionalidade portuguesa reconhecida, ou se há outra linha portuguesa na família.',
     docs: [],
-    relatedArticles: [
-      { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que a Lei 1/2026 prevê para bisnetos' },
-      { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'Naturalização por residência em Portugal' },
-    ],
+    relatedArticles: [ART.bisnetos, ART.falecido],
   },
 
   result_bisneto_planear: {
     kind: 'result',
-    type: 'yellow', icon: '🗓️', tag: 'Planear para o futuro',
-    title: 'Bisneto a planear a mudança — comece a preparar já',
-    desc: 'Quando completar 5 anos de residência legal em Portugal, a via do Art. 6.º n.º 8 da Lei 1/2026 estará disponível. Enquanto isso, organize a árvore genealógica e os documentos do bisavô — são processos demorados que vale a pena iniciar agora.',
+    type: 'yellow', icon: '🗓️', tag: 'Preparar com antecedência',
+    title: 'Bisneto(a) com mudança planejada para Portugal',
+    desc: 'A via do art. 6.º, n.º 8, só pode ser verificada depois de 5 anos de residência legal em Portugal, e os outros requisitos avaliam-se no momento do pedido. Até lá, localize o registo do bisavô ou da bisavó e as certidões que ligam as gerações. Confirme também qual título de residência se aplica ao seu caso.',
     docs: [
-      'Certidão de nascimento do bisavô/bisavó em Portugal (pesquisar nos arquivos)',
-      'Certidão de nascimento do avô/avó e pai/mãe (apostiladas)',
+      'Certidão de nascimento portuguesa do bisavô ou da bisavó',
+      'Certidões de nascimento do avô ou da avó, do pai ou da mãe e do requerente',
     ],
-    relatedArticles: [
-      { slug: 'atualizacoes-da-lei-da-nacionalidade-portuguesa-em-2026', title: 'O que mudou com a Lei 1/2026 para bisnetos' },
-    ],
+    relatedArticles: [ART.bisnetos, ART.resBisnetos],
   },
 
-  // ── RESULTADOS TRISAVÔ ────────────────────────────────────
-
+  // ── RESULTADOS: TRISAVÔ ───────────────────────────────────
   result_trisavo_bisavo_vivo: {
     kind: 'result',
-    type: 'green', icon: '✨', tag: 'Caminho disponível',
-    title: 'Trisavô português e bisavô vivo — cadeia de filhos',
-    desc: 'O bisavô/bisavó é filho(a) direto(a) do trisavô português e pode pedir a nationalidade como filho(a) — prazo de {{prazo:filhos-maiores-inscricao}}. A partir daí a cadeia segue: avô como filho(a), pai/mãe como filho(a), você como filho(a). Cada processo leva {{prazo:filhos-maiores-inscricao}}. Nenhum precisa comprovar vínculo com Portugal.',
+    type: 'green', icon: '✨', tag: 'Pedidos sucessivos',
+    title: 'Trisavô português e bisavô vivo: um pedido por geração',
+    desc: 'O seu bisavô ou a sua bisavó pode pedir como filho(a) de português. Depois, cada geração pede como filho(a) da anterior, até chegar a você. Cada análise tem referência de {{prazo:filhos-maiores-inscricao}}, conforme o serviço, e só começa depois de concluída a anterior. Se uma geração intermédia já faleceu, a seguinte pode verificar a via de neto, que tem requisitos próprios.',
     docs: [
-      'Certidão de nascimento do trisavô/trisavó em Portugal (em inteiro teor)',
-      'Documentos de cada geração intermédia (apostilados)',
+      'Certidão de nascimento portuguesa do trisavô ou da trisavó, ou os dados do registo',
+      'Certidões de nascimento de cada geração (apostiladas)',
     ],
-    relatedArticles: [
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Todas as formas de obter cidadania em 2026' },
-    ],
+    relatedArticles: [ART.comparar, ART.filhos],
   },
 
   result_trisavo_avo_vivo: {
     kind: 'result',
-    type: 'yellow', icon: '⚠️', tag: 'Possível — com vínculo',
-    title: 'Trisavô português, bisavô falecido, avô vivo — via de neto',
-    desc: 'O bisavô já faleceu, mas o avô/avó pode pedir como neto(a) do trisavô português — prazo de {{prazo:netos}} com comprovação de vínculo. A partir daí a cadeia segue como filho(a): pai/mãe ({{prazo:filhos-maiores-inscricao}}), você ({{prazo:filhos-maiores-inscricao}}). O avô/avó é o ponto crítico — precisa comprovar o vínculo com Portugal.',
+    type: 'yellow', icon: '⚠️', tag: 'Pedidos sucessivos',
+    title: 'O seu avô ou a sua avó pode verificar a via de neto',
+    desc: 'O português é avô ou avó do seu avô ou da sua avó. Essa pessoa pode verificar a via de neto, com referência de {{prazo:netos}} e os requisitos de ligação efetiva e conhecimentos. Com a nacionalidade de origem reconhecida, o seu pai ou a sua mãe pede como filho(a), e depois você. Cada um desses pedidos tem referência de {{prazo:filhos-maiores-inscricao}}.',
     docs: [
-      'Certidão de nascimento do trisavô/trisavó em Portugal',
-      'Certidão de nascimento e óbito do bisavô/bisavó',
-      'Documentos de vínculo efetivo com Portugal (para o processo do avô/avó)',
+      'Certidão de nascimento portuguesa do trisavô ou da trisavó, ou os dados do registo',
+      'Certidões de nascimento de cada geração (apostiladas)',
+      'Documentos próprios da via de neto, para o pedido do avô ou da avó',
     ],
-    relatedArticles: [
-      { slug: 'checklist-completa-de-documentos-para-netos-de-portugueses', title: 'Checklist de documentos para netos' },
-    ],
+    relatedArticles: [ART.netos, ART.comparar],
+  },
+
+  result_trisavo_pai_residente: {
+    kind: 'result',
+    type: 'yellow', icon: '📘', tag: 'Via do pai ou da mãe',
+    title: 'O seu pai ou a sua mãe pode verificar a via de bisneto',
+    desc: 'O seu pai ou a sua mãe pode verificar a naturalização de bisnetos (art. 6.º, n.º 8). Essa nacionalidade é adquirida e só produz efeitos a partir do registo. Por isso, só abre uma via para os filhos que forem menores ou incapazes na data da declaração (art. 2.º) ou que nascerem depois do registo. Se você já é maior, verifique as suas próprias vias.',
+    docs: [],
+    relatedArticles: [ART.bisnetos, ART.transmitir],
   },
 
   result_trisavo_sem_saida: {
     kind: 'result',
-    type: 'red', icon: '❌', tag: 'Via não disponível pela descendência',
-    title: 'Trisavô português, bisavô e avô falecidos — sem via por descendência',
-    desc: 'Com bisavô e avô já falecidos, não há ascendente vivo que possa iniciar a cadeia de processos pela via de descendência. A única via disponível atualmente é a naturalização por residência legal em Portugal (7 anos para brasileiros). Recomendamos análise jurídica para confirmar se existe alguma outra possibilidade específica do seu caso.',
+    type: 'red', icon: '🔎', tag: 'Sem via por esta linha',
+    title: 'Trisavô português, sem geração intermédia que possa pedir',
+    desc: 'A lei prevê vias para filhos, netos e, com residência legal em Portugal, bisnetos. O trineto não tem via própria pela descendência. Verifique se algum familiar falecido da linha chegou a ter a nacionalidade portuguesa reconhecida e se há outra linha portuguesa na família. Quem reside legalmente em Portugal pode verificar a naturalização geral, com 7 anos para brasileiros.',
     docs: [],
-    relatedArticles: [
-      { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'Naturalização por residência em Portugal' },
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Todas as formas de obter cidadania em 2026' },
-    ],
+    relatedArticles: [ART.comparar, ART.naturalizacao],
   },
 
-  // ════════════════════════════════════════════════════════════
-  // RESULTADOS — LINHA B (OUTROS VÍNCULOS)
-  // ════════════════════════════════════════════════════════════
-
+  // ── RESULTADOS: CASAMENTO ─────────────────────────────────
   result_conjuge_ok: {
     kind: 'result',
-    type: 'green', icon: '💍', tag: 'Via possível',
+    type: 'green', icon: '💍', tag: 'Via a verificar: casamento ou união',
     title: 'Casamento ou união de facto com português(a)',
-    desc: 'A duração indicada cumpre o requisito de mais de três anos. A declaração deve ser feita enquanto o casamento subsiste ou a união de facto se mantém. Confirme a prova da relação e as restantes condições. A referência da fila é {{prazo:casamento}} para casamento e {{prazo:uniao-de-facto}} para união de facto.',
+    desc: 'A duração indicada cumpre o requisito de mais de três anos. A declaração tem de ser feita durante o casamento ou enquanto a união de facto se mantém. O Ministério Público pode opor-se por falta de ligação efetiva, mas essa oposição não se aplica quando a relação tem mais de seis anos ou há filhos comuns portugueses. Referência de análise: {{prazo:casamento}} para casamento e {{prazo:uniao-de-facto}} para união de facto.',
     docs: [
-      'Se casado(a): assento português de casamento ou dados do registo',
-      'Se em união de facto: decisão judicial de reconhecimento e declaração de manutenção',
-      'Certidão de nascimento do requerente, com legalização aplicável',
+      'Casamento: assento português ou dados do registo (se casou no Brasil, faça antes a transcrição)',
+      'União de facto: decisão judicial de reconhecimento e declaração de que a união se mantém',
+      'Certidão de nascimento do requerente (apostilada)',
       'Dados do assento de nascimento da pessoa portuguesa',
-      'Comprovativo de nacionalidade e registos criminais aplicáveis',
+      'Comprovativo de nacionalidade, documento de identificação e registos criminais aplicáveis',
     ],
-    relatedArticles: [
-      { slug: 'cidadania-portuguesa-por-casamento-ou-uniao-de-facto', title: 'Nacionalidade por casamento ou união de facto' },
-      { slug: 'documentos-nacionalidade-portuguesa-por-casamento', title: 'Documentos para a nacionalidade por casamento' },
-    ],
+    relatedArticles: [ART.casamento, ART.docsCasamento, ART.seisAnos],
   },
 
   result_conjuge_cedo: {
     kind: 'result',
-    type: 'orange', icon: '⏳', tag: 'Ainda não elegível',
-    title: 'Casamento ou união de facto — falta ultrapassar três anos',
-    desc: 'A lei exige mais de três anos à data da declaração. Confira a data da celebração ou o período da convivência e identifique o documento que prova a relação.',
+    type: 'orange', icon: '⏳', tag: 'Falta tempo de relação',
+    title: 'Casamento ou união de facto: falta ultrapassar três anos',
+    desc: 'A lei exige mais de três anos à data da declaração. Confira a data da celebração ou o início da união e adiante o que pode ser feito já: a transcrição do casamento em Portugal ou o reconhecimento judicial da união de facto.',
     docs: [
       'Casamento: confirme se já existe assento português',
       'União de facto: confira como obter o reconhecimento judicial',
     ],
-    relatedArticles: [
-      { slug: 'como-contar-tres-anos-casamento-nacionalidade-portuguesa', title: 'Como contar e provar o tempo de casamento' },
-      { slug: 'reconhecimento-judicial-uniao-de-facto-nacionalidade', title: 'Como preparar o reconhecimento da união de facto' },
-    ],
+    relatedArticles: [ART.tresAnos, ART.uniao],
   },
 
+  result_conjuge_1981: {
+    kind: 'result',
+    type: 'green', icon: '📜', tag: 'Regra própria até 1981',
+    title: 'Mulher estrangeira casada com português até 2 de outubro de 1981',
+    desc: 'Para casamentos celebrados até 2 de outubro de 1981, inclusive, há uma regra própria: a mulher estrangeira que casou com português adquiriu a nacionalidade pelo casamento, salvo se então declarou que não a queria, e mantém esse direito mesmo divorciada ou viúva. A regra não abrange o marido estrangeiro de portuguesa. Confirme no consulado ou na conservatória os documentos pedidos.',
+    docs: [
+      'Certidão de casamento, com a data da celebração',
+      'Dados do registo de nascimento do marido português',
+      'Certidão de nascimento da requerente',
+    ],
+    relatedArticles: [ART.divorcio, ART.viuvez],
+  },
+
+  result_ex_conjuge_pendente: {
+    kind: 'result',
+    type: 'yellow', icon: '⚖️', tag: 'Tema controverso',
+    title: 'O casamento terminou depois da declaração',
+    desc: 'A lei exige que a declaração seja feita durante o casamento e não regula expressamente o que acontece depois. Há uma decisão favorável do Tribunal Central Administrativo Sul, de 2016, num caso de divórcio. Para o falecimento do cônjuge, o argumento é por analogia. O resultado não é garantido: o serviço pode questionar o pedido e o Ministério Público pode opor-se. Guarde a prova da data da declaração e comunique a alteração ao processo.',
+    docs: [
+      'Comprovativo da data em que fez a declaração',
+      'Documento que comprova o divórcio ou o falecimento',
+      'Referência do processo e comunicações recebidas',
+    ],
+    relatedArticles: [ART.divorcio, ART.viuvez, ART.seisAnos],
+  },
+
+  result_ex_conjuge_sem_via: {
+    kind: 'result',
+    type: 'orange', icon: '⚠️', tag: 'Verificar outra via',
+    title: 'O casamento terminou antes da declaração',
+    desc: 'Para casamentos posteriores a 2 de outubro de 1981, a lei exige que a declaração seja feita durante o casamento. Se já terminou, esta via deixa de estar disponível. Veja se tem ascendência portuguesa, residência legal em Portugal ou outra situação própria.',
+    docs: [],
+    relatedArticles: [ART.divorcio, ART.viuvez, ART.guia],
+  },
+
+  // ── RESULTADOS: RESIDÊNCIA ────────────────────────────────
   result_residencia_ok: {
     kind: 'result',
-    type: 'green', icon: '🏠', tag: 'Elegível',
-    title: 'Naturalização — prazo cumprido!',
-    desc: 'Você atingiu o prazo mínimo de residência legal em Portugal exigido pela Lei 1/2026. Prazo de análise após protocolar: {{prazo:naturalizacao}}.',
+    type: 'green', icon: '🏠', tag: 'Tempo de residência cumprido',
+    title: 'Naturalização por residência: conferir os outros requisitos',
+    desc: 'O tempo indicado atinge o prazo da sua categoria. Confirme que cada período foi de residência legal. A lei permite somar períodos separados, dentro de um intervalo máximo de 9 anos para quem tem prazo de 7, ou de 12 anos para quem tem prazo de 10. São também exigidos conhecimentos, declaração solene, registo criminal e meios de subsistência. Referência de análise: {{prazo:naturalizacao}}.',
     docs: [
-      'Autorização de residência (histórico completo)',
+      'Títulos de residência e respetivas datas',
       'Certidão de nascimento (apostilada)',
-      'Comprovantes de residência contínua',
-      'Certidão criminal (Brasil e Portugal)',
+      'Documento de identificação válido',
+      'Registo criminal do país da naturalidade, da nacionalidade e dos países de residência',
+      'Certificados das provas de conhecimentos e declaração solene',
       'Prova de meios de subsistência',
     ],
-    relatedArticles: [
-      { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'Naturalização por residência: requisitos 2026' },
-      { slug: 'cidadania-portuguesa-para-cidadaos-da-cplp', title: 'Cidadania para cidadãos da CPLP' },
-    ],
+    relatedArticles: [ART.naturalizacao, ART.contar, ART.regulamento],
   },
 
   result_residencia_quase: {
     kind: 'result',
-    type: 'yellow', icon: '⏳', tag: 'Quase lá',
-    title: 'Naturalização — falta pouco para o prazo',
-    desc: 'Para brasileiros e cidadãos da CPLP o prazo é de 7 anos de residência legal (Lei 1/2026). Você está perto — use o tempo para organizar toda a documentação para protocolar logo que completar o prazo.',
+    type: 'yellow', icon: '⏳', tag: 'Falta tempo de residência',
+    title: 'Naturalização: completar o prazo da sua nacionalidade',
+    desc: 'O prazo é de 7 anos de residência legal para brasileiros, outros nacionais de países de língua oficial portuguesa e cidadãos da União Europeia. Para as outras nacionalidades, é de 10 anos. Se já tinha um pedido pendente em 19 de maio de 2026, aplica-se a lei anterior. Se ainda vai pedir, mantenha o título válido e guarde a prova de cada período.',
     docs: [
-      'Continuar acumulando comprovantes de residência legal',
-      'Certidão de nascimento (apostilada — preparar já)',
-      'Certidão criminal',
+      'Títulos e renovações de residência, por ordem de data',
+      'Certidão de nascimento',
     ],
-    relatedArticles: [
-      { slug: 'naturalizacao-por-residencia-em-portugal-requisitos-atualizados-2026', title: 'O que exige a Lei 1/2026 para naturalização' },
-    ],
+    relatedArticles: [ART.contar, ART.naturalizacao],
   },
 
   result_residencia_cedo: {
     kind: 'result',
-    type: 'orange', icon: '📅', tag: 'Ainda falta tempo',
-    title: 'Naturalização — ainda precisa acumular tempo',
-    desc: 'Para brasileiros o prazo mínimo é 7 anos de residência legal em Portugal. Verifique se tem também ascendência portuguesa — pode haver uma via por descendência muito mais rápida disponível para o seu caso.',
+    type: 'orange', icon: '📅', tag: 'Falta tempo de residência',
+    title: 'Naturalização: ainda falta tempo de residência legal',
+    desc: 'O prazo geral é de 7 anos para brasileiros, outros nacionais de países de língua oficial portuguesa e cidadãos da União Europeia, e de 10 anos para as outras nacionalidades. Veja também se tem ascendência portuguesa ou é casado(a) com português(a), porque essas vias não exigem residência em Portugal.',
     docs: [],
-    relatedArticles: [
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Explore todas as formas de obter cidadania' },
+    relatedArticles: [ART.naturalizacao, ART.guia],
+  },
+
+  // ── RESULTADOS: OUTROS ────────────────────────────────────
+  result_nascido_portugal: {
+    kind: 'result',
+    type: 'yellow', icon: '👶', tag: 'Depende da residência dos pais',
+    title: 'Nascido(a) em Portugal, com pais estrangeiros',
+    desc: 'Nascer em Portugal não basta, por si só. A lei prevê a nacionalidade de origem se, no momento do nascimento, um dos pais residia legalmente em Portugal há pelo menos 5 anos e houver declaração (art. 1.º, n.º 1, al. f)). Há também regra própria quando um dos pais nasceu em Portugal e aí residia (al. e)), e uma via de naturalização para menores (art. 6.º, n.º 2). Se o nascimento foi antes de 19 de maio de 2026, confirme qual lei se aplica.',
+    docs: [
+      'Registo de nascimento em Portugal',
+      'Títulos de residência dos pais, com as datas',
+      'Documentos de identificação dos pais',
     ],
+    relatedArticles: [ART.nascidos],
   },
 
   result_nenhum: {
     kind: 'result',
     type: 'red', icon: '🔎', tag: 'Vínculo não identificado',
-    title: 'Não encontramos um caminho direto — mas vale investigar',
-    desc: 'Às vezes as famílias têm origens portuguesas que não estão documentadas ou foram esquecidas ao longo das gerações. Antes de concluir que não há caminho, vale fazer uma pesquisa genealógica básica — especialmente se há algum sobrenome de origem portuguesa na família.',
+    title: 'Nenhuma via identificada com estas respostas',
+    desc: 'Com as respostas dadas, não aparece uma via. Se a família tem relatos de um antepassado português, procure documentos que o confirmem. Um sobrenome de origem portuguesa, sozinho, não prova a descendência.',
     docs: [],
-    relatedArticles: [
-      { slug: 'guia-definitivo-todas-as-formas-de-obter-cidadania-portuguesa-em-2026', title: 'Todas as formas de obter cidadania portuguesa em 2026' },
-      { slug: 'cidadania-portuguesa-para-descendentes-de-emigrantes', title: 'Como pesquisar origens portuguesas na família' },
-    ],
+    relatedArticles: [ART.guia, ART.genealogia],
   },
 };
 

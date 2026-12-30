@@ -482,7 +482,7 @@ const NODES: Record<string, Node> = {
     kind: 'result',
     type: 'green', icon: '🆕', tag: 'Via disponível — Lei 1/2026',
     title: 'Bisneto com 5 a 6 anos em Portugal — Art. 6.º n.º 8',
-    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo estimado de análise: 28 a 36 meses. Nota: a regulamentação detalhada desta via tem prazo até agosto de 2026 — a assessoria acompanha as actualizações.',
+    desc: 'A Lei Orgânica 1/2026 criou uma via específica para bisnetos de portugueses que residam legalmente em Portugal há pelo menos 5 anos. Você cumpre esse requisito. Prazo estimado de análise: 28 a 36 meses. Nota: o Decreto-Lei n.º 234/2026 regulamenta esta via a partir de 1 de janeiro de 2027 — a assessoria acompanha as actualizações.',
     docs: [
       'Certidão de nascimento do bisavô/bisavó em Portugal (em inteiro teor)',
       'Certidão de nascimento do avô/avó e do pai/mãe',
@@ -965,7 +965,7 @@ export default function Quiz() {
                             Quer uma avaliação do seu caso?
                           </h3>
                           <p className="text-primary-foreground/80 text-sm mb-5">
-                            A Kathia Vianna analisa pessoalmente o seu perfil e responde em até 24 horas.
+                            A Kathia Vianna analisa pessoalmente o seu perfil.
                           </p>
                           {!showLead ? (
                             <div className="flex flex-col gap-3">
@@ -1028,7 +1028,7 @@ export default function Quiz() {
                           <CheckCircle className="w-10 h-10 mx-auto mb-3 text-white" />
                           <p className="font-bold text-lg mb-1">Recebemos o seu contato!</p>
                           <p className="text-primary-foreground/80 text-sm">
-                            A Kathia vai analisar o seu caso e entrar em contato em até 24 horas.
+                            A Kathia vai analisar o seu caso e entrar em contato.
                           </p>
                         </div>
                       )}

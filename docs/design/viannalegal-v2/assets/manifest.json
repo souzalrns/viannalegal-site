@@ -1,0 +1,327 @@
+[
+  {
+    "id": "heranca-chave",
+    "alt": "Herança familiar",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/heranca-chave-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24530
+      },
+      {
+        "file": "imagens/heranca-chave-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 62718
+      },
+      {
+        "file": "imagens/heranca-chave-1600.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 119384
+      }
+    ]
+  },
+  {
+    "id": "memoria-familiar",
+    "alt": "Memória e fotografias familiares",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/memoria-familiar-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 34566
+      },
+      {
+        "file": "imagens/memoria-familiar-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 94510
+      },
+      {
+        "file": "imagens/memoria-familiar-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 181570
+      }
+    ]
+  },
+  {
+    "id": "avos-netos",
+    "alt": "Avó e neto consultam álbum",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/avos-netos-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 29420
+      },
+      {
+        "file": "imagens/avos-netos-960.webp",
+        "width": 960,
+        "height": 541,
+        "bytes": 81990
+      },
+      {
+        "file": "imagens/avos-netos-1600.webp",
+        "width": 1600,
+        "height": 901,
+        "bytes": 156812
+      }
+    ]
+  },
+  {
+    "id": "geracoes",
+    "alt": "Encontro familiar",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/geracoes-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 29568
+      },
+      {
+        "file": "imagens/geracoes-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 76374
+      },
+      {
+        "file": "imagens/geracoes-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 146188
+      }
+    ]
+  },
+  {
+    "id": "pesquisa-origens",
+    "alt": "Pesquisa de origens",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/pesquisa-origens-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 27086
+      },
+      {
+        "file": "imagens/pesquisa-origens-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 73116
+      },
+      {
+        "file": "imagens/pesquisa-origens-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 137654
+      }
+    ]
+  },
+  {
+    "id": "arquivo-historico",
+    "alt": "Consulta ilustrativa de manuscrito",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/arquivo-historico-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 22860
+      },
+      {
+        "file": "imagens/arquivo-historico-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 60606
+      },
+      {
+        "file": "imagens/arquivo-historico-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 117792
+      }
+    ]
+  },
+  {
+    "id": "genealogia-digital",
+    "alt": "Pesquisa genealógica digital",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/genealogia-digital-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 31420
+      },
+      {
+        "file": "imagens/genealogia-digital-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 83288
+      },
+      {
+        "file": "imagens/genealogia-digital-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 160066
+      }
+    ]
+  },
+  {
+    "id": "patrimonio-urbano",
+    "alt": "Arquitetura portuguesa ilustrativa",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/patrimonio-urbano-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 45832
+      },
+      {
+        "file": "imagens/patrimonio-urbano-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 156680
+      },
+      {
+        "file": "imagens/patrimonio-urbano-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 344896
+      }
+    ]
+  },
+  {
+    "id": "patrimonio-rural",
+    "alt": "Paisagem portuguesa ilustrativa",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/patrimonio-rural-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 46664
+      },
+      {
+        "file": "imagens/patrimonio-rural-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 159216
+      },
+      {
+        "file": "imagens/patrimonio-rural-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 363242
+      }
+    ]
+  },
+  {
+    "id": "pesquisa-juridica",
+    "alt": "Livros e materiais de pesquisa",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/pesquisa-juridica-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 28088
+      },
+      {
+        "file": "imagens/pesquisa-juridica-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 74516
+      },
+      {
+        "file": "imagens/pesquisa-juridica-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 141368
+      }
+    ]
+  },
+  {
+    "id": "organizacao-processos",
+    "alt": "Organização documental",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/organizacao-processos-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 21378
+      },
+      {
+        "file": "imagens/organizacao-processos-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 50984
+      },
+      {
+        "file": "imagens/organizacao-processos-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 97202
+      }
+    ]
+  },
+  {
+    "id": "materiais-juridicos",
+    "alt": "Materiais de trabalho jurídico",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/materiais-juridicos-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 24704
+      },
+      {
+        "file": "imagens/materiais-juridicos-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 64746
+      },
+      {
+        "file": "imagens/materiais-juridicos-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 123038
+      }
+    ]
+  },
+  {
+    "id": "consulta-ilustrativa",
+    "alt": "Consulta jurídica encenada",
+    "generated": true,
+    "variants": [
+      {
+        "file": "imagens/consulta-ilustrativa-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 18086
+      },
+      {
+        "file": "imagens/consulta-ilustrativa-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 40580
+      },
+      {
+        "file": "imagens/consulta-ilustrativa-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 75294
+      }
+    ]
+  }
+]

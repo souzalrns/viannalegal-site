@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { whatsappUrl } from "@/lib/site-config";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
@@ -15,7 +16,10 @@ export function ContactForm() {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) e.email = "E-mail inválido.";
     if (formData.message.trim().length < 10) e.message = "Escreva uma mensagem com pelo menos 10 caracteres.";
     setErrors(e);
-    return Object.keys(e).length === 0;
+    // Primeiro campo inválido recebe o foco, para quem usa teclado ou leitor de ecrã.
+    const firstInvalid = e.name ? "contact-name" : e.email ? "contact-email" : e.message ? "contact-message" : null;
+    if (firstInvalid) document.getElementById(firstInvalid)?.focus();
+    return firstInvalid === null;
   }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -61,7 +65,7 @@ export function ContactForm() {
   if (formState === "success") {
     return (
       <div className="answer-block" role="status">
-        <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna responde em até 24 horas.
+        <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna entrará em contato.
       </div>
     );
   }
@@ -146,13 +150,13 @@ export function ContactForm() {
       </p>
 
       <button type="submit" disabled={formState === "submitting"}>
-        {formState === "submitting" ? "A enviar…" : "Enviar mensagem"}
+        {formState === "submitting" ? "Enviando…" : "Enviar mensagem"}
       </button>
 
       {formState === "error" && (
         <p role="alert" style={{ color: "#b91c1c", marginTop: "0.75rem" }}>
           Não foi possível enviar agora.{" "}
-          <a href="https://wa.me/351913134260" target="_blank" rel="noopener noreferrer">
+          <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
             Fale por WhatsApp
           </a>{" "}
           em alternativa.

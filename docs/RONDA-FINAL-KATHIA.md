@@ -1,3 +1,5 @@
+> **SUBSTITUÍDO em 26/12/2026.** A lista abaixo está desatualizada. Vale a secção «Ronda final à Kathia: 7 perguntas» no fim de `docs/DUVIDAS.md`.
+
 # Lista curta para a ronda final com a Kathia
 
 Gerada em 09/12/2026 a partir de `docs/DUVIDAS.md` (só dúvidas ABERTAS cujo responsável inclui a Kathia). São perguntas de prática do IRN ou de leitura jurídica que as fontes não resolvem. Detalhe de cada uma na linha do mesmo número em `DUVIDAS.md`.

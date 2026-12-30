@@ -1,5 +1,11 @@
 import { SITE_URL } from "./seo";
+import { SOCIAL_LINKS } from "./site-config";
 import type { FaqItem } from "./content";
+
+/** Referências mínimas, repetidas nas páginas onde o @graph da home não existe. */
+const orgRef = { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "ViannaLegal", url: SITE_URL };
+const personId = `${SITE_URL}/#kathia-vianna`;
+const siteRef = { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: "ViannaLegal", url: SITE_URL };
 
 /** Organization + WebSite — só na home. */
 export function organizationSchema() {
@@ -11,7 +17,7 @@ export function organizationSchema() {
         "@id": `${SITE_URL}/#organization`,
         name: "ViannaLegal",
         url: SITE_URL,
-        logo: `${SITE_URL}/og-image.jpg`,
+        logo: `${SITE_URL}/kv-logo.png`,
         areaServed: ["BR", "PT"],
         knowsLanguage: "pt-BR",
         description:
@@ -34,17 +40,15 @@ export function personSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": personId,
     name: "Kathia Vianna",
     jobTitle: "Advogada",
-    worksFor: { "@type": "Organization", name: "ViannaLegal" },
+    worksFor: orgRef,
     memberOf: { "@type": "Organization", name: "Ordem dos Advogados de Portugal" },
     identifier: "OA n.º 56666p",
-    alumniOf: [
-      { "@type": "CollegeOrUniversity", name: "Universidade de Lisboa" },
-      { "@type": "CollegeOrUniversity", name: "Universidade Portucalense" },
-    ],
     knowsAbout: "Direito da Nacionalidade Portuguesa",
     url: `${SITE_URL}/quem-somos`,
+    sameAs: SOCIAL_LINKS.map((item) => item.href),
   };
 }
 
@@ -91,17 +95,21 @@ export function blogPostingSchema(opts: {
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${SITE_URL}${opts.path}#article`,
     headline: opts.headline,
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}${opts.path}` },
+    image: `${SITE_URL}/og-kathia.jpg`,
     author: {
       "@type": "Person",
+      ...(opts.author === "Kathia Vianna" ? { "@id": personId } : {}),
       name: opts.author,
       jobTitle: "Advogada",
       description: "Advogada inscrita na Ordem dos Advogados de Portugal, cédula n.º 56666p",
-      worksFor: { "@id": `${SITE_URL}/#organization` },
+      worksFor: orgRef,
     },
-    publisher: { "@id": `${SITE_URL}/#organization` },
+    publisher: orgRef,
     datePublished: opts.datePublished,
     dateModified: opts.dateModified,
     inLanguage: "pt-BR",
@@ -124,8 +132,8 @@ export function webPageSchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     inLanguage: "pt-BR",
-    isPartOf: { "@id": `${SITE_URL}/#website` },
-    about: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: siteRef,
+    about: orgRef,
     ...(opts.datePublished ? { datePublished: opts.datePublished } : {}),
     ...(opts.dateModified ? { dateModified: opts.dateModified } : {}),
   };
