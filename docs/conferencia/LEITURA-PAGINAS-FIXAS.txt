@@ -14,3 +14,14 @@ quem-somos 8e97c32
 # nota prazos-e-acompanhamento: tabela = compilação de outubro 2026 (prazos-data.ts). A página externa Cidadania e Visto já mostra +1 mês em alguns campos do Porto (inscrição de maiores 8, netos 37, naturalização 34); sem quadro primário não se altera. Texto da página já diz que atualização posterior não é quadro oficial. LO 1/2026 arts. 7.º/8.º, Regulamento art. 41.º, consulta de estado (fases «Submetido», exceções, gratuita, Linha Registos) conferidos.
 # nota quem-mora-no-brasil: LN arts. 6.º, 15.º, 17.º, Regulamento art. 31.º, Portaria 344/2023 art. 3.º n.os 4-5, reforma da rede consular (17/10/2025), páginas Justiça (netos, filhos, correio) conferidos. NÃO abertos por manutenção/permissão: IRN «Organizar o casamento» e notícia IRN (portal em manutenção 503 a 11-12/12), autenticacao.gov.pt (sem aprovação), DL 51/2021 (não aberto).
 # nota politica-privacidade: Web3Forms, GA4 só após «Aceitar», WhatsApp +351 913 134 260 e botão «Preferências de cookies» conferidos no código. Prazos de conservação (12 meses; 10 anos) são decisão do escritório, não conferidos em norma.
+# 29/12/2026: teste de elegibilidade e as 7 páginas de serviço, lidos na íntegra contra docs/fontes (LN na redação da LO 1/2026, Retificação 17/2026, resumo do DL 234/2026, Modelos 1C e 1D) e os artigos já conferidos do blog. Base 097c585; texto final no commit que acrescenta estas linhas.
+quiz-elegibilidade 29/12/2026
+netos 29/12/2026
+filhos-menores 29/12/2026
+filhos-maiores 29/12/2026
+conjuges 29/12/2026
+residencia 29/12/2026
+bisnetos 29/12/2026
+transcricao-casamento 29/12/2026
+# corrigido: registo criminal pedido a filhos (só a al. d) do art. 1.º remete para as alíneas c) a h)); avô «que adquiriu» nas vias de neto (a lei exige nacionalidade originária); viagens como prova; filho de quem adquiriu depois do nascimento (art. 2.º); filiação na maioridade (art. 14.º); 7 anos também para cidadãos da UE; soma de períodos (art. 15.º, n.º 3); pendentes a 19/05/2026; transcrição prévia e decisão de tribunal português a partir de 01/01/2027; oposição (arts. 9.º e 10.º); procuração sem «reconhecida em cartório».
+# não relido na fonte externa nesta data: Código do Registo Civil, Portal da Justiça e gov.pt (apoiados na conferência já feita nos artigos).
