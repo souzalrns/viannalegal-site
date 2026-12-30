@@ -63,6 +63,7 @@ Cinco sinais diferentes, que nunca se somam:
 | Processo aceite | | Total dado pela Kathia | Só o total |
 
 - **Visitas por canal:** ligações com origem (`utm_source`, `utm_campaign=piloto-2027`), também só com cookies aceites.
+- **Consentimento:** é lido de novo em cada sinal. Retirá-lo vale logo, também noutro separador já aberto. Nesse separador, o Google Analytics fica desligado.
 - **Cobertura:** cada relatório diz que parte das visitas foi medida. Sem o total de visitas, escreve-se «desconhecida». Falta escolher de onde vem esse total no site real.
 - **Origem no WhatsApp:** o texto já escrito diz «Vim pelo Instagram» (ou outro canal). A pessoa pode apagá-lo.
 - **Pesquisa no Google:** Search Console, por página.
@@ -85,9 +86,9 @@ Em [`ensaio/`](ensaio). Vai do tema aprovado à [prévia pronta para revisão](e
 | 2. Texto, arte e pacote | Arte feita com o `gerar.py` do piloto | |
 | 3. Crítica e conformidade | Regras fixas | Uma promessa de resultado bloqueia, mesmo com aprovação |
 | 4. Aprovação do conteúdo | Aprovador de teste, não a Kathia | Sem aprovação, ou recusado, não passa |
-| 5. Publicação | Só simulada: 2 publicações, 0 enviadas | Mudar o texto ou a arte depois de aprovar bloqueia |
+| 5. Publicação | Agendamento simulado: 2. Publicações reais: 0 | Mudar o texto ou a arte depois de aprovar bloqueia, no próprio comando de envio da rede |
 | 6. Medição | [Números inventados](ensaio/resultado/MEDICAO.md) | Recusa campos não previstos, como e-mail |
 
 **O que o ensaio não prova:** a qualidade dos textos feitos por IA (aqui o trabalho dos agentes é simulado por regras fixas e a base de conhecimento é falsa), a ligação às contas das redes e o envio real.
 
-**Para repetir:** instalar `runner/requirements.txt` do `network-agents-setup`, `playwright` e `pytest`, correr `npm ci` em `next-app`, e depois `python3 ensaio.py` e `python3 -m pytest test_ensaio.py` na pasta `ensaio`.
+**Para repetir:** instalar `runner/requirements.txt` do `network-agents-setup`, `playwright` e `pytest`, correr `npm ci` em `next-app`, e depois `python3 ensaio.py` e `python3 -m pytest test_ensaio.py` na pasta `ensaio`. O `network-agents-setup` tem de incluir o [PR #402](https://github.com/souzalrns/network-agents-setup/pull/402) (testado no commit `17c02c1`). O consentimento testa-se com `test_consentimento.py`; as instruções estão no início do ficheiro.

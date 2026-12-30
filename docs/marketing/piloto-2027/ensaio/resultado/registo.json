@@ -1,7 +1,8 @@
 {
   "ficticio": true,
   "autoriza_publicar": false,
-  "enviado": 0,
+  "agendamentos_simulados": 2,
+  "publicacoes_reais": 0,
   "etapas": [
     {
       "etapa": "tema",

@@ -2,7 +2,7 @@
 
 **Tema fictício. Não publicar.** Aprovado só por: APROVADOR DE TESTE (script). Não é a Dra. Kathia.
 
-## Onde e quando (simulado)
+## Onde e quando (agendamento simulado; 0 publicações reais)
 - Instagram: 2027-01-12 18:00:00 (Europe/Lisbon)
 - Facebook: 2027-01-12 18:00:00 (Europe/Lisbon)
 

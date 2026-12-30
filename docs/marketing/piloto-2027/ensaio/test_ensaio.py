@@ -6,7 +6,7 @@ import pytest
 import ensaio
 import medicao
 from plan_runner.graph import PlanError
-from plan_runner.postiz import PostizError
+from plan_runner.postiz import Client, PostizError, dispatch
 
 
 @pytest.fixture
@@ -60,12 +60,47 @@ def test_aprovado_so_simula(aprovado):
     assert (r["modo"], r["contagens"]) == ("simulacao", {"simulado": 2})
 
 
-@pytest.mark.parametrize("ficheiro, motivo", [("artifacts/03-publicacao.json", "alterado depois"), ("artifacts/ensaio-pasta-da-familia-2.jpg", "arte mudou")])
+@pytest.mark.parametrize("ficheiro, motivo", [("artifacts/03-publicacao.json", "alterado depois"), ("artifacts/ensaio-pasta-da-familia-2.jpg", "alterada depois da aprovação")])
 def test_mudar_texto_ou_arte_depois_de_aprovar_bloqueia(aprovado, ficheiro, motivo):
     f = aprovado / ficheiro
     f.write_bytes(f.read_bytes() + b" ")
     with pytest.raises(PostizError, match=motivo):
         ensaio.publicar_simulado(aprovado)
+
+
+class CanalFalso:
+    """Faz de Postiz: guarda os pedidos. Nada sai do computador."""
+    def __init__(self):
+        self.imagens, self.posts = [], []
+
+    def __call__(self, metodo, url, *, headers, json_body=None, file=None, timeout=30.0):
+        if url.endswith("/integrations"):
+            return 200, [{"id": r, "identifier": r, "disabled": False} for r in ("instagram", "facebook")]
+        if url.endswith("/upload"):
+            self.imagens.append(file[1])
+            return 200, {"id": "x", "path": "https://canal.invalid/x"}
+        self.posts.append(json_body)
+        return 200, [{"postId": "falso"}]
+
+
+def agendar_em_canal_falso(run, canal):
+    return dispatch(run, send=True, schedule=True, client=Client("https://canal.invalid", "falsa", send=canal), now=ensaio.AGORA)
+
+
+def test_canal_falso_recebe_exatamente_a_arte_aprovada(aprovado):
+    arte = [f.read_bytes() for f in sorted(aprovado.glob("artifacts/*.jpg"))]
+    canal = CanalFalso()
+    assert agendar_em_canal_falso(aprovado, canal)["contagens"] == {"enviado": 2}
+    assert canal.imagens == arte * 2 and [p["type"] for p in canal.posts] == ["schedule"] * 2
+
+
+def test_arte_trocada_nao_chega_ao_canal_falso(aprovado):
+    f = aprovado / "artifacts/ensaio-pasta-da-familia-2.jpg"
+    f.write_bytes(f.read_bytes() + b" ")
+    canal = CanalFalso()
+    with pytest.raises(PostizError, match="alterada depois da aprovação"):
+        agendar_em_canal_falso(aprovado, canal)
+    assert canal.imagens == canal.posts == []
 
 
 @pytest.mark.parametrize("onde", ["legenda", "cartao", "alt"])

@@ -2,6 +2,9 @@
 
 Uso: python3 ensaio.py            (o network-agents-setup ao lado deste repositório, ou em REDE=<caminho>)
 
+Precisa do network-agents-setup com a conferência da arte (commit 17c02c1, PR «M-006: o publicador só envia
+a arte que foi aprovada»). Com uma versão anterior, os testes da arte falham.
+
 Usa o motor e o comando de publicação que já existem na rede. O trabalho dos agentes é feito aqui por
 regras fixas (sem IA), a base de conhecimento é falsa e o envio está sempre em simulação.
 """
@@ -99,12 +102,7 @@ def decidir(run, tema, decisao):
 
 
 def publicar_simulado(run):
-    """Etapa de publicação: confere aprovação, texto e arte. Nunca envia (`send` fica desligado)."""
-    prova = postiz.evidence(run)
-    for p in json.loads((run / prova["package"]).read_text())["posts"]:
-        for f, h in zip(p["ficheiros"], p["arte_sha256"], strict=True):
-            if hashlib.sha256((run / f).read_bytes()).hexdigest() != h:
-                raise postiz.PostizError(f"a arte mudou depois da aprovação: {f}")
+    """Etapa de publicação. Quem confere aprovação, texto e arte é o comando da rede. Nunca envia (`send` fica desligado)."""
     return postiz.dispatch(run, now=AGORA)
 
 
@@ -134,13 +132,13 @@ def main():
     finally:
         if run:
             shutil.rmtree(run, ignore_errors=True)
-    guarda = {"ficticio": True, "autoriza_publicar": False, "enviado": 0, "etapas": registo}
+    guarda = {"ficticio": True, "autoriza_publicar": False, "agendamentos_simulados": registo[-1]["publicacao"].get("simulado", 0), "publicacoes_reais": 0, "etapas": registo}
     (saida / "registo.json").write_text(json.dumps(guarda, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (saida / "MEDICAO.md").write_text(medicao.relatorio(ler("medicao-ficticia.json")), encoding="utf-8")
     imagens = "\n".join(f"![{a}]({tema['id']}-{i}.jpg)\n" for i, a in enumerate(tema["alt"], 1))
     datas = "\n".join(f"- {p['rede'].capitalize()}: {p['quando'].replace('T', ' ')} ({p['fuso']})" for p in tema["publicacoes"])
     (saida / "PREVIA.md").write_text(
-        f"# Prévia do ensaio · {tema['tema']}\n\n**Tema fictício. Não publicar.** Aprovado só por: {APROVADOR}.\n\n## Onde e quando (simulado)\n{datas}\n\n"
+        f"# Prévia do ensaio · {tema['tema']}\n\n**Tema fictício. Não publicar.** Aprovado só por: {APROVADOR}.\n\n## Onde e quando (agendamento simulado; 0 publicações reais)\n{datas}\n\n"
         f"## Legenda\n> " + tema["legenda"].replace("\n", "\n> ") + f"\n>\n> {' '.join(tema['hashtags'])}\n\n## Arte\n{imagens}", encoding="utf-8")
     print(json.dumps(guarda, indent=2, ensure_ascii=False))
 

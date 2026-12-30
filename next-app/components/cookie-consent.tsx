@@ -1,24 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { acertarAnalytics, escolhaVigente, GA_ID, guardarEscolha, type Escolha } from "@/lib/consentimento";
 import { medir } from "@/lib/medir";
 
-const GA_ID = "G-HLQ0ZPK4BP";
-const KEY = "vl-cookie-consent";
 const OPEN_EVENT = "vl-open-cookie-prefs";
 
-type Choice = "granted" | "denied";
-
-function readChoice(): Choice | null {
-  try {
-    const v = localStorage.getItem(KEY);
-    return v === "granted" || v === "denied" ? v : null;
-  } catch {
-    return null;
-  }
-}
-
 function loadAnalytics() {
+  acertarAnalytics();
   if (document.getElementById("ga4-loader")) return;
   const w = window as unknown as { dataLayer: unknown[]; gtag?: (...a: unknown[]) => void };
   w.dataLayer = w.dataLayer || [];
@@ -41,14 +30,19 @@ export function CookieConsent() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const c = readChoice();
+    const c = escolhaVigente();
     if (c === "granted") loadAnalytics();
     const frame = c === null ? requestAnimationFrame(() => setOpen(true)) : null;
     const reopen = () => setOpen(true);
     window.addEventListener(OPEN_EVENT, reopen);
+    // Escolha mudada noutro separador, ou página reposta pelo botão «voltar».
+    window.addEventListener("storage", acertarAnalytics);
+    window.addEventListener("pageshow", acertarAnalytics);
     return () => {
       if (frame !== null) cancelAnimationFrame(frame);
       window.removeEventListener(OPEN_EVENT, reopen);
+      window.removeEventListener("storage", acertarAnalytics);
+      window.removeEventListener("pageshow", acertarAnalytics);
     };
   }, []);
 
@@ -61,14 +55,12 @@ export function CookieConsent() {
     return () => document.removeEventListener("click", clique);
   }, []);
 
-  function choose(c: Choice) {
-    try {
-      localStorage.setItem(KEY, c);
-    } catch {
-      /* sem armazenamento: a escolha vale só nesta página */
-    }
+  function choose(c: Escolha) {
+    const ficou = guardarEscolha(c);
+    acertarAnalytics();
     if (c === "granted") loadAnalytics();
-    else if (document.getElementById("ga4-loader")) window.location.reload();
+    // Sem armazenamento não se recarrega: a recusa só existe nesta página e perdia-se.
+    else if (ficou && document.getElementById("ga4-loader")) window.location.reload();
     setOpen(false);
   }
 
