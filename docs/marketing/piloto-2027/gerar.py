@@ -15,7 +15,7 @@ body.capa{background:#0f2d23;color:#f4efe5}h1{font:600 88px/1.1 Titulo}h2{font:6
 .item{display:grid;grid-template-columns:64px 1fr;gap:26px;padding:24px 0;border-top:2px solid #ddd6c9;font-size:38px;line-height:1.35}.item i{font:600 44px/1 Titulo;color:#795e2d;font-style:normal}strong{color:#1d493b}"""
 item = lambda xs: "<div style='margin-top:40px'>" + "".join(f"<div class=item><i>{n}</i><span>{t}</span></div>" for n, t in enumerate(xs, 1)) + "</div>"
 linhas = lambda xs: "<div style='margin-top:44px'>" + "".join(f"<div class=linha><b>{a}</b><span>{b}</span></div>" for a, b in xs) + "</div>"
-FONTES_LEGAIS = {"p4-recusa-no-inicio": "Fonte: Decreto-Lei n.º 234/2026", "p3-quem-pode-pedir-online": "Fontes: Portal da Justiça e DL n.º 234/2026"}
+FONTES_LEGAIS = {"": "Fontes: Lei Orgânica n.º 1/2026 e DL n.º 234/2026", "p4-recusa-no-inicio": "Fonte: Decreto-Lei n.º 234/2026", "p3-quem-pode-pedir-online": "Fontes: Portal da Justiça e DL n.º 234/2026"}
 PECAS = {
  "c1-duas-datas": ("Regras de transição", [
   ("capa", "<h1>Nacionalidade portuguesa em 2027</h1><p>Já fez o pedido? Veja qual data importa.</p>"),
@@ -36,11 +36,19 @@ PECAS = {
  "p4-recusa-no-inicio": ("Antes de entregar", [
   ("", "<h2>O que pode travar o pedido logo no início</h2>" + item(["Formulário incompleto ou sem assinatura", "Documento de identificação vencido ou em falta", "Certidão em falta ou sem valor de prova", "Falta da prova de poderes de quem representa"]) + "<p style='font-size:32px'>Quem recebe a notificação tem 20 dias para responder.</p>")]),
 }
-with sync_playwright() as p:
-    g = p.chromium.launch().new_page(viewport={"width": 1080, "height": 1350})
-    for nome, (tema, cartoes) in PECAS.items():
-        for i, (classe, html) in enumerate(cartoes, 1):
-            n = f"{i} / {len(cartoes)}" if len(cartoes) > 1 else "viannalegal.com.br"
-            g.set_content(f"<style>{CSS}</style><body class='{classe}'><div class=sobre>{tema}</div><div class=meio>{html}</div><div class=pe><span>{FONTES_LEGAIS.get(nome, "Fontes: Lei Orgânica n.º 1/2026 e DL n.º 234/2026")}<br>Informação geral. Não substitui consulta.</span><span>{n}</span><img src='{LOGO if classe else LOGO2}'></div></body>")
-            g.evaluate("document.fonts.ready"); assert g.evaluate("document.body.scrollHeight<=1350 && document.body.scrollWidth<=1080"), (nome, i)
-            g.screenshot(path=str(AQUI / "visuais" / f"{nome}-{i}.jpg"), type="jpeg", quality=88)
+def gerar(pecas, destino, rodapes, aviso="Informação geral. Não substitui consulta."):
+    """Desenha as peças em `destino`. `rodapes` diz a fonte de cada peça (a chave "" serve as restantes)."""
+    feitos = []
+    with sync_playwright() as p:
+        g = p.chromium.launch().new_page(viewport={"width": 1080, "height": 1350})
+        for nome, (tema, cartoes) in pecas.items():
+            for i, (classe, html) in enumerate(cartoes, 1):
+                n = f"{i} / {len(cartoes)}" if len(cartoes) > 1 else "viannalegal.com.br"
+                g.set_content(f"<style>{CSS}</style><body class='{classe}'><div class=sobre>{tema}</div><div class=meio>{html}</div><div class=pe><span>{rodapes.get(nome, rodapes[''])}<br>{aviso}</span><span>{n}</span><img src='{LOGO if classe else LOGO2}'></div></body>")
+                g.evaluate("document.fonts.ready"); assert g.evaluate("document.body.scrollHeight<=1350 && document.body.scrollWidth<=1080"), (nome, i)
+                feitos.append(pathlib.Path(destino) / f"{nome}-{i}.jpg"); g.screenshot(path=str(feitos[-1]), type="jpeg", quality=88)
+    return feitos
+
+
+if __name__ == "__main__":
+    gerar(PECAS, AQUI / "visuais", FONTES_LEGAIS)

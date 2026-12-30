@@ -1,0 +1,8 @@
+{
+  "ficticio": true,
+  "periodo": "semana inventada",
+  "canais": {
+    "instagram": {"visitas_totais": 200, "visitas_medidas": 80, "whatsapp_clique": 9, "formulario_enviado": 2, "quiz_enviado": 3, "contactos_recebidos": 6, "consultas_marcadas": 2, "processos_aceites": 1},
+    "facebook": {"visitas_totais": null, "visitas_medidas": 30, "whatsapp_clique": 4, "formulario_enviado": 1, "quiz_enviado": 0, "contactos_recebidos": 2, "consultas_marcadas": 0, "processos_aceites": 0}
+  }
+}

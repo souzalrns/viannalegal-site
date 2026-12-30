@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { medirContacto } from "@/lib/medir";
+import { medir } from "@/lib/medir";
 
 const GA_ID = "G-HLQ0ZPK4BP";
 const KEY = "vl-cookie-consent";
@@ -55,7 +55,7 @@ export function CookieConsent() {
   useEffect(() => {
     // Um só ouvinte cobre todas as ligações de WhatsApp do site.
     const clique = (e: MouseEvent) => {
-      if ((e.target as Element | null)?.closest?.('a[href*="wa.me/"]')) medirContacto("whatsapp");
+      if ((e.target as Element | null)?.closest?.('a[href*="wa.me/"]')) medir("whatsapp_clique");
     };
     document.addEventListener("click", clique);
     return () => document.removeEventListener("click", clique);

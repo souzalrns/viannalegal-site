@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./icons";
 import { NODES } from "@/content/quiz-nodes-data";
-import { medirContacto } from "@/lib/medir";
+import { medir } from "@/lib/medir";
 import { whatsappUrl } from "@/lib/site-config";
 
 // Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
@@ -97,7 +97,7 @@ export function QuizApp() {
       });
       const data = await res.json();
       if (!data.success) throw new Error(data.message || "Falha no envio");
-      medirContacto("quiz");
+      medir("quiz_enviado");
       setSent(true);
     } catch {
       // Nunca mostrar "recebemos" quando o envio falhou: o contato perdia-se sem

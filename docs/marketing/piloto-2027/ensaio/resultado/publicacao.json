@@ -1,0 +1,64 @@
+{
+  "ficticio": true,
+  "posts": [
+    {
+      "rede": "instagram",
+      "quando": "2027-01-12T18:00:00",
+      "fuso": "Europe/Lisbon",
+      "legenda": "Papéis da família espalhados pela casa? Comece por uma pasta só.\n\nSepare por geração, fotografe cada documento e anote o que ainda falta procurar.\n\nConteúdo informativo. Não substitui a análise do caso.",
+      "ficheiros": [
+        "artifacts/ensaio-pasta-da-familia-1.jpg",
+        "artifacts/ensaio-pasta-da-familia-2.jpg",
+        "artifacts/ensaio-pasta-da-familia-3.jpg"
+      ],
+      "alt": [
+        "Capa: uma pasta para a história da sua família.",
+        "Lista com três cuidados: separar por geração, fotografar e anotar o que falta.",
+        "Cartão final: comece pela lista de nomes, datas e lugares."
+      ],
+      "hashtags": [
+        "#HistoriaDaFamilia"
+      ],
+      "identificacoes": [
+        "ENSAIO: não publicar"
+      ],
+      "ligacao": "https://viannalegal.com.br/documentos?utm_source=instagram&utm_medium=social&utm_campaign=ensaio-ficticio",
+      "aprovado": false,
+      "arte_sha256": [
+        "1f936992805da003ccf89f75cac35a165815c5e5b0e85bc9da6311387ce8a152",
+        "a48dbc8c27c7fd357f57e7e3f24b5cbf117ed28b10113d0c29705c711788a93c",
+        "3f1804a2c8f3554bbcbcb0ba05b3fa85a2d809ea33698d3b8645268419d5e172"
+      ]
+    },
+    {
+      "rede": "facebook",
+      "quando": "2027-01-12T18:00:00",
+      "fuso": "Europe/Lisbon",
+      "legenda": "Papéis da família espalhados pela casa? Comece por uma pasta só.\n\nSepare por geração, fotografe cada documento e anote o que ainda falta procurar.\n\nConteúdo informativo. Não substitui a análise do caso.",
+      "ficheiros": [
+        "artifacts/ensaio-pasta-da-familia-1.jpg",
+        "artifacts/ensaio-pasta-da-familia-2.jpg",
+        "artifacts/ensaio-pasta-da-familia-3.jpg"
+      ],
+      "alt": [
+        "Capa: uma pasta para a história da sua família.",
+        "Lista com três cuidados: separar por geração, fotografar e anotar o que falta.",
+        "Cartão final: comece pela lista de nomes, datas e lugares."
+      ],
+      "hashtags": [
+        "#HistoriaDaFamilia"
+      ],
+      "identificacoes": [
+        "ENSAIO: não publicar"
+      ],
+      "ligacao": "https://viannalegal.com.br/documentos?utm_source=facebook&utm_medium=social&utm_campaign=ensaio-ficticio",
+      "aprovado": false,
+      "arte_sha256": [
+        "1f936992805da003ccf89f75cac35a165815c5e5b0e85bc9da6311387ce8a152",
+        "a48dbc8c27c7fd357f57e7e3f24b5cbf117ed28b10113d0c29705c711788a93c",
+        "3f1804a2c8f3554bbcbcb0ba05b3fa85a2d809ea33698d3b8645268419d5e172"
+      ]
+    }
+  ],
+  "fora": []
+}

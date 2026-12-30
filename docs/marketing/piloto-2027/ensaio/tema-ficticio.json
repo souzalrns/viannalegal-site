@@ -1,0 +1,20 @@
+{
+  "ficticio": true,
+  "id": "ensaio-pasta-da-familia",
+  "tema": "Como organizar a pasta de documentos da família",
+  "porque": "Tema inventado para o ensaio. Só fala de arrumação: não afirma nenhuma regra legal.",
+  "pagina": "/documentos",
+  "etiqueta": "ENSAIO · tema fictício",
+  "cartoes": [
+    {"capa": true, "titulo": "Uma pasta para a história da sua família", "texto": ["Três cuidados simples para não se perder entre papéis."]},
+    {"titulo": "Três cuidados", "itens": ["Separe os papéis por geração: avós, pais e você", "Fotografe cada documento e dê um nome claro ao arquivo", "Anote em uma lista o que já tem e o que falta procurar"]},
+    {"capa": true, "titulo": "Comece pela lista", "texto": ["Uma folha com nomes, datas e lugares já ajuda a conversar com a família."]}
+  ],
+  "legenda": "Papéis da família espalhados pela casa? Comece por uma pasta só.\n\nSepare por geração, fotografe cada documento e anote o que ainda falta procurar.\n\nConteúdo informativo. Não substitui a análise do caso.",
+  "alt": ["Capa: uma pasta para a história da sua família.", "Lista com três cuidados: separar por geração, fotografar e anotar o que falta.", "Cartão final: comece pela lista de nomes, datas e lugares."],
+  "hashtags": ["#HistoriaDaFamilia"],
+  "publicacoes": [
+    {"rede": "instagram", "quando": "2027-01-12T18:00:00", "fuso": "Europe/Lisbon"},
+    {"rede": "facebook", "quando": "2027-01-12T18:00:00", "fuso": "Europe/Lisbon"}
+  ]
+}

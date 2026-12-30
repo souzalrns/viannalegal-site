@@ -52,16 +52,42 @@ São duas publicações por semana no máximo. Se as portarias saírem, o tema 5
 - **Sem** anúncios pagos, mensagens a desconhecidos, publicações em grupos a oferecer serviços ou contacto com clientes atuais. São regras deste piloto; a Kathia valida o enquadramento na Ordem.
 
 ## Como se mede
-| Sinal | Como | Limite |
-|---|---|---|
-| Visitas por canal | Ligações com origem (`utm_source`, `utm_campaign=piloto-2027`) | Só conta quem aceita os cookies |
-| Contactos pelo site | Evento `contacto` (WhatsApp, formulário, quiz) | Idem. Não envia nomes, contactos nem respostas |
-| Origem no WhatsApp | O texto já escrito diz «Vim pelo Instagram» (ou outro canal) | A pessoa pode apagar o texto |
-| Pesquisa no Google | Search Console, por página | Sem dados pessoais |
+Cinco sinais diferentes, que nunca se somam:
 
-Resultado que interessa: **contactos → consultas marcadas → processos aceites**, por canal. Os dois últimos números vêm da Kathia, só como totais.
+| Sinal | O que é | Como | Limite |
+|---|---|---|---|
+| Clique no WhatsApp | **Intenção**: abriu a conversa, pode não ter escrito | Evento `whatsapp_clique` | Só conta quem aceita os cookies |
+| Formulário ou teste enviado | O envio foi aceite pelo serviço | Eventos `formulario_enviado` e `quiz_enviado` | Idem. Não envia nomes, contactos nem respostas |
+| Contacto recebido | Chegou mesmo ao escritório | Total dado pela Kathia | Só o total |
+| Consulta marcada | | Total dado pela Kathia | Só o total |
+| Processo aceite | | Total dado pela Kathia | Só o total |
+
+- **Visitas por canal:** ligações com origem (`utm_source`, `utm_campaign=piloto-2027`), também só com cookies aceites.
+- **Cobertura:** cada relatório diz que parte das visitas foi medida. Sem o total de visitas, escreve-se «desconhecida». Falta escolher de onde vem esse total no site real.
+- **Origem no WhatsApp:** o texto já escrito diz «Vim pelo Instagram» (ou outro canal). A pessoa pode apagá-lo.
+- **Pesquisa no Google:** Search Console, por página.
+
+Resultado que interessa: **contactos recebidos → consultas marcadas → processos aceites**, por canal.
 
 **Ainda não há valor de partida.** Mede-se na primeira semana depois do corte. Não há previsão de contactos nem de receita, porque não existem dados que a sustentem.
 
-## Quando automatizar
-Só depois das 4 semanas, com pelo menos um canal a trazer contactos comprovados. Mesmo assim, cada peça continua a precisar da aprovação da Kathia.
+## Automatização: construir e simular já, medir antes de aumentar
+- **Já:** preparar, rever e simular. Não se espera pelas 4 semanas.
+- **Publicar:** só com os pontos de «O que falta para começar» fechados e cada peça aprovada pela Kathia.
+- **Aumentar o volume:** só depois de haver números reais de contactos recebidos.
+
+### Ensaio com tema fictício
+Em [`ensaio/`](ensaio). Vai do tema aprovado à [prévia pronta para revisão](ensaio/resultado/PREVIA.md), com o motor, os agentes e o comando de publicação que já existem no `network-agents-setup`.
+
+| Etapa | No ensaio | Bloqueio provado |
+|---|---|---|
+| 1. Tema | Tema inventado, sem regras legais | Sem aprovação do tema não há texto nem arte |
+| 2. Texto, arte e pacote | Arte feita com o `gerar.py` do piloto | |
+| 3. Crítica e conformidade | Regras fixas | Uma promessa de resultado bloqueia, mesmo com aprovação |
+| 4. Aprovação do conteúdo | Aprovador de teste, não a Kathia | Sem aprovação, ou recusado, não passa |
+| 5. Publicação | Só simulada: 2 publicações, 0 enviadas | Mudar o texto ou a arte depois de aprovar bloqueia |
+| 6. Medição | [Números inventados](ensaio/resultado/MEDICAO.md) | Recusa campos não previstos, como e-mail |
+
+**O que o ensaio não prova:** a qualidade dos textos feitos por IA (aqui o trabalho dos agentes é simulado por regras fixas e a base de conhecimento é falsa), a ligação às contas das redes e o envio real.
+
+**Para repetir:** instalar `runner/requirements.txt` do `network-agents-setup`, `playwright` e `pytest`, correr `npm ci` em `next-app`, e depois `python3 ensaio.py` e `python3 -m pytest test_ensaio.py` na pasta `ensaio`.
