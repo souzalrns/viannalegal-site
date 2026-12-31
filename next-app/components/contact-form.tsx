@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { mostrarConfirmacao } from "@/lib/mostrar-confirmacao";
 import { whatsappUrl } from "@/lib/site-config";
 
 type FormState = "idle" | "submitting" | "success" | "error";
@@ -64,7 +65,7 @@ export function ContactForm() {
 
   if (formState === "success") {
     return (
-      <div className="answer-block" role="status">
+      <div className="answer-block" role="status" tabIndex={-1} ref={mostrarConfirmacao}>
         <strong>Mensagem enviada com sucesso.</strong> A Kathia Vianna entrará em contato.
       </div>
     );
