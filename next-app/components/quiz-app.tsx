@@ -6,15 +6,6 @@ import { NODES } from "@/content/quiz-nodes-data";
 import { medir } from "@/lib/medir";
 import { whatsappUrl } from "@/lib/site-config";
 
-// Artigos disponíveis para os resultados que já foram conciliados com a biblioteca.
-const AVAILABLE_BLOG_SLUGS = new Set<string>([
-  "como-tirar-cidadania-portuguesa",
-  "cidadania-portuguesa-por-casamento-ou-uniao-de-facto",
-  "documentos-nacionalidade-portuguesa-por-casamento",
-  "como-contar-tres-anos-casamento-nacionalidade-portuguesa",
-  "reconhecimento-judicial-uniao-de-facto-nacionalidade",
-]);
-
 const colorMap: Record<string, string> = {
   green: "#047857",
   yellow: "#b45309",
@@ -23,12 +14,40 @@ const colorMap: Record<string, string> = {
 };
 
 // Atalhos de leitura após o resultado. Não participam na árvore de decisão.
+const VIA: Record<string, [string, string]> = {
+  menores: ["filhos-menores", "Cidadania para Filhos Menores"],
+  maiores: ["filhos-maiores", "Cidadania para Filhos Maiores"],
+  netos: ["netos", "Cidadania para Netos"],
+  bisnetos: ["bisnetos", "Cidadania para Bisnetos"],
+  conjuges: ["conjuges", "Cidadania por Casamento"],
+  residencia: ["residencia", "Nacionalidade por Residência"],
+};
 const readingLinks: Record<string, [string, string]> = {
-  result_filho_menor: ["filhos-menores", "Cidadania para Filhos Menores"],
-  result_filho_maior: ["filhos-maiores", "Cidadania para Filhos Maiores"],
-  result_neto_forte: ["netos", "Cidadania para Netos"],
-  result_conjuge_ok: ["conjuges", "Cidadania por Casamento"],
-  result_residencia_ok: ["residencia", "Nacionalidade por Residência"],
+  result_filho_menor: VIA.menores,
+  result_filho_aquisicao_menor: VIA.menores,
+  result_filho_maior: VIA.maiores,
+  result_neto_via_pai: VIA.maiores,
+  result_neto_forte: VIA.netos,
+  result_neto_fraco: VIA.netos,
+  result_neto_pesquisa: VIA.netos,
+  result_bisneto_avo_vivo: VIA.maiores,
+  result_bisneto_pai_vivo: VIA.netos,
+  result_bisneto_naturalizacao: VIA.bisnetos,
+  result_bisneto_art6: VIA.bisnetos,
+  result_bisneto_aguardar: VIA.bisnetos,
+  result_bisneto_sem_saida: VIA.bisnetos,
+  result_bisneto_planear: VIA.bisnetos,
+  result_trisavo_bisavo_vivo: VIA.maiores,
+  result_trisavo_avo_vivo: VIA.netos,
+  result_trisavo_pai_residente: VIA.bisnetos,
+  result_conjuge_ok: VIA.conjuges,
+  result_conjuge_cedo: VIA.conjuges,
+  result_conjuge_1981: VIA.conjuges,
+  result_ex_conjuge_pendente: VIA.conjuges,
+  result_ex_conjuge_sem_via: VIA.conjuges,
+  result_residencia_ok: VIA.residencia,
+  result_residencia_quase: VIA.residencia,
+  result_residencia_cedo: VIA.residencia,
 };
 
 export function QuizApp() {
@@ -157,7 +176,7 @@ export function QuizApp() {
                     {opt.tag}
                   </span>
                 </div>
-                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", fontSize: "0.85rem" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", fontSize: "0.9rem" }}>
                   <div>
                     <p style={{ fontWeight: 600, color: "#047857", margin: "0 0 0.4rem" }}>Vantagens</p>
                     <ul style={{ margin: 0, paddingLeft: "1rem" }}>
@@ -185,7 +204,7 @@ export function QuizApp() {
         (() => {
           const r = currentNode;
           const service = readingLinks[currentKey];
-          const validRelated = (r.relatedArticles ?? []).filter((a) => AVAILABLE_BLOG_SLUGS.has(a.slug));
+          const validRelated = r.relatedArticles ?? [];
           return (
             <div>
               <div style={{ border: `2px solid ${colorMap[r.type]}`, borderRadius: "1rem", padding: "1.5rem" }}>

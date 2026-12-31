@@ -1,4 +1,5 @@
 import { SITE_URL } from "./seo";
+import { SOCIAL_LINKS } from "./site-config";
 import type { FaqItem } from "./content";
 
 /** Referências mínimas, repetidas nas páginas onde o @graph da home não existe. */
@@ -47,6 +48,7 @@ export function personSchema() {
     identifier: "OA n.º 56666p",
     knowsAbout: "Direito da Nacionalidade Portuguesa",
     url: `${SITE_URL}/quem-somos`,
+    sameAs: SOCIAL_LINKS.map((item) => item.href),
   };
 }
 

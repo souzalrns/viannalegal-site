@@ -60,7 +60,7 @@ export const PRAZOS_IRN: PrazoIRN[] = [
     prazoMax: 0,
     taxa: '€175',
     complexidade: 'alta',
-    nota: 'Regulamentação pendente até agosto de 2026. Exige 5 anos residência em Portugal.',
+    nota: 'Regulamentada pelo Decreto-Lei n.º 234/2026 (em vigor a 1 de janeiro de 2027). Exige 5 anos residência em Portugal.',
   },
   {
     via: 'Casamento / União de facto',
