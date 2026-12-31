@@ -20,19 +20,19 @@ PECAS = {
  "c1-duas-datas": ("Regras de transição", [
   ("capa", "<h1>Nacionalidade portuguesa em 2027</h1><p>Já fez o pedido? Veja qual data importa.</p>"),
   ("", "<h2>Dois irmãos. O mesmo avô português. Regras diferentes?</h2><p>Um já tinha feito o pedido quando a lei mudou. O outro só pediu depois. Os requisitos podem ser diferentes.</p>"),
-  ("", "<h2>Duas datas, duas mudanças</h2>" + linhas([("19/05/2026", "A nova lei entrou em vigor."), ("01/01/2027", "Entram em vigor as alterações ao Regulamento da Nacionalidade.")])),
+  ("", "<h2>Duas datas, duas mudanças</h2>" + linhas([("19/05/2026", "A nova lei entrou em vigor."), ("01/01/2027", "Entraram em vigor as alterações ao Regulamento da Nacionalidade.")])),
   ("", "<h2>Fez o pedido antes de 19/05/2026?</h2><p>Se ele ainda aguardava decisão nessa data, em regra <strong>continua valendo o regulamento antigo</strong>. A data da decisão não muda isso.</p>"),
   ("", "<h2>Fez o pedido depois?</h2><p>Faltar regulamentação das provas não é, por si só, motivo para recusar o pedido logo no início. O processo aguarda. <strong>O requisito continua valendo.</strong></p>"),
   ("capa", "<h2>Antes de comparar com o pedido de um parente, confira:</h2><p>a data em que o seu pedido foi apresentado e a via de nacionalidade usada.</p><p>Há exceções previstas na lei.</p>")]),
  "c2-neto-em-2027": ("Netos de portugueses", [
-  ("capa", "<h1>Neto de português: o que muda em 2027</h1><p>O direito continua. O que muda é o que é preciso comprovar.</p>"),
+  ("capa", "<h1>Neto de português: o que mudou em 2027</h1><p>O direito continua. O que mudou é o que é preciso comprovar.</p>"),
   ("", "<h2>O que continua igual</h2>" + item(["Não é preciso morar em Portugal", "Não é preciso comprovar renda", "As certidões que ligam as gerações continuam a ser a base do pedido"])),
-  ("", "<h2>O que passa a ser pedido</h2>" + item(["Prova de cultura, história e símbolos nacionais", "Prova de direitos, deveres e organização política", "Declaração solene, lida em voz alta", "Coleta de dados biométricos"])),
+  ("", "<h2>O que passou a ser pedido</h2>" + item(["Prova de cultura, história e símbolos nacionais", "Prova de direitos, deveres e organização política", "Declaração solene, lida em voz alta", "Coleta de dados biométricos"])),
   ("", "<h2>Brasileiro faz prova de português?</h2><p>Em regra, não. O conhecimento da língua é presumido. <strong>As outras duas provas não estão dispensadas.</strong></p>"),
-  ("", "<h2>As provas já têm data?</h2><p>Ainda não. O formato e o valor dependem de portarias que não localizamos publicadas até 28/12/2026.</p><p>Desconfie de quem já anuncia preço, nota mínima ou número de perguntas.</p>"),
+  ("", "<h2>As provas já têm data?</h2><p>Ainda não. O formato e o valor dependem de portarias que ainda não estão disponíveis.</p><p>Desconfie de quem já anuncia preço, nota mínima ou número de perguntas.</p>"),
   ("capa", "<h2>O que dá para fazer agora</h2><p>Localizar o registro do avô ou da avó, reunir as certidões e conferir nomes e datas em todas elas.</p>")]),
  "p3-quem-pode-pedir-online": ("Pedido online", [
-  ("", "<h2>Posso fazer o pedido pela internet?</h2>" + linhas([("Com advogado", "O pedido é feito online. O sistema é só para advogados e solicitadores inscritos em Portugal."), ("Sem advogado", "Você pode pedir por conta própria, com entrega presencial na conservatória ou no consulado.")]) + "<p style='font-size:32px'>A partir de 01/01/2027, o regulamento deixa de mencionar o envio do pedido por correio.</p>")]),
+  ("", "<h2>Posso fazer o pedido pela internet?</h2>" + linhas([("Com advogado", "O pedido é feito online. O sistema é só para advogados e solicitadores inscritos em Portugal."), ("Sem advogado", "Você pode pedir por conta própria, com entrega presencial na conservatória ou no consulado.")]) + "<p style='font-size:32px'>Desde 01/01/2027, o regulamento já não menciona o envio do pedido por correio.</p>")]),
  "p4-recusa-no-inicio": ("Antes de entregar", [
   ("", "<h2>O que pode travar o pedido logo no início</h2>" + item(["Formulário incompleto ou sem assinatura", "Documento de identificação vencido ou em falta", "Certidão em falta ou sem valor de prova", "Falta da prova de poderes de quem representa"]) + "<p style='font-size:32px'>Quem recebe a notificação tem 20 dias para responder.</p>")]),
 }

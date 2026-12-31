@@ -2,11 +2,13 @@
 
 Textos em português do Brasil, para o público brasileiro. **Aprovar, corrigir ou recusar peça a peça.** Nada sai sem isso.
 
+Os textos estão escritos para sair em janeiro de 2027, já com o regulamento novo em vigor. Não publicar antes de 01/01/2027.
+
 Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colegas, sem «especialista», sem casos ou dados de clientes.
 
 ---
 ## Artigo LinkedIn · O que muda para quem já pediu
-Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/edit/7540494118683299842/>. Atenção à frase «não localizei publicadas até 26 de dezembro de 2026»: atualizar a data no dia.
+**Publicado** no LinkedIn da Kathia (visto a 31/12/2026): <https://www.linkedin.com/article/edit/7540494118683299842/>. Saiu antes de 01/01/2027, por isso os tempos verbais estão certos à data da publicação.
 
 ---
 ## C1 · Duas datas
@@ -14,7 +16,7 @@ Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/e
 
 > Dois pedidos da mesma família podem seguir regras diferentes.
 >
-> A nova lei está em vigor desde 19/05/2026. As alterações ao regulamento entram em vigor em 01/01/2027. Para saber o que vale no seu caso, comece pela data em que o pedido foi apresentado.
+> A nova lei está em vigor desde 19/05/2026. As alterações ao regulamento estão em vigor desde 01/01/2027. Para saber o que vale no seu caso, comece pela data em que o pedido foi apresentado.
 >
 > Fez o pedido antes de 19/05/2026 e ele ainda aguardava decisão nessa data? Em regra, continua valendo o regulamento antigo. Há exceções, como os pedidos de descendentes de judeus sefarditas.
 >
@@ -31,23 +33,23 @@ Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/e
 ## C2 · Neto em 2027
 **Imagens:** `visuais/c2-neto-em-2027-1.jpg` a `-6.jpg`
 
-> Neto de português continua tendo direito. O que muda é a preparação.
+> Neto de português continua tendo direito. O que mudou é a preparação.
 >
-> Passam a ser exigidas a prova de cultura, história e símbolos nacionais, a prova de direitos, deveres e organização política e uma declaração solene lida em voz alta. O pedido inclui também a coleta de dados biométricos.
+> Desde 01/01/2027, são exigidas a prova de cultura, história e símbolos nacionais, a prova de direitos, deveres e organização política e uma declaração solene lida em voz alta. O pedido inclui também a coleta de dados biométricos.
 >
 > Para brasileiros, o conhecimento da língua é presumido. Morar em Portugal e comprovar renda não fazem parte dos requisitos do neto.
 >
-> O formato e o valor das provas ainda dependem de portarias. Até 28/12/2026, não as localizamos publicadas.
+> O formato e o valor das provas dependem de portarias que ainda não estão disponíveis.
 >
 > Conteúdo informativo. Não substitui a análise do caso.
 >
 > #NacionalidadePortuguesa #NetosDePortugueses
 
-**Texto alternativo:** Seis cartões com o que continua igual e o que passa a ser pedido aos netos de portugueses em 2027.
+**Texto alternativo:** Seis cartões com o que continua igual e o que passou a ser pedido aos netos de portugueses em 2027.
 **Base legal:** Lei da Nacionalidade, arts. 1.º, n.º 3, e 6.º, n.º 1, als. c) a h); Regulamento, arts. 10.º-A, 25.º, 25.º-A, 25.º-B e 42.º-A.
 
 **Versão curta (LinkedIn e Google):**
-> Netos de portugueses mantêm o direito à nacionalidade em 2027, mas passam a ter de comprovar conhecimentos sobre Portugal e a prestar uma declaração solene. Para brasileiros, a língua é presumida. As portarias que definem as provas ainda não foram localizadas (28/12/2026).
+> Netos de portugueses mantêm o direito à nacionalidade em 2027, mas agora têm de comprovar conhecimentos sobre Portugal e prestar uma declaração solene. Para brasileiros, a língua é presumida. As portarias que definem as provas ainda não estão disponíveis.
 
 ---
 ## P3 · Quem pode pedir online
@@ -57,7 +59,7 @@ Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/e
 >
 > O sistema online é reservado a advogados e solicitadores inscritos em Portugal. Quem trata do próprio pedido pode entregá-lo pessoalmente, na conservatória ou no consulado.
 >
-> A partir de 01/01/2027, o regulamento deixa de mencionar o envio do pedido por correio. Antes de enviar documentos por essa via, confirme com o IRN.
+> Desde 01/01/2027, o regulamento já não menciona o envio do pedido por correio. Antes de enviar documentos por essa via, confirme com o IRN.
 >
 > Conteúdo informativo. Não substitui a análise do caso.
 >
@@ -72,7 +74,7 @@ Já está em rascunho no LinkedIn da Kathia: <https://www.linkedin.com/article/e
 
 > Antes de entregar o pedido, vale conferir quatro pontos: formulário completo e assinado, documento de identificação válido, certidões com valor de prova e, se houver representante, a prova dos poderes.
 >
-> A partir de 01/01/2027, a falta de um deles pode levar à recusa logo na primeira análise. Quem recebe essa notificação tem 20 dias para se pronunciar.
+> Desde 01/01/2027, a falta de um deles pode levar à recusa logo na primeira análise. Quem recebe essa notificação tem 20 dias para se pronunciar.
 >
 > Conteúdo informativo. Não substitui a análise do caso.
 >

@@ -1,12 +1,12 @@
 # Piloto de marketing ViannaLegal: janeiro de 2027
 
-**Estado: preparado, por aprovar. Nada foi publicado, enviado ou impulsionado.** Preparado a 28/12/2026.
+**Estado: preparado, por aprovar. As peças do piloto ainda não foram publicadas, enviadas ou impulsionadas; só o artigo do LinkedIn já saiu.** Preparado a 28/12/2026. Tempos verbais acertados a 31/12/2026 para publicação em janeiro.
 
 ## O que falta para começar
 1. **Kathia aprova os conteúdos** de [`CONTEUDOS.md`](CONTEUDOS.md) e os [visuais](visuais).
 2. **Luiz aprova o corte do domínio.** As páginas recomendadas nos textos só existem no site novo. Publicar antes levaria as pessoas ao site antigo, sem esse conteúdo.
 3. **Kathia confirma o WhatsApp e o horário** (pergunta 6 do formulário).
-4. **No dia de cada publicação**, a IA verifica de novo se as portarias das provas saíram.
+4. **No dia de cada publicação**, a IA verifica de novo se as portarias das provas saíram. Se tiverem saído, o C2 não sai como está: diz que ainda não estão disponíveis.
 
 ## O que já existe
 | Canal ou ativo | Situação | Evidência |
@@ -15,7 +15,7 @@
 | Site antigo | No ar em viannalegal.com.br | Produção |
 | Perfil da Empresa no Google | Criado e confirmado | Registo de 28/11/2026 |
 | Instagram e Facebook | Existem; acesso para publicar não testado nesta tarefa | Registo de 28/11/2026 |
-| LinkedIn da Kathia | Artigo de 7.367 caracteres em rascunho, com capa | Lido a 26/12/2026 |
+| LinkedIn da Kathia | Artigo «Nacionalidade portuguesa em 2027» publicado, com capa | Visto a 31/12/2026 |
 | Agente de marketing e skills | Existem na rede (legenda, reaproveitamento, compliance, pacote de publicação) | `network-agents-setup/skills/marketing` |
 | Agendador de redes (Postiz) | Integração descrita; ligação das contas não confirmada | `docs/ops/POSTIZ.md` do mesmo repositório |
 | Google Analytics | Ativo, só com consentimento | Código do site |
@@ -25,9 +25,9 @@
 ## Temas por prioridade
 | # | Tema | Porquê agora | Página do site |
 |---|---|---|---|
-| 1 | Qual regra vale para o meu pedido | O regulamento entra em vigor a 01/01/2027 | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` |
+| 1 | Qual regra vale para o meu pedido | O regulamento está em vigor desde 01/01/2027 | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` |
 | 2 | Neto: o que passa a ser pedido | Maior mudança para famílias brasileiras | `/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige` |
-| 3 | Quem pode pedir online | Dúvida real; o correio deixa de estar previsto | `/blog/onde-pedir-nacionalidade-portuguesa` |
+| 3 | Quem pode pedir online | Dúvida real; o correio deixou de estar previsto | `/blog/onde-pedir-nacionalidade-portuguesa` |
 | 4 | O que trava o pedido no início | Regra nova, ajuda a preparar documentos | `/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer` |
 | 5 | Portarias das provas | Publicar só quando saírem | `/blog/regulamentacao-da-lei-da-nacionalidade-1-2026` |
 
@@ -36,7 +36,7 @@ As datas supõem aprovações até 04/01/2027. Se atrasarem, desloca-se tudo; a 
 
 | Dia | Peça | Onde |
 |---|---|---|
-| Ter 05/01 | Artigo «O que muda para quem já pediu» | LinkedIn da Kathia |
+| Feito | Artigo «O que muda para quem já pediu» | LinkedIn da Kathia |
 | Qui 07/01 | C1 · Duas datas (6 imagens) | Instagram, Facebook |
 | Ter 12/01 | C2 · Neto em 2027 (6 imagens) | Instagram, Facebook |
 | Qui 14/01 | Versão curta do C2 | LinkedIn, Google |
@@ -91,4 +91,4 @@ Em [`ensaio/`](ensaio). Vai do tema aprovado à [prévia pronta para revisão](e
 
 **O que o ensaio não prova:** a qualidade dos textos feitos por IA (aqui o trabalho dos agentes é simulado por regras fixas e a base de conhecimento é falsa), a ligação às contas das redes e o envio real.
 
-**Para repetir:** instalar `runner/requirements.txt` do `network-agents-setup`, `playwright` e `pytest`, correr `npm ci` em `next-app`, e depois `python3 ensaio.py` e `python3 -m pytest test_ensaio.py` na pasta `ensaio`. O `network-agents-setup` tem de incluir o [PR #402](https://github.com/souzalrns/network-agents-setup/pull/402) (testado no commit `17c02c1`). O consentimento testa-se com `test_consentimento.py`; as instruções estão no início do ficheiro.
+**Para repetir:** instalar `runner/requirements.txt` do `network-agents-setup`, `playwright` e `pytest`, correr `npm ci` em `next-app`, e depois `python3 ensaio.py` e `python3 -m pytest test_ensaio.py` na pasta `ensaio`. O `network-agents-setup` tem de incluir o [PR #402](https://github.com/souzalrns/network-agents-setup/pull/402), já na `main`. O consentimento testa-se com `test_consentimento.py`; as instruções estão no início do ficheiro.
