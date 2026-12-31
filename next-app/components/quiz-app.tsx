@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { mostrarConfirmacao } from "@/lib/mostrar-confirmacao";
 import { Icon } from "./icons";
 import { NODES } from "@/content/quiz-nodes-data";
 import { medir } from "@/lib/medir";
@@ -344,7 +345,7 @@ export function QuizApp() {
                     )}
                   </>
                 ) : (
-                  <div role="status" style={{ textAlign: "center" }}>
+                  <div role="status" tabIndex={-1} ref={mostrarConfirmacao} style={{ textAlign: "center" }}>
                     <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Recebemos o seu contato!</p>
                     <p style={{ opacity: 0.85, fontSize: "0.9rem" }}>
                       A Kathia vai analisar o seu caso e entrar em contato.
