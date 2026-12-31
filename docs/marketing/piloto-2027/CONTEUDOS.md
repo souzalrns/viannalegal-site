@@ -6,6 +6,16 @@ Os textos estão escritos para sair em janeiro de 2027, já com o regulamento no
 
 Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colegas, sem «especialista», sem casos ou dados de clientes.
 
+## Pacote de aprovação
+| Peça | O que ver | Decisão da Kathia |
+|---|---|---|
+| C1 · Duas datas | Legenda e 6 imagens | Pendente |
+| C2 · Neto em 2027 | Legenda, 6 imagens e versão curta. Texto e imagens 1 e 3 revistos a 31/12/2026 | Pendente |
+| P3 · Quem pode pedir online | Legenda e 1 imagem | Pendente |
+| P4 · O que trava o pedido no início | Legenda e 1 imagem | Pendente |
+
+**A confirmar no C2:** a lei exige os conhecimentos e a declaração solene desde 19/05/2026; o regulamento trata das provas desde 01/01/2027. Os pedidos pendentes a 19/05/2026 seguem o regime anterior.
+
 ---
 ## Artigo LinkedIn · O que muda para quem já pediu
 **Publicado** no LinkedIn da Kathia (visto a 31/12/2026): <https://www.linkedin.com/article/edit/7540494118683299842/>. Saiu antes de 01/01/2027, por isso os tempos verbais estão certos à data da publicação.
@@ -35,7 +45,9 @@ Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colega
 
 > Neto de português continua tendo direito. O que mudou é a preparação.
 >
-> Desde 01/01/2027, são exigidas a prova de cultura, história e símbolos nacionais, a prova de direitos, deveres e organização política e uma declaração solene lida em voz alta. O pedido inclui também a coleta de dados biométricos.
+> Para pedidos feitos a partir de 19/05/2026, a lei exige conhecimentos de cultura, história e símbolos nacionais e de direitos, deveres e organização política, além de uma declaração solene.
+>
+> O regulamento em vigor desde 01/01/2027 trata das provas desses conhecimentos. A declaração é lida em voz alta e o pedido inclui a coleta de dados biométricos.
 >
 > Para brasileiros, o conhecimento da língua é presumido. Morar em Portugal e comprovar renda não fazem parte dos requisitos do neto.
 >
@@ -45,11 +57,11 @@ Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colega
 >
 > #NacionalidadePortuguesa #NetosDePortugueses
 
-**Texto alternativo:** Seis cartões com o que continua igual e o que passou a ser pedido aos netos de portugueses em 2027.
-**Base legal:** Lei da Nacionalidade, arts. 1.º, n.º 3, e 6.º, n.º 1, als. c) a h); Regulamento, arts. 10.º-A, 25.º, 25.º-A, 25.º-B e 42.º-A.
+**Texto alternativo:** Seis cartões com o que continua igual e o que passou a ser pedido aos netos de portugueses, pela lei desde 19/05/2026 e pelo regulamento desde 01/01/2027.
+**Base legal:** Lei da Nacionalidade, arts. 1.º, n.º 3, e 6.º, n.º 1, als. c) a h), e n.º 10; Lei Orgânica n.º 1/2026, arts. 7.º e 8.º (vigência desde 19/05/2026); Regulamento, arts. 10.º-A, 25.º, 25.º-A, 25.º-B e 42.º-A; Decreto-Lei n.º 234/2026, art. 12.º (vigência desde 01/01/2027).
 
 **Versão curta (LinkedIn e Google):**
-> Netos de portugueses mantêm o direito à nacionalidade em 2027, mas agora têm de comprovar conhecimentos sobre Portugal e prestar uma declaração solene. Para brasileiros, a língua é presumida. As portarias que definem as provas ainda não estão disponíveis.
+> Netos de portugueses mantêm o direito à nacionalidade. Para pedidos feitos a partir de 19/05/2026, a lei exige conhecimentos sobre Portugal e uma declaração solene. O regulamento em vigor desde 01/01/2027 trata das provas. Para brasileiros, a língua é presumida. As portarias que definem as provas ainda não estão disponíveis.
 
 ---
 ## P3 · Quem pode pedir online

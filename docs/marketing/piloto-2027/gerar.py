@@ -25,9 +25,9 @@ PECAS = {
   ("", "<h2>Fez o pedido depois?</h2><p>Faltar regulamentação das provas não é, por si só, motivo para recusar o pedido logo no início. O processo aguarda. <strong>O requisito continua valendo.</strong></p>"),
   ("capa", "<h2>Antes de comparar com o pedido de um parente, confira:</h2><p>a data em que o seu pedido foi apresentado e a via de nacionalidade usada.</p><p>Há exceções previstas na lei.</p>")]),
  "c2-neto-em-2027": ("Netos de portugueses", [
-  ("capa", "<h1>Neto de português: o que mudou em 2027</h1><p>O direito continua. O que mudou é o que é preciso comprovar.</p>"),
+  ("capa", "<h1>Neto de português: o&nbsp;que mudou</h1><p>O direito continua. A lei mudou em 19/05/2026 e o regulamento, em 01/01/2027.</p>"),
   ("", "<h2>O que continua igual</h2>" + item(["Não é preciso morar em Portugal", "Não é preciso comprovar renda", "As certidões que ligam as gerações continuam a ser a base do pedido"])),
-  ("", "<h2>O que passou a ser pedido</h2>" + item(["Prova de cultura, história e símbolos nacionais", "Prova de direitos, deveres e organização política", "Declaração solene, lida em voz alta", "Coleta de dados biométricos"])),
+  ("", "<h2>O que passou a ser pedido</h2>" + linhas([("Lei, desde 19/05/2026", "Para novos pedidos: conhecimentos de cultura, história e símbolos nacionais e de direitos, deveres e organização política, além de declaração solene."), ("Regulamento, desde 01/01/2027", "Trata das provas desses conhecimentos. A declaração é lida em voz alta e o pedido inclui a coleta de dados biométricos.")])),
   ("", "<h2>Brasileiro faz prova de português?</h2><p>Em regra, não. O conhecimento da língua é presumido. <strong>As outras duas provas não estão dispensadas.</strong></p>"),
   ("", "<h2>As provas já têm data?</h2><p>Ainda não. O formato e o valor dependem de portarias que ainda não estão disponíveis.</p><p>Desconfie de quem já anuncia preço, nota mínima ou número de perguntas.</p>"),
   ("capa", "<h2>O que dá para fazer agora</h2><p>Localizar o registro do avô ou da avó, reunir as certidões e conferir nomes e datas em todas elas.</p>")]),
