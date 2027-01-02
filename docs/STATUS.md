@@ -1,6 +1,6 @@
 # STATUS — viannalegal-site
 
-> Última atualização: 30/11/2026.
+> Última atualização: 02/01/2027.
 > Índice **deste repositório**. Ecossistema: `network-agents-setup/docs/STATUS-ECOSSISTEMA.md`.
 
 ## Identidade
@@ -17,12 +17,12 @@
 
 | Peça | Estado |
 |------|--------|
-| Vite + React + TS + Tailwind | Em produção |
-| 82 artigos + FAQPage schema (146 Q&A) | Publicado |
-| Sitemap 96 URLs, GA4, Search Console | Ativo |
+| Site novo (`next-app/`, Next.js 16) | **Em produção em viannalegal.com.br desde 02/01/2027** (projeto Vercel `viannalegal-site-ht7m`) |
+| Site antigo (raiz, Vite) | Guardado, fora do domínio: https://viannalegal-site.vercel.app (projeto Vercel `viannalegal-site`). **Não apagar** (ordem do Luiz, 02/01/2027) |
+| Sitemap 156 URLs, GA4 só com consentimento, Search Console | Ativo |
 | Quiz elegibilidade + contacto Web3Forms | Ativo |
 | Conteúdo Lei Orgânica 1/2026 | Atualizado |
-| Migração Next.js SSR | Planeado |
+| Voltar atrás | Vercel, projeto `viannalegal-site`, Settings, Domains: juntar `viannalegal.com.br` e `www` e confirmar «Move» |
 
 ## Como retomar
 
@@ -35,6 +35,7 @@
 | Data | Nota |
 |------|------|
 | 19/08/2026 | STATUS inicial |
+| 02/01/2027 | **Corte do domínio feito**, por ordem do Luiz. `viannalegal.com.br` no projeto do site novo; `www` com 308 para o principal. Antes: textos do DL 234/2026 passados para «em vigor» (PR #261) e varredura completa. Site antigo guardado, não apagar. |
 | 26/12/2026 | Decreto-Lei n.º 234/2026 (Regulamento da Nacionalidade, em vigor a 01/01/2027) aplicado no site novo: página da regulamentação reescrita e restantes páginas atualizadas. Dúvidas 127, 128, 130, 131 e 135 fechadas. Retoma: vigiar as portarias das provas. |
 | 14/12/2026 | Decisão do Luiz: robots.txt mantém TODOS os crawlers permitidos, incluindo os de treino (GPTBot, Google-Extended), para o conteúdo ser conhecido e citado por IAs. Reversível (2 linhas). Não voltar a levantar. Também em 14/12: H1 da home com «nacionalidade portuguesa»; retirada a promessa de resposta em 24 horas e a frase da fila do IRN; FAQ no frontmatter de 6 artigos; 301 cobrem os 100 endereços do sitemap antigo (17 fixas + 83 artigos). Regulamento promulgado a 13/12, ainda sem publicação no DR (conferido a 14/12). |
 | 30/11/2026 (9) | PDF do checklist refeito (1 página, guia de apoio sem valor vinculativo e sem atribuir prática ao escritório, sem RG<10 anos, sem A2, sem «1.200 casos» nem número da cédula) em `public/` e `next-app/public/`. Retoma: Kathia confirmar a transcrição do casamento (parte da dúvida 79). |
