@@ -165,7 +165,7 @@ const NODES: Record<string, QuizNode> = {
         ],
         cons: [
           'Exige ligação efetiva à comunidade nacional e os requisitos das alíneas c) a h) do art. 6.º, n.º 1',
-          'A partir de 1 de janeiro de 2027, inclui certificados de aprovação em provas e declaração solene',
+          'Desde 1 de janeiro de 2027, inclui certificados de aprovação em provas e declaração solene',
         ],
         next: 'q_neto_doc_avo',
       },
@@ -407,7 +407,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '🇵🇹', tag: 'Via a verificar: neto',
     title: 'Neto(a) de português(a): pedido direto',
-    desc: 'O registo do avô ou da avó é o ponto de partida. A lei exige que essa pessoa tenha nacionalidade portuguesa de origem e não a tenha perdido. O neto declara que quer ser português, tem ligação efetiva à comunidade nacional e cumpre as alíneas c) a h) do art. 6.º, n.º 1. A língua presume-se para brasileiros. A partir de 1 de janeiro de 2027, os outros conhecimentos provam-se com certificados de aprovação em provas, que ainda dependem de portaria. Prazo de análise indicativo: {{prazo:netos}}.',
+    desc: 'O registo do avô ou da avó é o ponto de partida. A lei exige que essa pessoa tenha nacionalidade portuguesa de origem e não a tenha perdido. O neto declara que quer ser português, tem ligação efetiva à comunidade nacional e cumpre as alíneas c) a h) do art. 6.º, n.º 1. A língua presume-se para brasileiros. Desde 1 de janeiro de 2027, os outros conhecimentos provam-se com certificados de aprovação em provas, que ainda dependem de portaria. Prazo de análise indicativo: {{prazo:netos}}.',
     docs: [
       'Certidão de nascimento portuguesa do avô ou da avó, ou os dados do registo',
       'Certidão de nascimento do pai ou da mãe que liga as gerações (apostilada)',
@@ -491,7 +491,7 @@ const NODES: Record<string, QuizNode> = {
     kind: 'result',
     type: 'green', icon: '📘', tag: 'Tempo de residência cumprido',
     title: 'Bisneto(a) com 5 anos ou mais em Portugal: art. 6.º, n.º 8',
-    desc: 'O Governo pode conceder a nacionalidade a bisnetos de portugueses de origem com pelo menos 5 anos de residência legal em Portugal. O tempo é só uma das condições. O pedido exige também provas de conhecimentos, declaração solene, registo criminal e meios de subsistência. Os documentos constam do art. 22.º-A do Regulamento, em vigor a partir de 1 de janeiro de 2027. O IRN não divulga prazo para esta via.',
+    desc: 'O Governo pode conceder a nacionalidade a bisnetos de portugueses de origem com pelo menos 5 anos de residência legal em Portugal. O tempo é só uma das condições. O pedido exige também provas de conhecimentos, declaração solene, registo criminal e meios de subsistência. Os documentos constam do art. 22.º-A do Regulamento, em vigor desde 1 de janeiro de 2027. O IRN não divulga prazo para esta via.',
     docs: [
       'Certidão de nascimento portuguesa do bisavô ou da bisavó',
       'Certidões de nascimento do avô ou da avó, do pai ou da mãe e do requerente',

@@ -50,7 +50,7 @@ const DOC_PROCURACAO: ServiceDocument = {
   note: 'Assinada à mão. Passada a advogado ou solicitador, não exige reconhecimento de firma. O IRN não aceita assinatura pelo gov.br nem por certificado ICP-Brasil.',
 };
 const FONTE_LEI = { label: 'Lei da Nacionalidade, na redação da Lei Orgânica n.º 1/2026', url: 'https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2026-1123746975' };
-const FONTE_DL234 = { label: 'Decreto-Lei n.º 234/2026 (Regulamento da Nacionalidade, em vigor a partir de 1 de janeiro de 2027)', url: 'https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012' };
+const FONTE_DL234 = { label: 'Decreto-Lei n.º 234/2026 (Regulamento da Nacionalidade, em vigor desde 1 de janeiro de 2027)', url: 'https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012' };
 const FONTE_CUSTOS = { label: 'IRN, Custos dos serviços', url: 'https://irn.justica.gov.pt/Custos-dos-servicos' };
 const REVISTO = '29/12/2026';
 
@@ -69,7 +69,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     intro: [
       'A lei reconhece a nacionalidade de origem a quem tem um avô ou uma avó de nacionalidade portuguesa originária que não a tenha perdido, declare que quer ser português e tenha laços de efetiva ligação à comunidade nacional (art. 1.º, n.º 1, al. d)).',
       'Desde 19 de maio de 2026, o neto tem também de cumprir as alíneas c) a h) do n.º 1 do art. 6.º: conhecimentos sobre a língua, a cultura e a organização do Estado, declaração de adesão aos princípios democráticos, ausência das condenações previstas na lei e requisitos de segurança. A língua presume-se para brasileiros. A residência em Portugal e os meios de subsistência não fazem parte desta lista.',
-      'A partir de 1 de janeiro de 2027, os conhecimentos provam-se com certificados de aprovação em provas, e a declaração é escrita e lida de viva-voz perante o serviço. O regulamento das provas depende de portaria, que ainda não está disponível.',
+      'Desde 1 de janeiro de 2027, os conhecimentos provam-se com certificados de aprovação em provas, e a declaração é escrita e lida de viva-voz perante o serviço. O regulamento das provas depende de portaria, que ainda não está disponível.',
     ],
     whoQualifiesIntro: 'O neto pode pedir a nacionalidade portuguesa quando:',
     whoQualifies: [
@@ -84,7 +84,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Certidão de nascimento de quem pede', note: 'Em princípio, cópia integral emitida por fotocópia do livro, com Apostila de Haia.' },
       { item: 'Documento de identificação válido', note: 'Legível e com o nome atual.' },
       { item: 'Registo criminal', note: 'Do país da naturalidade, da nacionalidade e dos países de residência a partir dos 16 anos.' },
-      { item: 'Provas de conhecimentos e declaração solene', note: 'A partir de 1 de janeiro de 2027 (art. 10.º-A do Regulamento). As provas dependem de portaria.' },
+      { item: 'Provas de conhecimentos e declaração solene', note: 'Desde 1 de janeiro de 2027 (art. 10.º-A do Regulamento). As provas dependem de portaria.' },
       DOC_PROCURACAO,
     ],
     timeline: [
@@ -189,7 +189,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'O consulado aceita procuração?',
         answer:
-          'Não. A partir de 1 de janeiro de 2027, o consulado não admite procurador nas declarações de nacionalidade. Pelo menor, comparece o representante legal. Fora do consulado, o pedido pode ser apresentado por advogado ou solicitador.',
+          'Não. Desde 1 de janeiro de 2027, o consulado não admite procurador nas declarações de nacionalidade. Pelo menor, comparece o representante legal. Fora do consulado, o pedido pode ser apresentado por advogado ou solicitador.',
       },
     ],
     relatedServices: ['filhos-maiores', 'netos'],
@@ -278,7 +278,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     heroDurationNote: NOTA_PRAZOS + ' Casamento: {{prazo:casamento}}. União de facto: {{prazo:uniao-de-facto}}.',
     intro: [
       'O estrangeiro casado há mais de três anos com nacional português pode adquirir a nacionalidade por declaração feita durante o casamento (art. 3.º, n.º 1). A união de facto, que corresponde à união estável no Brasil, também abre esta via, mas depende de decisão judicial que a reconheça (n.º 3).',
-      'A transcrição e o pedido de nacionalidade são etapas diferentes. A transcrição regista em Portugal o casamento celebrado no Brasil. A partir de 1 de janeiro de 2027, o casamento tem de já estar no registo civil português na data da declaração.',
+      'A transcrição e o pedido de nacionalidade são etapas diferentes. A transcrição regista em Portugal o casamento celebrado no Brasil. Desde 1 de janeiro de 2027, o casamento tem de já estar no registo civil português na data da declaração.',
       'Esta via é uma aquisição, com efeitos a partir do registo. O Ministério Público pode opor-se no prazo de dois anos a contar do registo, por exemplo por falta de ligação efetiva à comunidade nacional. Essa oposição fica limitada quando a relação tem mais de seis anos ou há filhos comuns portugueses.',
     ],
     whoQualifiesIntro: 'Você pode pedir a nacionalidade pelo casamento ou pela união de facto se:',
@@ -290,7 +290,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     ],
     documentsNeeded: [
       { item: 'Casamento: assento português', note: 'Certidão portuguesa ou indicação da conservatória, do ano e do número do registo.' },
-      { item: 'União de facto: decisão judicial', note: 'A partir de 1 de janeiro de 2027, de tribunal português competente e já definitiva. Uma sentença brasileira pode precisar de revisão em Portugal.' },
+      { item: 'União de facto: decisão judicial', note: 'Desde 1 de janeiro de 2027, de tribunal português competente e já definitiva. Uma sentença brasileira pode precisar de revisão em Portugal.' },
       { item: 'Dados do registo de nascimento do cônjuge português', note: 'Conservatória, ano e número, ou certidão.' },
       { item: 'Certidão de nascimento de quem pede', note: 'Cópia integral quando possível, com Apostila de Haia.' },
       { item: 'Comprovativo de nacionalidade e documento de identificação', note: 'De quem faz a declaração.' },
@@ -318,7 +318,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       {
         question: 'Preciso fazer a transcrição de casamento mesmo morando no Brasil?',
         answer:
-          'Sim. A partir de 1 de janeiro de 2027, o casamento tem de já estar registado em Portugal quando faz a declaração. Veja <a href="/blog/como-transcrever-casamento-brasileiro-em-portugal">como transcrever o casamento brasileiro</a>.',
+          'Sim. Desde 1 de janeiro de 2027, o casamento tem de já estar registado em Portugal quando faz a declaração. Veja <a href="/blog/como-transcrever-casamento-brasileiro-em-portugal">como transcrever o casamento brasileiro</a>.',
       },
       {
         question: 'E se eu me divorciar durante o processo?',
@@ -366,7 +366,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
       { item: 'Certidão de nascimento', note: 'Com Apostila de Haia, e com tradução se estiver noutra língua.' },
       { item: 'Documento de identificação válido' },
       { item: 'Registo criminal', note: 'Do país da naturalidade, da nacionalidade e dos países de residência a partir dos 16 anos. O português é obtido pelos serviços.' },
-      { item: 'Certificados das provas de conhecimentos', note: 'Cultura, história e símbolos; direitos, deveres e organização política (arts. 25.º e 25.º-A do Regulamento, a partir de 1 de janeiro de 2027). As provas dependem de portaria.' },
+      { item: 'Certificados das provas de conhecimentos', note: 'Cultura, história e símbolos; direitos, deveres e organização política (arts. 25.º e 25.º-A do Regulamento, desde 1 de janeiro de 2027). As provas dependem de portaria.' },
       { item: 'Prova de língua', note: 'Só para quem não beneficia da presunção dos países de língua oficial portuguesa.' },
       { item: 'Declaração solene', note: 'Escrita e lida de viva-voz perante o serviço (art. 25.º-B do Regulamento).' },
       { item: 'Prova de meios de subsistência', note: 'Documentos dos 12 meses anteriores ao pedido (art. 25.º-C do Regulamento).' },
@@ -431,7 +431,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     intro: [
       'O artigo 6.º n.º 8 da Lei da Nacionalidade, na redação da Lei Orgânica n.º 1/2026, de 18 de maio, dispensa os bisnetos do requisito geral de residência da alínea b) do n.º 1 (sete anos para nacionais de países de língua oficial portuguesa e cidadãos da União Europeia, dez para os restantes) e exige, em vez disso, cinco anos de residência legal em território nacional.',
       'A dispensa é só da alínea b). Os outros requisitos do n.º 1 do artigo 6.º, como a idade, o conhecimento da língua e da cultura, a declaração de adesão aos princípios do Estado de direito democrático, a ausência das condenações e ameaças previstas nas alíneas f) a h) e a capacidade para assegurar a subsistência, não são dispensados pelo texto do n.º 8.',
-      'O Decreto-Lei n.º 234/2026, em vigor a partir de 1 de janeiro de 2027, aditou ao Regulamento o art. 22.º-A, que confirma os requisitos e lista os documentos desta via. Não há prazo oficial de análise publicado.',
+      'O Decreto-Lei n.º 234/2026, em vigor desde 1 de janeiro de 2027, aditou ao Regulamento o art. 22.º-A, que confirma os requisitos e lista os documentos desta via. Não há prazo oficial de análise publicado.',
     ],
     whoQualifiesIntro: 'Quem pode pedir a naturalização como bisneto, segundo o art. 6.º n.º 8:',
     whoQualifies: [
@@ -526,7 +526,7 @@ const servicesContentRaw: Record<string, ServiceContent> = {
     heroDurationNote: 'Referência indicativa. Confirme no posto consular ou na conservatória que recebe o pedido.',
     intro: [
       'A transcrição cria o registo português com base na certidão do casamento celebrado perante a autoridade estrangeira. Depois de feito, o registo produz efeitos desde a data da celebração, com a ressalva dos direitos de terceiros (Código do Registo Civil, arts. 187.º e 188.º).',
-      'É um passo prévio para quem vai pedir a nacionalidade pelo casamento. A partir de 1 de janeiro de 2027, o casamento tem de já estar registado em Portugal na data da declaração.',
+      'É um passo prévio para quem vai pedir a nacionalidade pelo casamento. Desde 1 de janeiro de 2027, o casamento tem de já estar registado em Portugal na data da declaração.',
       'Também serve a quem só precisa atualizar o estado civil em Portugal. Antes de emitir certidões, confirme se o casamento já foi transcrito.',
     ],
     whoQualifiesIntro: 'A transcrição de casamento é necessária ou recomendada quando:',
