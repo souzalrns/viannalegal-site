@@ -32,7 +32,7 @@ PECAS = {
   ("", "<h2>As provas já têm data?</h2><p>Ainda não. O formato e o valor dependem de portarias que ainda não estão disponíveis.</p><p>Desconfie de quem já anuncia preço, nota mínima ou número de perguntas.</p>"),
   ("capa", "<h2>O que dá para fazer agora</h2><p>Localizar o registro do avô ou da avó, reunir as certidões e conferir nomes e datas em todas elas.</p>")]),
  "p3-quem-pode-pedir-online": ("Pedido online", [
-  ("", "<h2>Posso fazer o pedido pela internet?</h2>" + linhas([("Com advogado", "O pedido é feito online, no serviço usado por advogados e solicitadores inscritos em Portugal."), ("Sem advogado", "Entrega presencial, na conservatória ou no consulado. O regulamento prevê casos online, a definir por portaria.")]) + "<p style='font-size:32px'>A regra do correio mudou em 01/01/2027. Confirme com o IRN antes de enviar um pedido novo ou documentos de um processo já aberto.</p>")]),
+  ("", "<h2>Posso fazer o pedido pela internet?</h2>" + linhas([("Com advogado", "O pedido é feito online, no serviço usado por advogados e solicitadores inscritos em Portugal."), ("Sem advogado", "Entrega presencial, na conservatória ou no consulado. O regulamento prevê casos online, a definir por portaria.")]) + "<p style='font-size:32px'>A regra do correio mudou em 01/01/2027. Antes de usar o correio, confirme com o IRN.</p>")]),
  "p4-recusa-no-inicio": ("Antes de entregar", [
   ("", "<h2>O que pode travar o pedido logo no início</h2>" + item(["Formulário incompleto ou sem assinatura", "Documento de identificação vencido ou em falta", "Certidão em falta ou sem valor de prova", "Falta da prova de poderes de quem representa"]) + "<p style='font-size:32px'>Quem recebe a notificação tem 20 dias para responder.</p>")]),
 }
