@@ -11,7 +11,7 @@ Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colega
 |---|---|---|
 | C1 · Duas datas | Legenda e 6 imagens | Pendente |
 | C2 · Neto em 2027 | Legenda, 6 imagens e versão curta. Texto e imagens 1 e 3 revistos a 31/12/2026 | Pendente |
-| P3 · Quem pode pedir online | Legenda e 1 imagem | Pendente |
+| P3 · Quem pode pedir online | Legenda e 1 imagem. Ambas revistas a 02/01/2027 | Pendente |
 | P4 · O que trava o pedido no início | Legenda e 1 imagem | Pendente |
 
 **A confirmar no C2:** a lei exige os conhecimentos e a declaração solene desde 19/05/2026; o regulamento trata das provas desde 01/01/2027. Os pedidos pendentes a 19/05/2026 seguem o regime anterior.
@@ -69,16 +69,18 @@ Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colega
 
 > Muita gente pergunta se dá para fazer o pedido pela internet.
 >
-> O sistema online é reservado a advogados e solicitadores inscritos em Portugal. Quem trata do próprio pedido pode entregá-lo pessoalmente, na conservatória ou no consulado.
+> O serviço online descrito no Portal da Justiça é usado por advogados e solicitadores inscritos em Portugal. Quem trata do próprio pedido pode entregá-lo pessoalmente, na conservatória ou no consulado. O novo regulamento também prevê casos de pedido online sem representante, a definir por portaria.
 >
-> Desde 01/01/2027, o regulamento já não menciona o envio do pedido por correio. Antes de enviar documentos por essa via, confirme com o IRN.
+> A regra do correio mudou em 01/01/2027. Confirme com o IRN qual é o canal para um pedido novo e, à parte, para enviar documentos de um processo que já existe.
 >
 > Conteúdo informativo. Não substitui a análise do caso.
 >
 > #NacionalidadePortuguesa
 
 **Texto alternativo:** Quadro que compara o pedido com advogado, feito online, e sem advogado, com entrega presencial.
-**Base:** Portal da Justiça, «Submeter pedido de nacionalidade» (página de 18/12/2026); Regulamento, arts. 32.º, n.º 2, e 43.º-A, n.º 2.
+**Base:** Portal da Justiça, «Submeter pedido de nacionalidade» (página consultada pelo GPT a 01/01/2027); Regulamento, arts. 32.º, n.os 2 e 4, al. i), e 43.º-A, n.º 2.
+
+**A validar pela Kathia:** esta formulação. **No dia da saída:** abrir de novo o Portal da Justiça. A 01/01/2027 ainda indicava o correio a quem não tem representante; a 02/01/2027 a página não abriu na verificação automática.
 
 ---
 ## P4 · O que trava o pedido no início
@@ -93,7 +95,9 @@ Regras seguidas: sem promessa de resultado ou prazo, sem comparação com colega
 > #NacionalidadePortuguesa
 
 **Texto alternativo:** Lista com quatro falhas que podem travar o pedido de nacionalidade na análise inicial.
-**Base legal:** Regulamento, arts. 32.º, n.os 4 e 5, e 41.º, n.º 1.
+**Base legal:** Regulamento, arts. 27.º, n.os 2 e 3 (naturalização), 32.º, n.os 4 e 5, e 41.º, n.º 1 (declarações).
+
+**Conferência de 02/01/2027:** os 20 dias estão confirmados no texto oficial do art. 27.º, n.º 3. Para as declarações (arts. 32.º e 41.º), que é o caso de filhos e netos, valem por agora o [resumo da leitura integral de 26/12/2026](../../fontes/decreto-lei-234-2026-resumo.md); falta reler o texto oficial antes da saída.
 
 ---
 ## Ligações com origem

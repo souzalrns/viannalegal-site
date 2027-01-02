@@ -1,24 +1,24 @@
 # Piloto de marketing ViannaLegal: janeiro de 2027
 
-**Estado: preparado, por aprovar. As peças do piloto ainda não foram publicadas, enviadas ou impulsionadas; só o artigo do LinkedIn já saiu.** Preparado a 28/12/2026. Tempos verbais acertados a 31/12/2026 para publicação em janeiro.
+**Estado: preparado, por aprovar. As peças do piloto ainda não foram publicadas, enviadas ou impulsionadas; só o artigo do LinkedIn já saiu.** Preparado a 28/12/2026. Tempos verbais acertados a 31/12/2026 para publicação em janeiro. Atualizado a 02/01/2027, com o site novo já no domínio.
 
 ## O que falta para começar
 1. **Kathia aprova os conteúdos** de [`CONTEUDOS.md`](CONTEUDOS.md) e os [visuais](visuais).
-2. **Luiz aprova o corte do domínio.** As páginas recomendadas nos textos só existem no site novo. Publicar antes levaria as pessoas ao site antigo, sem esse conteúdo.
+2. **O código de medição deste PR entra no site.** O site no ar ainda não regista cliques no WhatsApp nem envios de formulário. Sem isso, a campanha sai sem medição. O domínio já não é pendência: o site novo está no ar desde 02/01/2027.
 3. **Kathia confirma o WhatsApp e o horário** (pergunta 6 do formulário).
 4. **No dia de cada publicação**, a IA verifica de novo se as portarias das provas saíram. Se tiverem saído, o C2 não sai como está: diz que ainda não estão disponíveis.
 
 ## O que já existe
 | Canal ou ativo | Situação | Evidência |
 |---|---|---|
-| Site novo | 138 artigos, fora do domínio | Repositório |
-| Site antigo | No ar em viannalegal.com.br | Produção |
+| Site novo | No ar em viannalegal.com.br desde 02/01/2027, com 138 artigos | `docs/STATUS.md` |
+| Site antigo | Guardado fora do domínio. Não apagar | `docs/STATUS.md` |
 | Perfil da Empresa no Google | Criado e confirmado | Registo de 28/11/2026 |
 | Instagram e Facebook | Existem; acesso para publicar não testado nesta tarefa | Registo de 28/11/2026 |
 | LinkedIn da Kathia | Artigo «Nacionalidade portuguesa em 2027» publicado, com capa | Visto a 31/12/2026 |
 | Agente de marketing e skills | Existem na rede (legenda, reaproveitamento, compliance, pacote de publicação) | `network-agents-setup/skills/marketing` |
 | Agendador de redes (Postiz) | Integração descrita; ligação das contas não confirmada | `docs/ops/POSTIZ.md` do mesmo repositório |
-| Google Analytics | Ativo, só com consentimento | Código do site |
+| Google Analytics | Ativo, só com consentimento. Os três sinais do piloto só contam depois de este PR entrar | Código do site |
 
 **Reutilização:** as skills `compliance_check` e `publish_package` já exigem aprovação humana e servem para este piloto. Não é preciso ferramenta nova.
 
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | 1 | Qual regra vale para o meu pedido | O regulamento está em vigor desde 01/01/2027 | `/blog/pedidos-pendentes-a-19-de-maio-de-2026-o-que-se-aplica` |
 | 2 | Neto: o que passa a ser pedido | Maior mudança para famílias brasileiras | `/blog/cidadania-portuguesa-para-netos-o-que-a-lei-exige` |
-| 3 | Quem pode pedir online | Dúvida real; o correio deixou de estar previsto | `/blog/onde-pedir-nacionalidade-portuguesa` |
+| 3 | Quem pode pedir online | Dúvida real; a regra do correio mudou em 01/01/2027 | `/blog/onde-pedir-nacionalidade-portuguesa` |
 | 4 | O que trava o pedido no início | Regra nova, ajuda a preparar documentos | `/blog/por-que-processos-de-cidadania-portuguesa-sao-indeferidos-e-como-recorrer` |
 | 5 | Portarias das provas | Publicar só quando saírem | `/blog/regulamentacao-da-lei-da-nacionalidade-1-2026` |
 
@@ -70,7 +70,7 @@ Cinco sinais diferentes, que nunca se somam:
 
 Resultado que interessa: **contactos recebidos → consultas marcadas → processos aceites**, por canal.
 
-**Ainda não há valor de partida.** Mede-se na primeira semana depois do corte. Não há previsão de contactos nem de receita, porque não existem dados que a sustentem.
+**Ainda não há valor de partida.** Mede-se na primeira semana com este código no ar. Não há previsão de contactos nem de receita, porque não existem dados que a sustentem.
 
 ## Automatização: construir e simular já, medir antes de aumentar
 - **Já:** preparar, rever e simular. Não se espera pelas 4 semanas.
