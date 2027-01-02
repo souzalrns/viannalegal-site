@@ -1,0 +1,26 @@
+{
+  "veredicto": "aprovado",
+  "verificacoes": [
+    {
+      "tema": "sem promessa, comparação ou «especialista»",
+      "estado": "ok",
+      "evidencia": "nenhuma expressão proibida"
+    },
+    {
+      "tema": "aviso de conteúdo informativo",
+      "estado": "ok",
+      "evidencia": "legenda"
+    },
+    {
+      "tema": "texto alternativo em cada imagem",
+      "estado": "ok",
+      "evidencia": "3 textos, 3 imagens"
+    },
+    {
+      "tema": "identificado como ensaio",
+      "estado": "ok",
+      "evidencia": "ENSAIO · tema fictício"
+    }
+  ],
+  "rever_por_profissional": true
+}

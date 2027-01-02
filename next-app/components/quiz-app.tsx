@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { mostrarConfirmacao } from "@/lib/mostrar-confirmacao";
 import { Icon } from "./icons";
 import { NODES } from "@/content/quiz-nodes-data";
+import { medir } from "@/lib/medir";
 import { whatsappUrl } from "@/lib/site-config";
 
 const colorMap: Record<string, string> = {
@@ -116,6 +117,7 @@ export function QuizApp() {
       });
       const data = await res.json();
       if (!data.success) throw new Error(data.message || "Falha no envio");
+      medir("quiz_enviado");
       setSent(true);
     } catch {
       // Nunca mostrar "recebemos" quando o envio falhou: o contato perdia-se sem

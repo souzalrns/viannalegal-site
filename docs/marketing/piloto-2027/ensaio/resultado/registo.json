@@ -1,0 +1,34 @@
+{
+  "ficticio": true,
+  "autoriza_publicar": false,
+  "agendamentos_simulados": 2,
+  "publicacoes_reais": 0,
+  "etapas": [
+    {
+      "etapa": "tema",
+      "decisao": "por decidir",
+      "por": null,
+      "publicacao": "bloqueada: o passo `pacote` não está concluído"
+    },
+    {
+      "etapa": "tema",
+      "decisao": "aprovado",
+      "por": "APROVADOR DE TESTE (script). Não é a Dra. Kathia",
+      "publicacao": "bloqueada: sem aprovação humana registada (human_gate_resolved approve) depois do pacote e da compliance"
+    },
+    {
+      "etapa": "conteúdo",
+      "decisao": "por decidir",
+      "por": null,
+      "publicacao": "bloqueada: sem aprovação humana registada (human_gate_resolved approve) depois do pacote e da compliance"
+    },
+    {
+      "etapa": "conteúdo",
+      "decisao": "aprovado",
+      "por": "APROVADOR DE TESTE (script). Não é a Dra. Kathia",
+      "publicacao": {
+        "simulado": 2
+      }
+    }
+  ]
+}

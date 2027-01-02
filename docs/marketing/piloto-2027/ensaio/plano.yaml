@@ -1,0 +1,69 @@
+# Ensaio com tema fictício. Corre no motor da rede (network-agents-setup/runner), sem IA e sem rede.
+# Duas aprovações humanas: primeiro o tema, depois o conteúdo pronto.
+id: viannalegal-ensaio-ficticio
+version: 1
+deliverable_type: social_pack
+delivery: external
+objective: "ENSAIO: do tema aprovado à prévia. Nada é publicado."
+audience: "público fictício"
+
+budget:
+  max_steps: 10
+
+steps:
+  - id: proposta
+    action: editorial_calendar
+    tools_allowed: [read_repo_file]
+    output_artifact: artifacts/00-tema.json
+    knowledge: {kb: marketing, query: "calendário editorial de conteúdo"}
+
+  - id: aprovar_tema
+    action: plan_approve
+    depends_on: [proposta]
+    human_gate: {level: step, kind: confirmation, allow: [approve, reject]}
+    tools_allowed: []
+    output_artifact: artifacts/01-aprovacao-tema.json
+
+  - id: texto
+    action: copy_social
+    depends_on: [aprovar_tema]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/00-tema.json]
+    output_artifact: artifacts/02-texto.md
+    knowledge: {kb: marketing, query: "copywriting para redes sociais"}
+
+  - id: pacote
+    action: publish_package
+    depends_on: [texto]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/00-tema.json, artifacts/02-texto.md]
+    output_artifact: artifacts/03-publicacao.json
+    knowledge: {kb: marketing, query: "pacote de publicação por rede social"}
+
+  - id: critica
+    action: critic
+    depends_on: [pacote]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/02-texto.md, artifacts/03-publicacao.json]
+    output_artifact: artifacts/04-critica.json
+    knowledge: {kb: marketing, query: "rubrica de revisão criativa e critérios de qualidade"}
+
+  - id: conformidade
+    action: compliance_check
+    depends_on: [pacote]
+    tools_allowed: [read_repo_file]
+    inputs: [artifacts/02-texto.md, artifacts/03-publicacao.json]
+    output_artifact: artifacts/05-conformidade.json
+    knowledge: {kb: marketing, query: "regras de marca do cliente e conformidade legal da publicidade"}
+
+  - id: aprovar_conteudo
+    action: plan_approve
+    depends_on: [critica, conformidade]
+    human_gate: {level: step, kind: output_review, allow: [approve, reject]}
+    tools_allowed: []
+    output_artifact: artifacts/06-aprovacao-conteudo.json
+
+done_when:
+  - artifacts/03-publicacao.json exists
+  - artifacts/05-conformidade.json exists
+  - human_gate_resolved on aprovar_conteudo
